@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="690" viewBox="0 0 1100 690" role="img" aria-labelledby="title desc">
+<title id="title">K019 虚拟轴承座：正视与轴向剖面</title>
+<desc id="desc">教学用图；正视面看进圆心，完整轴剖显示通孔、入口沉台、内沟与总长，不是制造图。</desc>
+<defs>
+  <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <path d="M0 0V9" stroke="#7795aa" stroke-width="1.4" />
+  </pattern>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#185777"/>
+  </marker>
+  <style>
+    text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#162d3e;font-size:17px}
+    .title{font-size:31px;font-weight:700}
+    .small{font-size:15px}
+    .obj{stroke:#152d40;stroke-width:2.3}
+    .axis{stroke:#52758d;stroke-width:1.2;stroke-dasharray:12 4 2 4}
+    .dim{stroke:#185777;stroke-width:1.5;fill:none}
+    .label{fill:#185777;font-weight:600}
+  </style>
+</defs>
+<path d="M0 0H1100V690H0Z" fill="#f8fbfc"/>
+<text x="57" y="53" class="title">K019 · 虚拟轴承座 / 名义教学工件</text>
+<text x="57" y="85" class="small">毫米 · 视图各自示意比例 · A–A 穿共同轴 · 未定义制造公差、材料与表面要求</text>
+<path d="M54 108H1044" stroke="#bccbd5"/>
+<text x="110" y="137" class="label">正视 | 从入口沿 +z 看</text>
+<text x="592" y="137" class="label">A–A 轴向完整剖面 | 从 +y 看向 −y</text>
+<g fill="none" class="obj">
+<circle cx="232" cy="309" r="96"/>
+<circle cx="232" cy="309" r="57.6"/>
+<circle cx="232" cy="309" r="33.6"/>
+</g>
+<path d="M232 194V424 M102 309H362" fill="none" class="axis"/>
+<path d="M105 309V269" class="dim" marker-end="url(#arrow)"/>
+<path d="M359 309V269" class="dim" marker-end="url(#arrow)"/>
+<text x="98" y="260" class="label">A</text><text x="352" y="260" class="label">A</text>
+<text x="125" y="450" class="small">外圆、入口沉台和通孔口同心</text>
+<text x="125" y="474" class="small">装配隐藏沟槽请从右侧剖面读</text>
+<!-- Section X(z) = 584+8z; y(r) = 309-7r -->
+<path d="M584 169H744V260H680V246H664V260H648V225H584Z" fill="url(#hatch)" class="obj"/>
+<path d="M584 449H744V358H680V372H664V358H648V393H584Z" fill="url(#hatch)" class="obj"/>
+<path d="M562 309H773" class="axis"/>
+<path d="M584 451V507 M648 405V476 M664 376V481 M680 376V481 M744 451V507" class="dim"/>
+<path d="M584 499H744" class="dim" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="649" y="524" class="label">20</text>
+<path d="M584 466H648" class="dim" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="610" y="489" class="label">8</text>
+<path d="M653 475H664" class="dim" marker-end="url(#arrow)"/>
+<path d="M699 475H680" class="dim" marker-end="url(#arrow)"/>
+<text x="668" y="490" class="label">2</text>
+<path d="M740 169H821 M589 225H546L517 209 M671 246L714 208H825 M733 260L808 278H842" class="dim"/>
+<text x="823" y="177" class="label">Ø40 外圆</text>
+<text x="435" y="204" class="label">Ø24 沉台</text>
+<text x="829" y="214" class="label">Ø18 内周沟</text>
+<text x="846" y="284" class="label">Ø14 贯通</text>
+<path d="M576 549H776" class="dim" marker-end="url(#arrow)"/>
+<text x="579" y="571" class="small">基面 A：z=0</text>
+<text x="783" y="555" class="small">+z 从入口指向背面</text>
+<path d="M54 596H1044" stroke="#bccbd5"/>
+<text x="57" y="627">轴向尺寸均从入口面量：沉台 0–8；内周沟 10–12；通孔贯穿 0–20。</text>
+<text x="57" y="656" class="small">淡蓝斜线＝轴剖截到的材料；中间空白＝孔腔。图值非放行资料，不可据图加工。</text>
+</svg>

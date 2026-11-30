@@ -1,0 +1,100 @@
+{
+  "kind": "SYNTHETIC_ALIGNED_FRAMES_ONLY",
+  "links": [
+    {
+      "name": "base_link",
+      "mass_g": 200,
+      "box_mm": [
+        60,
+        40,
+        20
+      ],
+      "com_mm": [
+        0,
+        0,
+        15
+      ]
+    },
+    {
+      "name": "thigh",
+      "mass_g": 100,
+      "box_mm": [
+        24,
+        18,
+        110
+      ],
+      "com_mm": [
+        0,
+        0,
+        -55
+      ]
+    },
+    {
+      "name": "shank",
+      "mass_g": 60,
+      "box_mm": [
+        20,
+        16,
+        90
+      ],
+      "com_mm": [
+        0,
+        0,
+        -45
+      ]
+    }
+  ],
+  "joints": [
+    {
+      "name": "hip_pitch",
+      "parent": "base_link",
+      "child": "thigh",
+      "origin_mm": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "limits_deg": [
+        -45,
+        45
+      ]
+    },
+    {
+      "name": "knee_pitch",
+      "parent": "thigh",
+      "child": "shank",
+      "origin_mm": [
+        0,
+        0,
+        -110
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "limits_deg": [
+        -70,
+        70
+      ]
+    }
+  ],
+  "foot": {
+    "link": "shank",
+    "local_mm": [
+      0,
+      0,
+      -90
+    ]
+  },
+  "motor_mapping": {
+    "zero_raw_deg": 120,
+    "direction": -1,
+    "mechanical_rad_per_raw_rad": 1
+  }
+}

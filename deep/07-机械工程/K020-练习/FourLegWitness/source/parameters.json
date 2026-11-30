@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "project": "K020_SYNTHETIC_FOUR_LEG",
+  "revision": "teach-r01",
+  "length_unit": "mm",
+  "frame": "body bottom center; +X forward; +Y left; +Z up",
+  "body_mm": [80, 60, 4],
+  "leg_mm": [8, 6, 20],
+  "legs_center_xy_mm": {
+    "FrontLeft": [32, 24], "FrontRight": [32, -24],
+    "RearLeft": [-32, 24], "RearRight": [-32, -24]
+  }
+}

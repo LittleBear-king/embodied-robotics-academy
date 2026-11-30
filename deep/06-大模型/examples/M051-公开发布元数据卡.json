@@ -1,0 +1,40 @@
+{
+  "license_declared": "Apache-2.0",
+  "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "sources": {
+    "checksum_metadata": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/blob/7ae557604adf67be50417f59c2c2f167def9a775/model.safetensors",
+    "config": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/blob/7ae557604adf67be50417f59c2c2f167def9a775/config.json",
+    "license": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/blob/7ae557604adf67be50417f59c2c2f167def9a775/LICENSE",
+    "model_card": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/blob/7ae557604adf67be50417f59c2c2f167def9a775/README.md",
+    "release": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/tree/7ae557604adf67be50417f59c2c2f167def9a775"
+  },
+  "use": [
+    [
+      "read public metadata",
+      "reviewed"
+    ],
+    [
+      "local text inference",
+      "not tested; project review required"
+    ],
+    [
+      "redistribute/modify",
+      "not performed; terms and notices review required"
+    ],
+    [
+      "sensitive data",
+      "not reviewed and not used"
+    ],
+    [
+      "robot actuation or safety decision",
+      "outside lesson scope"
+    ]
+  ],
+  "weight": {
+    "file": "model.safetensors",
+    "local_sha256": null,
+    "local_status": "not-downloaded",
+    "published_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe"
+  }
+}

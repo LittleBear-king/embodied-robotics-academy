@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.FCStd1
+*.FCStd.*
+*.log
+.env*
+/deep/05-小鸭子/D003-实验资产/固定版本工作副本/
+/deep/05-小鸭子/D003-实验资产/编译报告.json

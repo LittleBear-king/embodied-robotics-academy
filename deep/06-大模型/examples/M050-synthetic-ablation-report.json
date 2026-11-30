@@ -1,0 +1,68 @@
+{
+  "denominator": 6,
+  "hits": {
+    "base": 2,
+    "both": 4,
+    "reorder": 3,
+    "verify": 3
+  },
+  "interaction_count": 0,
+  "paired_gain": [
+    "h2",
+    "h3"
+  ],
+  "paired_loss": [],
+  "states": {
+    "base": {
+      "h1": "supported",
+      "h2": "wrong",
+      "h3": "wrong",
+      "h4": "format",
+      "h5": "wrong",
+      "h6": "right-unknown"
+    },
+    "both": {
+      "h1": "supported",
+      "h2": "supported",
+      "h3": "right-unknown",
+      "h4": "format",
+      "h5": "missed",
+      "h6": "right-unknown"
+    },
+    "reorder": {
+      "h1": "supported",
+      "h2": "supported",
+      "h3": "wrong",
+      "h4": "format",
+      "h5": "wrong",
+      "h6": "right-unknown"
+    },
+    "verify": {
+      "h1": "supported",
+      "h2": "missed",
+      "h3": "right-unknown",
+      "h4": "format",
+      "h5": "missed",
+      "h6": "right-unknown"
+    }
+  },
+  "synthetic": true,
+  "worst": {
+    "base": {
+      "id": "h2",
+      "reason": "wrong"
+    },
+    "both": {
+      "id": "h4",
+      "reason": "format"
+    },
+    "reorder": {
+      "id": "h3",
+      "reason": "wrong"
+    },
+    "verify": {
+      "id": "h4",
+      "reason": "format"
+    }
+  }
+}

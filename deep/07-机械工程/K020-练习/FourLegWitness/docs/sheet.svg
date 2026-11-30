@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="570" viewBox="0 0 920 570">
+ <title>K020 四足占位资产一页示意</title>
+ <style>
+ text{font-family:"Noto Sans CJK SC",sans-serif;fill:#183348;font-size:17px}
+ .title{font-weight:700;font-size:30px}.tag{font-weight:700;font-size:18px}.note{font-size:15px}
+ </style>
+ <path d="M0 0H920V570H0Z" fill="#f4f8fb"/>
+ <text x="42" y="55" class="title">K020 · 四足占位资产 / teach-r01</text>
+ <text x="44" y="87" class="note">合成静态布局 · 单位毫米 · 示意不供制造 · 未建运动副或驱动</text>
+ <path d="M42 106H875" stroke="#a8c2d5"/>
+ <text x="60" y="145" class="tag">俯视（+Z 看向底盘）</text>
+ <g transform="translate(240 291)">
+  <rect x="-140" y="-105" width="280" height="210" fill="#d7e8ef" stroke="#284e66" stroke-width="2"/>
+  <g fill="#37799c"><rect x="98" y="-94.5" width="28" height="21"/>
+   <rect x="98" y="73.5" width="28" height="21"/><rect x="-126" y="-94.5" width="28" height="21"/>
+   <rect x="-126" y="73.5" width="28" height="21"/></g>
+  <path d="M-150 0H152 M0 -117V115" stroke="#55768b" stroke-dasharray="5 4"/>
+  <path d="M0 0H75L67 -4M0 0V-60L-4 -51" fill="none" stroke="#183348" stroke-width="2"/>
+  <text x="50" y="25">+X 前</text><text x="7" y="-62">+Y 左</text>
+  <text x="67" y="-109" class="note">FL (32, 24)</text><text x="67" y="126" class="note">FR (32, −24)</text>
+  <text x="-139" y="-109" class="note">RL (−32, 24)</text><text x="-139" y="126" class="note">RR (−32, −24)</text>
+ </g>
+ <text x="507" y="145" class="tag">侧视（由 −Y 看入）</text>
+ <path d="M534 214H814V228H534Z" fill="#d7e8ef" stroke="#284e66" stroke-width="2"/>
+ <path d="M548 228H576V298H548Z M772 228H800V298H772Z" fill="#37799c"/>
+ <path d="M515 228H829 M515 298H829" stroke="#55768b" stroke-dasharray="5 4"/>
+ <text x="733" y="206" class="note">底盘顶 z=4</text>
+ <text x="812" y="252" class="note">底面 z=0</text>
+ <text x="733" y="326" class="note">占位足底 z=−20</text>
+ <text x="507" y="373" class="note">底盘 80 × 60 × 4；一个 8 × 6 × 20 原型 × 4 实例。</text>
+ <text x="507" y="403" class="note">从侧面仅见两个投影，每个投影有一对实例。</text>
+ <path d="M42 460H875" stroke="#a8c2d5"/>
+ <text x="44" y="493">源参数 → 原生封装（草图、拉伸、原型引用）→ 指定对象 STEP</text>
+ <text x="44" y="530" class="note">验收分开：文件指纹一致；实体包络与坐标正确；无真实装配或运动许可。</text>
+</svg>

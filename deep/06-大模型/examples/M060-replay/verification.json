@@ -1,0 +1,20 @@
+{
+  "files": {
+    "01-manifest.py": {
+      "pass": "PASS verified owned fixtures and rejected incomplete packages",
+      "sha256": "2134e9ec527fd88333bf04d8858ef4e455c4bcaeeb781066680e9d8f2c4c8839"
+    },
+    "02-two-directories.py": {
+      "pass": "PASS working-directory independence for this known synthetic source",
+      "sha256": "5f31a9c7690ed356f47ddc45efcdfa8317f7bc5a86f4288378abeea0ab17c5b0"
+    },
+    "03-safe-promotion.py": {
+      "pass": "PASS old artifact preserved on failure; valid candidate can follow",
+      "sha256": "a5d2e1ced1bb4931c7888cf7d15c9cc3ef3f5ff9eb2dc688bd4fee1f34d3cbaf"
+    }
+  },
+  "model_download_or_inference": false,
+  "network_listener": false,
+  "remote_platform_verified": false,
+  "scope": "same-host; standard-library synthetic only"
+}

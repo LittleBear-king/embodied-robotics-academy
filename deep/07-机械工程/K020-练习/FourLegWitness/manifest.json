@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "project": "K020_SYNTHETIC_FOUR_LEG",
+  "revision": "teach-r01",
+  "status": "SYNTHETIC_LAYOUT_ONLY",
+  "build_tool": "FreeCAD 1.1.4 CLI; Import.export",
+  "objects": [
+    {
+      "role": "parameters",
+      "path": "source/parameters.json",
+      "sha256": "002afb0bf47c0c1eac61060adccea376bee02f6802970c0f863d7f8801b6d9f5",
+      "from_roles": []
+    },
+    {
+      "role": "native",
+      "path": "source/FourLegWitness.FCStd",
+      "sha256": "fbb31db4629753345b17fa417a46dd5354609b422b6198a8a16874a70c7385e1",
+      "from_roles": [
+        "parameters",
+        "generator"
+      ]
+    },
+    {
+      "role": "step",
+      "path": "exports/FourLegWitness.step",
+      "sha256": "f1ecce43f120366d4247d002df78233301af0cb6749b5d5ae3bdefbace18f042",
+      "from_roles": [
+        "native"
+      ]
+    },
+    {
+      "role": "generator",
+      "path": "checks/build_native.py",
+      "sha256": "2cd0a3c6e7eb80da81ecc83049d79e6e2e4f7c7835bf20baf2777e5cf7e6a52a",
+      "from_roles": []
+    },
+    {
+      "role": "geometry_check",
+      "path": "checks/review_geometry.py",
+      "sha256": "871951cdf876da613f364327b554a787265cc2a559af0d1f209444dcfe15547b",
+      "from_roles": []
+    },
+    {
+      "role": "integrity_check",
+      "path": "checks/review_manifest.py",
+      "sha256": "367e46472a4f05027acfa0e38e1b3664689da58d8b822141406717b992471ab8",
+      "from_roles": []
+    },
+    {
+      "role": "note",
+      "path": "docs/layout.md",
+      "sha256": "b36f6d892274f907c2cc3ddf9ec44863e286d45c752b642cf3ff4dc2ccbd0629",
+      "from_roles": []
+    },
+    {
+      "role": "diagram",
+      "path": "docs/sheet.svg",
+      "sha256": "31d06dc32a539a7e17cac3907db48944b83968108a51ce880345b6dc672056ca",
+      "from_roles": []
+    }
+  ]
+}

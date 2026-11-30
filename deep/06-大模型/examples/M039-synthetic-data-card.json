@@ -1,0 +1,51 @@
+{
+  "dataset_card": {
+    "eligible_counts": {
+      "eval": 2,
+      "train": 4
+    },
+    "input_counts": {
+      "eval": 2,
+      "train": 6
+    },
+    "not_for": "real training, attribution or privacy certification",
+    "purpose": "offline teaching",
+    "sampling": "one eligible train item per category; eval kept separate",
+    "seed": 23,
+    "source": "fictional entries authored for this lesson",
+    "version": "toy-39-v1"
+  },
+  "manifest": [
+    {
+      "id": "toy-02",
+      "kind": "a",
+      "source": "synthetic-lesson",
+      "split": "train"
+    },
+    {
+      "id": "toy-03",
+      "kind": "b",
+      "source": "synthetic-lesson",
+      "split": "train"
+    },
+    {
+      "id": "toy-05",
+      "kind": "a",
+      "source": "synthetic-lesson",
+      "split": "eval"
+    },
+    {
+      "id": "toy-06",
+      "kind": "b",
+      "source": "synthetic-lesson",
+      "split": "eval"
+    }
+  ],
+  "rejected": {
+    "reason_counts": {
+      "license_pending": 1,
+      "privacy_hold": 1
+    },
+    "scope": "synthetic only"
+  }
+}

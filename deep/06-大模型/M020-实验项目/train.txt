@@ -1,0 +1,12 @@
+abababab
+ababababab
+babababa
+bababababa
+左转停 左转停
+右转停 右转停
+张嘴闭嘴 张嘴闭嘴
+低头抬头 低头抬头
+abababa 左转停
+bababa 右转停
+停止记录
+状态记录
