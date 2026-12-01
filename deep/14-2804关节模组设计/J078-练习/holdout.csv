@@ -1,0 +1,9 @@
+case,observed,ideal,velocity,slope,accel,delta_i
+static,.28,.2,0,0,0,
+positive,.69,.5,1,0,0,
+negative,.46,.5,-1,0,0,
+positive_rising,.67,.5,1,1,0,
+accelerating_covered,.71,.5,1,1,1,.05
+accelerating_missing,.71,.5,1,1,1,
+under_zero_slope,1.01,.5,-1,0,0,
+zero_row_missing_timestamp,.28,.2,0,0,,

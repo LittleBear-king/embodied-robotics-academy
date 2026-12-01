@@ -1,0 +1,27 @@
+<mujoco model="synthetic_planar_two_arm_chain">
+  <compiler angle="radian"/>
+  <option gravity="0 0 0"/>
+  <worldbody>
+    <body name="left_upper" pos="-0.08 0 0">
+      <joint name="left_1" type="hinge" axis="0 0 1"/>
+      <geom type="capsule" fromto="0 0 0 0.1 0 0" size="0.004" mass=".03" contype="0" conaffinity="0"/>
+      <body name="left_lower" pos=".1 0 0">
+        <joint name="left_2" type="hinge" axis="0 0 1"/>
+        <geom type="capsule" fromto="0 0 0 0.1 0 0" size="0.004" mass=".03" contype="0" conaffinity="0"/>
+        <site name="tip_left" pos=".1 0 0" size=".002"/>
+      </body>
+    </body>
+    <body name="right_upper" pos="0.08 0 0">
+      <joint name="right_1" type="hinge" axis="0 0 1"/>
+      <geom type="capsule" fromto="0 0 0 0.1 0 0" size="0.004" mass=".03" contype="0" conaffinity="0"/>
+      <body name="right_lower" pos=".1 0 0">
+        <joint name="right_2" type="hinge" axis="0 0 1"/>
+        <geom type="capsule" fromto="0 0 0 0.1 0 0" size="0.004" mass=".03" contype="0" conaffinity="0"/>
+        <site name="tip_right" pos=".1 0 0" size=".002"/>
+      </body>
+    </body>
+  </worldbody>
+  <equality>
+    <connect name="same_tip_point" site1="tip_left" site2="tip_right"/>
+  </equality>
+</mujoco>

@@ -1,0 +1,11 @@
+id,stratum,split,housing_c,current_axis_a,omega_rad_s,torque_nm,reference
+C1,cold,fit,22,1,4,0.28,joint
+C2,cold,fit,23,3,4,0.84,joint
+C3,cold,fit,23,1,8,0.24,joint
+C4,cold,fit,24,3,8,0.80,joint
+C5,cold,holdout,24,2,7,0.525,joint
+W1,warm,fit,47,1,4,0.252,joint
+W2,warm,fit,48,3,4,0.732,joint
+W3,warm,fit,48,1,8,0.204,joint
+W4,warm,fit,49,3,8,0.684,joint
+W5,warm,holdout,49,2,7,0.466,joint

@@ -1,0 +1,13 @@
+{
+  "revision": "j040-course-r1",
+  "scope": "Synthetic review only; no manufacturing or observed life",
+  "frame": "course-reference-xyz-mm",
+  "unit": "mm",
+  "parts": [
+    {"id":"Base","origin":[0,0,0],"size":[30,22,2],"view_offset_z":0},
+    {"id":"Panel","origin":[8,4,2],"size":[2,10,7],"view_offset_z":11},
+    {"id":"RotorProxy","origin":[16,7,2],"size":[7,8,4],"view_offset_z":16},
+    {"id":"Cover","origin":[0,0,8],"size":[30,22,2],"view_offset_z":27}
+  ],
+  "planned_face_contacts": [["Base","Panel"],["Base","RotorProxy"]]
+}

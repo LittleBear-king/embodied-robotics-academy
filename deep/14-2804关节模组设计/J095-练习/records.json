@@ -1,0 +1,90 @@
+{
+  "mapping_case": {
+    "symptom": "纸面输出方向或响应异常",
+    "command_positive": true,
+    "independent_geometry": true,
+    "scope": "paper_rev2",
+    "local_position_delta": -11,
+    "reference_position_delta": -10,
+    "feedback_age_ms": 3,
+    "stored_sign": -1
+  },
+  "stale_feedback_case": {
+    "symptom": "纸面输出方向或响应异常",
+    "command_positive": true,
+    "independent_geometry": true,
+    "scope": "paper_rev2",
+    "local_position_delta": 0,
+    "reference_position_delta": 11,
+    "feedback_age_ms": 50,
+    "stored_sign": 1
+  },
+  "missing_reference": {
+    "symptom": "纸面输出方向或响应异常",
+    "command_positive": true,
+    "independent_geometry": false,
+    "scope": "paper_rev2",
+    "local_position_delta": -11,
+    "reference_position_delta": null,
+    "feedback_age_ms": 3,
+    "stored_sign": -1
+  },
+  "overlap": {
+    "symptom": "纸面输出方向或响应异常",
+    "command_positive": true,
+    "independent_geometry": true,
+    "scope": "paper_rev2",
+    "local_position_delta": 0,
+    "reference_position_delta": -11,
+    "feedback_age_ms": 50,
+    "stored_sign": -1
+  },
+  "replay_records": {
+    "mapping": {
+      "before": {
+        "symptom": "纸面输出方向或响应异常",
+        "command_positive": true,
+        "independent_geometry": true,
+        "scope": "paper_rev2",
+        "local_position_delta": -11,
+        "reference_position_delta": -10,
+        "feedback_age_ms": 3,
+        "stored_sign": -1
+      },
+      "after": {
+        "symptom": "纸面输出方向或响应异常",
+        "command_positive": true,
+        "independent_geometry": true,
+        "scope": "paper_rev2",
+        "local_position_delta": 10,
+        "reference_position_delta": 10,
+        "feedback_age_ms": 3,
+        "stored_sign": 1
+      },
+      "untouched_control_pass": true
+    },
+    "stale": {
+      "before": {
+        "symptom": "纸面输出方向或响应异常",
+        "command_positive": true,
+        "independent_geometry": true,
+        "scope": "paper_rev2",
+        "local_position_delta": 0,
+        "reference_position_delta": 11,
+        "feedback_age_ms": 50,
+        "stored_sign": 1
+      },
+      "after": {
+        "symptom": "纸面输出方向或响应异常",
+        "command_positive": true,
+        "independent_geometry": true,
+        "scope": "paper_rev2",
+        "local_position_delta": 11,
+        "reference_position_delta": 11,
+        "feedback_age_ms": 4,
+        "stored_sign": 1
+      },
+      "untouched_control_pass": true
+    }
+  }
+}

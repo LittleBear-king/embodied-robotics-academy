@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="410" viewBox="0 0 690 410">
+<rect width="690" height="410" fill="#fff"/>
+<g font-family="sans-serif" font-size="13" fill="#222">
+<text x="70" y="22">Finite-difference error: derivative of exp at x=1</text>
+<path d="M70 45V333H630" fill="none" stroke="#333"/>
+<text x="58" y="354">1e-1</text>
+<text x="163" y="354">1e-4</text>
+<text x="268" y="354">1e-7</text>
+<text x="373" y="354">1e-10</text>
+<text x="478" y="354">1e-13</text>
+<text x="583" y="354">1e-16</text>
+<text x="618" y="354">1e-17</text>
+<text x="17" y="50">1e-0</text>
+<text x="17" y="122">1e-3</text>
+<text x="17" y="194">1e-6</text>
+<text x="17" y="266">1e-9</text>
+<text x="17" y="338">1e-12</text>
+<text x="313" y="380">step h (smaller to the right)</text>
+<text x="132" y="400" fill="#245d8c">forward</text>
+<text x="255" y="400" fill="#a03826">centered</text>
+<text x="375" y="400">zero / below plotting floor is clipped</text>
+<polyline points="70.00,65.45 105.00,89.77 140.00,113.80 175.00,137.80 210.00,161.80 245.00,185.80 280.00,209.50 315.00,241.33 350.00,205.00 385.00,184.45 420.00,152.67 455.00,125.74 490.00,125.19 525.00,93.71 560.00,54.81 595.00,45.00 630.00,45.00" fill="none" stroke="#245d8c" stroke-width="2"/>
+<polyline points="70.00,101.25 105.00,149.25 140.00,197.25 175.00,245.25 210.00,290.57 245.00,279.88 280.00,290.57 315.00,241.33 350.00,241.33 385.00,193.13 420.00,164.56 455.00,133.25 490.00,125.19 525.00,93.71 560.00,63.57 595.00,45.00 630.00,45.00" fill="none" stroke="#a03826" stroke-width="2"/>
+</g></svg>

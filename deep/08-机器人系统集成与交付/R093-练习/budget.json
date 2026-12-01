@@ -1,0 +1,56 @@
+{
+  "scope": "synthetic_budget_only",
+  "requirements": {
+    "cpu_fraction": 0.8,
+    "wire_bps": 250000
+  },
+  "tasks": [
+    {
+      "name": "control",
+      "frequency_hz": 1000,
+      "execution_us": 320,
+      "plus_us": 40,
+      "layer": "on_core_wall_segment"
+    },
+    {
+      "name": "estimate",
+      "frequency_hz": 100,
+      "execution_us": 2800,
+      "plus_us": 200,
+      "layer": "on_core_wall_segment"
+    },
+    {
+      "name": "log",
+      "frequency_hz": 20,
+      "execution_us": 4000,
+      "plus_us": 1000,
+      "layer": "on_core_wall_segment"
+    }
+  ],
+  "flows": [
+    {
+      "name": "command",
+      "payload_b": 40,
+      "wrap_b": 24,
+      "frequency_hz": 250,
+      "plus_frames_in_1s": 5,
+      "layer": "toy_wire_bytes"
+    },
+    {
+      "name": "state",
+      "payload_b": 80,
+      "wrap_b": 24,
+      "frequency_hz": 100,
+      "plus_frames_in_1s": 2,
+      "layer": "toy_wire_bytes"
+    },
+    {
+      "name": "record",
+      "payload_b": 100,
+      "wrap_b": 24,
+      "frequency_hz": 50,
+      "plus_frames_in_1s": 0,
+      "layer": "toy_wire_bytes"
+    }
+  ]
+}

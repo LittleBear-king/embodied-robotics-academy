@@ -1,0 +1,52 @@
+{
+  "scope": "synthetic_training_only",
+  "cases": [
+    {
+      "name": "direction",
+      "input": {
+        "command": 0.9,
+        "ratio": -4,
+        "joint_velocity": 0.1
+      },
+      "expected": {
+        "state": "matched_scope",
+        "torque": -1.2,
+        "power": -0.12
+      }
+    },
+    {
+      "name": "thermal_history",
+      "input": {
+        "start": 20,
+        "ambient": 20,
+        "heat_power": 6
+      },
+      "expected": {
+        "state": "matched_scope",
+        "heat_first_final": 24.5,
+        "heat_last_final": 29
+      }
+    },
+    {
+      "name": "middle_collision",
+      "input": {
+        "endpoint_1": 0.31,
+        "middle": -0.19,
+        "endpoint_2": 0.31
+      },
+      "expected": {
+        "state": "blocked_intersection",
+        "witness_degrees": 30
+      }
+    },
+    {
+      "name": "missing_evidence",
+      "input": {
+        "real_hardware_evidence": false
+      },
+      "expected": {
+        "state": "blocked_missing_evidence"
+      }
+    }
+  ]
+}

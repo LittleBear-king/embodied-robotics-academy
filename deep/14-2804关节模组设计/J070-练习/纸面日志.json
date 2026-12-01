@@ -1,0 +1,13 @@
+{
+  "session": "A-paper",
+  "log": [
+    {"session": "A-paper", "event": 0, "stage": "unknown"},
+    {"session": "A-paper", "event": 1, "stage": "position_ready_on_paper"},
+    {"session": "A-paper", "event": 2, "stage": "fault_pending"},
+    {"session": "A-paper", "event": 3, "stage": "review_logged"},
+    {"session": "A-paper", "event": 4, "stage": "unknown"},
+    {"session": "A-paper", "event": 5, "stage": "position_ready_on_paper"}
+  ],
+  "upper_ticks": {"acquire": 2, "compute": 3, "archive": 2},
+  "deadline_ticks": 10
+}

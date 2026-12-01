@@ -1,0 +1,80 @@
+{
+  "pairs": [
+    {
+      "id": "matched",
+      "baseline": "10.00",
+      "candidate": "10.20",
+      "baseline_half": "0.04",
+      "candidate_half": "0.03",
+      "base_cal": "g1",
+      "new_cal": "g1",
+      "base_cal_half": "0.15",
+      "new_cal_half": "0.15"
+    },
+    {
+      "id": "different_calibration",
+      "baseline": "10.00",
+      "candidate": "10.20",
+      "baseline_half": "0.04",
+      "candidate_half": "0.03",
+      "base_cal": "g1",
+      "new_cal": "g2",
+      "base_cal_half": "0.15",
+      "new_cal_half": "0.15"
+    },
+    {
+      "id": "missing_error_bound",
+      "baseline": "10.00",
+      "candidate": "10.20",
+      "baseline_half": null,
+      "candidate_half": "0.03",
+      "base_cal": "g1",
+      "new_cal": "g2",
+      "base_cal_half": "0.15",
+      "new_cal_half": "0.15"
+    },
+    {
+      "id": "negative",
+      "baseline": "10.20",
+      "candidate": "10.00",
+      "baseline_half": "0.04",
+      "candidate_half": "0.03",
+      "base_cal": "g1",
+      "new_cal": "g1",
+      "base_cal_half": "0.15",
+      "new_cal_half": "0.15"
+    }
+  ],
+  "counts": [
+    {
+      "id": "baseline_scope",
+      "entered": 20,
+      "failed": 4,
+      "observed_no_failure": 16
+    },
+    {
+      "id": "candidate_scope",
+      "entered": 100,
+      "failed": 9,
+      "observed_no_failure": 91
+    },
+    {
+      "id": "censored_scope",
+      "entered": 20,
+      "failed": 4,
+      "observed_no_failure": 12
+    },
+    {
+      "id": "missing_denominator",
+      "entered": null,
+      "failed": 4,
+      "observed_no_failure": 12
+    },
+    {
+      "id": "no_exposure",
+      "entered": 0,
+      "failed": 0,
+      "observed_no_failure": 0
+    }
+  ]
+}

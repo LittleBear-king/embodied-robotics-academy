@@ -1,0 +1,8 @@
+revision,variant,part,role,count,grams_each
+D-K100-r1,A,cheek,installed,2,11
+D-K100-r1,A,hub,installed,1,19
+D-K100-r1,A,shim,installed,2,2
+D-K100-r1,A,shim,spare,1,2
+D-K100-r1,B,cheek,installed,2,11
+D-K100-r1,B,rocker,installed,1,12
+D-K100-r1,B,shim,installed,2,2

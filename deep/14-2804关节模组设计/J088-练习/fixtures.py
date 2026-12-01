@@ -1,0 +1,1 @@
+CSV = "case,rail_v,voltage_onset_ms,drive_reset_ms,vibration_rms,reference_rms,comm_errors,synced\nquiet,12,,,0.1,0.1,0,true\nmech_only,12,,,0.9,0.1,0,true\npower_first,9,4,8,0.1,0.1,0,true\ncomm_only,12,,,0.1,0.1,9,true\nmixed,9,4,8,0.9,0.1,9,true\none_clock_missing,9,4,8,0.9,0.1,9,false\nreset_precedes_voltage,9,9,4,0.1,0.1,0,true\nmissing_mech,12,,,0.9,,0,true\n"

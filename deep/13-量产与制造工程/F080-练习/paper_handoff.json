@@ -1,0 +1,12 @@
+{
+  "scope": {"paper-A": [120, 125], "paper-B": [200, 205], "scope_version": "paper-r2"},
+  "objects": [
+    ["paper-A",119,"I1","S1"], ["paper-A",120,"I2","S2"],
+    ["paper-B",202,"I3","S3"], ["paper-B",206,"I4","S4"]
+  ],
+  "inventory": {"I1":"recorded-historic", "I2":"paper-lot-observed",
+                 "I3":"paper-lot-observed", "I4":"recorded-historic"},
+  "stations": {"S1":"recorded-historic", "S2":"paper-independent-proof",
+                "S3":"paper-independent-proof", "S4":"recorded-historic"},
+  "evidence": {"prior_record": "preserved", "authorization": "not reviewed", "actual_action": "none"}
+}

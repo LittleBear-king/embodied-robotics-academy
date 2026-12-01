@@ -1,0 +1,85 @@
+{
+  "paper_complete": [
+    {
+      "gate": "identity",
+      "evidence": {
+        "revision_match": true,
+        "approval_record_scope": true
+      }
+    },
+    {
+      "gate": "power_paper",
+      "evidence": {
+        "energy_budget": true,
+        "limit_definition": true,
+        "independent_isolation": true
+      }
+    },
+    {
+      "gate": "idle_paper",
+      "evidence": {
+        "zero_request": true,
+        "guard_log": true,
+        "fresh_samples": true
+      }
+    },
+    {
+      "gate": "preload_paper",
+      "evidence": {
+        "abort_review": true,
+        "load_path": true,
+        "supervision_record": true
+      }
+    }
+  ],
+  "skipped_identity": [
+    {
+      "gate": "power_paper",
+      "evidence": {
+        "energy_budget": true,
+        "limit_definition": true,
+        "independent_isolation": true
+      }
+    },
+    {
+      "gate": "identity",
+      "evidence": {
+        "revision_match": true,
+        "approval_record_scope": true
+      }
+    }
+  ],
+  "stale_data": [
+    {
+      "gate": "identity",
+      "evidence": {
+        "revision_match": true,
+        "approval_record_scope": true
+      }
+    },
+    {
+      "gate": "power_paper",
+      "evidence": {
+        "energy_budget": true,
+        "limit_definition": true,
+        "independent_isolation": true
+      }
+    },
+    {
+      "gate": "idle_paper",
+      "evidence": {
+        "zero_request": true,
+        "guard_log": true,
+        "fresh_samples": false
+      }
+    },
+    {
+      "gate": "idle_paper",
+      "evidence": {
+        "zero_request": true,
+        "guard_log": true,
+        "fresh_samples": true
+      }
+    }
+  ]
+}

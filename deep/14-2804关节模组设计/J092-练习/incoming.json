@@ -1,0 +1,152 @@
+{
+  "nominal": {
+    "lot": "paper-lot-a",
+    "declared_revision": "R2",
+    "supplier_statement": true,
+    "requested_substitution": false,
+    "datum": "paper-datum-A",
+    "declared_count": 8,
+    "measurements": [
+      {
+        "id": "u1",
+        "value": "10.00",
+        "half": "0.02"
+      },
+      {
+        "id": "u2",
+        "value": "10.02",
+        "half": "0.02"
+      },
+      {
+        "id": "u3",
+        "value": "9.98",
+        "half": "0.02"
+      }
+    ]
+  },
+  "no_certificate": {
+    "lot": "paper-lot-a",
+    "declared_revision": "R2",
+    "supplier_statement": false,
+    "requested_substitution": false,
+    "datum": "paper-datum-A",
+    "declared_count": 8,
+    "measurements": [
+      {
+        "id": "u1",
+        "value": "10.00",
+        "half": "0.02"
+      },
+      {
+        "id": "u2",
+        "value": "10.02",
+        "half": "0.02"
+      },
+      {
+        "id": "u3",
+        "value": "9.98",
+        "half": "0.02"
+      }
+    ]
+  },
+  "wrong_revision": {
+    "lot": "paper-lot-a",
+    "declared_revision": "R3",
+    "supplier_statement": true,
+    "requested_substitution": false,
+    "datum": "paper-datum-A",
+    "declared_count": 8,
+    "measurements": [
+      {
+        "id": "u1",
+        "value": "10.00",
+        "half": "0.02"
+      },
+      {
+        "id": "u2",
+        "value": "10.02",
+        "half": "0.02"
+      },
+      {
+        "id": "u3",
+        "value": "9.98",
+        "half": "0.02"
+      }
+    ]
+  },
+  "crosses_limit": {
+    "lot": "paper-lot-a",
+    "declared_revision": "R2",
+    "supplier_statement": true,
+    "requested_substitution": false,
+    "datum": "paper-datum-A",
+    "declared_count": 8,
+    "measurements": [
+      {
+        "id": "u1",
+        "value": "10.00",
+        "half": "0.02"
+      },
+      {
+        "id": "u2",
+        "value": "10.02",
+        "half": "0.02"
+      },
+      {
+        "id": "u3",
+        "value": "10.09",
+        "half": "0.02"
+      }
+    ]
+  },
+  "confirmed_outside": {
+    "lot": "paper-lot-a",
+    "declared_revision": "R2",
+    "supplier_statement": true,
+    "requested_substitution": false,
+    "datum": "paper-datum-A",
+    "declared_count": 8,
+    "measurements": [
+      {
+        "id": "u1",
+        "value": "10.00",
+        "half": "0.02"
+      },
+      {
+        "id": "u2",
+        "value": "10.02",
+        "half": "0.02"
+      },
+      {
+        "id": "u3",
+        "value": "10.13",
+        "half": "0.02"
+      }
+    ]
+  },
+  "attempt_substitution": {
+    "lot": "paper-lot-a",
+    "declared_revision": "R2",
+    "supplier_statement": true,
+    "requested_substitution": true,
+    "datum": "paper-datum-A",
+    "declared_count": 8,
+    "measurements": [
+      {
+        "id": "u1",
+        "value": "10.00",
+        "half": "0.02"
+      },
+      {
+        "id": "u2",
+        "value": "10.02",
+        "half": "0.02"
+      },
+      {
+        "id": "u3",
+        "value": "9.98",
+        "half": "0.02"
+      }
+    ]
+  }
+}

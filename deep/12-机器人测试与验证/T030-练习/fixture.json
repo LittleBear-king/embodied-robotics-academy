@@ -1,0 +1,13 @@
+{
+  "schema": "duck-fixture/1",
+  "clock": "synthetic-ticks",
+  "policy": "cancel-before-ack/1",
+  "seed": 1729,
+  "data": [
+    {"id":"req","at":2,"kind":"request"},
+    {"id":"ack","at":5,"kind":"ack"},
+    {"id":"x","at":5,"kind":"cancel"},
+    {"id":"v","at":6,"kind":"observe"}
+  ],
+  "measurement": {"reference": [12, 8, 10], "within": [13, 7, 10], "outside": [13, 6, 12], "atol": 1}
+}

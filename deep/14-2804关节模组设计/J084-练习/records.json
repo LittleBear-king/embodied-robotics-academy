@@ -1,0 +1,204 @@
+{
+  "sustained": [
+    {
+      "t_ms": 0,
+      "age_ms": 0,
+      "request": 0.8,
+      "velocity": 0.01,
+      "effort": 0.45,
+      "stop_ack": false
+    },
+    {
+      "t_ms": 10,
+      "age_ms": 0,
+      "request": 0.8,
+      "velocity": 0.01,
+      "effort": 0.45,
+      "stop_ack": false
+    },
+    {
+      "t_ms": 20,
+      "age_ms": 0,
+      "request": 0.8,
+      "velocity": 0.01,
+      "effort": 0.45,
+      "stop_ack": false
+    },
+    {
+      "t_ms": 30,
+      "age_ms": 0,
+      "request": 0.8,
+      "velocity": 0.01,
+      "effort": 0.45,
+      "stop_ack": false
+    },
+    {
+      "t_ms": 40,
+      "age_ms": 0,
+      "request": 0,
+      "velocity": 0,
+      "effort": 0,
+      "stop_ack": true
+    }
+  ],
+  "transient": [
+    {
+      "t_ms": 0,
+      "age_ms": 0,
+      "request": 0.8,
+      "velocity": 0.01,
+      "effort": 0.45,
+      "stop_ack": false
+    },
+    {
+      "t_ms": 10,
+      "age_ms": 0,
+      "request": 0.8,
+      "velocity": 0.01,
+      "effort": 0.45,
+      "stop_ack": false
+    },
+    {
+      "t_ms": 20,
+      "age_ms": 0,
+      "request": 0.8,
+      "velocity": 0.5,
+      "effort": 0.45,
+      "stop_ack": false
+    },
+    {
+      "t_ms": 30,
+      "age_ms": 0,
+      "request": 0.8,
+      "velocity": 0.01,
+      "effort": 0.45,
+      "stop_ack": false
+    },
+    {
+      "t_ms": 40,
+      "age_ms": 0,
+      "request": 0.8,
+      "velocity": 0.01,
+      "effort": 0.45,
+      "stop_ack": false
+    },
+    {
+      "t_ms": 50,
+      "age_ms": 0,
+      "request": 0.8,
+      "velocity": 0.01,
+      "effort": 0.45,
+      "stop_ack": false
+    }
+  ],
+  "stale": [
+    {
+      "t_ms": 0,
+      "age_ms": 0,
+      "request": 0.8,
+      "velocity": 0.01,
+      "effort": 0.45,
+      "stop_ack": false
+    },
+    {
+      "t_ms": 10,
+      "age_ms": 21,
+      "request": 0.8,
+      "velocity": 0.01,
+      "effort": 0.45,
+      "stop_ack": false
+    },
+    {
+      "t_ms": 20,
+      "age_ms": 0,
+      "request": 0.8,
+      "velocity": 0.01,
+      "effort": 0.45,
+      "stop_ack": false
+    },
+    {
+      "t_ms": 30,
+      "age_ms": 0,
+      "request": 0.8,
+      "velocity": 0.01,
+      "effort": 0.45,
+      "stop_ack": false
+    },
+    {
+      "t_ms": 40,
+      "age_ms": 0,
+      "request": 0.8,
+      "velocity": 0.01,
+      "effort": 0.45,
+      "stop_ack": false
+    }
+  ],
+  "zero_request": [
+    {
+      "t_ms": 0,
+      "age_ms": 0,
+      "request": 0,
+      "velocity": 0.01,
+      "effort": 0.45,
+      "stop_ack": false
+    },
+    {
+      "t_ms": 10,
+      "age_ms": 0,
+      "request": 0,
+      "velocity": 0.01,
+      "effort": 0.45,
+      "stop_ack": false
+    },
+    {
+      "t_ms": 20,
+      "age_ms": 0,
+      "request": 0,
+      "velocity": 0.01,
+      "effort": 0.45,
+      "stop_ack": false
+    },
+    {
+      "t_ms": 30,
+      "age_ms": 0,
+      "request": 0,
+      "velocity": 0.01,
+      "effort": 0.45,
+      "stop_ack": false
+    }
+  ],
+  "low_effort": [
+    {
+      "t_ms": 0,
+      "age_ms": 0,
+      "request": 0.8,
+      "velocity": 0.01,
+      "effort": 0.1,
+      "stop_ack": false
+    },
+    {
+      "t_ms": 10,
+      "age_ms": 0,
+      "request": 0.8,
+      "velocity": 0.01,
+      "effort": 0.1,
+      "stop_ack": false
+    },
+    {
+      "t_ms": 20,
+      "age_ms": 0,
+      "request": 0.8,
+      "velocity": 0.01,
+      "effort": 0.1,
+      "stop_ack": false
+    },
+    {
+      "t_ms": 30,
+      "age_ms": 0,
+      "request": 0.8,
+      "velocity": 0.01,
+      "effort": 0.1,
+      "stop_ack": false
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+<?xml version="1.0"?>
+<!-- Hand-equivalent fixture; not xacro output. -->
+<robot name="duck_pair_r031">
+  <link name="base_link">
+    <visual>
+      <geometry>
+        <box size="0.14 0.12 0.05" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <box size="0.14 0.12 0.05" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.5" />
+      <inertia ixx="0.000704166667" ixy="0" ixz="0" iyy="0.000920833333" iyz="0" izz="0.001416666667" />
+    </inertial>
+  </link>
+  <link name="left_upper">
+    <visual>
+      <origin xyz="0 0 -0.05" />
+      <geometry>
+        <mesh filename="package://duck_synthetic_description/meshes/upper_block_v1.obj" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.05" />
+      <geometry>
+        <box size="0.020 0.012 0.1" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 -0.05" />
+      <mass value="0.12" />
+      <inertia ixx="0.00010144000000000002" ixy="0" ixz="0" iyy="0.00010400000000000002" iyz="0" izz="5.44e-06" />
+    </inertial>
+  </link>
+  <link name="left_lower">
+    <visual>
+      <origin xyz="0 0 -0.04" />
+      <geometry>
+        <box size="0.016 0.010 0.080" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.04" />
+      <geometry>
+        <box size="0.016 0.010 0.080" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 -0.04" />
+      <mass value="0.08" />
+      <inertia ixx="0.000043333333" ixy="0" ixz="0" iyy="0.000044373333" iyz="0" izz="0.000002373333" />
+    </inertial>
+  </link>
+  <joint name="left_hip_pitch" type="revolute">
+    <parent link="base_link" />
+    <child link="left_upper" />
+    <origin xyz="0 0.045 0" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-0.7" upper="0.7" effort="1.0" velocity="4.0" />
+  </joint>
+  <joint name="left_knee_pitch" type="revolute">
+    <parent link="left_upper" />
+    <child link="left_lower" />
+    <origin xyz="0 0 -0.1" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-0.2" upper="1.1" effort="0.8" velocity="4.0" />
+  </joint>
+  <link name="right_upper">
+    <visual>
+      <origin xyz="0 0 -0.05" />
+      <geometry>
+        <mesh filename="package://duck_synthetic_description/meshes/upper_block_v1.obj" scale="0.001 0.001 0.001" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.05" />
+      <geometry>
+        <box size="0.020 0.012 0.1" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 -0.05" />
+      <mass value="0.12" />
+      <inertia ixx="0.00010144000000000002" ixy="0" ixz="0" iyy="0.00010400000000000002" iyz="0" izz="5.44e-06" />
+    </inertial>
+  </link>
+  <link name="right_lower">
+    <visual>
+      <origin xyz="0 0 -0.04" />
+      <geometry>
+        <box size="0.016 0.010 0.080" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.04" />
+      <geometry>
+        <box size="0.016 0.010 0.080" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 -0.04" />
+      <mass value="0.08" />
+      <inertia ixx="0.000043333333" ixy="0" ixz="0" iyy="0.000044373333" iyz="0" izz="0.000002373333" />
+    </inertial>
+  </link>
+  <joint name="right_hip_pitch" type="revolute">
+    <parent link="base_link" />
+    <child link="right_upper" />
+    <origin xyz="0 -0.045 0" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-0.7" upper="0.7" effort="1.0" velocity="4.0" />
+  </joint>
+  <joint name="right_knee_pitch" type="revolute">
+    <parent link="right_upper" />
+    <child link="right_lower" />
+    <origin xyz="0 0 -0.1" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-0.2" upper="1.1" effort="0.8" velocity="4.0" />
+  </joint>
+</robot>

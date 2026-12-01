@@ -1,0 +1,13 @@
+{
+  "artifact": "合成暂停窗口",
+  "revision": "b2",
+  "scope": "synthetic_offline",
+  "finding": "双迹象可同时出现，不能判定唯一根因",
+  "blocked_by": "缺另一路独立接收观察，未评测真实设备",
+  "next_owner": "课堂复核员",
+  "stop_if": "只有旧窗口或编号无法绑定时，不下结论",
+  "decision_needed": "只确认是否保留作课堂案例；不扩大用途",
+  "entry": "先重算 G8 窗，再读合成邻例",
+  "expected": "两种签名均命中，不作实机解释",
+  "negative": "缺观察末号时，综合判定证据不足"
+}

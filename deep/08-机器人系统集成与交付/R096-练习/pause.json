@@ -1,0 +1,7 @@
+{
+  "D3": {"paused": true, "clock_ms": 100, "cpu_ms": 20, "queue_before": 1, "queue_after": 4, "producer_seq0": 10, "producer_seq1": 10, "viewer_seq0": 9, "viewer_seq1": 9},
+  "E2": {"paused": true, "clock_ms": 100, "cpu_ms": 60, "queue_before": 1, "queue_after": 1, "producer_seq0": 10, "producer_seq1": 15, "viewer_seq0": 9, "viewer_seq1": 9},
+  "G8": {"paused": true, "clock_ms": 100, "cpu_ms": 20, "queue_before": 1, "queue_after": 4, "producer_seq0": 10, "producer_seq1": 15, "viewer_seq0": 9, "viewer_seq1": 9},
+  "H1": {"paused": true, "clock_ms": 100, "cpu_ms": 50, "queue_before": 4, "queue_after": 2, "producer_seq0": 10, "producer_seq1": 10, "viewer_seq0": 9, "viewer_seq1": 10},
+  "L5": {"paused": true, "clock_ms": 100, "cpu_ms": 15, "queue_before": 1, "queue_after": 4, "producer_seq0": 10, "producer_seq1": 10, "viewer_seq0": 9}
+}

@@ -1,0 +1,12 @@
+{
+  "role": "cad",
+  "revision": "CAD-C",
+  "geometry_ref": "housing-demo-R3",
+  "datum_ref": "base-A2",
+  "scope": "synthetic axis-aligned primitive exchange only, not native CAD or a real part",
+  "unit": "mm",
+  "represented_obstacles": [
+    {"identity":"cross-path panel","lo":[5,-0.4,-1],"hi":[5.6,0.4,1]},
+    {"identity":"permanent off-axis zone","lo":[2,2,-1],"hi":[8,4,1]}
+  ]
+}

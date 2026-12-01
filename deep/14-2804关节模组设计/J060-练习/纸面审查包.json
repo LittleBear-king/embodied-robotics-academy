@@ -1,0 +1,21 @@
+{
+  "partial": {
+    "candidate": "P2",
+    "records": {
+      "schematic_summary": {"revision": "P2", "role": "schematic intent", "state": "supports_paper_claim"},
+      "layout_summary": {"revision": "P1", "role": "mechanical and layout", "state": "supports_paper_claim"},
+      "rule_summary": {"revision": "P2", "role": "declared rule scope", "state": "supports_paper_claim"},
+      "protection_observation": {"revision": "P2", "role": "independent observer evidence", "state": "supports_paper_claim", "independent": false}
+    }
+  },
+  "nominal": {
+    "candidate": "P2",
+    "records": {
+      "schematic_summary": {"revision": "P2", "role": "schematic intent", "state": "supports_paper_claim"},
+      "layout_summary": {"revision": "P2", "role": "mechanical and layout", "state": "supports_paper_claim"},
+      "thermal_note": {"revision": "P2", "role": "thermal", "state": "supports_paper_claim"},
+      "rule_summary": {"revision": "P2", "role": "declared rule scope", "state": "supports_paper_claim"},
+      "protection_observation": {"revision": "P2", "role": "independent observer evidence", "state": "supports_paper_claim", "independent": true}
+    }
+  }
+}

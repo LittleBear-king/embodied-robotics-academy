@@ -1,0 +1,184 @@
+{
+  "scope": "paper_only",
+  "first_piece": {
+    "id": "FP-A",
+    "revision": "paper-R2",
+    "structural_reference": true
+  },
+  "batches": [
+    {
+      "name": "centered",
+      "revision": "paper-R2",
+      "stable_process_evidence": "synthetic_declared",
+      "units": "paper_dimension",
+      "entered": 5,
+      "measurements": [
+        {
+          "id": "centered-0",
+          "result": 9.8
+        },
+        {
+          "id": "centered-1",
+          "result": 9.9
+        },
+        {
+          "id": "centered-2",
+          "result": 10
+        },
+        {
+          "id": "centered-3",
+          "result": 10.1
+        },
+        {
+          "id": "centered-4",
+          "result": 10.2
+        }
+      ]
+    },
+    {
+      "name": "shifted",
+      "revision": "paper-R2",
+      "stable_process_evidence": "synthetic_declared",
+      "units": "paper_dimension",
+      "entered": 5,
+      "measurements": [
+        {
+          "id": "shifted-0",
+          "result": 10
+        },
+        {
+          "id": "shifted-1",
+          "result": 10.1
+        },
+        {
+          "id": "shifted-2",
+          "result": 10.2
+        },
+        {
+          "id": "shifted-3",
+          "result": 10.3
+        },
+        {
+          "id": "shifted-4",
+          "result": 10.4
+        }
+      ]
+    },
+    {
+      "name": "incomplete",
+      "revision": "paper-R2",
+      "stable_process_evidence": "synthetic_declared",
+      "units": "paper_dimension",
+      "entered": 7,
+      "measurements": [
+        {
+          "id": "incomplete-0",
+          "result": 9.8
+        },
+        {
+          "id": "incomplete-1",
+          "result": 9.9
+        },
+        {
+          "id": "incomplete-2",
+          "result": 10
+        },
+        {
+          "id": "incomplete-3",
+          "result": 10.1
+        },
+        {
+          "id": "incomplete-4",
+          "result": 10.2
+        }
+      ]
+    },
+    {
+      "name": "not_stable",
+      "revision": "paper-R2",
+      "stable_process_evidence": "unknown",
+      "units": "paper_dimension",
+      "entered": 5,
+      "measurements": [
+        {
+          "id": "not_stable-0",
+          "result": 9.8
+        },
+        {
+          "id": "not_stable-1",
+          "result": 9.9
+        },
+        {
+          "id": "not_stable-2",
+          "result": 10
+        },
+        {
+          "id": "not_stable-3",
+          "result": 10.1
+        },
+        {
+          "id": "not_stable-4",
+          "result": 10.2
+        }
+      ]
+    },
+    {
+      "name": "constant",
+      "revision": "paper-R2",
+      "stable_process_evidence": "synthetic_declared",
+      "units": "paper_dimension",
+      "entered": 5,
+      "measurements": [
+        {
+          "id": "constant-0",
+          "result": 10
+        },
+        {
+          "id": "constant-1",
+          "result": 10
+        },
+        {
+          "id": "constant-2",
+          "result": 10
+        },
+        {
+          "id": "constant-3",
+          "result": 10
+        },
+        {
+          "id": "constant-4",
+          "result": 10
+        }
+      ]
+    },
+    {
+      "name": "outside",
+      "revision": "paper-R2",
+      "stable_process_evidence": "synthetic_declared",
+      "units": "paper_dimension",
+      "entered": 5,
+      "measurements": [
+        {
+          "id": "outside-0",
+          "result": 9.7
+        },
+        {
+          "id": "outside-1",
+          "result": 9.9
+        },
+        {
+          "id": "outside-2",
+          "result": 10
+        },
+        {
+          "id": "outside-3",
+          "result": 10.2
+        },
+        {
+          "id": "outside-4",
+          "result": 10.6
+        }
+      ]
+    }
+  ]
+}

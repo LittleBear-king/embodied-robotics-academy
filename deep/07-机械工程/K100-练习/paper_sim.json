@@ -1,0 +1,13 @@
+{
+  "scope": "synthetic-paper-replay",
+  "revision": "D-K100-r1",
+  "datum": "inner-face-A",
+  "units": {"length": "mm", "mass": "g", "force": "N", "moment": "N*m"},
+  "gap_limit": ["0.45", "1.15"],
+  "force": "9",
+  "pose_perpendicular_mm": ["25", "15", "0"],
+  "variants": {
+    "A": {"width": ["20", "0.10"], "core": ["18.40", "0.10"], "shim": ["0.40", "0.05"], "expected_mass": "45", "capacity": "0.24"},
+    "B": {"width": ["20", "0.10"], "core": ["18.90", "0.10"], "shim": ["0.40", "0.05"], "expected_mass": "38", "capacity": "0.27"}
+  }
+}

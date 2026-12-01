@@ -1,0 +1,6 @@
+[
+  {"id":"clear","last_position_matches":true,"least_squared_distance":"1","geometry":"clear","outcome":"toy_supported"},
+  {"id":"between","last_position_matches":true,"least_squared_distance":"0","geometry":"collision","outcome":"counterexample"},
+  {"id":"missing","last_position_matches":true,"least_squared_distance":null,"geometry":"unknown","outcome":"unknown"},
+  {"id":"wrong_goal","last_position_matches":false,"least_squared_distance":"1","geometry":"clear","outcome":"counterexample"}
+]

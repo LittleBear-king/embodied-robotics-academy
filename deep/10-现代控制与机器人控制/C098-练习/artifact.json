@@ -1,0 +1,16 @@
+{
+  "identity": "SYNTHETIC-PUBLIC-BUNDLE-r1",
+  "equation": "x[k+1] = a*x[k] - K*sensor_scale*x[k]",
+  "metric": "sum(x[k]^2 for k=1..steps)",
+  "a": "9/10",
+  "initial": "1",
+  "steps": 4,
+  "base": "1/4",
+  "candidate": "1/2",
+  "budget": "4/5",
+  "cases": {"nominal": "1", "declared-shift": "4"},
+  "claims": [
+    {"id": "P1", "cases": ["nominal"]},
+    {"id": "P2", "cases": ["nominal", "declared-shift"]}
+  ]
+}

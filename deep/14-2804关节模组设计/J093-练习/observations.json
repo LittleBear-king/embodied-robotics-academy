@@ -1,0 +1,56 @@
+{
+  "nominal": {
+    "mark": "paper-datum-A",
+    "fixture": "paper-fixture-r2",
+    "before_tick": 1000,
+    "plus_tick": 1100,
+    "minus_tick": 900,
+    "after_tick": 1001,
+    "structure_record": "independent_paper_match"
+  },
+  "reinstalled": {
+    "mark": "paper-datum-A",
+    "fixture": "paper-fixture-r2",
+    "before_tick": 1030,
+    "plus_tick": 1131,
+    "minus_tick": 928,
+    "after_tick": 1031,
+    "structure_record": "independent_paper_match"
+  },
+  "opposed": {
+    "mark": "paper-datum-A",
+    "fixture": "paper-fixture-r2",
+    "before_tick": 1000,
+    "plus_tick": 900,
+    "minus_tick": 1100,
+    "after_tick": 1001,
+    "structure_record": "independent_paper_match"
+  },
+  "creep": {
+    "mark": "paper-datum-A",
+    "fixture": "paper-fixture-r2",
+    "before_tick": 1000,
+    "plus_tick": 1100,
+    "minus_tick": 900,
+    "after_tick": 1005,
+    "structure_record": "independent_paper_match"
+  },
+  "inconsistent_structure": {
+    "mark": "paper-datum-A",
+    "fixture": "paper-fixture-r2",
+    "before_tick": 1000,
+    "plus_tick": 1100,
+    "minus_tick": 900,
+    "after_tick": 1001,
+    "structure_record": "paper_mismatch"
+  },
+  "wrong_datum": {
+    "mark": "paper-datum-B",
+    "fixture": "paper-fixture-r2",
+    "before_tick": 1000,
+    "plus_tick": 1100,
+    "minus_tick": 900,
+    "after_tick": 1001,
+    "structure_record": "independent_paper_match"
+  }
+}

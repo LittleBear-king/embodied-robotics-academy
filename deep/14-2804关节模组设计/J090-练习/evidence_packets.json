@@ -1,0 +1,152 @@
+{
+  "known_scope": {
+    "pack_id": "paper_rev2",
+    "requested_use": "offline_learning",
+    "evidence": {
+      "direction_and_power": {
+        "state": "synthetic_replayed",
+        "scope": "paper_rev2",
+        "record": "paper-log"
+      },
+      "thermal_window": {
+        "state": "synthetic_replayed",
+        "scope": "paper_rev2",
+        "record": "paper-log"
+      },
+      "geometry_refusal": {
+        "state": "synthetic_replayed",
+        "scope": "paper_rev2",
+        "record": "paper-log"
+      },
+      "measurement_budget": {
+        "state": "synthetic_replayed",
+        "scope": "paper_rev2",
+        "record": "paper-log"
+      }
+    },
+    "known_blocks": [
+      "no_hardware_test",
+      "no_release_authority"
+    ]
+  },
+  "missing_thermal": {
+    "pack_id": "paper_rev2",
+    "requested_use": "offline_learning",
+    "evidence": {
+      "direction_and_power": {
+        "state": "synthetic_replayed",
+        "scope": "paper_rev2",
+        "record": "paper-log"
+      },
+      "thermal_window": {
+        "state": "missing",
+        "scope": "paper_rev2",
+        "record": "paper-log"
+      },
+      "geometry_refusal": {
+        "state": "synthetic_replayed",
+        "scope": "paper_rev2",
+        "record": "paper-log"
+      },
+      "measurement_budget": {
+        "state": "synthetic_replayed",
+        "scope": "paper_rev2",
+        "record": "paper-log"
+      }
+    },
+    "known_blocks": [
+      "no_hardware_test",
+      "no_release_authority"
+    ]
+  },
+  "budget_failure": {
+    "pack_id": "paper_rev2",
+    "requested_use": "offline_learning",
+    "evidence": {
+      "direction_and_power": {
+        "state": "synthetic_replayed",
+        "scope": "paper_rev2",
+        "record": "paper-log"
+      },
+      "thermal_window": {
+        "state": "synthetic_replayed",
+        "scope": "paper_rev2",
+        "record": "paper-log"
+      },
+      "geometry_refusal": {
+        "state": "synthetic_replayed",
+        "scope": "paper_rev2",
+        "record": "paper-log"
+      },
+      "measurement_budget": {
+        "state": "failed",
+        "scope": "paper_rev2",
+        "record": "paper-log"
+      }
+    },
+    "known_blocks": [
+      "no_hardware_test",
+      "no_release_authority"
+    ]
+  },
+  "stale_revision": {
+    "pack_id": "paper_rev2",
+    "requested_use": "offline_learning",
+    "evidence": {
+      "direction_and_power": {
+        "state": "synthetic_replayed",
+        "scope": "paper_rev1",
+        "record": "paper-log"
+      },
+      "thermal_window": {
+        "state": "synthetic_replayed",
+        "scope": "paper_rev2",
+        "record": "paper-log"
+      },
+      "geometry_refusal": {
+        "state": "synthetic_replayed",
+        "scope": "paper_rev2",
+        "record": "paper-log"
+      },
+      "measurement_budget": {
+        "state": "synthetic_replayed",
+        "scope": "paper_rev2",
+        "record": "paper-log"
+      }
+    },
+    "known_blocks": [
+      "no_hardware_test",
+      "no_release_authority"
+    ]
+  },
+  "wrong_requested_use": {
+    "pack_id": "paper_rev2",
+    "requested_use": "deploy",
+    "evidence": {
+      "direction_and_power": {
+        "state": "synthetic_replayed",
+        "scope": "paper_rev2",
+        "record": "paper-log"
+      },
+      "thermal_window": {
+        "state": "synthetic_replayed",
+        "scope": "paper_rev2",
+        "record": "paper-log"
+      },
+      "geometry_refusal": {
+        "state": "synthetic_replayed",
+        "scope": "paper_rev2",
+        "record": "paper-log"
+      },
+      "measurement_budget": {
+        "state": "synthetic_replayed",
+        "scope": "paper_rev2",
+        "record": "paper-log"
+      }
+    },
+    "known_blocks": [
+      "no_hardware_test",
+      "no_release_authority"
+    ]
+  }
+}

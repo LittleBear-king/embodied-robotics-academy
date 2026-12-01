@@ -1,0 +1,10 @@
+case,kind,t0_s,t1_s,bus_w,torque_nm,speed_rads,temp0_c,temp1_c
+slow_baseline,baseline,0,2,2,0,1,20,20.2
+slow_baseline,baseline,2,4,2,0,1,20.2,20.3
+forward,motoring_pos,0,2,5,1,3,26,26.1
+forward,motoring_pos,2,4,3,1,2,26.1,26.15
+reverse,motoring_neg,0,2,6,-1,-3,27,27.2
+reverse,motoring_neg,2,4,5,-1,-2,27.2,27.3
+switch,transition,0,1,4,1,-1,26.15,26.3
+recovers,regen,0,2,-2,1,-3,29,29.04
+recovers,regen,2,4,-1,1,-2,29.04,29.1

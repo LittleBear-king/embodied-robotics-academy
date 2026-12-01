@@ -1,0 +1,6 @@
+{
+  "P2": {"scope": "offline", "trace": ["checked", "refused"], "manifest": {"source": "synthetic", "revision": "0"}},
+  "Q5": {"scope": "offline", "trace": ["checked", "refused"]},
+  "C8": {"scope": "offline", "trace": ["checked", "admitted"], "manifest": {"source": "synthetic", "revision": "0"}},
+  "N6": {"scope": "real", "manifest": null}
+}

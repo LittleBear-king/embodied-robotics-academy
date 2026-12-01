@@ -1,0 +1,13 @@
+{
+  "fields":["case","group","map","sensor_contract","terminal_position","terminal_heading","min_squared_distance","geometry","status","reason"],
+  "rows":[
+    ["k-clear","known","known-strip","support",true,true,"1","clear","toy_evidence_complete","all_scope_checks"],
+    ["k-interior","known","known-strip","support",true,true,"0","collision","counterexample","continuous_overlap"],
+    ["k-yaw","known","known-strip","support",true,false,"1","clear","counterexample","terminal_pose_mismatch"],
+    ["k-frame","known","known-strip","unknown",null,null,null,"unknown","unknown","frame_mismatch"],
+    ["u-clear","unseen","unseen-entry","support",true,true,"1","clear","toy_evidence_complete","all_scope_checks"],
+    ["u-gap","unseen","unseen-entry","support",true,true,null,"unknown","unknown","missing_trace_sample"],
+    ["u-contact","unseen","unseen-entry","support",true,true,"1","collision","counterexample","continuous_overlap"],
+    ["u-unit","unseen","unseen-entry","unknown",null,null,null,"unknown","unknown","units_unverified"]
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "scope": "synthetic_field_only",
+  "versions": {
+    "paper-A": [
+      {
+        "from": 0,
+        "until": 10,
+        "board": "B-A1",
+        "firmware": "F-1",
+        "winding": "W17",
+        "assembly": "A04"
+      },
+      {
+        "from": 10,
+        "until": 20,
+        "board": "B-A2",
+        "firmware": "F-2",
+        "winding": "W17",
+        "assembly": "A04"
+      }
+    ],
+    "paper-B": [
+      {
+        "from": 0,
+        "until": 8,
+        "board": "B-B1",
+        "firmware": "F-1",
+        "winding": "W18",
+        "assembly": "A05"
+      },
+      {
+        "from": 12,
+        "until": 20,
+        "board": "B-B1",
+        "firmware": "F-2",
+        "winding": "W18",
+        "assembly": "A05"
+      }
+    ],
+    "paper-C": [
+      {
+        "from": 0,
+        "until": 20,
+        "board": "B-C1",
+        "firmware": "F-1",
+        "winding": null,
+        "assembly": "A05"
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "e-before",
+      "module": "paper-A",
+      "t": 9
+    },
+    {
+      "id": "e-cut",
+      "module": "paper-A",
+      "t": 10
+    },
+    {
+      "id": "e-end",
+      "module": "paper-A",
+      "t": 20
+    },
+    {
+      "id": "e-gap",
+      "module": "paper-B",
+      "t": 10
+    },
+    {
+      "id": "e-missing",
+      "module": "paper-C",
+      "t": 4
+    },
+    {
+      "id": "e-no-time",
+      "module": "paper-A",
+      "t": null
+    },
+    {
+      "id": "e-unknown",
+      "module": "paper-D",
+      "t": 4
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+<mujoco model="paper_j075">
+  <compiler angle="radian"/>
+  <option gravity="0 0 0"/>
+  <worldbody>
+    <body name="base">
+      <body name="lever" pos=".002 .003 .004" quat=".7071067811865476 0 0 .7071067811865476">
+        <inertial pos=".005 0 0" mass=".01" diaginertia=".0000002 .0000003 .0000004"/>
+        <joint name="paper_hinge" type="hinge" axis="0 .6 .8"/>
+        <site name="probe" pos=".005 0 0"/>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <motor name="paper_input" joint="paper_hinge" gear="-4"
+           ctrllimited="true" ctrlrange="-.5 .5"
+           forcelimited="true" forcerange="-.3 .3"/>
+  </actuator>
+</mujoco>

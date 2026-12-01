@@ -1,0 +1,15 @@
+{
+  "axis_point_mm": [
+    2,
+    3,
+    4
+  ],
+  "axis_unit": [
+    0,
+    0.6,
+    0.8
+  ],
+  "radius_mm": 1.5,
+  "volume_mm3": 56.5486677646,
+  "evidence": "paper_reference_not_runtime"
+}

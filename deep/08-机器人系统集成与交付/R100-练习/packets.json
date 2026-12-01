@@ -1,0 +1,76 @@
+{
+  "nominal": {
+    "scope": "offline_coursework",
+    "revision": "b2",
+    "evidence": {
+      "R1": {
+        "revision": "b2",
+        "outcome": "pass"
+      },
+      "R2": {
+        "revision": "b2",
+        "outcome": "refused"
+      },
+      "R3": {
+        "revision": "b2",
+        "outcome": "restored_snapshot"
+      }
+    },
+    "open_risks": [
+      {
+        "id": "not_real_hardware",
+        "owner_role": "假想项目负责人",
+        "next_evidence": "另立实际任务与独立评审",
+        "blocks_offline": false
+      }
+    ]
+  },
+  "escaped_negative": {
+    "scope": "offline_coursework",
+    "revision": "b2",
+    "evidence": {
+      "R1": {
+        "revision": "b2",
+        "outcome": "pass"
+      },
+      "R2": {
+        "revision": "b2",
+        "outcome": "admitted"
+      },
+      "R3": {
+        "revision": "b2",
+        "outcome": "restored_snapshot"
+      }
+    },
+    "open_risks": [
+      {
+        "id": "not_real_hardware",
+        "owner_role": "假想项目负责人",
+        "next_evidence": "另立实际任务与独立评审",
+        "blocks_offline": false
+      }
+    ]
+  },
+  "wrong_evidence": {
+    "scope": "offline_coursework",
+    "revision": "b2",
+    "evidence": {
+      "R1": {
+        "revision": "b1",
+        "outcome": "pass"
+      },
+      "R2": {
+        "revision": "b2",
+        "outcome": "refused"
+      }
+    },
+    "open_risks": [
+      {
+        "id": "not_real_hardware",
+        "owner_role": "假想项目负责人",
+        "next_evidence": "另立实际任务与独立评审",
+        "blocks_offline": false
+      }
+    ]
+  }
+}

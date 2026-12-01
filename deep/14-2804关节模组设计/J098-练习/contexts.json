@@ -1,0 +1,90 @@
+{
+  "scope": "paper_context_only",
+  "cases": {
+    "duck": {
+      "fixture": "paper_A",
+      "axis": "output",
+      "environment": "paper_room",
+      "segments": [
+        {
+          "t": 2,
+          "tau": 1.5,
+          "speed": 3
+        },
+        {
+          "t": 2,
+          "tau": 0,
+          "speed": 0
+        }
+      ]
+    },
+    "quadruped": {
+      "fixture": "paper_A",
+      "axis": "output",
+      "environment": "paper_room",
+      "segments": [
+        {
+          "t": 2,
+          "tau": -1.8,
+          "speed": -3.3
+        },
+        {
+          "t": 2,
+          "tau": 0,
+          "speed": 0
+        }
+      ]
+    },
+    "arm": {
+      "fixture": "paper_A",
+      "axis": "output",
+      "environment": "paper_room",
+      "segments": [
+        {
+          "t": 3,
+          "tau": 0.6,
+          "speed": 1
+        },
+        {
+          "t": 1,
+          "tau": 0,
+          "speed": 0
+        }
+      ]
+    },
+    "arm_other_datum": {
+      "fixture": "paper_B",
+      "axis": "output",
+      "environment": "paper_room",
+      "segments": [
+        {
+          "t": 2,
+          "tau": 0.6,
+          "speed": 1
+        },
+        {
+          "t": 2,
+          "tau": 0,
+          "speed": 0
+        }
+      ]
+    },
+    "unknown_speed": {
+      "fixture": "paper_A",
+      "axis": "output",
+      "environment": "paper_room",
+      "segments": [
+        {
+          "t": 2,
+          "tau": 0.6,
+          "speed": null
+        },
+        {
+          "t": 2,
+          "tau": 0,
+          "speed": 0
+        }
+      ]
+    }
+  }
+}

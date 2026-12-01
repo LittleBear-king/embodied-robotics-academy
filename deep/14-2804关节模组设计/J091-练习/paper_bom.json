@@ -1,0 +1,72 @@
+{
+  "parts": [
+    {
+      "slot": "drive",
+      "item": "P-drive-r2",
+      "status": "approved",
+      "count": 1,
+      "unit_cost": "12.50",
+      "impacts": [
+        "electrical",
+        "firmware"
+      ]
+    },
+    {
+      "slot": "housing",
+      "item": "P-housing-r4",
+      "status": "approved",
+      "count": 2,
+      "unit_cost": "3.25",
+      "impacts": [
+        "fit",
+        "thermal"
+      ]
+    },
+    {
+      "slot": "bearing",
+      "item": "P-bearing-r1",
+      "status": "approved",
+      "count": 2,
+      "unit_cost": "1.30",
+      "impacts": [
+        "fit",
+        "test"
+      ]
+    },
+    {
+      "slot": "drive",
+      "item": "C-drive-r3",
+      "status": "candidate",
+      "count": 1,
+      "unit_cost": "10.00",
+      "impacts": [
+        "electrical",
+        "firmware",
+        "test"
+      ]
+    },
+    {
+      "slot": "housing",
+      "item": "C-housing-r5",
+      "status": "candidate",
+      "count": 2,
+      "unit_cost": null,
+      "impacts": [
+        "fit",
+        "thermal",
+        "repair"
+      ]
+    },
+    {
+      "slot": "bearing",
+      "item": "X-bearing-old",
+      "status": "rejected",
+      "count": 2,
+      "unit_cost": "0.70",
+      "impacts": [
+        "fit",
+        "test"
+      ]
+    }
+  ]
+}

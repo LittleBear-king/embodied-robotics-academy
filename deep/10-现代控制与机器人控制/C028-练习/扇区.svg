@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 400">
+<title>Symmetric saturation inside sector [0,1]</title>
+<rect width="620" height="400" fill="white"/>
+<text x="22" y="27" font-size="17">u = sat(v): product u(v-u) nonnegative</text>
+<polygon points="310,200 556,200 556,34.8 424.8,34.8" fill="#ddebf7"/>
+<polygon points="310,200 64,200 64,365.2 195.2,365.2" fill="#ddebf7"/>
+<polyline points="64.000,200.000 556.000,200.000" fill="none" stroke="#888" stroke-width="1"/>
+<polyline points="310.000,365.200 310.000,34.800" fill="none" stroke="#888" stroke-width="1"/>
+<polyline points="195.200,365.200 424.800,34.800" fill="none" stroke="#9b57b3" stroke-width="2"/>
+<polyline points="64.000,318.000 228.000,318.000 392.000,82.000 556.000,82.000" fill="none" stroke="#12685e" stroke-width="3"/>
+<text x="565" y="218">v</text><text x="321" y="50">u</text>
+<text x="392" y="75" fill="#9b57b3">u=v</text>
+<text x="493" y="72" fill="#12685e">u=sat(v)</text></svg>

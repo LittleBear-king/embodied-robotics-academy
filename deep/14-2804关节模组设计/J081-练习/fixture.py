@@ -1,0 +1,2 @@
+import json
+ROWS = json.loads("[{\"guard_record\":true,\"recovery_attempt\":false,\"seen_at_ms\":0,\"now_ms\":5,\"channels\":{\"torque_nm\":0.4,\"speed_rads\":1,\"temp_c\":30,\"fixture_force_n\":3}},{\"guard_record\":true,\"recovery_attempt\":false,\"seen_at_ms\":10,\"now_ms\":14,\"channels\":{\"torque_nm\":0.4,\"speed_rads\":-4.9,\"temp_c\":30,\"fixture_force_n\":3}},{\"guard_record\":true,\"recovery_attempt\":true,\"seen_at_ms\":20,\"now_ms\":25,\"channels\":{\"torque_nm\":0.4,\"speed_rads\":1,\"temp_c\":30,\"fixture_force_n\":3}}]")

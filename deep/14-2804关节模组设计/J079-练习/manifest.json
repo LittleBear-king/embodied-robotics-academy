@@ -1,0 +1,11 @@
+{
+  "format": "j079.bundle.v1",
+  "files": {
+    "calibration.csv": "6119e1263e2e8d5795b4461ce2ed1314395e5767d4644019956b29a5a50ee5c5",
+    "holdout.csv": "cd760f6b3124fa17ff73a58b3626cf8edf1f279848bd9a359bbf2f7ae28eecfe",
+    "mapping.json": "474568bac1a9efa517b605458f7d3425c310662fb2a8b98fe60b216904703097",
+    "paper_model.xml": "39ff433e9522d025461e010e615e2a7676379c4641d18dd4ebc2266aea1e49ec"
+  },
+  "entrypoint": "freeze.py",
+  "evidence": "synthetic_only"
+}

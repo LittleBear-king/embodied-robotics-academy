@@ -1,0 +1,11 @@
+case,cooling,ambient_c,start_s,end_s,torque_nm,case_t0_c,case_t1_c,inner_t0_c,inner_t1_c,complete
+natural_ok,still,20,0,2,.30,35,35.04,46,46.06,true
+natural_ok,still,20,2,4,.30,35.04,35.08,46.06,46.10,true
+hidden_node,still,20,0,2,.45,36,36.04,48,48.20,true
+hidden_node,still,20,2,4,.45,36.04,36.08,48.20,48.40,true
+cooled_high,forced,20,0,2,.45,36,36.04,47,47.04,true
+cooled_high,forced,20,2,4,.45,36.04,36.08,47.04,47.08,true
+near_limit,still,20,0,2,.4,39,39.04,49.3,49.34,true
+near_limit,still,20,2,4,.4,39.04,39.08,49.34,49.38,true
+censored,still,20,0,2,.5,32,32.01,39,39.01,true
+censored,still,20,2,4,.5,32.01,32.02,39.01,39.02,false

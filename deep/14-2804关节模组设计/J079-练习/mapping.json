@@ -1,0 +1,9 @@
+{
+  "schema": "j079.paper-calibration.v1",
+  "kind": "synthetic_training_only",
+  "channel": "paper_hinge",
+  "revision": "paper-r3",
+  "tick_unit": "tick",
+  "angle_unit": "urad",
+  "reference": "paper_datum_A"
+}

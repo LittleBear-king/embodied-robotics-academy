@@ -1,0 +1,139 @@
+{
+  "board": {
+    "before": "paper-r04",
+    "after": "paper-r05",
+    "changed": [
+      "board"
+    ],
+    "evidence": {
+      "identity": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      },
+      "unchanged_guard_paper": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      },
+      "interface_semantics": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      },
+      "power_paper": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      },
+      "command_direction": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      }
+    }
+  },
+  "transmission_incomplete": {
+    "before": "paper-r04",
+    "after": "paper-r05",
+    "changed": [
+      "transmission"
+    ],
+    "evidence": {
+      "identity": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      },
+      "unchanged_guard_paper": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      },
+      "geometry_chain": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      },
+      "signed_backdrive": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      },
+      "lash_paper": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      }
+    }
+  },
+  "sensor_stale": {
+    "before": "paper-r04",
+    "after": "paper-r05",
+    "changed": [
+      "sensor"
+    ],
+    "evidence": {
+      "identity": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      },
+      "unchanged_guard_paper": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      },
+      "datum_trace": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      },
+      "zero_ref": {
+        "state": "replayed",
+        "revision": "paper-r04"
+      },
+      "signed_response": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      },
+      "observed_timing": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      }
+    }
+  },
+  "multi": {
+    "before": "paper-r04",
+    "after": "paper-r05",
+    "changed": [
+      "board",
+      "sensor"
+    ],
+    "evidence": {
+      "identity": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      },
+      "unchanged_guard_paper": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      },
+      "interface_semantics": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      },
+      "power_paper": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      },
+      "command_direction": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      },
+      "datum_trace": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      },
+      "zero_ref": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      },
+      "signed_response": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      },
+      "observed_timing": {
+        "state": "replayed",
+        "revision": "paper-r05"
+      }
+    }
+  }
+}

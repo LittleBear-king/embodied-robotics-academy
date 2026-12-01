@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="430" viewBox="0 0 980 430">
+<rect width="980" height="430" fill="#fff"/>
+<text x="34" y="24" font-size="18" font-family="sans-serif">Synthetic assembly audit | x-z projection (mm)</text>
+<text x="34" y="43" font-size="12" font-family="sans-serif">Projected overlap is not a collision test; exploded offsets are not a motion path.</text>
+<text x="50" y="67" font-size="15" font-family="sans-serif">As-assembled suspect pose</text>
+<path d="M38 325H410" stroke="#334155"/>
+<rect x="50.0" y="313.0" width="300.0" height="12.0" fill="#475569" fill-opacity=".42" stroke="#475569"/>
+<rect x="130.0" y="271.0" width="20.0" height="42.0" fill="#2563eb" fill-opacity=".42" stroke="#2563eb"/>
+<rect x="210.0" y="289.0" width="70.0" height="24.0" fill="#f59e0b" fill-opacity=".42" stroke="#f59e0b"/>
+<rect x="50.0" y="265.0" width="300.0" height="12.0" fill="#16a34a" fill-opacity=".42" stroke="#16a34a"/>
+<text x="50" y="350" font-size="12" fill="#475569" font-family="sans-serif">Base</text>
+<text x="50" y="366" font-size="12" fill="#2563eb" font-family="sans-serif">Panel</text>
+<text x="50" y="382" font-size="12" fill="#f59e0b" font-family="sans-serif">RotorProxy</text>
+<text x="50" y="398" font-size="12" fill="#16a34a" font-family="sans-serif">Cover</text>
+<text x="530" y="67" font-size="15" font-family="sans-serif">Exploded illustration</text>
+<path d="M518 325H890" stroke="#334155"/>
+<rect x="530.0" y="313.0" width="300.0" height="12.0" fill="#475569" fill-opacity=".42" stroke="#475569"/>
+<rect x="610.0" y="205.0" width="20.0" height="42.0" fill="#2563eb" fill-opacity=".42" stroke="#2563eb"/>
+<rect x="690.0" y="193.0" width="70.0" height="24.0" fill="#f59e0b" fill-opacity=".42" stroke="#f59e0b"/>
+<rect x="530.0" y="103.0" width="300.0" height="12.0" fill="#16a34a" fill-opacity=".42" stroke="#16a34a"/>
+<text x="530" y="350" font-size="12" fill="#475569" font-family="sans-serif">Base z offset +0</text>
+<text x="530" y="366" font-size="12" fill="#2563eb" font-family="sans-serif">Panel z offset +11</text>
+<text x="530" y="382" font-size="12" fill="#f59e0b" font-family="sans-serif">RotorProxy z offset +16</text>
+<text x="530" y="398" font-size="12" fill="#16a34a" font-family="sans-serif">Cover z offset +27</text>
+</svg>

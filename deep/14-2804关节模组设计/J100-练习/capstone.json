@@ -1,0 +1,59 @@
+{
+  "scope": "final_paper_only",
+  "sections": {
+    "mechanical": {
+      "force_n": 15,
+      "arm_m": 0.08
+    },
+    "electrical": {
+      "voltage_v": 4,
+      "current_a": 1.5,
+      "window_s": 0.5
+    },
+    "firmware": {
+      "source_tick": 100,
+      "read_tick": 107
+    },
+    "simulation": {
+      "torque_nm": -1.2,
+      "speed_rad_s": 0.25
+    },
+    "bench": {
+      "delta": 0.12,
+      "bound": 0.05
+    },
+    "production": {
+      "entered": 8,
+      "recognized": 3,
+      "sample_mismatch": 0
+    }
+  },
+  "expect": {
+    "mechanical": {
+      "moment_nm": 1.2,
+      "state": "paper_calculation"
+    },
+    "electrical": {
+      "input_j": 3,
+      "state": "paper_calculation"
+    },
+    "firmware": {
+      "age_tick": 7,
+      "state": "paper_fresh"
+    },
+    "simulation": {
+      "signed_power_w": -0.3,
+      "state": "paper_calculation"
+    },
+    "bench": {
+      "interval_low": 0.07,
+      "interval_high": 0.17,
+      "state": "paper_resolved"
+    },
+    "production": {
+      "not_observed": 5,
+      "state": "paper_batch_unproved",
+      "observed_mismatch": 0
+    }
+  }
+}

@@ -1,0 +1,9 @@
+protocol,case,object,proxy,coverage,value
+paper-r1,left,A,loss-proxy,complete,10
+paper-r1,left,B,loss-proxy,complete,8
+paper-r1,middle,A,loss-proxy,complete,20
+paper-r1,middle,B,loss-proxy,complete,18
+paper-r1,right,A,loss-proxy,complete,30
+paper-r1,right,B,loss-proxy,complete,33
+paper-r1,left,A,side-proxy,unknown,
+paper-r1,left,B,side-proxy,unknown,

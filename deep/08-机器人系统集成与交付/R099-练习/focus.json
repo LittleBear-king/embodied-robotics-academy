@@ -1,0 +1,5 @@
+[
+  {"id": "mechanical", "consequence": 5, "coverage": 1, "hours": 7, "prerequisites": false},
+  {"id": "perception", "consequence": 4, "coverage": 1, "hours": 9, "prerequisites": true},
+  {"id": "system", "consequence": 4, "coverage": 1, "hours": 6, "prerequisites": true}
+]

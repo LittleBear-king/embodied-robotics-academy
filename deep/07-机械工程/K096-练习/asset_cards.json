@@ -1,0 +1,27 @@
+{
+  "cad": {
+    "rev": "paper-r1",
+    "variant": "bench-A",
+    "origin_mm": ["10", "-5", "3"],
+    "witness_mm": ["15", "-3", "8"],
+    "parts": {"cheek": [2, "10"], "bush": [4, "3"]},
+    "mass_source": "paper-r1:mass-table",
+    "frame_source": "paper-r1:frame-map"
+  },
+  "sim": {
+    "rev": "paper-r1",
+    "variant": "bench-A",
+    "origin_m": ["0.005", "0.010", "0.003"],
+    "witness_m": ["0.003", "0.015", "0.008"],
+    "mass_kg": "0.032",
+    "mass_from": "paper-r1:mass-table",
+    "origin_from": "paper-r1:frame-map"
+  },
+  "bom": {
+    "rev": "paper-r1",
+    "variant": "bench-A",
+    "installed": {"cheek": 2, "bush": 4},
+    "spares": {"cheek": 1},
+    "omitted_variants": {"bench-B": {"cover": 1}}
+  }
+}

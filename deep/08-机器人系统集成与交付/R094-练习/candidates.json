@@ -1,0 +1,94 @@
+{
+  "whole": {
+    "scope": "synthetic_release_review",
+    "requested_use": "offline_archive",
+    "artifact": "paper artifact revision r094\n",
+    "sha256": "0b05f542dbe4994a96d32d737c3557d4694756a63ad46461479f08de19cf7c66",
+    "tests": {
+      "nominal": "matched",
+      "known_negative": "correctly_refused",
+      "recovery_note": "present"
+    },
+    "mandatory_open": [],
+    "optional_notices": [
+      "no hardware evidence by design"
+    ]
+  },
+  "missing_note": {
+    "scope": "synthetic_release_review",
+    "requested_use": "offline_archive",
+    "artifact": "paper artifact revision r094\n",
+    "sha256": "0b05f542dbe4994a96d32d737c3557d4694756a63ad46461479f08de19cf7c66",
+    "tests": {
+      "nominal": "matched",
+      "known_negative": "correctly_refused",
+      "recovery_note": "missing"
+    },
+    "mandatory_open": [],
+    "optional_notices": [
+      "no hardware evidence by design"
+    ]
+  },
+  "bad_negative": {
+    "scope": "synthetic_release_review",
+    "requested_use": "offline_archive",
+    "artifact": "paper artifact revision r094\n",
+    "sha256": "0b05f542dbe4994a96d32d737c3557d4694756a63ad46461479f08de19cf7c66",
+    "tests": {
+      "nominal": "matched",
+      "known_negative": "unexpectedly_admitted",
+      "recovery_note": "present"
+    },
+    "mandatory_open": [],
+    "optional_notices": [
+      "no hardware evidence by design"
+    ]
+  },
+  "mismatch": {
+    "scope": "synthetic_release_review",
+    "requested_use": "offline_archive",
+    "artifact": "paper artifact revision r094\nchanged\n",
+    "sha256": "0b05f542dbe4994a96d32d737c3557d4694756a63ad46461479f08de19cf7c66",
+    "tests": {
+      "nominal": "matched",
+      "known_negative": "correctly_refused",
+      "recovery_note": "present"
+    },
+    "mandatory_open": [],
+    "optional_notices": [
+      "no hardware evidence by design"
+    ]
+  },
+  "open_issue": {
+    "scope": "synthetic_release_review",
+    "requested_use": "offline_archive",
+    "artifact": "paper artifact revision r094\n",
+    "sha256": "0b05f542dbe4994a96d32d737c3557d4694756a63ad46461479f08de19cf7c66",
+    "tests": {
+      "nominal": "matched",
+      "known_negative": "correctly_refused",
+      "recovery_note": "present"
+    },
+    "mandatory_open": [
+      "scope not resolved"
+    ],
+    "optional_notices": [
+      "no hardware evidence by design"
+    ]
+  },
+  "wrong_use": {
+    "scope": "synthetic_release_review",
+    "requested_use": "real_release",
+    "artifact": "paper artifact revision r094\n",
+    "sha256": "0b05f542dbe4994a96d32d737c3557d4694756a63ad46461479f08de19cf7c66",
+    "tests": {
+      "nominal": "matched",
+      "known_negative": "correctly_refused",
+      "recovery_note": "present"
+    },
+    "mandatory_open": [],
+    "optional_notices": [
+      "no hardware evidence by design"
+    ]
+  }
+}

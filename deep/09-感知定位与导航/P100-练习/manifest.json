@@ -1,0 +1,26 @@
+{
+  "schema": "p100-portfolio-toy-1",
+  "python": "3.10+ stdlib",
+  "source": "synthetic only",
+  "split": {
+    "development": [
+      "known-strip"
+    ],
+    "validation": [
+      "development-check-layout"
+    ],
+    "calibration": [
+      "calibration-board-layout"
+    ],
+    "known": [
+      "known-strip"
+    ],
+    "unseen": [
+      "unseen-entry"
+    ]
+  },
+  "files": {
+    "project_cases.json": "9fd274a02db7f98b4e61f9b73af9e9b50f028f80a4f41ec8d89d5b15b63cd14e",
+    "expected.json": "0cccd3eca8e7e6d15eee5fa342c97b6303594b99dd979e5d3b4551ca95e6882b"
+  }
+}

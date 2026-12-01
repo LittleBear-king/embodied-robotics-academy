@@ -1,0 +1,13 @@
+{
+  "scope": "synthetic_tree_only",
+  "not_enforced": true,
+  "missing_edge": {
+    "between": [
+      "lever",
+      "base"
+    ],
+    "type": "hypothetical_loop_constraint",
+    "status": "unmodeled"
+  },
+  "hardware_mapping": "unknown"
+}

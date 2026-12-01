@@ -1,0 +1,1 @@
+HOLDOUT = "case,observed,ideal,velocity,slope,accel,delta_i\nstatic,.28,.2,0,0,0,\npositive,.69,.5,1,0,0,\nnegative,.46,.5,-1,0,0,\npositive_rising,.67,.5,1,1,0,\naccelerating_covered,.71,.5,1,1,1,.05\naccelerating_missing,.71,.5,1,1,1,\nunder_zero_slope,1.01,.5,-1,0,0,\nzero_row_missing_timestamp,.28,.2,0,0,,\n"

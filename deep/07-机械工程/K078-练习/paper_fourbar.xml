@@ -1,0 +1,27 @@
+<mujoco model="paper_planar_fourbar">
+  <compiler angle="radian"/>
+  <option gravity="0 0 0"/>
+  <default>
+    <joint type="hinge" axis="0 0 1"/>
+    <geom type="capsule" size="0.04" density="1" contype="0" conaffinity="0"/>
+  </default>
+  <worldbody>
+    <body name="left">
+      <joint name="left_angle"/>
+      <geom fromto="0 0 0 2 0 0"/>
+      <body name="bridge" pos="2 0 0">
+        <joint name="bridge_relative"/>
+        <geom fromto="0 0 0 4 0 0"/>
+        <site name="cut_from_left" pos="4 0 0" size="0.04"/>
+      </body>
+    </body>
+    <body name="right" pos="4 0 0">
+      <joint name="right_angle"/>
+      <geom fromto="0 0 0 2 0 0"/>
+      <site name="cut_from_right" pos="2 0 0" size="0.04"/>
+    </body>
+  </worldbody>
+  <equality>
+    <connect name="closing_pin" site1="cut_from_left" site2="cut_from_right"/>
+  </equality>
+</mujoco>

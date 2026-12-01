@@ -1,0 +1,9 @@
+{
+  "schema": "p099-synthetic-1",
+  "python": "3.10+ standard library",
+  "source": "pedagogical fixtures; no external data",
+  "files": {
+    "fixtures.json": "badc3809e2aa2bd2bc9143cb4dd38708485af6721aa73907ad531b798ef9731e",
+    "oracle.json": "ab20cd74e5df51c4d759ab72707a2d1ab2ee73c8c810f99aafaf9ce60d386d99"
+  }
+}

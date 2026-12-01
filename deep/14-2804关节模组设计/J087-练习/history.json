@@ -1,0 +1,56 @@
+[
+  {
+    "id": "E1",
+    "mode": "cycle",
+    "exposure": 100,
+    "event": "completed"
+  },
+  {
+    "id": "E2",
+    "mode": "cycle",
+    "exposure": 100,
+    "event": "completed"
+  },
+  {
+    "id": "E3",
+    "mode": "cycle",
+    "exposure": 100,
+    "event": "completed"
+  },
+  {
+    "id": "E4",
+    "mode": "cycle",
+    "exposure": 100,
+    "event": "completed"
+  },
+  {
+    "id": "D1",
+    "mode": "impact",
+    "exposure": 2,
+    "event": "failure"
+  },
+  {
+    "id": "D2",
+    "mode": "impact",
+    "exposure": 3,
+    "event": "censored"
+  },
+  {
+    "id": "D3",
+    "mode": "impact",
+    "exposure": 5,
+    "event": "completed"
+  },
+  {
+    "id": "V1",
+    "mode": "vibration",
+    "exposure": 8,
+    "event": "censored"
+  },
+  {
+    "id": "V2",
+    "mode": "vibration",
+    "exposure": 10,
+    "event": "completed"
+  }
+]

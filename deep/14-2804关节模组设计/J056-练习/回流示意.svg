@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="340" viewBox="0 0 750 340">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="750" height="340" fill="#f8fafc"/><g font-size="18" font-family="sans-serif" fill="#0f172a">
+<text x="28" y="30">Synthetic paths: shared versus separately referenced return</text>
+<text x="30" y="68">Shared model</text><text x="402" y="68">Separate model</text>
+<text x="42" y="104">B+</text><text x="42" y="262">B−</text><text x="163" y="125">P</text><text x="163" y="214">S</text><text x="272" y="192">M</text>
+<text x="412" y="104">B+</text><text x="412" y="262">B−</text><text x="534" y="125">P</text><text x="534" y="214">S</text><text x="648" y="192">M</text>
+<text x="28" y="320">Named segments only; not wiring, geometry, or proof of EMC performance.</text></g>
+<g fill="none" stroke-width="3" marker-end="url(#a)">
+<path d="M64 102 L149 115 M185 122 L254 174 M64 107 L145 197 M184 202 L254 184 M270 200 L270 251 L69 251" stroke="#1d4ed8"/>
+<path d="M435 102 L518 115 M555 122 L626 174 M643 200 L643 253 L439 253" stroke="#1d4ed8"/>
+<path d="M435 111 L520 197 M530 225 L487 239 L438 244" stroke="#0f766e"/>
+<path d="M47 239 L47 119 M417 239 L417 119" stroke="#334155"/>
+</g></svg>

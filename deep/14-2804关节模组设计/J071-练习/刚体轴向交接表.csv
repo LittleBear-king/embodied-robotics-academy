@@ -1,0 +1,4 @@
+artifact,reference,role,role_source,anchor_x_mm,anchor_y_mm,anchor_z_mm,axis_x,axis_y,axis_z,geometry_source,unverified
+base.step,synthetic_world,fixed_reference,J071_paper_group,,,,,,,headless_STEP_roundtrip,real_part_and_fit
+pin.step,synthetic_world,rigid_output,J071_paper_group,2,3,4,0,0.6,0.8,STEP_cylinder_plus_independent_paper_witness,real_joint_and_mates_and_limits
+cap.step,synthetic_world,rigid_output,J071_paper_group,,,,,,,headless_STEP_roundtrip,actual_attachment

@@ -1,0 +1,43 @@
+{
+  "scope": "synthetic_architecture_only",
+  "contract": {
+    "normal_max": 15,
+    "degraded_max": 25,
+    "require_local_recovery": true
+  },
+  "observations": [
+    {
+      "scenario": "normal",
+      "central": {
+        "latency": 8,
+        "recovered": true
+      },
+      "layered": {
+        "latency": 12,
+        "recovered": true
+      }
+    },
+    {
+      "scenario": "one_task_pauses",
+      "central": {
+        "latency": 34,
+        "recovered": false
+      },
+      "layered": {
+        "latency": 19,
+        "recovered": true
+      }
+    },
+    {
+      "scenario": "clock_offset",
+      "central": {
+        "latency": 10,
+        "recovered": true
+      },
+      "layered": {
+        "latency": 21,
+        "recovered": true
+      }
+    }
+  ]
+}

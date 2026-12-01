@@ -1,0 +1,8 @@
+{
+  "cases": [
+    {"id":"clear","points":[[0,0],[1,0],[2,0]],"goal":[2,0],"obstacle":[1,1],"radius":[1,4]},
+    {"id":"between","points":[[0,0],[2,0]],"goal":[2,0],"obstacle":[1,0],"radius":[1,4]},
+    {"id":"missing","points":[[0,0],null,[2,0]],"goal":[2,0],"obstacle":[1,1],"radius":[1,4]},
+    {"id":"wrong_goal","points":[[0,0],[1,0]],"goal":[2,0],"obstacle":[1,1],"radius":[1,4]}
+  ]
+}

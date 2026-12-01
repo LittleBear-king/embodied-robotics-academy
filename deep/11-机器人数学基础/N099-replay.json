@@ -1,0 +1,17 @@
+{
+  "node_time_ms": [0, 1000, 2000],
+  "transport_offset_us": 100,
+  "max_timestamp_skew_us": 5000,
+  "relative_distance_unit": "um",
+  "training": [
+    {"id":"odo01", "i":0,"j":1, "start_us":100,"end_us":1000100, "distance":2000000},
+    {"id":"odo12", "i":1,"j":2, "start_us":1000100,"end_us":2000100, "distance":2000000},
+    {"id":"loop02","i":0,"j":2, "start_us":100,"end_us":2000100, "distance":5000000}
+  ],
+  "holdout_reference_m": [
+    {"id":"reference01","i":0,"j":1,"distance":"2"},
+    {"id":"reference12","i":1,"j":2,"distance":"2"},
+    {"id":"reference02","i":0,"j":2,"distance":"4"}
+  ],
+  "holdout_mae_limit_m": "1/2"
+}

@@ -1,0 +1,35 @@
+{
+  "axis_point_mm": [
+    2.0,
+    3.0,
+    4.0
+  ],
+  "axis_unit": [
+    0.0,
+    0.6,
+    0.8
+  ],
+  "freecad_version": "1.1.4",
+  "gui_up": 0,
+  "joint_proof": "not evaluated; grouping and positive sign are paper declarations",
+  "native_groups": {
+    "Ground": [
+      "Paper_base"
+    ],
+    "Moving": [
+      "Paper_cap",
+      "Paper_pin"
+    ]
+  },
+  "step_roles_declared_separately": {
+    "base": "fixed_reference",
+    "cap": "rigid_output",
+    "pin": "rigid_output"
+  },
+  "units": "millimetres in synthetic CAD; axis direction unitless",
+  "volumes_mm3": {
+    "base": 384.0,
+    "cap": 12.56637061,
+    "pin": 56.54866776
+  }
+}
