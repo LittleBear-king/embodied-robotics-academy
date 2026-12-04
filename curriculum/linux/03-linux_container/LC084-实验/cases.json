@@ -1,0 +1,10 @@
+{
+ "policy":{"identity":"paper-service-r2","mode":"enforce","default":"deny",
+           "rules":{"read-card":"allow","emit-result":"allow","edit-master":"deny"}},
+ "requests":[["p1","read-card"],["p2","edit-master"],["p3","new-action"],["p4","emit-result"],["p5","emit-result"]],
+ "events":[["p1","paper-service-r2","policy","passed"],["p1","paper-service-r2","business","completed"],
+           ["p2","paper-service-r2","policy","blocked"],["p3","paper-service-r1","policy","blocked"],
+           ["p4","paper-service-r2","policy","blocked"],["p5","paper-service-r2","policy","passed"]],
+ "recovery":[["p4","paper-service-r3","policy","passed"],["p4","paper-service-r3","business","completed"],
+             ["p2","paper-service-r3","policy","blocked"],["p3","paper-service-r3","policy","blocked"]]
+}

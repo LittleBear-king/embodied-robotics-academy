@@ -1,0 +1,1 @@
+{"baseline":{"bits":4,"code":5,"ref":[1600,1760],"gain":["1/2","3/5"],"bias":[10,20],"epoch":1,"scale_epoch":1,"format":"raw"},"variants":{"base":{},"wrong_epoch":{"scale_epoch":2},"missing_ref":{"ref":null},"endpoint":{"code":15},"invalid_code":{"code":16},"processed":{"format":"processed"},"zero_gain":{"gain":[0,1]}}}

@@ -1,0 +1,17 @@
+{
+  "counter":{
+    "single_wrap":[16,14,3,0,15],
+    "same_value":[16,14,14,0,15],
+    "same_value_slow":[16,14,14,0,32],
+    "ambiguous_wrap":[16,14,3,0,42],
+    "exclude_early":[16,14,3,16,31],
+    "bad_bound":[16,14,3,6,19]
+  },
+  "timer":{
+    "periodic":[4,0,1,6,10,13,false],
+    "suppressed":[4,0,1,6,10,13,true],
+    "phase_aligned":[4,3,1,6,10,13,false],
+    "boundary":[4,0,4,0,4,4,false],
+    "shifted":[4,0,1,8,15,17,false]
+  }
+}

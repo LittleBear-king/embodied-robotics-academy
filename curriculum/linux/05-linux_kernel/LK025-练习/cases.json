@@ -1,0 +1,7 @@
+{
+  "read_then_private": {"seed":{"p":"seed"},"rights":{"A":["read","write"],"B":["read","write"]},"events":[["A","read","p",null],["A","read","p",null],["B","read","p",null],["A","write","p","amber"],["A","read","p",null],["B","read","p",null]]},
+  "write_first": {"seed":{"p":"seed"},"rights":{"A":["read","write"],"B":["read","write"]},"events":[["A","write","p","amber"],["A","write","p","blue"],["A","read","p",null],["B","read","p",null]]},
+  "denied_not_materialized": {"seed":{"p":"seed"},"rights":{"A":["read"]},"events":[["A","write","p","amber"],["A","read","p",null]]},
+  "unmapped_and_foreign": {"seed":{"p":"seed"},"rights":{"A":["read"]},"events":[["B","read","p",null],["A","read","other",null],["A","read","p",null]]},
+  "missing_observation": {"seed":{"p":"seed"},"rights":{"A":["read","write"],"B":["read","write"]},"events":[["A","write","p","amber"],["A","read","p",null]]}
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "paper-build/1",
+  "identity": {
+    "release": "paper-8",
+    "source": "tree-q",
+    "target": "desk",
+    "batch": "run-1"
+  },
+  "inputs": {
+    "compiler": "FictionCC 8",
+    "recipe": "paper-only"
+  },
+  "provenance": {
+    "recorded_utc": "2030-01-02T03:04:05Z",
+    "runner": "fiction-runner"
+  },
+  "files": {
+    "source": {
+      "bytes": 24,
+      "sha256": "fb47d769086645c14e1d3fa4292d2db0d207e170e69c3ef4975bb70dbb5dc4f8"
+    },
+    "config": {
+      "bytes": 13,
+      "sha256": "e36b3ab489c091287d83c7449728d768aa7291c5595ccc5543f2380c6ba6d172"
+    },
+    "output": {
+      "bytes": 16,
+      "sha256": "13b73bf0ec884561cb2a524520fd525ca36c41e16d3d4dba68d85fab7b1a54fb"
+    }
+  }
+}

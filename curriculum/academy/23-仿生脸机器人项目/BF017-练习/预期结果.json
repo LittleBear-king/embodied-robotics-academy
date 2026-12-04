@@ -1,0 +1,22 @@
+{
+  "dead": {
+    "arm": "0",
+    "state": "dead_center"
+  },
+  "inner": {
+    "arm": "2",
+    "force": "4",
+    "state": "paper_candidate",
+    "stroke": "2/5"
+  },
+  "outer": {
+    "arm": "4",
+    "force": "2",
+    "state": "paper_candidate",
+    "stroke": "4/5"
+  },
+  "wrong_side": {
+    "arm": "-4",
+    "state": "would_need_push"
+  }
+}

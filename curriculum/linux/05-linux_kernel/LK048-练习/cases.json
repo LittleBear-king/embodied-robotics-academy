@@ -1,0 +1,10 @@
+{
+ "tx":"T7",
+ "initial":{"object":10,"index":100},
+ "target":{"object":11,"index":101},
+ "orders":{
+   "canonical":[["persist_body","object"],["persist_body","index"],["commit"],["checkpoint","object"],["checkpoint","index"]],
+   "reverse_body":[["persist_body","index"],["persist_body","object"],["commit"],["checkpoint","index"],["checkpoint","object"]],
+   "early_errors":[["checkpoint","index"],["persist_body","index"],["commit"],["persist_body","object"],["commit"],["checkpoint","index"]]
+ }
+}

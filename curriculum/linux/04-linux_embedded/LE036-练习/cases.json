@@ -1,0 +1,9 @@
+[
+  {"name":"first-not-acquired","cards":["before","ok","ok","ok"],"permit":true},
+  {"name":"B-not-acquired","cards":["ok","before","ok","ok"],"permit":true},
+  {"name":"B-unregistered","cards":["ok","enlist","ok","ok"],"permit":true},
+  {"name":"C-unregistered","cards":["ok","ok","enlist","ok"],"permit":true},
+  {"name":"D-unregistered","cards":["ok","ok","ok","enlist"],"permit":true},
+  {"name":"late-reject","cards":["ok","ok","ok","ok"],"permit":false},
+  {"name":"success","cards":["ok","ok","ok","ok"],"permit":true}
+]

@@ -1,0 +1,15 @@
+case,edge,status,mouth_minus_presentation,mouth_minus_enqueue_debug
+late_close,close,resolved,10,30
+early_close,close,resolved,-6,14
+late_release,release,resolved,6,41
+early_release,release,resolved,-5,30
+zero_release,release,resolved,0,35
+enqueue_only,close,anchor_unverified,,30
+wrong_clock,close,clock_mismatch,,
+wrong_edge,release,edge_mismatch,,
+missing_mouth,release,mouth_missing,,
+A2,close,resolved,10,50
+A3,close,resolved,10,70
+B2,close,resolved,30,50
+B3,close,resolved,50,70
+uncertain_anchor,release,anchor_unverified,,41

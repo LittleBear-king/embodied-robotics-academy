@@ -1,0 +1,61 @@
+{
+  "authorization": {
+    "allow": [
+      "offline-replay",
+      "classroom-review"
+    ],
+    "basis": "created-by-fixture",
+    "deny": [
+      "real-device-control",
+      "person-analysis",
+      "performance-certification",
+      "upload-media"
+    ],
+    "media": "synthetic-points-only"
+  },
+  "camera": {
+    "center_head": [
+      0,
+      0,
+      10
+    ],
+    "coordinate_frame": "toy-head-v1",
+    "focal_x": 20,
+    "focal_y": 30,
+    "forward_head": [
+      0,
+      0,
+      -1
+    ],
+    "image_unit": "synthetic-image-unit",
+    "length_unit": "synthetic-length",
+    "model": "toy-pinhole",
+    "principal_u": 8,
+    "principal_v": 6,
+    "projection": {
+      "depth": "Cz-Z",
+      "requires": "depth>0; identity right and vertical head axes",
+      "u": "principal_u + focal_x * (X-Cx)/depth",
+      "v": "principal_v - focal_y * (Y-Cy)/depth"
+    }
+  },
+  "experiment": "toy-face-observation-1",
+  "not_applicable": [
+    "no-real-subjects",
+    "no-hardware-calibration",
+    "no-3d-reconstruction",
+    "no-distortion-or-occlusion-model",
+    "no-actual-exposure-or-display-timing"
+  ],
+  "schema": "data-card-v1",
+  "symbols": {
+    "X": "head-right",
+    "Y": "head-up",
+    "Z": "head-forward",
+    "point": "upper-mid",
+    "time": "synthetic-reference-ms",
+    "u": "image-right",
+    "v": "image-down"
+  },
+  "trace_sha256": "3c33efbc16121b4b135b532fe83347641e1f156faee50610877e9a77da0f0929"
+}

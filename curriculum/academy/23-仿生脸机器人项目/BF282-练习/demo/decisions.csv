@@ -1,0 +1,15 @@
+case,result,first_slot,blind_part_labels_pass
+baseline,ready_for_review,,yes
+reversed_parts,key_mismatch,L,no
+wrong_keys_correct_labels,key_mismatch,L,yes
+labels_swapped,part_mark_mismatch,L,no
+wrong_near,harness_mark_mismatch,L,yes
+wrong_distal,harness_mark_mismatch,R,yes
+hidden_cross_right,route_mismatch,R,yes
+hidden_cross_left,route_mismatch,L,yes
+unknown_route,route_unknown,L,yes
+unknown_mark,harness_mark_unknown,L,yes
+unknown_key,key_unknown,R,yes
+missing_part,slots_incomplete,,no
+duplicate_slot,slots_incomplete,,no
+unknown_frame,reference_unknown,,yes

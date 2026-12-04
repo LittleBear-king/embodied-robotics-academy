@@ -1,0 +1,15 @@
+{
+  "target":{"generation":"gA","consumer":"preview","supplier":"clock-card"},
+  "cases":[
+    {"name":"late-recovery","rows":[[1,"gA","preview","start",1],[2,"gA","preview","defer-supplier",1],[3,"gA","clock-card","ready",null],[4,"gA","preview","start",2],[5,"gA","preview","ok",2]]},
+    {"name":"recover-start-before-ready","rows":[[1,"gA","preview","start",1],[2,"gA","preview","defer-supplier",1],[3,"gA","preview","start",2],[4,"gA","clock-card","ready",null],[5,"gA","preview","ok",2]]},
+    {"name":"fixed-failure-then-supplier-ready","rows":[[1,"gA","preview","start",1],[2,"gA","preview","fatal",1],[3,"gA","clock-card","ready",null]]},
+    {"name":"ready-no-retry-seen","rows":[[1,"gA","preview","start",1],[2,"gA","preview","defer-supplier",1],[3,"gA","clock-card","ready",null]]},
+    {"name":"retry-result-missing","rows":[[1,"gA","preview","start",1],[2,"gA","preview","defer-supplier",1],[3,"gB","clock-card","ready",null],[4,"gA","preview","start",2]]},
+    {"name":"another-dependency","rows":[[1,"gA","preview","start",1],[2,"gA","preview","defer-supplier",1],[3,"gA","clock-card","ready",null],[4,"gA","preview","start",2],[5,"gA","preview","defer-other",2]]},
+    {"name":"defer-then-fixed-failure","rows":[[1,"gA","preview","start",1],[2,"gA","preview","defer-supplier",1],[3,"gA","clock-card","ready",null],[4,"gA","preview","start",2],[5,"gA","preview","fatal",2]]},
+    {"name":"same-generation-foreign-supplier","rows":[[1,"gA","preview","start",1],[2,"gA","preview","defer-supplier",1],[3,"gA","other-card","ready",null]]},
+    {"name":"old-attempt-result","rows":[[1,"gA","preview","start",1],[2,"gA","preview","defer-supplier",1],[3,"gA","clock-card","ready",null],[4,"gA","preview","start",2],[5,"gA","preview","ok",1]]},
+    {"name":"no-probe-seen","rows":[[1,"gA","clock-card","ready",null]]}
+  ]
+}

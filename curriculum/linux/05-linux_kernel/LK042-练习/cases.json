@@ -1,0 +1,33 @@
+{
+  "tree":{
+    "r":{"kind":"dir","parent":"r","search":true,"entries":{"a":"a","b":"b","quiet":"q","note":"rn"}},
+    "a":{"kind":"dir","parent":"r","search":true,"entries":{"note":"an","jump":"j","abs":"ab","twist":"ta","rel":"rel","relfile":"rf"}},
+    "b":{"kind":"dir","parent":"r","search":true,"entries":{"note":"bn","inner":"i","twist":"tb"}},
+    "i":{"kind":"dir","parent":"b","search":true,"entries":{}},
+    "q":{"kind":"dir","parent":"r","search":false,"entries":{"note":"qn"}},
+    "rn":{"kind":"file"},"an":{"kind":"file"},"bn":{"kind":"file"},"qn":{"kind":"file"},
+    "j":{"kind":"symlink","target":"../b/inner"},
+    "ab":{"kind":"symlink","target":"/b"},
+    "ta":{"kind":"symlink","target":"../b/twist"},
+    "tb":{"kind":"symlink","target":"../a/twist"},
+    "rel":{"kind":"symlink","target":"note"},
+    "rf":{"kind":"symlink","target":"note/"}
+  },
+  "cases":{
+    "relative_a":["a","note",true,6],
+    "relative_b":["b","note",true,6],
+    "absolute":["a","/b/note",true,6],
+    "jump_parent":["r","a/jump/../note",true,6],
+    "relative_target_base":["b","/a/rel",true,6],
+    "file_trailing":["a","note/",true,6],
+    "final_link":["r","a/jump",false,6],
+    "forced_directory":["r","a/jump/",false,6],
+    "target_trailing":["r","a/relfile",true,6],
+    "missing_before_parent":["r","a/abs/missing/../note",true,6],
+    "quiet":["r","quiet/note",true,6],
+    "loop":["r","a/twist",true,4],
+    "clamp":["b","/../../note",true,6],
+    "empty":["a","",true,6],
+    "absolute_link":["a","abs/note",true,6]
+  }
+}

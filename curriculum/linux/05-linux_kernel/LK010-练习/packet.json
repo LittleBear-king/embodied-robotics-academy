@@ -1,0 +1,78 @@
+{
+  "schema": "paper-reconciliation/1",
+  "target": {
+    "release": "paper-10",
+    "source": "tree-s",
+    "architecture": "desk64",
+    "batch": "run-3"
+  },
+  "document": {
+    "edition": "guide-b",
+    "source": "tree-s",
+    "architecture": "desk64",
+    "claims": {
+      "object-kind": "module",
+      "debug-pair": "recorded",
+      "irq-resume": "kernel"
+    }
+  },
+  "records": [
+    [
+      "paper-10",
+      "tree-s",
+      "desk64",
+      "run-3",
+      "a983c18ebd3d8f24c924e5316b17e0aa4359f8d30188c7e2b909cb385ca775f8",
+      "6eb4cec7a1f998bf1e3dd91f41eb811501bd30ac168785b594d0835a61796e7b",
+      "window-1",
+      "object-kind",
+      "build-record",
+      "B01",
+      "module"
+    ],
+    [
+      "paper-10",
+      "tree-s",
+      "desk64",
+      "run-3",
+      "a983c18ebd3d8f24c924e5316b17e0aa4359f8d30188c7e2b909cb385ca775f8",
+      "6eb4cec7a1f998bf1e3dd91f41eb811501bd30ac168785b594d0835a61796e7b",
+      "window-1",
+      "debug-pair",
+      "static-record",
+      "S02",
+      "recorded"
+    ],
+    [
+      "paper-10",
+      "tree-s",
+      "desk64",
+      "run-3",
+      "a983c18ebd3d8f24c924e5316b17e0aa4359f8d30188c7e2b909cb385ca775f8",
+      "6eb4cec7a1f998bf1e3dd91f41eb811501bd30ac168785b594d0835a61796e7b",
+      "window-1",
+      "irq-resume",
+      "run-record",
+      "R03",
+      "kernel"
+    ],
+    [
+      "paper-10",
+      "tree-s",
+      "desk64",
+      "run-3",
+      "a983c18ebd3d8f24c924e5316b17e0aa4359f8d30188c7e2b909cb385ca775f8",
+      "6eb4cec7a1f998bf1e3dd91f41eb811501bd30ac168785b594d0835a61796e7b",
+      "window-2",
+      "irq-resume",
+      "run-record",
+      "R04",
+      "user"
+    ]
+  ],
+  "files": {
+    "config": "a983c18ebd3d8f24c924e5316b17e0aa4359f8d30188c7e2b909cb385ca775f8",
+    "object": "6eb4cec7a1f998bf1e3dd91f41eb811501bd30ac168785b594d0835a61796e7b"
+  },
+  "window": "window-1"
+}

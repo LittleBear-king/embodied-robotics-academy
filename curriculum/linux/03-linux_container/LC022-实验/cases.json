@@ -1,0 +1,421 @@
+{
+  "parent_becomes_tight": [
+    {
+      "identity": [
+        "paper-run",
+        "leaf",
+        "local-count",
+        "epoch"
+      ],
+      "stage": 1,
+      "caps": {
+        "root": 120,
+        "parent": 75,
+        "child": 60
+      },
+      "outside_target": {
+        "root": 30,
+        "parent": 10,
+        "child": 0
+      },
+      "count": 11
+    },
+    {
+      "identity": [
+        "paper-run",
+        "leaf",
+        "local-count",
+        "epoch"
+      ],
+      "stage": 3,
+      "caps": {
+        "root": 120,
+        "parent": 75,
+        "child": 60
+      },
+      "outside_target": {
+        "root": 55,
+        "parent": 35,
+        "child": 0
+      },
+      "count": 20
+    }
+  ],
+  "tie": [
+    {
+      "identity": [
+        "paper-run",
+        "leaf",
+        "local-count",
+        "epoch"
+      ],
+      "stage": 1,
+      "caps": {
+        "root": 120,
+        "parent": 75,
+        "child": 60
+      },
+      "outside_target": {
+        "root": 30,
+        "parent": 10,
+        "child": 0
+      },
+      "count": 11
+    },
+    {
+      "identity": [
+        "paper-run",
+        "leaf",
+        "local-count",
+        "epoch"
+      ],
+      "stage": 3,
+      "caps": {
+        "root": 120,
+        "parent": 75,
+        "child": 60
+      },
+      "outside_target": {
+        "root": 80,
+        "parent": 35,
+        "child": 0
+      },
+      "count": 20
+    }
+  ],
+  "root_becomes_tight": [
+    {
+      "identity": [
+        "paper-run",
+        "leaf",
+        "local-count",
+        "epoch"
+      ],
+      "stage": 1,
+      "caps": {
+        "root": 120,
+        "parent": 75,
+        "child": 60
+      },
+      "outside_target": {
+        "root": 30,
+        "parent": 10,
+        "child": 0
+      },
+      "count": 11
+    },
+    {
+      "identity": [
+        "paper-run",
+        "leaf",
+        "local-count",
+        "epoch"
+      ],
+      "stage": 3,
+      "caps": {
+        "root": 120,
+        "parent": 75,
+        "child": 60
+      },
+      "outside_target": {
+        "root": 90,
+        "parent": 35,
+        "child": 0
+      },
+      "count": 20
+    }
+  ],
+  "zero_residue": [
+    {
+      "identity": [
+        "paper-run",
+        "leaf",
+        "local-count",
+        "epoch"
+      ],
+      "stage": 1,
+      "caps": {
+        "root": 120,
+        "parent": 75,
+        "child": 60
+      },
+      "outside_target": {
+        "root": 30,
+        "parent": 10,
+        "child": 0
+      },
+      "count": 11
+    },
+    {
+      "identity": [
+        "paper-run",
+        "leaf",
+        "local-count",
+        "epoch"
+      ],
+      "stage": 3,
+      "caps": {
+        "root": 120,
+        "parent": 75,
+        "child": 60
+      },
+      "outside_target": {
+        "root": 55,
+        "parent": 75,
+        "child": 0
+      },
+      "count": 20
+    }
+  ],
+  "scope_changed": [
+    {
+      "identity": [
+        "paper-run",
+        "leaf",
+        "local-count",
+        "epoch"
+      ],
+      "stage": 1,
+      "caps": {
+        "root": 120,
+        "parent": 75,
+        "child": 60
+      },
+      "outside_target": {
+        "root": 30,
+        "parent": 10,
+        "child": 0
+      },
+      "count": 11
+    },
+    {
+      "identity": [
+        "paper-run",
+        "leaf",
+        "tree-count",
+        "epoch"
+      ],
+      "stage": 3,
+      "caps": {
+        "root": 120,
+        "parent": 75,
+        "child": 60
+      },
+      "outside_target": {
+        "root": 55,
+        "parent": 35,
+        "child": 0
+      },
+      "count": 20
+    }
+  ],
+  "epoch_changed": [
+    {
+      "identity": [
+        "paper-run",
+        "leaf",
+        "local-count",
+        "epoch"
+      ],
+      "stage": 1,
+      "caps": {
+        "root": 120,
+        "parent": 75,
+        "child": 60
+      },
+      "outside_target": {
+        "root": 30,
+        "parent": 10,
+        "child": 0
+      },
+      "count": 11
+    },
+    {
+      "identity": [
+        "paper-run",
+        "leaf",
+        "local-count",
+        "other"
+      ],
+      "stage": 3,
+      "caps": {
+        "root": 120,
+        "parent": 75,
+        "child": 60
+      },
+      "outside_target": {
+        "root": 55,
+        "parent": 35,
+        "child": 0
+      },
+      "count": 20
+    }
+  ],
+  "stage_repeated": [
+    {
+      "identity": [
+        "paper-run",
+        "leaf",
+        "local-count",
+        "epoch"
+      ],
+      "stage": 1,
+      "caps": {
+        "root": 120,
+        "parent": 75,
+        "child": 60
+      },
+      "outside_target": {
+        "root": 30,
+        "parent": 10,
+        "child": 0
+      },
+      "count": 11
+    },
+    {
+      "identity": [
+        "paper-run",
+        "leaf",
+        "local-count",
+        "epoch"
+      ],
+      "stage": 1,
+      "caps": {
+        "root": 120,
+        "parent": 75,
+        "child": 60
+      },
+      "outside_target": {
+        "root": 55,
+        "parent": 35,
+        "child": 0
+      },
+      "count": 20
+    }
+  ],
+  "incomplete": [
+    {
+      "identity": [
+        "paper-run",
+        "leaf",
+        "local-count",
+        "epoch"
+      ],
+      "stage": 1,
+      "caps": {
+        "root": 120,
+        "parent": 75,
+        "child": 60
+      },
+      "outside_target": {
+        "root": 30,
+        "parent": 10,
+        "child": 0
+      },
+      "count": 11
+    },
+    {
+      "identity": [
+        "paper-run",
+        "leaf",
+        "local-count",
+        "epoch"
+      ],
+      "stage": 3,
+      "caps": {
+        "root": 120,
+        "parent": 75,
+        "child": 60
+      },
+      "outside_target": {
+        "root": 55,
+        "child": 0
+      },
+      "count": 20
+    }
+  ],
+  "bad_budget": [
+    {
+      "identity": [
+        "paper-run",
+        "leaf",
+        "local-count",
+        "epoch"
+      ],
+      "stage": 1,
+      "caps": {
+        "root": 120,
+        "parent": 75,
+        "child": 60
+      },
+      "outside_target": {
+        "root": 30,
+        "parent": 10,
+        "child": 0
+      },
+      "count": 11
+    },
+    {
+      "identity": [
+        "paper-run",
+        "leaf",
+        "local-count",
+        "epoch"
+      ],
+      "stage": 3,
+      "caps": {
+        "root": 120,
+        "parent": 75,
+        "child": 60
+      },
+      "outside_target": {
+        "root": 55,
+        "parent": 76,
+        "child": 0
+      },
+      "count": 20
+    }
+  ],
+  "counter_regressed": [
+    {
+      "identity": [
+        "paper-run",
+        "leaf",
+        "local-count",
+        "epoch"
+      ],
+      "stage": 1,
+      "caps": {
+        "root": 120,
+        "parent": 75,
+        "child": 60
+      },
+      "outside_target": {
+        "root": 30,
+        "parent": 10,
+        "child": 0
+      },
+      "count": 11
+    },
+    {
+      "identity": [
+        "paper-run",
+        "leaf",
+        "local-count",
+        "epoch"
+      ],
+      "stage": 3,
+      "caps": {
+        "root": 120,
+        "parent": 75,
+        "child": 60
+      },
+      "outside_target": {
+        "root": 55,
+        "parent": 35,
+        "child": 0
+      },
+      "count": 10
+    }
+  ]
+}

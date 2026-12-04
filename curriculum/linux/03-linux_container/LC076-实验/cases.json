@@ -1,0 +1,7 @@
+{
+  "backing": {"a":"old-a","b":"old-b"},
+  "events": [[0,"write","a","v1"],[1,"read","a",""],
+             [2,"flush","",""],[3,"write","a","v2"],[4,"write","b","v3"],
+             [5,"read","a",""]],
+  "cutoffs": [2,3,6]
+}

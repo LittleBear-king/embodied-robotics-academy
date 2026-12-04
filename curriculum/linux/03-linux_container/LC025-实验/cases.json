@@ -1,0 +1,23 @@
+{
+  "budgets":{
+    "enough":[100,[["A",60,50],["B",30,30]]],
+    "oversubscribed":[60,[["A",60,50],["B",30,30]]],
+    "underused_protection":[60,[["A",20,50],["B",30,40]]],
+    "no_current_use":[60,[["A",0,100],["B",30,30]]],
+    "zero_pool":[0,[["A",20,50],["B",30,40]]],
+    "explicit_zero_claim":[9,[["A",20,0],["B",0,40]]],
+    "fractional":[8,[["A",3,10],["B",6,10]]],
+    "missing":[60,[["A",20,null],["B",30,40]]],
+    "duplicate":[60,[["A",20,50],["A",30,40]]]
+  },
+  "counters":{
+    "local":[["r","A","local","pressure-note","e",1,2],["r","A","local","pressure-note","e",4,5]],
+    "tree":[["r","parent","tree","pressure-note","e",1,4],["r","parent","tree","pressure-note","e",4,11]],
+    "other_scope":[["r","A","local","pressure-note","e",1,2],["r","A","tree","pressure-note","e",4,5]],
+    "other_epoch":[["r","A","local","pressure-note","e",1,2],["r","A","local","pressure-note","next",4,5]],
+    "other_event":[["r","A","local","pressure-note","e",1,2],["r","A","local","other-note","e",4,5]],
+    "zero":[["r","A","local","pressure-note","e",1,2],["r","A","local","pressure-note","e",4,2]],
+    "backward":[["r","A","local","pressure-note","e",1,2],["r","A","local","pressure-note","e",4,1]],
+    "no_stage_change":[["r","A","local","pressure-note","e",1,2],["r","A","local","pressure-note","e",1,5]]
+  }
+}

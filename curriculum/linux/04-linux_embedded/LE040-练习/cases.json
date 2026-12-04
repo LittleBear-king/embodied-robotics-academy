@@ -1,0 +1,23 @@
+{
+  "spec":{"scope":["old-A","candidate-B","paper-board"],"old_cfg":{"BUS":"y","FS":"y","DIAG":"y","TRACE":"m"},
+          "new_cfg":{"BUS":"y","FS":"y","DIAG":"n","TRACE":"n"},
+          "allowed":{"DIAG":["y","n"],"TRACE":["m","n"]},
+          "bundle":["kB","dB","rB","jB"],"restored":["old-A","kA","dA","rA","jA"],"saving":12},
+  "base":{"scope":["old-A","candidate-B","paper-board"],"effective":{"BUS":"y","FS":"y","DIAG":"n","TRACE":"n"},
+          "boot":[true,true,true],"modules":true,
+          "size":{"same_scope":true,"old":[98,102],"new":[81,86]},
+          "bundle":{"built":["kB","dB","rB"],"packed":["kB","dB","rB","jB"],"readback":["kB","dB","rB","jB"]},
+          "recovery":{"restored":["old-A","kA","dA","rA","jA"],"data":true}},
+  "cases":[
+    {"name":"clean","changes":{}},
+    {"name":"root-driver-lost","changes":{"effective":{"BUS":"n","FS":"y","DIAG":"n","TRACE":"n"}}},
+    {"name":"built-B-packed-A","changes":{"bundle":{"built":["kB","dB","rB"],"packed":["kA","dA","rA","jA"],"readback":["kA","dA","rA","jA"]}}},
+    {"name":"readback-missing","changes":{"bundle":{"built":["kB","dB","rB"],"packed":["kB","dB","rB","jB"],"readback":null}}},
+    {"name":"savings-cross","changes":{"size":{"same_scope":true,"old":[98,102],"new":[85,93]}}},
+    {"name":"savings-fail","changes":{"size":{"same_scope":true,"old":[98,102],"new":[94,96]}}},
+    {"name":"wrong-measurement-boundary","changes":{"size":{"same_scope":false,"old":[98,102],"new":[81,86]}}},
+    {"name":"recovery-data-unknown","changes":{"recovery":{"restored":["old-A","kA","dA","rA","jA"],"data":null}}},
+    {"name":"wrong-restore-goal","changes":{"recovery":{"restored":["candidate-B","kB","dB","rB","jB"],"data":true}}},
+    {"name":"foreign","changes":{"scope":["old-A","candidate-C","paper-board"]}}
+  ]
+}

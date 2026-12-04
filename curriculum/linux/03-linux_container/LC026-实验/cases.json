@@ -1,0 +1,41 @@
+{
+  "identity": {"boot":"paper-1","group":"renderer-g1","device":"paper-alpha","generation":"counter-1","schema":"block-v1"},
+  "points": {
+    "a":{"t":0,"wbytes":4096,"wios":2,"rbytes":0},
+    "b":{"t":500,"wbytes":4096,"wios":2,"rbytes":0},
+    "c":{"t":1500,"wbytes":10512,"wios":5,"rbytes":1024},
+    "d":{"t":2000,"wbytes":12048,"wios":6,"rbytes":1536},
+    "epoch":{"t":1500,"wbytes":10512,"generation":"counter-2"},
+    "device":{"t":1500,"wbytes":10512,"device":"paper-beta"},
+    "group":{"t":1500,"wbytes":10512,"group":"renderer-g2"},
+    "schema":{"t":1500,"wbytes":10512,"schema":"app-v1"},
+    "missing":{"t":2000,"wios":6},
+    "resetlike":{"t":2000,"wbytes":56},
+    "alias":{"t":500,"wbytes":7000}
+  },
+  "ceilings": [
+    ["write-parent","wbps",["max",6144,8192],["FINITE",6144]],
+    ["write-ops-local","wiops",["max",8,4],["FINITE",4]],
+    ["read-separate","rbps",["max",12288,"max"],["FINITE",12288]],
+    ["read-ops-unlimited","riops",["max","max","max"],["NO_FINITE_IN_CHAIN",null]],
+    ["ancestor-missing","wbps",["max",null,8192],["UNKNOWN",8192]],
+    ["missing-all","rbps",[null,"max"],["UNKNOWN",null]]
+  ],
+  "intervals": [
+    ["foreground-zero","a","b","wbps",["OK",0,"0"]],
+    ["tail-write","b","c","wbps",["OK",6416,"6416"]],
+    ["drain-write","c","d","wbps",["OK",1536,"3072"]],
+    ["full-write","a","d","wbps",["OK",7952,"3976"]],
+    ["tail-ops","b","c","wiops",["OK",3,"3"]],
+    ["drain-ops","c","d","wiops",["OK",1,"2"]],
+    ["full-read","a","d","rbps",["OK",1536,"768"]],
+    ["epoch-switch","b","epoch","wbps",["IDENTITY",null,null]],
+    ["device-switch","b","device","wbps",["IDENTITY",null,null]],
+    ["group-switch","b","group","wbps",["IDENTITY",null,null]],
+    ["schema-switch","b","schema","wbps",["IDENTITY",null,null]],
+    ["missing-field","c","missing","wbps",["FIELD",null,null]],
+    ["counter-regression","c","resetlike","wbps",["REGRESSION",null,null]],
+    ["same-time","b","alias","wbps",["TIME",null,null]],
+    ["reversed-time","d","c","wbps",["TIME",null,null]]
+  ]
+}

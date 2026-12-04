@@ -1,0 +1,6 @@
+[
+ {"id":"old_face","domain":"face","arrival":0,"cost":5,"deadline":5},
+ {"id":"eye","domain":"eye","arrival":1,"cost":1,"deadline":3},
+ {"id":"new_face","domain":"face","arrival":2,"cost":1,"deadline":7},
+ {"id":"eye_follow","domain":"eye","arrival":3,"cost":1,"deadline":4}
+]

@@ -1,0 +1,9 @@
+{
+  "scope": "offline-synthetic",
+  "schema": "timing/1",
+  "clock": "test-epoch-1",
+  "request": "case-07",
+  "observation": "known",
+  "admitted": 1,
+  "visible": 4
+}

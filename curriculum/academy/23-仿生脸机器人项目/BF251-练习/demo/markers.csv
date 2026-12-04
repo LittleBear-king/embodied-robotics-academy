@@ -1,0 +1,10 @@
+case,left_anchor,left_marker,right_anchor,right_marker,fictional_script
+raised_surprise_scene,10,18,12,20,剧情安排是意外通知
+raised_signal_scene,10,18,12,20,排练安排是示意开始
+raised_no_context,10,18,12,20,
+translated,16,21,18,23,剧情安排是意外通知
+one_side_only,10,18,12,17,排练安排是示意开始
+occlusion,10,,12,20,剧情安排是意外通知
+no_marker,10,,12,,
+small_raise,10,16,12,18,
+lowered,10,12,12,14,

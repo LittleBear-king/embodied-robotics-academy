@@ -1,0 +1,2292 @@
+{
+  "cards": {
+    "ack_only": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "activation_unproven"
+      }
+    },
+    "direct_nonzero": {
+      "external_load": {
+        "state": "synthetic_direct",
+        "value": 3
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "direct_zero": {
+      "external_load": {
+        "state": "synthetic_direct",
+        "value": 0
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "early_sample": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "time_order"
+      }
+    },
+    "future_sample": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "time_order"
+      }
+    },
+    "limit_equal": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "negative_clip": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "-2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "no_accept": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "acceptance_unproven"
+      }
+    },
+    "no_angle": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "angle_missing"
+      }
+    },
+    "no_current": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": null,
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "old_key": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "identity_mismatch"
+      }
+    },
+    "plain": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "stale": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "tolerance_equal": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "unknown_limit": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "missing",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "wrong_apply": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    }
+  },
+  "grid": {
+    "10,-7,-5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,-7,-5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,-7,-5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "10,-7,0,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,-7,0,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,-7,0,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "10,-7,5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,-7,5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,-7,5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "10,0,-5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,0,-5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,0,-5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "10,0,0,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,0,0,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,0,0,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "10,0,5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,0,5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,0,5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "10,5,-5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,5,-5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,5,-5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "10,5,0,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,5,0,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,5,0,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "10,5,5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,5,5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,5,5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "10,7,-5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,7,-5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,7,-5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "10,7,0,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,7,0,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,7,0,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "10,7,5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,7,5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 0,
+        "state": "within"
+      }
+    },
+    "10,7,5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "11,-7,-5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,-7,-5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,-7,-5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "11,-7,0,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,-7,0,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,-7,0,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "11,-7,5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,-7,5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,-7,5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "11,0,-5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,0,-5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,0,-5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "11,0,0,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,0,0,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,0,0,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "11,0,5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,0,5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,0,5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "11,5,-5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,5,-5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,5,-5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "11,5,0,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,5,0,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,5,0,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "11,5,5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,5,5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,5,5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "11,7,-5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,7,-5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,7,-5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "11,7,0,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,7,0,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,7,0,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "11,7,5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,7,5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -1,
+        "state": "within"
+      }
+    },
+    "11,7,5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "12,-7,-5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,-7,-5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,-7,-5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "12,-7,0,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,-7,0,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,-7,0,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "12,-7,5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,-7,5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,-7,5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "12,0,-5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,0,-5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,0,-5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "12,0,0,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,0,0,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,0,0,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "12,0,5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,0,5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,0,5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "12,5,-5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,5,-5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,5,-5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "12,5,0,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,5,0,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,5,0,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "12,5,5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,5,5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,5,5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "12,7,-5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,7,-5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,7,-5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "12,7,0,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,7,0,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,7,0,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "12,7,5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,7,5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": -2,
+        "state": "outside"
+      }
+    },
+    "12,7,5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "8,-7,-5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,-7,-5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,-7,-5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "8,-7,0,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,-7,0,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,-7,0,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "8,-7,5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,-7,5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,-7,5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "8,0,-5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,0,-5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,0,-5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "8,0,0,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,0,0,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,0,0,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "8,0,5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,0,5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,0,5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "8,5,-5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,5,-5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,5,-5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "8,5,0,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,5,0,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,5,0,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "8,5,5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,5,5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,5,5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "8,7,-5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,7,-5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,7,-5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "8,7,0,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,7,0,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,7,0,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "8,7,5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,7,5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 2,
+        "state": "outside"
+      }
+    },
+    "8,7,5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "9,-7,-5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,-7,-5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,-7,-5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "9,-7,0,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,-7,0,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,-7,0,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "9,-7,5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,-7,5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,-7,5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "9,0,-5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,0,-5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,0,-5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "9,0,0,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,0,0,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,0,0,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "9,0,5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,0,5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,0,5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "9,5,-5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,5,-5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,5,-5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "9,5,0,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,5,0,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,5,0,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "9,5,5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,5,5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,5,5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "not_clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "9,7,-5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,7,-5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,7,-5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "9,7,0,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,7,0,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,7,0,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "inconsistent",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    },
+    "9,7,5,6": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,7,5,7": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "error": 1,
+        "state": "within"
+      }
+    },
+    "9,7,5,8": {
+      "external_load": {
+        "state": "unmeasured",
+        "value": null
+      },
+      "limiter": "clipped",
+      "motor_torque_proxy": "2",
+      "tracking": {
+        "state": "stale"
+      }
+    }
+  },
+  "scope": "synthetic-contract-only"
+}

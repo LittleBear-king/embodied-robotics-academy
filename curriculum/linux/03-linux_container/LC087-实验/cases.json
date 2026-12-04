@@ -1,0 +1,9 @@
+{
+ "policy":{"schema":"paper-r1","events":["start","finish"],"results":["ok","retry"],"private_fields":["private","detail"]},
+ "records":{
+  "ordinary":{"schema":"paper-r1","event":"finish","result":"ok","bucket":2,"private":"PAPER-ONLY","detail":{"text":"PAPER-NESTED"}},
+  "unknown":{"schema":"paper-r1","event":"finish","result":"ok","bucket":2,"other":"PAPER-UNKNOWN"},
+  "invalid_value":{"schema":"paper-r1","event":"finish","result":"PAPER-BAD-ENUM","bucket":2},
+  "new_schema":{"schema":"paper-r2","event":"finish","result":"ok","bucket":2}
+ }
+}

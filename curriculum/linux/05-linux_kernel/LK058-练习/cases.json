@@ -1,0 +1,8 @@
+[
+ {"id":"stage_stall","target":10,"period":5,"eligible":10,"callback":12,"worker":14,"finish":15,"deadline":14},
+ {"id":"gate_stall","target":10,"period":5,"eligible":12,"callback":12,"worker":14,"finish":15,"deadline":15},
+ {"id":"wide_overrun","target":10,"period":5,"eligible":11,"callback":23,"worker":24,"finish":25,"deadline":20},
+ {"id":"exact_overrun","target":10,"period":5,"eligible":12,"callback":20,"worker":21,"finish":22,"deadline":22},
+ {"id":"unknown_callback","target":10,"period":5,"eligible":12,"callback":null,"worker":21,"finish":22,"deadline":22},
+ {"id":"unfinished","target":10,"period":5,"eligible":12,"callback":13,"worker":14,"finish":null,"deadline":18}
+]

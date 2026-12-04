@@ -1,0 +1,20 @@
+{
+ "layers":{"base":{"/studio/card":"base","/studio/guide":"stay"},
+           "mid":{"/studio/card":"blue"},
+           "top":{"/studio/card":"green","/studio/state":"ready"}},
+ "configs":{"basic":{"profile":"a"},"other":{"profile":"b"}},
+ "manifests":[["A","basic",["base","mid"]],["B","basic",["base","mid","top"]],
+              ["C","other",["base","mid"]],["D","basic",["base","top","mid"]],
+              ["AliasA","basic",["base","mid"]]],
+ "cases":[
+  ["moving-tag","A","B",null,[false,{"/studio/card":["blue","green"],"/studio/state":[null,"ready"]}]],
+  ["pinned","A","A",null,[true,{}]],
+  ["different-label-same-manifest","A","AliasA",null,[true,{}]],
+  ["config-only","A","C",null,[false,{}]],
+  ["layer-order","B","D",null,[false,{"/studio/card":["green","blue"]}]],
+  ["missing-layer","A","B","drop","MISSING"],
+  ["equal-length-edit","A","B","same-size","DIGEST"],
+  ["wrong-size","A","B","size","SIZE"],
+  ["wrong-type","A","B","type","TYPE"]
+ ]
+}

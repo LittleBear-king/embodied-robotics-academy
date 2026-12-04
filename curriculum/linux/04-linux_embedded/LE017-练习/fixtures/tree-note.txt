@@ -1,0 +1,1 @@
+Synthetic device-tree role, plain text only.

@@ -1,0 +1,1 @@
+{"root":"book","objects":{"book":["shape"],"shape":["clock"],"clock":[]},"stock":{"shelf":{"shape":"shape","clock":"clock"}},"modes":{"root-only":{"book":["shelf"]},"per-owner":{"book":["shelf"],"shape":["shelf"]}}}

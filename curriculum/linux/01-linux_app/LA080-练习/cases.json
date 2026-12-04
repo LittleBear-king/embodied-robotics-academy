@@ -1,0 +1,5 @@
+{
+  "contract":{"target":"board-paper","batch":"r8","interpreter":"loader-p","abi":24,"pages":8,"budget":6,"reserve":4,"runtime":"runtime-v8","notes":"notes-v8"},
+  "base":{"target":"board-paper","batch":"r8","interpreter":"loader-p","edges":{"app":["codec"],"codec":["clock"]},"shelves":{"app":["codec","clock"],"codec":["clock"]},"abi":24,"warmup":7,"maps":{"parent":[0,1,2,3],"child":[0,1,4,5]},"virtual":8,"holes":[4,2],"runtime":"runtime-v8","notes":"notes-v8"},
+  "modes":{"portable":{},"wrong-owner":{"shelves":{"app":["codec","clock"],"codec":[]}},"memory-tight":{"holes":[3,3]},"old-notes":{"notes":"notes-v7"},"no-snapshot":{"maps":null}}
+}

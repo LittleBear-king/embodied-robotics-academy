@@ -1,0 +1,18 @@
+{
+  "target":{"cohort":"build-A","arch":"arch-A","stamp":"stamp-A","versions":true},
+  "module":{"cohort":"build-A","arch":"arch-A","stamp":"stamp-A","imports":[["paper_core","token-A"],["paper_aux","token-B"]]},
+  "inventory":{"cohort":"build-A","complete":true,"exports":[["paper_core","core","token-A","ready"],["paper_aux","aux","token-B","ready"]]},
+  "cases":[
+    {"name":"match"},
+    {"name":"stamp-mismatch","module":{"stamp":"stamp-Other"}},
+    {"name":"crc-mismatch","inventory":{"exports":[["paper_core","core","token-A","ready"],["paper_aux","aux","token-X","ready"]]}},
+    {"name":"late-provider","inventory":{"exports":[["paper_core","core","token-A","ready"],["paper_aux","aux","token-B","late"]]}},
+    {"name":"missing-complete","inventory":{"exports":[["paper_core","core","token-A","ready"]]}},
+    {"name":"missing-partial","inventory":{"complete":false,"exports":[["paper_core","core","token-A","ready"]]}},
+    {"name":"mode-not-applicable","target":{"versions":false},"module":{"imports":[["paper_core",null],["paper_aux",null]]}},
+    {"name":"mode-unknown","target":{"versions":null}},
+    {"name":"wrong-inventory","inventory":{"cohort":"build-B"}},
+    {"name":"wrong-issued-cohort","module":{"cohort":"build-B"}},
+    {"name":"missing-request-crc","module":{"imports":[["paper_core","token-A"],["paper_aux",null]]}}
+  ]
+}

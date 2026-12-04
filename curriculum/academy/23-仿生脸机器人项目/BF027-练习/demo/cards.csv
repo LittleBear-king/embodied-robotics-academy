@@ -1,0 +1,11 @@
+card,object,hold-local,hold-displacement,release-local,release-displacement,current,contained,independent_stop,independent_observation,comparison,missing,paper_status,effects
+frame-sparse,frame,4:6,0:1,1:2,0:1,1,0,0,1,release-paper-lower,containment+independent-stop,blocked-review,0
+frame-contained,frame,4:6,0:1,1:2,0:1,1,1,1,1,release-paper-lower,,review-only,0
+neck-contained,neck,1:2,0:1,1:2,8:9,1,1,1,1,hold-paper-lower,,review-only,0
+neck-missing-load,neck,1:2,0:1,1:2,,1,1,1,1,unknown,profiles,blocked-review,0
+skin-conflict,skin,7:9,0:1,1:2,5:6,1,1,1,1,tradeoff,,review-only,0
+skin-old-witness,skin,7:9,0:1,1:2,5:6,0,1,1,1,unknown,applicability,blocked-review,0
+skin-overlap,skin,2:5,1:3,3:6,1:3,1,1,1,1,overlap-not-ordered,,review-only,0
+tie,frame,2:3,1:2,2:3,1:2,1,1,1,1,same-bounds,,review-only,0
+skin-needs-independent-stop,skin,7:9,0:1,1:2,5:6,1,1,0,1,tradeoff,independent-stop,blocked-review,0
+neck-needs-observer,neck,1:2,0:1,1:2,8:9,1,1,1,0,hold-paper-lower,independent-observation,blocked-review,0

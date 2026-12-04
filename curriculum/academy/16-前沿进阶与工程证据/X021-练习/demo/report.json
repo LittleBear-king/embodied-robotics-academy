@@ -1,0 +1,28 @@
+{
+  "case": {
+    "equal_groups": [
+      "5/2",
+      "3/2",
+      "9/4",
+      "15/4"
+    ],
+    "pooled_rows": [
+      "3",
+      "5/3",
+      "2",
+      "11/3"
+    ]
+  },
+  "grid": {
+    "covariance": [
+      "4",
+      "0"
+    ],
+    "independence_naive": "5/4",
+    "mean": "0",
+    "mean_square_sum": "144",
+    "mean_variance": "9/4",
+    "row_variance": "5",
+    "size": 64
+  }
+}

@@ -1,0 +1,6 @@
+case,requested_tick,deadline,cue,qualified
+no_conflict,1,4,symbolic_pulse,True
+defer,2,4,symbolic_pulse,True
+expire,2,3,symbolic_pulse,True
+lost_closure_flag,2,4,symbolic_pulse,True
+unqualified,,4,symbolic_pulse,False

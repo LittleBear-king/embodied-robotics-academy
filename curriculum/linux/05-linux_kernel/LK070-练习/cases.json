@@ -1,0 +1,10 @@
+[
+ {"id":"handoff_refuses_stale_check","phase":"handoff","policy":"guarded","steps":["check","publish","hint","arm","run"]},
+ {"id":"handoff_stale_check","phase":"handoff","policy":"unchecked","steps":["check","publish","hint","arm","run"]},
+ {"id":"snapshot_rejects_overlap","phase":"snapshot","policy":"guarded","steps":["RS","RX","WB","WX","WY","WE","RY","RE"]},
+ {"id":"snapshot_blind_accept","phase":"snapshot","policy":"unchecked","steps":["RS","RX","WB","WX","WY","WE","RY","RE"]},
+ {"id":"lifetime_defers_close","phase":"lifetime","policy":"guarded","steps":["hold","close","retire","use","return","retire"]},
+ {"id":"lifetime_close_only","phase":"lifetime","policy":"unchecked","steps":["hold","close","retire","use","return","retire"]},
+ {"id":"lifetime_visible_not_owned","phase":"lifetime","policy":"guarded","steps":["use","close","retire","hold","use"]},
+ {"id":"snapshot_next_round","phase":"snapshot","policy":"guarded","steps":["WB","WX","WY","WE","RS","RX","RY","RE"]}
+]

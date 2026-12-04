@@ -1,0 +1,10 @@
+case,delta,clock,before_author,before_reviewer,after_author,after_reviewer
+minus_out,-3,ref,fail,fail,fail,fail
+minus_edge,-2,ref,pass,fail,pass,pass
+minus_in,-1,ref,pass,pass,pass,pass
+center,0,ref,pass,pass,pass,pass
+plus_in,1,ref,pass,pass,pass,pass
+plus_edge,2,ref,pass,fail,pass,pass
+plus_out,3,ref,fail,fail,fail,fail
+missing,,ref,unknown,unknown,unknown,unknown
+other_clock,2,other,unknown,unknown,unknown,unknown

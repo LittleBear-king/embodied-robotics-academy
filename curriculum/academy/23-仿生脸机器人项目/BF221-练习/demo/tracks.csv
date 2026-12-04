@@ -1,0 +1,17 @@
+frame,marker,front_pixels,side_pixels,x,y,z,front_status,side_status,fusion
+0,lip,"(56, 40)","(54, 40)",0,0,0,valid,valid,joint
+0,cheek,"(40, 30)","(40, 30)",0,0,0,valid,valid,joint
+1,lip,"(62, 40)","(54, 40)",1,-1,2,valid,valid,joint
+1,cheek,"(44, 28)","(36, 28)",0,0,0,valid,valid,joint
+2,lip,,"(58, 40)",,-2,3,marker_missing,valid,partial
+2,cheek,"(46, 26)","(38, 26)",0,0,0,valid,valid,joint
+3,lip,"(70, 38)",,3,0,,valid,marker_missing,partial
+3,cheek,"(48, 28)","(40, 28)",0,0,0,valid,valid,joint
+4,lip,,,,,,marker_missing,marker_missing,partial
+4,cheek,"(42, 32)","(36, 32)",0,0,0,valid,valid,joint
+5,lip,"(56, 34)","(54, 34)",1,2,,valid,anchor_missing,partial
+5,cheek,"(38, 28)","(42, 28)",0,0,,valid,anchor_missing,partial
+6,lip,"(66, 36)","(62, 36)",2,1,,valid,time_mismatch,partial
+6,cheek,"(46, 28)","(44, 28)",0,0,,valid,time_mismatch,partial
+7,lip,"(56, 38)","(56, 36)",0,,1,valid,valid,vertical_conflict
+7,cheek,"(40, 28)","(40, 28)",0,0,0,valid,valid,joint

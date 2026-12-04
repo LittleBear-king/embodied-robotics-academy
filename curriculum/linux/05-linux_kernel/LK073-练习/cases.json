@@ -1,0 +1,9 @@
+[
+ {"id":"outer_survives","events":["get-a","group","get-b","get-c","rollback","detach","settle"]},
+ {"id":"commit_keeps_responsibility","events":["get-a","group","get-b","get-c","commit","detach","settle"]},
+ {"id":"must_stop_using_first","events":["get-a","group","get-b","get-c","commit","work-start","detach","work-stop","detach","settle"]},
+ {"id":"unmanaged_note","events":["get-a","note-open","detach","settle","note-close","settle"]},
+ {"id":"partial_scope","events":["get-a","group","get-b","rollback","get-c","detach","settle"]},
+ {"id":"group_while_in_use","events":["get-a","group","get-b","get-c","work-start","rollback","work-stop","rollback","detach","settle"]},
+ {"id":"open_group_not_final","events":["get-a","group","detach","commit","detach","detach","settle"]}
+]

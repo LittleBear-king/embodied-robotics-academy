@@ -1,0 +1,5 @@
+{
+ "receipt":{"round":7,"target":"paper-only","limit":5},
+ "trace":{"round":7,"intent":4,"charges":[2,2,1],"queue":["a","b"],"released":["a","b"],"attempts":[["a",4],["a",4]],"open":["target-run","recovery"]},
+ "modes":{"clean":{},"same-name-stale":{"round":6}}
+}

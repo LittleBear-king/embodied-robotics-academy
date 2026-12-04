@@ -1,0 +1,157 @@
+{
+  "closed_2": {
+    "jobs": [
+      [
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        3,
+        6
+      ],
+      [
+        3,
+        6,
+        9
+      ],
+      [
+        6,
+        9,
+        12
+      ],
+      [
+        9,
+        12,
+        15
+      ]
+    ],
+    "offers": 5,
+    "completions": 3,
+    "unfinished": 2,
+    "not_started_before_cut": 1,
+    "completed_delays": [
+      3,
+      6,
+      6
+    ]
+  },
+  "open_period_2": {
+    "jobs": [
+      [
+        0,
+        0,
+        3
+      ],
+      [
+        2,
+        3,
+        6
+      ],
+      [
+        4,
+        6,
+        9
+      ],
+      [
+        6,
+        9,
+        12
+      ],
+      [
+        8,
+        12,
+        15
+      ],
+      [
+        10,
+        15,
+        18
+      ]
+    ],
+    "offers": 6,
+    "completions": 3,
+    "unfinished": 3,
+    "not_started_before_cut": 2,
+    "completed_delays": [
+      3,
+      4,
+      5
+    ]
+  },
+  "closed_2_slow": {
+    "jobs": [
+      [
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        4,
+        8
+      ],
+      [
+        4,
+        8,
+        12
+      ],
+      [
+        8,
+        12,
+        16
+      ]
+    ],
+    "offers": 4,
+    "completions": 2,
+    "unfinished": 2,
+    "not_started_before_cut": 1,
+    "completed_delays": [
+      4,
+      8
+    ]
+  },
+  "open_period_2_slow": {
+    "jobs": [
+      [
+        0,
+        0,
+        4
+      ],
+      [
+        2,
+        4,
+        8
+      ],
+      [
+        4,
+        8,
+        12
+      ],
+      [
+        6,
+        12,
+        16
+      ],
+      [
+        8,
+        16,
+        20
+      ],
+      [
+        10,
+        20,
+        24
+      ]
+    ],
+    "offers": 6,
+    "completions": 2,
+    "unfinished": 4,
+    "not_started_before_cut": 3,
+    "completed_delays": [
+      4,
+      6
+    ]
+  }
+}

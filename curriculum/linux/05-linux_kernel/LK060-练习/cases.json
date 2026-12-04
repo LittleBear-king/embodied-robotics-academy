@@ -1,0 +1,13 @@
+{
+  "contract":{"epoch":"paper-1","era":"grid-A","subject":"duck-preview","generation":2,"request":"r1","budget":8},
+  "cards":[
+    {"id":"complete", "stages":{"irq":[0,0],"claim":[1,1],"offer":[2,2],"runnable":[3,3],"running":[6,6],"read":[7,7]}},
+    {"id":"same_end_other_cause","stages":{"irq":[0,0],"claim":[1,1],"offer":[2,2],"runnable":[5,5],"running":[6,6],"read":[7,7]}},
+    {"id":"hole","stages":{"irq":[0,0],"claim":[1,1],"offer":[2,2],"running":[6,6],"read":[7,7]}},
+    {"id":"straddle","stages":{"irq":[0,1],"offer":[3,4],"running":[5,6],"read":[8,10]}},
+    {"id":"late","stages":{"irq":[0,1],"offer":[3,4],"running":[5,6],"read":[10,11]}},
+    {"id":"no_read","stages":{"irq":[0,0],"claim":[1,1],"offer":[2,2],"runnable":[3,3],"running":[6,6]}},
+    {"id":"crossing_intervals","stages":{"irq":[2,6],"offer":[1,4],"read":[3,5]}},
+    {"id":"contradictory","stages":{"irq":[0,0],"offer":[5,6],"read":[2,4]}}
+  ]
+}

@@ -1,0 +1,5 @@
+{
+ "contract":{"round":7,"keys":["a","b","c"],"capacity":2},
+ "baseline":[[7,"admit","a"],[7,"admit","b"],[7,"refuse","c"],[7,"release","a"],[7,"release","b"]],
+ "modes":{"balanced":null,"wrong-release":"a"}
+}

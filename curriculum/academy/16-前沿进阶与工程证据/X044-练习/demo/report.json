@@ -1,0 +1,153 @@
+{
+  "cases": {
+    "full": {
+      "observed_rate": "9/16",
+      "plan_band": [
+        "9/16",
+        "9/16"
+      ],
+      "qualified": 4,
+      "rows": {
+        "AL": {
+          "actual": "AL",
+          "rate": "3/4",
+          "reason": "valid",
+          "seen_count": 6
+        },
+        "AR": {
+          "actual": "AR",
+          "rate": "1/4",
+          "reason": "valid",
+          "seen_count": 2
+        },
+        "BL": {
+          "actual": "BL",
+          "rate": "1/2",
+          "reason": "valid",
+          "seen_count": 4
+        },
+        "BR": {
+          "actual": "BR",
+          "rate": "3/4",
+          "reason": "valid",
+          "seen_count": 6
+        }
+      }
+    },
+    "missing_br": {
+      "observed_rate": "1/2",
+      "plan_band": [
+        "3/8",
+        "5/8"
+      ],
+      "qualified": 3,
+      "rows": {
+        "AL": {
+          "actual": "AL",
+          "rate": "3/4",
+          "reason": "valid",
+          "seen_count": 6
+        },
+        "AR": {
+          "actual": "AR",
+          "rate": "1/4",
+          "reason": "valid",
+          "seen_count": 2
+        },
+        "BL": {
+          "actual": "BL",
+          "rate": "1/2",
+          "reason": "valid",
+          "seen_count": 4
+        },
+        "BR": {
+          "actual": null,
+          "rate": null,
+          "reason": "missing",
+          "seen_count": null
+        }
+      }
+    },
+    "wrong_category": {
+      "observed_rate": "1/2",
+      "plan_band": [
+        "3/8",
+        "5/8"
+      ],
+      "qualified": 3,
+      "rows": {
+        "AL": {
+          "actual": "AL",
+          "rate": "3/4",
+          "reason": "valid",
+          "seen_count": 6
+        },
+        "AR": {
+          "actual": "AR",
+          "rate": "1/4",
+          "reason": "valid",
+          "seen_count": 2
+        },
+        "BL": {
+          "actual": "BL",
+          "rate": "1/2",
+          "reason": "valid",
+          "seen_count": 4
+        },
+        "BR": {
+          "actual": "AR",
+          "rate": null,
+          "reason": "wrong_category",
+          "seen_count": 6
+        }
+      }
+    },
+    "wrong_position": {
+      "observed_rate": "1/2",
+      "plan_band": [
+        "3/8",
+        "5/8"
+      ],
+      "qualified": 3,
+      "rows": {
+        "AL": {
+          "actual": "AL",
+          "rate": "3/4",
+          "reason": "valid",
+          "seen_count": 6
+        },
+        "AR": {
+          "actual": "AR",
+          "rate": "1/4",
+          "reason": "valid",
+          "seen_count": 2
+        },
+        "BL": {
+          "actual": "BL",
+          "rate": "1/2",
+          "reason": "valid",
+          "seen_count": 4
+        },
+        "BR": {
+          "actual": "BL",
+          "rate": null,
+          "reason": "wrong_position",
+          "seen_count": 6
+        }
+      }
+    }
+  },
+  "contrasts": {
+    "category_L": "-1/4",
+    "category_R": "1/2",
+    "crossed": "3/8",
+    "history_like": "3/4",
+    "interaction": "3/4",
+    "mean_A": "1/2",
+    "mean_B": "5/8",
+    "mean_L": "5/8",
+    "mean_R": "1/2",
+    "position_A": "-1/2",
+    "position_B": "1/4"
+  }
+}

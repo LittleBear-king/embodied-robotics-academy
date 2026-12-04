@@ -1,0 +1,47 @@
+[
+  {
+    "sample": "A",
+    "verdict": "inside",
+    "height_mm": 1000,
+    "bounds_mm": [
+      980,
+      1020
+    ],
+    "age_ms": 20
+  },
+  {
+    "sample": "B",
+    "verdict": "outside",
+    "height_mm": 840,
+    "bounds_mm": [
+      815,
+      865
+    ],
+    "age_ms": 10
+  },
+  {
+    "sample": "C",
+    "verdict": "overlap",
+    "height_mm": 915,
+    "bounds_mm": [
+      885,
+      945
+    ],
+    "age_ms": 70
+  },
+  {
+    "sample": "D",
+    "verdict": "unknown",
+    "reason": "stale"
+  },
+  {
+    "sample": "E",
+    "verdict": "unknown",
+    "reason": "validity"
+  },
+  {
+    "sample": "F",
+    "verdict": "unknown",
+    "reason": "reference"
+  }
+]

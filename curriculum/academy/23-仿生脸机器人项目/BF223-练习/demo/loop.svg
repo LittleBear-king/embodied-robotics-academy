@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 335">
+<rect width="640" height="335" fill="#f4f8fb"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+<path d="M0,0 L7,3 L0,6 Z" fill="#2f4057"/></marker></defs>
+<g font-family="sans-serif" font-size="14" fill="#11273e">
+<text x="45" y="28">SYNTHETIC ONLY — command vs. observed displacement</text>
+<text x="70" y="300">Command u (0 to 4)</text>
+<text x="345" y="300">Hold time (80 / 100 / 140 ms)</text>
+<text x="325" y="75">Return, residual = 2</text><text x="325" y="95">Hold at command zero</text>
+<text x="5" y="58">y = 7</text><text x="5" y="266">y = 0</text>
+<text x="86" y="105" fill="#00777d">decreasing u</text>
+<text x="166" y="250" fill="#a73f48">increasing u</text>
+</g>
+<path d="M75,50 V270 H308 M300,155 V270 H560" fill="none" stroke="#8896a9" />
+<g stroke-width="3" fill="none" marker-mid="url(#a)" marker-end="url(#a)">
+<polyline points="75,270 133,242 191,186 249,130 307,74" stroke="#a73f48"/><polyline points="307,74 249,102 191,130 133,186 75,214" stroke="#00777d"/>
+<polyline points="300,214 380,242 540,270" stroke="#4661a2"/>
+</g>
+<circle cx="75" cy="214" r="5" fill="#00777d"/><circle cx="75" cy="270" r="5" fill="#a73f48"/>
+</svg>

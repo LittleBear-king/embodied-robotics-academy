@@ -1,0 +1,91 @@
+{
+  "contract": "paper-release-v1",
+  "data": {
+    "asset": {
+      "default": 0,
+      "required_present": true,
+      "route": "arch",
+      "version": "1.3.0-rc.1"
+    },
+    "clock": "paper-tick",
+    "deadline": 4,
+    "edges": [
+      [
+        "intent",
+        "trajectory"
+      ],
+      [
+        "trajectory",
+        "paper-model"
+      ],
+      [
+        "observation",
+        "diagnosis"
+      ]
+    ],
+    "files": [
+      "fixture"
+    ],
+    "owners": {
+      "face": "face-preview",
+      "neck": "neck-preview"
+    },
+    "pause": {
+      "anchor_phase": 2,
+      "anchor_role": "independent",
+      "hold_phase": 2,
+      "mode": "observed"
+    },
+    "probes": 0,
+    "released": [
+      "face",
+      "neck"
+    ],
+    "samples": {
+      "role": "independent",
+      "times": [
+        0,
+        4,
+        8,
+        12
+      ],
+      "unit": "paper-cell",
+      "values": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "version": "1.3.0-rc.1"
+    },
+    "session": {
+      "ack_seq": 6,
+      "cancel_seq": 5,
+      "commit": [
+        2,
+        7
+      ],
+      "current": 2,
+      "old": 1,
+      "submitted": [
+        1,
+        2
+      ]
+    },
+    "sinks": [
+      "text"
+    ]
+  },
+  "startup": [
+    "paper-replay",
+    "fixed-fixture",
+    "text-report"
+  ],
+  "unsupported": [
+    "auto-resume",
+    "device-enumeration",
+    "device-write",
+    "live"
+  ],
+  "version": "1.3.0-rc.1"
+}

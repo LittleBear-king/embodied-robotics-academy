@@ -1,0 +1,7 @@
+{
+  "token_min": "3/2",
+  "sample_min": "1",
+  "token_gradient": "-1/4",
+  "sample_gradient": "1/4",
+  "singleton_ratio_expectation": "1"
+}

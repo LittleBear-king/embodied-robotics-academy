@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="440" viewBox="0 0 850 440">
+<rect width="850" height="440" fill="white"/>
+<text x="25" y="25">clear</text>
+<rect x="25" y="58" width="87" height="87" fill="rgb(100,100,100)"/>
+<rect x="67" y="100" width="3" height="3" fill="rgb(102,102,102)"/>
+<rect x="113" y="58" width="87" height="87" fill="rgb(100,100,100)"/>
+<rect x="164" y="103" width="3" height="3" fill="rgb(102,102,102)"/>
+<text x="25" y="163" font-size="12">plain: source / target</text>
+<rect x="25" y="248" width="87" height="87" fill="rgb(100,100,100)"/>
+<rect x="64" y="287" width="3" height="3" fill="rgb(135,135,135)"/>
+<rect x="67" y="287" width="3" height="3" fill="rgb(104,104,104)"/>
+<rect x="64" y="290" width="3" height="3" fill="rgb(108,108,108)"/>
+<rect x="67" y="290" width="3" height="3" fill="rgb(150,150,150)"/>
+<rect x="70" y="290" width="3" height="3" fill="rgb(117,117,117)"/>
+<rect x="67" y="293" width="3" height="3" fill="rgb(110,110,110)"/>
+<rect x="70" y="293" width="3" height="3" fill="rgb(125,125,125)"/>
+<rect x="113" y="248" width="87" height="87" fill="rgb(100,100,100)"/>
+<rect x="161" y="290" width="3" height="3" fill="rgb(135,135,135)"/>
+<rect x="164" y="290" width="3" height="3" fill="rgb(104,104,104)"/>
+<rect x="161" y="293" width="3" height="3" fill="rgb(108,108,108)"/>
+<rect x="164" y="293" width="3" height="3" fill="rgb(150,150,150)"/>
+<rect x="167" y="293" width="3" height="3" fill="rgb(117,117,117)"/>
+<rect x="164" y="296" width="3" height="3" fill="rgb(110,110,110)"/>
+<rect x="167" y="296" width="3" height="3" fill="rgb(125,125,125)"/>
+<text x="25" y="353" font-size="12">marked: source / target</text>
+<text x="235" y="25">weak-decoy</text>
+<rect x="235" y="58" width="87" height="87" fill="rgb(100,100,100)"/>
+<rect x="277" y="100" width="3" height="3" fill="rgb(102,102,102)"/>
+<rect x="323" y="58" width="87" height="87" fill="rgb(100,100,100)"/>
+<rect x="380" y="91" width="3" height="3" fill="rgb(102,102,102)"/>
+<rect x="353" y="106" width="3" height="3" fill="rgb(102,102,102)"/>
+<text x="235" y="163" font-size="12">plain: source / target</text>
+<rect x="235" y="248" width="87" height="87" fill="rgb(100,100,100)"/>
+<rect x="274" y="287" width="3" height="3" fill="rgb(135,135,135)"/>
+<rect x="277" y="287" width="3" height="3" fill="rgb(104,104,104)"/>
+<rect x="274" y="290" width="3" height="3" fill="rgb(108,108,108)"/>
+<rect x="277" y="290" width="3" height="3" fill="rgb(150,150,150)"/>
+<rect x="280" y="290" width="3" height="3" fill="rgb(117,117,117)"/>
+<rect x="277" y="293" width="3" height="3" fill="rgb(110,110,110)"/>
+<rect x="280" y="293" width="3" height="3" fill="rgb(125,125,125)"/>
+<rect x="323" y="248" width="87" height="87" fill="rgb(100,100,100)"/>
+<rect x="380" y="281" width="3" height="3" fill="rgb(102,102,102)"/>
+<rect x="350" y="293" width="3" height="3" fill="rgb(135,135,135)"/>
+<rect x="353" y="293" width="3" height="3" fill="rgb(104,104,104)"/>
+<rect x="350" y="296" width="3" height="3" fill="rgb(108,108,108)"/>
+<rect x="353" y="296" width="3" height="3" fill="rgb(150,150,150)"/>
+<rect x="356" y="296" width="3" height="3" fill="rgb(117,117,117)"/>
+<rect x="353" y="299" width="3" height="3" fill="rgb(110,110,110)"/>
+<rect x="356" y="299" width="3" height="3" fill="rgb(125,125,125)"/>
+<text x="235" y="353" font-size="12">marked: source / target</text>
+<text x="445" y="25">occluded-decoy</text>
+<rect x="445" y="58" width="87" height="87" fill="rgb(100,100,100)"/>
+<rect x="487" y="100" width="3" height="3" fill="rgb(102,102,102)"/>
+<rect x="533" y="58" width="87" height="87" fill="rgb(100,100,100)"/>
+<rect x="557" y="85" width="3" height="3" fill="rgb(102,102,102)"/>
+<text x="445" y="163" font-size="12">plain: source / target</text>
+<rect x="445" y="248" width="87" height="87" fill="rgb(100,100,100)"/>
+<rect x="484" y="287" width="3" height="3" fill="rgb(135,135,135)"/>
+<rect x="487" y="287" width="3" height="3" fill="rgb(104,104,104)"/>
+<rect x="484" y="290" width="3" height="3" fill="rgb(108,108,108)"/>
+<rect x="487" y="290" width="3" height="3" fill="rgb(150,150,150)"/>
+<rect x="490" y="290" width="3" height="3" fill="rgb(117,117,117)"/>
+<rect x="487" y="293" width="3" height="3" fill="rgb(110,110,110)"/>
+<rect x="490" y="293" width="3" height="3" fill="rgb(125,125,125)"/>
+<rect x="533" y="248" width="87" height="87" fill="rgb(100,100,100)"/>
+<rect x="557" y="275" width="3" height="3" fill="rgb(102,102,102)"/>
+<text x="445" y="353" font-size="12">marked: source / target</text>
+<text x="655" y="25">duplicate</text>
+<rect x="655" y="58" width="87" height="87" fill="rgb(100,100,100)"/>
+<rect x="697" y="100" width="3" height="3" fill="rgb(102,102,102)"/>
+<rect x="743" y="58" width="87" height="87" fill="rgb(100,100,100)"/>
+<rect x="791" y="100" width="3" height="3" fill="rgb(102,102,102)"/>
+<rect x="773" y="106" width="3" height="3" fill="rgb(102,102,102)"/>
+<text x="655" y="163" font-size="12">plain: source / target</text>
+<rect x="655" y="248" width="87" height="87" fill="rgb(100,100,100)"/>
+<rect x="694" y="287" width="3" height="3" fill="rgb(135,135,135)"/>
+<rect x="697" y="287" width="3" height="3" fill="rgb(104,104,104)"/>
+<rect x="694" y="290" width="3" height="3" fill="rgb(108,108,108)"/>
+<rect x="697" y="290" width="3" height="3" fill="rgb(150,150,150)"/>
+<rect x="700" y="290" width="3" height="3" fill="rgb(117,117,117)"/>
+<rect x="697" y="293" width="3" height="3" fill="rgb(110,110,110)"/>
+<rect x="700" y="293" width="3" height="3" fill="rgb(125,125,125)"/>
+<rect x="743" y="248" width="87" height="87" fill="rgb(100,100,100)"/>
+<rect x="788" y="287" width="3" height="3" fill="rgb(135,135,135)"/>
+<rect x="791" y="287" width="3" height="3" fill="rgb(104,104,104)"/>
+<rect x="788" y="290" width="3" height="3" fill="rgb(108,108,108)"/>
+<rect x="791" y="290" width="3" height="3" fill="rgb(150,150,150)"/>
+<rect x="794" y="290" width="3" height="3" fill="rgb(117,117,117)"/>
+<rect x="770" y="293" width="3" height="3" fill="rgb(135,135,135)"/>
+<rect x="773" y="293" width="3" height="3" fill="rgb(104,104,104)"/>
+<rect x="791" y="293" width="3" height="3" fill="rgb(110,110,110)"/>
+<rect x="794" y="293" width="3" height="3" fill="rgb(125,125,125)"/>
+<rect x="770" y="296" width="3" height="3" fill="rgb(108,108,108)"/>
+<rect x="773" y="296" width="3" height="3" fill="rgb(150,150,150)"/>
+<rect x="776" y="296" width="3" height="3" fill="rgb(117,117,117)"/>
+<rect x="773" y="299" width="3" height="3" fill="rgb(110,110,110)"/>
+<rect x="776" y="299" width="3" height="3" fill="rgb(125,125,125)"/>
+<text x="655" y="353" font-size="12">marked: source / target</text>
+<text x="25" y="421">Exact toy image pixels at common scale (3x); no real footage.</text>
+</svg>

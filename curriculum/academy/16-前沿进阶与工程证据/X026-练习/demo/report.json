@@ -1,0 +1,43 @@
+{
+  "asymmetric": {
+    "fresh_selected_public_mean": "9/32",
+    "same_sample_minimum": "3/16",
+    "true_worst_selection_probability": "15/16"
+  },
+  "equal_truth": {
+    "1,1": {
+      "first_selected": "3/4",
+      "smallest_mean": "1/4",
+      "worlds": 4,
+      "zero": "3/4"
+    },
+    "1,1,1": {
+      "first_selected": "5/8",
+      "smallest_mean": "1/8",
+      "worlds": 8,
+      "zero": "7/8"
+    },
+    "1,2": {
+      "first_selected": "5/8",
+      "smallest_mean": "1/4",
+      "worlds": 8,
+      "zero": "5/8"
+    },
+    "2,2": {
+      "first_selected": "11/16",
+      "smallest_mean": "5/16",
+      "worlds": 16,
+      "zero": "7/16"
+    },
+    "4,4": {
+      "first_selected": "163/256",
+      "smallest_mean": "93/256",
+      "worlds": 256,
+      "zero": "31/256"
+    }
+  },
+  "simultaneous_band_example": [
+    "1/5",
+    "3/5"
+  ]
+}

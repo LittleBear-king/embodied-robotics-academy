@@ -1,0 +1,8 @@
+case,err_B,err_u,err_v,err_w,axis,fix,gap
+nominal,0,0,0,0,128,138,10
+high,0,-3,-2,6,123,144,21
+low,0,3,2,-6,133,132,-1
+datum_shift_plus,10,0,0,0,138,148,10
+datum_shift_minus,-10,0,0,0,118,128,10
+opposite_cancels,0,3,0,3,131,141,10
+cross_equal_offset,0,3,2,5,133,143,10

@@ -1,0 +1,61 @@
+{
+  "busy_samples": [
+    0,
+    0,
+    0
+  ],
+  "busy_samples_shifted": [
+    1,
+    1
+  ],
+  "busy_total_ms": 6,
+  "idle_samples": [
+    0,
+    0,
+    0
+  ],
+  "record_ledger": {
+    "attempted": 6,
+    "discarded": 2,
+    "exported": 3,
+    "unresolved": 1
+  },
+  "usb_scope": {
+    "complete": {
+      "drain_exit": 0,
+      "host_completion": "full",
+      "wire": "unknown",
+      "write_accepted": 8
+    },
+    "duplicate_id": {
+      "drain_exit": 0,
+      "host_completion": "unknown_ambiguous_completion",
+      "wire": "unknown",
+      "write_accepted": 8
+    },
+    "failed": {
+      "drain_exit": 0,
+      "host_completion": "failed_status",
+      "wire": "unknown",
+      "write_accepted": 8
+    },
+    "missing": {
+      "drain_exit": 0,
+      "host_completion": "unknown_no_matched_completion",
+      "wire": "unknown",
+      "write_accepted": 8
+    },
+    "prior_boot": {
+      "drain_exit": 0,
+      "host_completion": "unknown_no_matched_completion",
+      "wire": "unknown",
+      "write_accepted": 8
+    },
+    "short": {
+      "drain_exit": 0,
+      "host_completion": "short",
+      "wire": "unknown",
+      "write_accepted": 8
+    }
+  }
+}

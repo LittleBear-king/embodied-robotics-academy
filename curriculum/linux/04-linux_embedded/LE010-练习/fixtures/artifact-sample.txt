@@ -1,0 +1,1 @@
+Classroom inert artifact sample; no binary instructions and no update payload.

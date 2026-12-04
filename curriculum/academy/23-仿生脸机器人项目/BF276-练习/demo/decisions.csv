@@ -1,0 +1,13 @@
+case,target_x,target_y,rule,box_x,box_y,box_feasible,status,result_x,result_y,squared_distance,minimizers
+interior,1,2,both,1,2,yes,unchanged,1,2,0,1
+boundary,3,3,both,3,3,yes,unchanged,3,3,0,1
+symmetric_over,5,5,both,5,5,no,projected,3,3,8,1
+asymmetric_over,6,4,both,6,4,no,projected,4,2,8,1
+already_boxed,6,6,both,6,6,no,projected,3,3,18,1
+tie,4,3,both,4,3,no,projected,3,3,1,2
+below_zero,-2,2,both,0,2,yes,projected,0,2,4,1
+far_out,10,4,both,6,4,no,projected,6,0,32,1
+preserve_first,5,5,pin_x,5,5,no,projected,5,1,16,1
+no_pin_solution,7,5,pin_x,6,5,no,empty_domain,,,,0
+missing_coupling,5,5,unknown,5,5,unknown,unknown_domain,,,,0
+single_bound_saturates,7,0,both,6,0,yes,projected,6,0,1,1

@@ -1,0 +1,8 @@
+Paper example only; each # is one synthetic value; - means zero count.
+center: 1:- 2:- 3:###### 4:- 5:- missing:0 observed:6
+polar: 1:### 2:- 3:- 4:- 5:### missing:0 observed:6
+neighbor: 1:- 2:## 3:## 4:## 5:- missing:0 observed:6
+gaps: 1:# 2:- 3:# 4:- 5:# missing:3 observed:3
+single: 1:- 2:- 3:# 4:- 5:- missing:5 observed:1
+empty: 1:- 2:- 3:- 4:- 5:- missing:6 observed:0
+invalid: invalid, no distribution

@@ -1,0 +1,46 @@
+{
+  "events": [
+    {
+      "event": "paper-a",
+      "values": {
+        "vision": 0,
+        "audio": null,
+        "pose": 0
+      },
+      "vision_pose_ready": true
+    },
+    {
+      "event": "paper-b",
+      "values": {
+        "vision": null,
+        "audio": 0,
+        "pose": 4
+      },
+      "vision_pose_ready": false
+    },
+    {
+      "event": "paper-c",
+      "values": {
+        "vision": 3,
+        "audio": null,
+        "pose": null
+      },
+      "vision_pose_ready": false
+    }
+  ],
+  "counts": {
+    "vision": {
+      "observed": 2,
+      "missing": 1
+    },
+    "audio": {
+      "not_applicable": 1,
+      "observed": 1,
+      "missing": 1
+    },
+    "pose": {
+      "observed": 2,
+      "not_applicable": 1
+    }
+  }
+}

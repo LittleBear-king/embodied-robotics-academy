@@ -1,0 +1,316 @@
+{
+  "context": {
+    "camera": "paper-front-v1",
+    "duration_slots": 8,
+    "strength": 3
+  },
+  "contract": "BF097-paper-v1",
+  "inputs": [
+    {
+      "key": "R1",
+      "order": "AB",
+      "responses": [
+        {
+          "context": {
+            "camera": "paper-front-v1",
+            "duration_slots": 8,
+            "strength": 3
+          },
+          "label": "A",
+          "score": 5
+        },
+        {
+          "context": {
+            "camera": "paper-front-v1",
+            "duration_slots": 8,
+            "strength": 3
+          },
+          "label": "B",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "key": "R2",
+      "order": "AB",
+      "responses": [
+        {
+          "context": {
+            "camera": "paper-front-v1",
+            "duration_slots": 8,
+            "strength": 3
+          },
+          "label": "A",
+          "score": 4
+        },
+        {
+          "context": {
+            "camera": "paper-front-v1",
+            "duration_slots": 8,
+            "strength": 3
+          },
+          "label": "B",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "key": "R3",
+      "order": "AB",
+      "responses": [
+        {
+          "context": {
+            "camera": "paper-front-v1",
+            "duration_slots": 8,
+            "strength": 3
+          },
+          "label": "A",
+          "score": 4
+        },
+        {
+          "context": {
+            "camera": "paper-front-v1",
+            "duration_slots": 8,
+            "strength": 3
+          },
+          "label": "B",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "key": "R4",
+      "order": "AB",
+      "responses": [
+        {
+          "context": {
+            "camera": "paper-front-v1",
+            "duration_slots": 8,
+            "strength": 3
+          },
+          "label": "A",
+          "score": 3
+        },
+        {
+          "context": {
+            "camera": "paper-front-v1",
+            "duration_slots": 8,
+            "strength": 3
+          },
+          "label": "B",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "key": "R5",
+      "order": "BA",
+      "responses": [
+        {
+          "context": {
+            "camera": "paper-front-v1",
+            "duration_slots": 8,
+            "strength": 3
+          },
+          "label": "B",
+          "score": 4
+        },
+        {
+          "context": {
+            "camera": "paper-front-v1",
+            "duration_slots": 8,
+            "strength": 3
+          },
+          "label": "A",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "key": "R6",
+      "order": "BA",
+      "responses": [
+        {
+          "context": {
+            "camera": "paper-front-v1",
+            "duration_slots": 8,
+            "strength": 3
+          },
+          "label": "B",
+          "score": 5
+        },
+        {
+          "context": {
+            "camera": "paper-front-v1",
+            "duration_slots": 8,
+            "strength": 3
+          },
+          "label": "A",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "key": "R7",
+      "order": "BA",
+      "responses": [
+        {
+          "context": {
+            "camera": "paper-front-v1",
+            "duration_slots": 8,
+            "strength": 3
+          },
+          "label": "B",
+          "score": 4
+        },
+        {
+          "context": {
+            "camera": "paper-front-v1",
+            "duration_slots": 8,
+            "strength": 3
+          },
+          "label": "A",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "key": "R8",
+      "order": "BA",
+      "responses": [
+        {
+          "context": {
+            "camera": "paper-front-v1",
+            "duration_slots": 8,
+            "strength": 3
+          },
+          "label": "B",
+          "score": 3
+        },
+        {
+          "context": {
+            "camera": "paper-front-v1",
+            "duration_slots": 8,
+            "strength": 3
+          },
+          "label": "A",
+          "score": 4
+        }
+      ]
+    }
+  ],
+  "planned": {
+    "R1": "AB",
+    "R2": "AB",
+    "R3": "AB",
+    "R4": "AB",
+    "R5": "BA",
+    "R6": "BA",
+    "R7": "BA",
+    "R8": "BA"
+  },
+  "results": {
+    "arrival_reversed": {
+      "all_planned": 8,
+      "by_order": {
+        "AB": {
+          "A": 3,
+          "B": 0,
+          "mean_numeric_gap": "1",
+          "n": 4,
+          "ties": 1
+        },
+        "BA": {
+          "A": 1,
+          "B": 3,
+          "mean_numeric_gap": "-3/4",
+          "n": 4,
+          "ties": 0
+        }
+      },
+      "first_preferred": 6,
+      "pooled": {
+        "A": 4,
+        "B": 3,
+        "mean_numeric_gap": "1/8",
+        "n": 8,
+        "ties": 1
+      },
+      "second_preferred": 1,
+      "state": "PAPER_COMPARABLE",
+      "toy_exact_sign_probability": "1"
+    },
+    "bad_score": {
+      "key": "R1",
+      "state": "SCORE_UNSUPPORTED"
+    },
+    "camera": {
+      "key": "R1",
+      "state": "CONTEXT_MISMATCH"
+    },
+    "duplicate": {
+      "key": "R1",
+      "state": "DUPLICATE_PAIR"
+    },
+    "duration": {
+      "key": "R1",
+      "state": "CONTEXT_MISMATCH"
+    },
+    "missing_pair": {
+      "missing": [
+        "R8"
+      ],
+      "state": "INCOMPLETE_SCHEDULE"
+    },
+    "one_response": {
+      "key": "R1",
+      "state": "PAIR_SIZE"
+    },
+    "primary": {
+      "all_planned": 8,
+      "by_order": {
+        "AB": {
+          "A": 3,
+          "B": 0,
+          "mean_numeric_gap": "1",
+          "n": 4,
+          "ties": 1
+        },
+        "BA": {
+          "A": 1,
+          "B": 3,
+          "mean_numeric_gap": "-3/4",
+          "n": 4,
+          "ties": 0
+        }
+      },
+      "first_preferred": 6,
+      "pooled": {
+        "A": 4,
+        "B": 3,
+        "mean_numeric_gap": "1/8",
+        "n": 8,
+        "ties": 1
+      },
+      "second_preferred": 1,
+      "state": "PAPER_COMPARABLE",
+      "toy_exact_sign_probability": "1"
+    },
+    "strength": {
+      "key": "R1",
+      "state": "CONTEXT_MISMATCH"
+    },
+    "unknown": {
+      "key": "R99",
+      "state": "UNKNOWN_PAIR"
+    },
+    "wrong_order": {
+      "key": "R1",
+      "state": "ORDER_MISMATCH"
+    },
+    "wrong_position": {
+      "key": "R1",
+      "state": "POSITION_MISMATCH"
+    }
+  }
+}

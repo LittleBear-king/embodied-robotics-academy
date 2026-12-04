@@ -1,0 +1,6 @@
+case,fictional_text,focus_status,anchor,lip_asset
+explicit_focus,把方格放在蓝线旁。,marked,4,lip-v1
+explicit_none,把方格放在蓝线旁。,none,,lip-v1
+unknown_focus,把方格放在蓝线旁。,unknown,,lip-v1
+alias_into_lip,把方格放在蓝线旁。,marked,4,lip-v1
+late_gesture,把方格放在蓝线旁。,marked,4,lip-v1

@@ -1,0 +1,1 @@
+{"format":1,"unit":"tick","cases":[{"id":"exact-edge","age":[5,5],"limit":5},{"id":"too-old","age":[6,8],"limit":5},{"id":"boundary","age":[4,6],"limit":5},{"id":"missing","age":null,"limit":5}]}

@@ -1,0 +1,20 @@
+{
+  "alpha": {
+    "image": "alpha-image-demo",
+    "root": "alpha-root-ref",
+    "service": {
+      "name": "joint-demo",
+      "version": "1.2",
+      "status": "ready-receipt"
+    }
+  },
+  "beta": {
+    "image": "beta-image-demo",
+    "root": "beta-root-ref",
+    "service": {
+      "name": "joint-demo",
+      "version": "2.3",
+      "status": "ready-receipt"
+    }
+  }
+}

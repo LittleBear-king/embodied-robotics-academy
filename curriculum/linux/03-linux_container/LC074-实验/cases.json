@@ -1,0 +1,10 @@
+{
+  "identity": ["paper-machine-r1","lamp-model-r2","sink-paper-r1","round-a"],
+  "channels": ["topology","guest","front","back","notify","application"],
+  "attempts": ["a","b","c"],
+  "events": [
+    ["a","topology",1,"attached"], ["a","guest",2,"submitted"], ["a","front",3,"accepted"], ["a","back",5,"done"], ["a","notify",7,"sent"], ["a","application",9,"adopted"],
+    ["b","topology",1,"attached"], ["b","guest",12,"submitted"], ["b","front",13,"accepted"], ["b","back",16,"refused"],
+    ["c","topology",1,"attached"], ["c","guest",21,"submitted"], ["c","front",23,"accepted"], ["c","back",28,"done"]
+  ]
+}

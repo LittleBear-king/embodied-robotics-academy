@@ -1,0 +1,22 @@
+{
+  "contract": {
+    "id": "X030-paper-v1",
+    "primary": "new-minus-old-first-success",
+    "guard": "new-actual-timeout",
+    "gain_strictly_above": "1/5",
+    "guard_at_most": "1/8",
+    "stratum_weights": {"P": "1/2", "H": "1/2"},
+    "freeze_event": 10,
+    "first_visibility": 11,
+    "previously_explored": false
+  },
+  "rows": [
+    ["P1", "P", 0, 1, 0],
+    ["P2", "P", 1, 1, 0],
+    ["H1", "H", 1, 0, 0],
+    ["H2", "H", 0, 1, 0],
+    ["H3", "H", 0, 0, 1],
+    ["H4", "H", 0, null, null]
+  ],
+  "joint_missing_H4": [[0, 1], [1, 0]]
+}

@@ -1,0 +1,11 @@
+{
+ "identity":["paper-board","rev-e","image-m","round-1"],
+ "expanded":["storage-scale",40,48],
+ "entry":["window-scale",100,104],
+ "rows":[
+   ["receive",10,{"size":3}],
+   ["expand",20,{"span":["storage-scale",40,48]}],
+   ["map",30,{"from":["window-scale",100,108],"to":["storage-scale",40,48],"kind":"fetch"}],
+   ["enter",40,{"span":["window-scale",100,104]}]
+ ]
+}

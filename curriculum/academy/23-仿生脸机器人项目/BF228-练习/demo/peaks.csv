@@ -1,0 +1,5 @@
+face,policy,width_peak,gap_peak,left_out,right_out,gap_change,left_out_over_width,right_out_over_width,gap_change_over_height
+A,same-displacement,69,10,6,3,6,1/10,1/20,3/20
+A,same-ratio,69,10,6,3,6,1/10,1/20,3/20
+B,same-displacement,109,14,6,3,6,3/50,3/100,1/4
+B,same-ratio,115,58/5,10,5,18/5,1/10,1/20,3/20

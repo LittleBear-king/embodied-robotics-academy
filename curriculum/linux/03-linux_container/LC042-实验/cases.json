@@ -1,0 +1,20 @@
+{
+ "config":{"root":"paper-root","cwd":"paper-work","argv":["paper-preview","inspect"],"env":[["MODE","demo"],["LOCALE","paper"]]},
+ "cases":[
+  ["normal",{},[["prepare",null,null],["launch","a1",null],["stop",null,null],["exit","a1",7],["reap","a1",null],["cleanup",null,null]],
+   [[["READY",0,null],["ACTIVE",0,null],["DRAINING",0,null],["DRAINING",null,"EXIT_SEEN"],["DRAINING",0,null],["CLEAN",0,null]],[{},{"a1":7},[["a1"],1]]]],
+  ["cannot-clean-unreaped",{},[["prepare",null,null],["launch","a1",null],["exit","a1",0],["stop",null,null],["cleanup",null,null]],
+   [[["READY",0,null],["ACTIVE",0,null],["ACTIVE",null,"EXIT_SEEN"],["DRAINING",0,null],["DRAINING",40,null]],[{"a1":"unreaped"},{"a1":0},null]]],
+  ["cannot-clean-live",{},[["prepare",null,null],["launch","a1",null],["stop",null,null],["cleanup",null,null]],
+   [[["READY",0,null],["ACTIVE",0,null],["DRAINING",0,null],["DRAINING",40,null]],[{"a1":"live"},{},null]]],
+  ["late-after-reap",{},[["prepare",null,null],["launch","a1",null],["exit","a1",0],["reap","a1",null],["launch","a2",null],["exit","a1",7]],
+   [[["READY",0,null],["ACTIVE",0,null],["ACTIVE",null,"EXIT_SEEN"],["ACTIVE",0,null],["ACTIVE",0,null],["ACTIVE",null,"IGNORED"]],[{"a2":"live"},{"a1":0},null]]],
+  ["bad-cwd",{"cwd":"other"},[["prepare",null,null]],[[["NEW",31,null]],[{},{},null]]],
+  ["bad-argv",{"argv":["inspect","paper-preview"]},[["prepare",null,null]],[[["NEW",32,null]],[{},{},null]]],
+  ["absent-env",{"env":[["MODE","demo"]]},[["prepare",null,null]],[[["NEW",33,null]],[{},{},null]]],
+  ["duplicate-env",{"env":[["MODE","demo"],["MODE","demo"],["LOCALE","paper"]]},[["prepare",null,null]],[[["NEW",33,null]],[{},{},null]]],
+  ["empty-env",{"env":[["MODE",""],["LOCALE","paper"]]},[["prepare",null,null]],[[["NEW",34,null]],[{},{},null]]],
+  ["stop-denies-launch",{},[["prepare",null,null],["stop",null,null],["launch","a1",null],["cleanup",null,null]],
+   [[["READY",0,null],["DRAINING",0,null],["DRAINING",40,null],["CLEAN",0,null]],[{},{},[[],0]]]]
+ ]
+}

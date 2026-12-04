@@ -1,0 +1,379 @@
+{
+  "raw": {
+    "continuous": {
+      "anchor": 8,
+      "kind": "synthetic-target",
+      "p": [
+        0,
+        2,
+        4,
+        4,
+        4,
+        4,
+        3,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "q": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "isolated": {
+      "anchor": 8,
+      "kind": "synthetic-target",
+      "p": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "q": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        3,
+        4,
+        4
+      ]
+    },
+    "late_shape": {
+      "anchor": 8,
+      "kind": "synthetic-target",
+      "p": [
+        0,
+        2,
+        4,
+        4,
+        4,
+        4,
+        3,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "q": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        3,
+        4
+      ]
+    },
+    "masked_before": {
+      "anchor": 8,
+      "kind": "synthetic-target",
+      "p": [
+        0,
+        2,
+        4,
+        4,
+        4,
+        4,
+        3,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "q": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        null,
+        2,
+        3,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "missing_anchor": {
+      "anchor": null,
+      "kind": "synthetic-target",
+      "p": [
+        0,
+        2,
+        4,
+        4,
+        4,
+        4,
+        3,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "q": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "not_sustained": {
+      "anchor": 8,
+      "kind": "synthetic-target",
+      "p": [
+        0,
+        2,
+        4,
+        4,
+        4,
+        4,
+        3,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "q": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2,
+        3,
+        4,
+        4
+      ]
+    },
+    "only_subthreshold": {
+      "anchor": 8,
+      "kind": "synthetic-target",
+      "p": [
+        0,
+        2,
+        4,
+        4,
+        4,
+        4,
+        3,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "q": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "past_erased": {
+      "anchor": 8,
+      "kind": "synthetic-target",
+      "p": [
+        0,
+        2,
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "q": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "wrong_anchor": {
+      "anchor": 8,
+      "kind": "arrival",
+      "p": [
+        0,
+        2,
+        4,
+        4,
+        4,
+        4,
+        3,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "q": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  },
+  "result": {
+    "continuous": {
+      "lead": 2,
+      "onset": 6,
+      "overlap": [
+        6,
+        7
+      ],
+      "pre_anchor_overlap": [
+        6,
+        7
+      ],
+      "reason": null
+    },
+    "isolated": {
+      "lead": 0,
+      "onset": 8,
+      "overlap": [],
+      "pre_anchor_overlap": [],
+      "reason": null
+    },
+    "late_shape": {
+      "lead": -1,
+      "onset": 9,
+      "overlap": [],
+      "pre_anchor_overlap": [],
+      "reason": null
+    },
+    "masked_before": {
+      "lead": null,
+      "onset": null,
+      "overlap": [
+        6,
+        7
+      ],
+      "pre_anchor_overlap": [
+        6,
+        7
+      ],
+      "reason": "unbracketed"
+    },
+    "missing_anchor": {
+      "lead": null,
+      "onset": 6,
+      "overlap": [
+        6,
+        7
+      ],
+      "pre_anchor_overlap": null,
+      "reason": "anchor"
+    },
+    "not_sustained": {
+      "lead": 0,
+      "onset": 8,
+      "overlap": [
+        6
+      ],
+      "pre_anchor_overlap": [
+        6
+      ],
+      "reason": null
+    },
+    "only_subthreshold": {
+      "lead": null,
+      "onset": null,
+      "overlap": [],
+      "pre_anchor_overlap": [],
+      "reason": "no-confirmed-onset"
+    },
+    "past_erased": {
+      "lead": 2,
+      "onset": 6,
+      "overlap": [],
+      "pre_anchor_overlap": [],
+      "reason": null
+    },
+    "wrong_anchor": {
+      "lead": null,
+      "onset": 6,
+      "overlap": [
+        6,
+        7
+      ],
+      "pre_anchor_overlap": null,
+      "reason": "anchor"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{"page_bytes":4096,"processes":["a","b"],"pages":[
+["anon-copy","anonymous",true,[["a","file-map"],["a","alias"],["b","other"]]],
+["a-only","anonymous",true,[["a","heap"]]],
+["b-file","file",true,[["b","image"]]],
+["not-resident","anonymous",false,[["a","reserve"]]]
+]}

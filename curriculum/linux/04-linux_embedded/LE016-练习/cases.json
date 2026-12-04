@@ -1,0 +1,50 @@
+{
+  "duplicates": [
+    {
+      "source": "base",
+      "action": "append",
+      "body": "lesson_mode=basic lesson_hook=north lesson_hook=south"
+    },
+    {
+      "source": "board",
+      "action": "append",
+      "body": "lesson_mode=service lesson_hook=south"
+    }
+  ],
+  "boundary": [
+    {
+      "source": "base",
+      "action": "append",
+      "body": "lesson_mode=basic lesson_hook=north"
+    },
+    {
+      "source": "handoff",
+      "action": "append",
+      "body": "--"
+    },
+    {
+      "source": "board",
+      "action": "append",
+      "body": "lesson_mode=service demo"
+    }
+  ],
+  "replace": [
+    {
+      "source": "base",
+      "action": "append",
+      "body": "lesson_mode=basic lesson_hook=north"
+    },
+    {
+      "source": "override",
+      "action": "replace",
+      "body": "lesson_mode=replacement"
+    }
+  ],
+  "warnings": [
+    {
+      "source": "base",
+      "action": "append",
+      "body": "lesson_mode= lesson_hook lesson_future=x"
+    }
+  ]
+}

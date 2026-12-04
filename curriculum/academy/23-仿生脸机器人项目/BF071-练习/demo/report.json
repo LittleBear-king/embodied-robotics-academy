@@ -1,0 +1,212 @@
+{
+  "cancellation": "left complaints must not cancel right complaints",
+  "fit_mae": "0",
+  "knots": {
+    "L": [
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    "R": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        9
+      ]
+    ]
+  },
+  "lesson": "BF071",
+  "macro": {
+    "L": "1",
+    "R": "9/8"
+  },
+  "per_session": {
+    "paper-B": {
+      "L": {
+        "mae": "1",
+        "missing": 1,
+        "outside": 1,
+        "scored": 2,
+        "signed_sum": "2",
+        "total": 4
+      },
+      "R": {
+        "mae": "3/4",
+        "missing": 0,
+        "outside": 0,
+        "scored": 4,
+        "signed_sum": "-1",
+        "total": 4
+      }
+    },
+    "paper-C": {
+      "L": {
+        "mae": "1",
+        "missing": 0,
+        "outside": 0,
+        "scored": 2,
+        "signed_sum": "-2",
+        "total": 2
+      },
+      "R": {
+        "mae": "3/2",
+        "missing": 0,
+        "outside": 0,
+        "scored": 2,
+        "signed_sum": "3",
+        "total": 2
+      }
+    }
+  },
+  "pooled": {
+    "L": {
+      "mae": "1",
+      "missing": 1,
+      "outside": 1,
+      "scored": 4,
+      "signed_sum": "0",
+      "total": 6
+    },
+    "R": {
+      "mae": "1",
+      "missing": 0,
+      "outside": 0,
+      "scored": 6,
+      "signed_sum": "2",
+      "total": 6
+    }
+  },
+  "sessions": {
+    "paper-B": [
+      {
+        "prediction": "2",
+        "reason": "inside",
+        "residual": "1",
+        "row": 0,
+        "side": "L",
+        "x": 1,
+        "y": 3
+      },
+      {
+        "prediction": "2",
+        "reason": "inside",
+        "residual": "-1",
+        "row": 0,
+        "side": "R",
+        "x": 1,
+        "y": 1
+      },
+      {
+        "prediction": "5",
+        "reason": "inside",
+        "residual": "1",
+        "row": 1,
+        "side": "L",
+        "x": 3,
+        "y": 6
+      },
+      {
+        "prediction": "6",
+        "reason": "inside",
+        "residual": "0",
+        "row": 1,
+        "side": "R",
+        "x": 3,
+        "y": 6
+      },
+      {
+        "prediction": null,
+        "reason": "outside",
+        "residual": null,
+        "row": 2,
+        "side": "L",
+        "x": 5,
+        "y": 8
+      },
+      {
+        "prediction": "9",
+        "reason": "inside",
+        "residual": "1",
+        "row": 2,
+        "side": "R",
+        "x": 4,
+        "y": 10
+      },
+      {
+        "prediction": "4",
+        "reason": "missing_target",
+        "residual": null,
+        "row": 3,
+        "side": "L",
+        "x": 2,
+        "y": null
+      },
+      {
+        "prediction": "1",
+        "reason": "inside",
+        "residual": "-1",
+        "row": 3,
+        "side": "R",
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "paper-C": [
+      {
+        "prediction": "2",
+        "reason": "inside",
+        "residual": "-1",
+        "row": 0,
+        "side": "L",
+        "x": 1,
+        "y": 1
+      },
+      {
+        "prediction": "2",
+        "reason": "inside",
+        "residual": "1",
+        "row": 0,
+        "side": "R",
+        "x": 1,
+        "y": 3
+      },
+      {
+        "prediction": "5",
+        "reason": "inside",
+        "residual": "-1",
+        "row": 1,
+        "side": "L",
+        "x": 3,
+        "y": 4
+      },
+      {
+        "prediction": "6",
+        "reason": "inside",
+        "residual": "2",
+        "row": 1,
+        "side": "R",
+        "x": 3,
+        "y": 8
+      }
+    ]
+  },
+  "synthetic": true,
+  "train": "paper-A",
+  "unit": "paper_tick"
+}

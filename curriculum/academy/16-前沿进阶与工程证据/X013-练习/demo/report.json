@@ -1,0 +1,89 @@
+{
+  "cards": {
+    "at_start": [
+      [
+        "initial",
+        "0"
+      ],
+      [
+        "not_in_model_window",
+        null
+      ]
+    ],
+    "endpoint_only": [
+      [
+        "not_in_model_window",
+        null
+      ],
+      [
+        "not_in_model_window",
+        null
+      ]
+    ],
+    "hidden_tent": [
+      [
+        "1",
+        "1"
+      ],
+      [
+        "1",
+        "1"
+      ]
+    ],
+    "plateau": [
+      [
+        "1",
+        "2"
+      ],
+      [
+        "3",
+        "3"
+      ]
+    ],
+    "ramp": [
+      [
+        "1",
+        "1"
+      ],
+      [
+        "1",
+        "1"
+      ]
+    ],
+    "touch": [
+      [
+        "1",
+        "2"
+      ],
+      [
+        "not_in_model_window",
+        null
+      ]
+    ]
+  },
+  "clock_box": [
+    "12",
+    "29/2"
+  ],
+  "lipschitz_peaks": [
+    "-1/2",
+    "0",
+    "1"
+  ],
+  "stage_counts": [
+    {
+      "1": 6,
+      "2": 2,
+      "initial": 18,
+      "not_in_model_window": 1
+    },
+    {
+      "1": 6,
+      "2": 4,
+      "initial": 9,
+      "not_in_model_window": 8
+    }
+  ],
+  "table_size": 27,
+  "wrong_arrival_mid": "17"
+}

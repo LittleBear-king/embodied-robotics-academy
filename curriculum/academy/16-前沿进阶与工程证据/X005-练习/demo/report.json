@@ -1,0 +1,439 @@
+{
+  "cases": {
+    "all_A_first": {
+      "A_first": 4,
+      "B_first": 0,
+      "mean": "2",
+      "paired_differences": {
+        "K1": 3,
+        "K2": 0,
+        "K3": 2,
+        "K4": 3
+      },
+      "status": "synthetic_contrast"
+    },
+    "all_B_first": {
+      "A_first": 0,
+      "B_first": 4,
+      "mean": "-2",
+      "paired_differences": {
+        "K1": -1,
+        "K2": -4,
+        "K3": -2,
+        "K4": -1
+      },
+      "status": "synthetic_contrast"
+    },
+    "bad_map": {
+      "status": "bad_mapping"
+    },
+    "balanced_blind": {
+      "A_first": 2,
+      "B_first": 2,
+      "mean": "0",
+      "paired_differences": {
+        "K1": 3,
+        "K2": -4,
+        "K3": -2,
+        "K4": 3
+      },
+      "status": "synthetic_contrast"
+    },
+    "balanced_named_bias": {
+      "A_first": 2,
+      "B_first": 2,
+      "mean": "2",
+      "paired_differences": {
+        "K1": 5,
+        "K2": -2,
+        "K3": 0,
+        "K4": 5
+      },
+      "status": "synthetic_contrast"
+    },
+    "changed_after_lock": {
+      "status": "ledger_changed"
+    },
+    "no_position_bias": {
+      "A_first": 4,
+      "B_first": 0,
+      "mean": "0",
+      "paired_differences": {
+        "K1": 1,
+        "K2": -2,
+        "K3": 0,
+        "K4": 1
+      },
+      "status": "synthetic_contrast"
+    },
+    "revealing_field": {
+      "status": "extra_field"
+    },
+    "swapped_balanced": {
+      "A_first": 2,
+      "B_first": 2,
+      "mean": "0",
+      "paired_differences": {
+        "K1": -1,
+        "K2": 0,
+        "K3": 2,
+        "K4": -1
+      },
+      "status": "synthetic_contrast"
+    }
+  },
+  "grid": {
+    "AAAA|-2|0": {
+      "A_first": 4,
+      "B_first": 0,
+      "mean": "-2",
+      "paired_differences": {
+        "K1": -1,
+        "K2": -4,
+        "K3": -2,
+        "K4": -1
+      },
+      "status": "synthetic_contrast"
+    },
+    "AAAA|-2|2": {
+      "A_first": 4,
+      "B_first": 0,
+      "mean": "0",
+      "paired_differences": {
+        "K1": 1,
+        "K2": -2,
+        "K3": 0,
+        "K4": 1
+      },
+      "status": "synthetic_contrast"
+    },
+    "AAAA|0|0": {
+      "A_first": 4,
+      "B_first": 0,
+      "mean": "0",
+      "paired_differences": {
+        "K1": 1,
+        "K2": -2,
+        "K3": 0,
+        "K4": 1
+      },
+      "status": "synthetic_contrast"
+    },
+    "AAAA|0|2": {
+      "A_first": 4,
+      "B_first": 0,
+      "mean": "2",
+      "paired_differences": {
+        "K1": 3,
+        "K2": 0,
+        "K3": 2,
+        "K4": 3
+      },
+      "status": "synthetic_contrast"
+    },
+    "AAAA|2|0": {
+      "A_first": 4,
+      "B_first": 0,
+      "mean": "2",
+      "paired_differences": {
+        "K1": 3,
+        "K2": 0,
+        "K3": 2,
+        "K4": 3
+      },
+      "status": "synthetic_contrast"
+    },
+    "AAAA|2|2": {
+      "A_first": 4,
+      "B_first": 0,
+      "mean": "4",
+      "paired_differences": {
+        "K1": 5,
+        "K2": 2,
+        "K3": 4,
+        "K4": 5
+      },
+      "status": "synthetic_contrast"
+    },
+    "ABBA|-2|0": {
+      "A_first": 2,
+      "B_first": 2,
+      "mean": "0",
+      "paired_differences": {
+        "K1": -1,
+        "K2": 0,
+        "K3": 2,
+        "K4": -1
+      },
+      "status": "synthetic_contrast"
+    },
+    "ABBA|-2|2": {
+      "A_first": 2,
+      "B_first": 2,
+      "mean": "2",
+      "paired_differences": {
+        "K1": 1,
+        "K2": 2,
+        "K3": 4,
+        "K4": 1
+      },
+      "status": "synthetic_contrast"
+    },
+    "ABBA|0|0": {
+      "A_first": 2,
+      "B_first": 2,
+      "mean": "0",
+      "paired_differences": {
+        "K1": 1,
+        "K2": -2,
+        "K3": 0,
+        "K4": 1
+      },
+      "status": "synthetic_contrast"
+    },
+    "ABBA|0|2": {
+      "A_first": 2,
+      "B_first": 2,
+      "mean": "2",
+      "paired_differences": {
+        "K1": 3,
+        "K2": 0,
+        "K3": 2,
+        "K4": 3
+      },
+      "status": "synthetic_contrast"
+    },
+    "ABBA|2|0": {
+      "A_first": 2,
+      "B_first": 2,
+      "mean": "0",
+      "paired_differences": {
+        "K1": 3,
+        "K2": -4,
+        "K3": -2,
+        "K4": 3
+      },
+      "status": "synthetic_contrast"
+    },
+    "ABBA|2|2": {
+      "A_first": 2,
+      "B_first": 2,
+      "mean": "2",
+      "paired_differences": {
+        "K1": 5,
+        "K2": -2,
+        "K3": 0,
+        "K4": 5
+      },
+      "status": "synthetic_contrast"
+    },
+    "BAAB|-2|0": {
+      "A_first": 2,
+      "B_first": 2,
+      "mean": "0",
+      "paired_differences": {
+        "K1": 3,
+        "K2": -4,
+        "K3": -2,
+        "K4": 3
+      },
+      "status": "synthetic_contrast"
+    },
+    "BAAB|-2|2": {
+      "A_first": 2,
+      "B_first": 2,
+      "mean": "2",
+      "paired_differences": {
+        "K1": 5,
+        "K2": -2,
+        "K3": 0,
+        "K4": 5
+      },
+      "status": "synthetic_contrast"
+    },
+    "BAAB|0|0": {
+      "A_first": 2,
+      "B_first": 2,
+      "mean": "0",
+      "paired_differences": {
+        "K1": 1,
+        "K2": -2,
+        "K3": 0,
+        "K4": 1
+      },
+      "status": "synthetic_contrast"
+    },
+    "BAAB|0|2": {
+      "A_first": 2,
+      "B_first": 2,
+      "mean": "2",
+      "paired_differences": {
+        "K1": 3,
+        "K2": 0,
+        "K3": 2,
+        "K4": 3
+      },
+      "status": "synthetic_contrast"
+    },
+    "BAAB|2|0": {
+      "A_first": 2,
+      "B_first": 2,
+      "mean": "0",
+      "paired_differences": {
+        "K1": -1,
+        "K2": 0,
+        "K3": 2,
+        "K4": -1
+      },
+      "status": "synthetic_contrast"
+    },
+    "BAAB|2|2": {
+      "A_first": 2,
+      "B_first": 2,
+      "mean": "2",
+      "paired_differences": {
+        "K1": 1,
+        "K2": 2,
+        "K3": 4,
+        "K4": 1
+      },
+      "status": "synthetic_contrast"
+    },
+    "BBBB|-2|0": {
+      "A_first": 0,
+      "B_first": 4,
+      "mean": "2",
+      "paired_differences": {
+        "K1": 3,
+        "K2": 0,
+        "K3": 2,
+        "K4": 3
+      },
+      "status": "synthetic_contrast"
+    },
+    "BBBB|-2|2": {
+      "A_first": 0,
+      "B_first": 4,
+      "mean": "4",
+      "paired_differences": {
+        "K1": 5,
+        "K2": 2,
+        "K3": 4,
+        "K4": 5
+      },
+      "status": "synthetic_contrast"
+    },
+    "BBBB|0|0": {
+      "A_first": 0,
+      "B_first": 4,
+      "mean": "0",
+      "paired_differences": {
+        "K1": 1,
+        "K2": -2,
+        "K3": 0,
+        "K4": 1
+      },
+      "status": "synthetic_contrast"
+    },
+    "BBBB|0|2": {
+      "A_first": 0,
+      "B_first": 4,
+      "mean": "2",
+      "paired_differences": {
+        "K1": 3,
+        "K2": 0,
+        "K3": 2,
+        "K4": 3
+      },
+      "status": "synthetic_contrast"
+    },
+    "BBBB|2|0": {
+      "A_first": 0,
+      "B_first": 4,
+      "mean": "-2",
+      "paired_differences": {
+        "K1": -1,
+        "K2": -4,
+        "K3": -2,
+        "K4": -1
+      },
+      "status": "synthetic_contrast"
+    },
+    "BBBB|2|2": {
+      "A_first": 0,
+      "B_first": 4,
+      "mean": "0",
+      "paired_differences": {
+        "K1": 1,
+        "K2": -2,
+        "K3": 0,
+        "K4": 1
+      },
+      "status": "synthetic_contrast"
+    }
+  },
+  "locked_example": {
+    "digest": "4b5723a67a16df85b05aa99458731fe8ca6992f05df9263d536b89453286bbcd",
+    "reveal": {
+      "K1-1": "A",
+      "K1-2": "B",
+      "K2-1": "B",
+      "K2-2": "A",
+      "K3-1": "B",
+      "K3-2": "A",
+      "K4-1": "A",
+      "K4-2": "B"
+    },
+    "rows": [
+      {
+        "case": "K1",
+        "code": "K1-1",
+        "score": 7,
+        "slot": 1
+      },
+      {
+        "case": "K1",
+        "code": "K1-2",
+        "score": 4,
+        "slot": 2
+      },
+      {
+        "case": "K2",
+        "code": "K2-1",
+        "score": 7,
+        "slot": 1
+      },
+      {
+        "case": "K2",
+        "code": "K2-2",
+        "score": 3,
+        "slot": 2
+      },
+      {
+        "case": "K3",
+        "code": "K3-1",
+        "score": 4,
+        "slot": 1
+      },
+      {
+        "case": "K3",
+        "code": "K3-2",
+        "score": 2,
+        "slot": 2
+      },
+      {
+        "case": "K4",
+        "code": "K4-1",
+        "score": 9,
+        "slot": 1
+      },
+      {
+        "case": "K4",
+        "code": "K4-2",
+        "score": 6,
+        "slot": 2
+      }
+    ]
+  },
+  "scope": "synthetic-blinding-only"
+}

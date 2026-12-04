@@ -1,0 +1,5 @@
+{
+ "contract":{"round":12,"old":"release-A","new":"release-B","deadline":9},
+ "base":{"round":12,"old":"release-A","new":"release-B","request":1,"drain":4,"exit":6,"old_probe":8,"compatible":true,"ownership_clear":true},
+ "modes":{"reversible":{},"state-incompatible":{"compatible":false}}
+}

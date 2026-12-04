@@ -1,0 +1,6 @@
+duplicate-add=EEXIST unregistered-mod-del=ENOENT
+empty=0
+ready=1,3
+drained-through-alias=0
+after-original-close=1
+after-last-alias-close=0

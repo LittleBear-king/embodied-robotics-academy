@@ -1,0 +1,18 @@
+{
+  "scope":"offline-paper-receipts-only",
+  "manifest":{
+    "PAPER-A":{"artifact":"shape-A/1","kind":"enumerated","clock":"grid/1"},
+    "PAPER-B":{"artifact":"shape-B/1","kind":"enumerated","clock":"grid/1"}
+  },
+  "plan":[["PAPER-A",1,"1"],["PAPER-A",1,"2"],["PAPER-B",1,"1"],["PAPER-B",1,"2"]],
+  "events":[
+    ["r1","PAPER-A",1,"1","original",1,null,0],
+    ["r2","PAPER-A",1,"2","original",1,null,2],
+    ["r3","PAPER-B",1,"1","original",1,null,0],
+    ["r4","PAPER-A",1,"1","retry",2,"r1",4],
+    ["r5","PAPER-A",1,"1","derived",1,"r1",6],
+    ["r2","PAPER-A",1,"2","original",1,null,2],
+    ["r6","PAPER-B",2,"2","original",1,null,2],
+    ["r7","OUT-OF-SCOPE",1,"1","original",1,null,0]
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "calibration_id": "cal-r2",
+  "record": {
+    "open": 6,
+    "rest": 0
+  },
+  "review": "synthetic-accepted",
+  "schema": "cal-demo-v1",
+  "scope": {
+    "action": "neutral-open-v1",
+    "assembly": "jig-A",
+    "asset": "toy-mask",
+    "frame": "head-front-synthetic-v1",
+    "revision": "r2",
+    "skin_fingerprint": "ffe07ca98b0f43a529b372441bb08e4bc621402cffbe27b83d720c7be3657ffe",
+    "unit": "synthetic-length"
+  }
+}

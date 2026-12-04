@@ -1,0 +1,5 @@
+{
+ "contract":{"generation":7,"local":8,"stress":9},
+ "baseline":{"generation":7,"declared":8,"resolved":8,"local":8,"ancestors":[10,14],"behavior":"deny"},
+ "modes":{"applied":{},"stale-runtime":{"local":12,"behavior":"allow"}}
+}

@@ -1,0 +1,14 @@
+{
+  "exercise":"LN100-paper/1",
+  "scope":"offline-only",
+  "epoch":"capstone-1",
+  "unit":"paper-tick",
+  "pool":"one-shared-queue",
+  "capacity":6,
+  "budget":[3,3,3,3],
+  "model":"arrival-before-service-fifo-whole-record",
+  "baseline_tie":["A","B"],
+  "candidate_tie":["B","A"],
+  "required_proofs":["locked-input","identity","byte-conservation","regression-detection","recovery"],
+  "unverified":["production","hardware","concurrent-workers","real-durability","population-p99"]
+}

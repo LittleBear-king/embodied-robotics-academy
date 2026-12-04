@@ -1,0 +1,1 @@
+{"stage":[["command",8,1,true],["wait",8,1,true],["response",12,4,false]],"variants":{"good":{},"same_edge_wrong_mode":{"mode":0},"unknown_cs":{"cs":null},"unsupported":{"supports":false},"split":{"gap":false},"partial_slot":{"length":3},"missing_wait":{"omit_wait":true}}}

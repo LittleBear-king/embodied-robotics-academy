@@ -1,0 +1,5 @@
+{
+ "contract":{"generation":4,"span":"critical-section","planned":["a","b","c","d","e","f","g","h","i","j"],"p_num":9,"p_den":10,"limit":5},
+ "values":[2,3,3,4,4,4,5,5,9,5],
+ "modes":{"whole":{},"unobserved":{"j":null},"late":{"j":8}}
+}

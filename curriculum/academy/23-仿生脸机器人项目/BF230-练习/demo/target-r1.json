@@ -1,0 +1,10 @@
+{
+  "action": "neutral-open-v1",
+  "assembly": "jig-A",
+  "asset": "toy-mask",
+  "frame": "head-front-synthetic-v1",
+  "revision": "r1",
+  "schema": "target-demo-v1",
+  "skin_fingerprint": "325ead920ab01a197ca8b3ad60764ff60965b8be69ad169e889f686663b0405a",
+  "unit": "synthetic-length"
+}

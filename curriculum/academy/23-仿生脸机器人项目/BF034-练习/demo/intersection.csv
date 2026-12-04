@@ -1,0 +1,12 @@
+case,state,low,high,low_sources,high_sources,grid,effects
+offset,closed,-4,5,skin,controller,-4;-2;0;2;4,0
+touch,closed,2,2,skin,structure,2,0
+empty,empty,1,0,skin,structure,,0
+unknown,unknown,,,,,,0
+stale,unqualified,,,,,,0
+wrong-axis,unqualified,,,,,,0
+bad-bound,invalid-bound,,,,,,0
+tie,closed,-4,5,structure+skin,structure+controller,-4;-2;0;2;4,0
+negative-only,closed,-6,-2,controller,structure,-6;-4;-2,0
+lattice-empty,no-grid,1,1,structure+skin,structure,,0
+zero-only,closed,0,0,skin+controller,structure,0,0

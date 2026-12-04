@@ -1,0 +1,13 @@
+case,status,offending_index,blind_center_pass
+normal,review_only,,yes
+no_freeze,wrong_step,0,yes
+remove_before_support,wrong_step,2,yes
+missing_snapshot,wrong_step,1,yes
+wrong_link,identity_changed,0,yes
+mirrored,orientation_changed,1,yes
+misroute,harness_changed,2,yes
+same_center_bad_edge,edge_changed,4,yes
+neighbor_changed,adjacent_changed,5,yes
+measurement_gap,measurement_unknown,4,yes
+skip_adjacent,incomplete,10,yes
+duplicate_retest,extra_step,11,yes

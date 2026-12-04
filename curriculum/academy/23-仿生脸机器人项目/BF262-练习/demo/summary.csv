@@ -1,0 +1,6 @@
+case,active_gesture_ticks,gesture_outside,lip_changes,closure_failures,result
+explicit_focus,3,0,0,0,track_check_pass
+explicit_none,0,0,0,0,track_check_pass
+unknown_focus,,,0,0,focus_unknown
+alias_into_lip,3,0,5,2,hold
+late_gesture,3,3,0,0,hold

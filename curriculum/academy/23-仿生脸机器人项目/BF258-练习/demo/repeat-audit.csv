@@ -1,0 +1,10 @@
+case,card,diagnostic
+same_output_disagreement,A,consistent_pair
+same_output_disagreement,B,consistent_pair
+unstable_output,A,unstable_output
+unstable_output,B,consistent_pair
+stable_output_flip,A,choice_flip_same_output
+stable_output_flip,B,consistent_pair
+missing_receipt,A,missing_receipt
+different_bundle,A,different_bundle
+different_bundle,B,consistent_pair

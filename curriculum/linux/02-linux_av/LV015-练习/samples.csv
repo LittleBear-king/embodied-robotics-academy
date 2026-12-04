@@ -1,0 +1,7 @@
+step,event,request[frame],acted[frame],retained[frame],payload[B],status,raw_hex,decoded_frame_tuples
+0,supply,2,2,2,0,ok,,
+1,read,1,1,1,4,ok,0b 00 e1 ff,"[(11, -31)]"
+2,read,2,1,0,4,short,0d 00 db ff,"[(13, -37)]"
+3,read,1,0,0,0,again,,[]
+4,supply,4,3,3,0,overflow,,
+5,read,1,0,3,0,xrun,,[]

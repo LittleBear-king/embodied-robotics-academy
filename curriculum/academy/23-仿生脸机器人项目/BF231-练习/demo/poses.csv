@@ -1,0 +1,17 @@
+case,center,right,up,forward,normal,visible,frame,intrinsics,phase
+baseline,"(0, 0, 10)","(1, 0, 0)","(0, 1, 0)","(0, 0, -1)","(0, 0, 1)","('left', 'right', 'lower')",head-fixture-v1,unit-focal-v1,rest-v1
+small-shift,"(Fraction(1, 2), 0, 10)","(1, 0, 0)","(0, 1, 0)","(0, 0, -1)","(0, 0, 1)","('left', 'right', 'lower')",head-fixture-v1,unit-focal-v1,rest-v1
+equality,"(1, 0, 10)","(1, 0, 0)","(0, 1, 0)","(0, 0, -1)","(0, 0, 1)","('left', 'right', 'lower')",head-fixture-v1,unit-focal-v1,rest-v1
+translated,"(2, 0, 10)","(1, 0, 0)","(0, 1, 0)","(0, 0, -1)","(0, 0, 1)","('left', 'right', 'lower')",head-fixture-v1,unit-focal-v1,rest-v1
+tilted,"(0, 0, 10)","(Fraction(3, 5), 0, Fraction(4, 5))","(0, 1, 0)","(Fraction(4, 5), 0, Fraction(-3, 5))","(0, 0, 1)","('left', 'right', 'lower')",head-fixture-v1,unit-focal-v1,rest-v1
+roll-only,"(0, 0, 10)","(0, 1, 0)","(-1, 0, 0)","(0, 0, -1)","(0, 0, 1)","('left', 'right', 'lower')",head-fixture-v1,unit-focal-v1,rest-v1
+normal-only,"(0, 0, 10)","(1, 0, 0)","(0, 1, 0)","(0, 0, -1)","(Fraction(4, 5), 0, Fraction(3, 5))","('left', 'right', 'lower')",head-fixture-v1,unit-focal-v1,rest-v1
+normal-unknown,"(0, 0, 10)","(1, 0, 0)","(0, 1, 0)","(0, 0, -1)",unknown,"('left', 'right', 'lower')",head-fixture-v1,unit-focal-v1,rest-v1
+normal-away,"(0, 0, 10)","(1, 0, 0)","(0, 1, 0)","(0, 0, -1)","(0, 0, -1)","('left', 'right', 'lower')",head-fixture-v1,unit-focal-v1,rest-v1
+bad-normal,"(0, 0, 10)","(1, 0, 0)","(0, 1, 0)","(0, 0, -1)","(0, 0, 2)","('left', 'right', 'lower')",head-fixture-v1,unit-focal-v1,rest-v1
+occluded,"(0, 0, 10)","(Fraction(3, 5), 0, Fraction(4, 5))","(0, 1, 0)","(Fraction(4, 5), 0, Fraction(-3, 5))","(0, 0, 1)","('right', 'lower')",head-fixture-v1,unit-focal-v1,rest-v1
+behind-camera,"(0, 0, -10)","(1, 0, 0)","(0, 1, 0)","(0, 0, -1)","(0, 0, 1)","('left', 'right', 'lower')",head-fixture-v1,unit-focal-v1,rest-v1
+flipped-axis,"(0, 0, 10)","(-1, 0, 0)","(0, 1, 0)","(0, 0, -1)","(0, 0, 1)","('left', 'right', 'lower')",head-fixture-v1,unit-focal-v1,rest-v1
+wrong-phase,"(0, 0, 10)","(1, 0, 0)","(0, 1, 0)","(0, 0, -1)","(0, 0, 1)","('left', 'right', 'lower')",head-fixture-v1,unit-focal-v1,moving-v2
+wrong-frame,"(0, 0, 10)","(1, 0, 0)","(0, 1, 0)","(0, 0, -1)","(0, 0, 1)","('left', 'right', 'lower')",room-frame,unit-focal-v1,rest-v1
+wrong-intrinsics,"(0, 0, 10)","(1, 0, 0)","(0, 1, 0)","(0, 0, -1)","(0, 0, 1)","('left', 'right', 'lower')",head-fixture-v1,changed-focal,rest-v1

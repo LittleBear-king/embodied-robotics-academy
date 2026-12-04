@@ -1,0 +1,916 @@
+{
+  "raw": {
+    "bad_namespace": {
+      "camera_offset": [
+        0,
+        -12,
+        5
+      ],
+      "forward": [
+        10,
+        23,
+        30
+      ],
+      "left": [
+        6,
+        21,
+        30
+      ],
+      "look_at": [
+        10,
+        20,
+        30
+      ],
+      "origin": [
+        10,
+        20,
+        30
+      ],
+      "point": [
+        8,
+        25,
+        34
+      ],
+      "universe": "other",
+      "up": [
+        0,
+        0,
+        1
+      ]
+    },
+    "base": {
+      "camera_offset": [
+        0,
+        -12,
+        5
+      ],
+      "forward": [
+        10,
+        23,
+        30
+      ],
+      "left": [
+        6,
+        21,
+        30
+      ],
+      "look_at": [
+        10,
+        20,
+        30
+      ],
+      "origin": [
+        10,
+        20,
+        30
+      ],
+      "point": [
+        8,
+        25,
+        34
+      ],
+      "universe": "paper-units/v1",
+      "up": [
+        0,
+        0,
+        1
+      ]
+    },
+    "collapsed_camera": {
+      "camera_offset": [
+        0,
+        0,
+        0
+      ],
+      "forward": [
+        10,
+        23,
+        30
+      ],
+      "left": [
+        6,
+        21,
+        30
+      ],
+      "look_at": [
+        10,
+        20,
+        30
+      ],
+      "origin": [
+        10,
+        20,
+        30
+      ],
+      "point": [
+        8,
+        25,
+        34
+      ],
+      "universe": "paper-units/v1",
+      "up": [
+        0,
+        0,
+        1
+      ]
+    },
+    "collinear": {
+      "camera_offset": [
+        0,
+        -12,
+        5
+      ],
+      "forward": [
+        10,
+        23,
+        30
+      ],
+      "left": [
+        10,
+        26,
+        30
+      ],
+      "look_at": [
+        10,
+        20,
+        30
+      ],
+      "origin": [
+        10,
+        20,
+        30
+      ],
+      "point": [
+        8,
+        25,
+        34
+      ],
+      "universe": "paper-units/v1",
+      "up": [
+        0,
+        0,
+        1
+      ]
+    },
+    "missing_up": {
+      "camera_offset": [
+        0,
+        -12,
+        5
+      ],
+      "forward": [
+        10,
+        23,
+        30
+      ],
+      "left": [
+        6,
+        21,
+        30
+      ],
+      "look_at": [
+        10,
+        20,
+        30
+      ],
+      "origin": [
+        10,
+        20,
+        30
+      ],
+      "point": [
+        8,
+        25,
+        34
+      ],
+      "universe": "paper-units/v1",
+      "up": null
+    },
+    "near_collinear": {
+      "camera_offset": [
+        0,
+        -12,
+        5
+      ],
+      "forward": [
+        10,
+        23,
+        30
+      ],
+      "left": [
+        9,
+        120,
+        30
+      ],
+      "look_at": [
+        10,
+        20,
+        30
+      ],
+      "origin": [
+        10,
+        20,
+        30
+      ],
+      "point": [
+        8,
+        25,
+        34
+      ],
+      "universe": "paper-units/v1",
+      "up": [
+        0,
+        0,
+        1
+      ]
+    },
+    "no_camera": {
+      "camera_offset": [
+        0,
+        -12,
+        5
+      ],
+      "forward": [
+        10,
+        23,
+        30
+      ],
+      "left": [
+        6,
+        21,
+        30
+      ],
+      "look_at": null,
+      "origin": [
+        10,
+        20,
+        30
+      ],
+      "point": [
+        8,
+        25,
+        34
+      ],
+      "universe": "paper-units/v1",
+      "up": [
+        0,
+        0,
+        1
+      ]
+    },
+    "offset_plane": {
+      "camera_offset": [
+        0,
+        -12,
+        5
+      ],
+      "forward": [
+        10,
+        23,
+        30
+      ],
+      "left": [
+        6,
+        26,
+        30
+      ],
+      "look_at": [
+        10,
+        20,
+        30
+      ],
+      "origin": [
+        10,
+        20,
+        30
+      ],
+      "point": [
+        8,
+        25,
+        34
+      ],
+      "universe": "paper-units/v1",
+      "up": [
+        0,
+        0,
+        1
+      ]
+    },
+    "rotated": {
+      "camera_offset": [
+        12,
+        0,
+        5
+      ],
+      "forward": [
+        -23,
+        10,
+        30
+      ],
+      "left": [
+        -21,
+        6,
+        30
+      ],
+      "look_at": [
+        -20,
+        10,
+        30
+      ],
+      "origin": [
+        -20,
+        10,
+        30
+      ],
+      "point": [
+        -25,
+        8,
+        34
+      ],
+      "universe": "paper-units/v1",
+      "up": [
+        0,
+        0,
+        1
+      ]
+    },
+    "same": {
+      "camera_offset": [
+        0,
+        -12,
+        5
+      ],
+      "forward": [
+        10,
+        20,
+        30
+      ],
+      "left": [
+        6,
+        21,
+        30
+      ],
+      "look_at": [
+        10,
+        20,
+        30
+      ],
+      "origin": [
+        10,
+        20,
+        30
+      ],
+      "point": [
+        8,
+        25,
+        34
+      ],
+      "universe": "paper-units/v1",
+      "up": [
+        0,
+        0,
+        1
+      ]
+    },
+    "swapped": {
+      "camera_offset": [
+        0,
+        -12,
+        5
+      ],
+      "forward": [
+        6,
+        21,
+        30
+      ],
+      "left": [
+        10,
+        23,
+        30
+      ],
+      "look_at": [
+        10,
+        20,
+        30
+      ],
+      "origin": [
+        10,
+        20,
+        30
+      ],
+      "point": [
+        8,
+        25,
+        34
+      ],
+      "universe": "paper-units/v1",
+      "up": [
+        0,
+        0,
+        1
+      ]
+    },
+    "tilted_view": {
+      "camera_offset": [
+        12,
+        0,
+        3
+      ],
+      "forward": [
+        10,
+        23,
+        30
+      ],
+      "left": [
+        6,
+        21,
+        30
+      ],
+      "look_at": [
+        10,
+        20,
+        30
+      ],
+      "origin": [
+        10,
+        20,
+        30
+      ],
+      "point": [
+        8,
+        25,
+        34
+      ],
+      "universe": "paper-units/v1",
+      "up": [
+        0,
+        0,
+        1
+      ]
+    },
+    "translated": {
+      "camera_offset": [
+        0,
+        -12,
+        5
+      ],
+      "forward": [
+        17,
+        21,
+        35
+      ],
+      "left": [
+        13,
+        19,
+        35
+      ],
+      "look_at": [
+        17,
+        18,
+        35
+      ],
+      "origin": [
+        17,
+        18,
+        35
+      ],
+      "point": [
+        15,
+        23,
+        39
+      ],
+      "universe": "paper-units/v1",
+      "up": [
+        0,
+        0,
+        1
+      ]
+    },
+    "view_only": {
+      "camera_offset": [
+        0,
+        -12,
+        5
+      ],
+      "forward": [
+        10,
+        23,
+        30
+      ],
+      "left": [
+        6,
+        21,
+        30
+      ],
+      "look_at": [
+        8,
+        25,
+        34
+      ],
+      "origin": [
+        10,
+        20,
+        30
+      ],
+      "point": [
+        8,
+        25,
+        34
+      ],
+      "universe": "paper-units/v1",
+      "up": [
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "result": {
+    "bad_namespace": {
+      "base": null,
+      "local": null,
+      "reason": "namespace",
+      "status": "unknown",
+      "view": null
+    },
+    "base": {
+      "base": {
+        "axes": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "origin": [
+          10,
+          20,
+          30
+        ]
+      },
+      "local": [
+        5.0,
+        2.0,
+        4.0
+      ],
+      "reason": null,
+      "status": "base-ready",
+      "view": {
+        "distance_squared": 169,
+        "eye": [
+          10,
+          8,
+          35
+        ],
+        "look_at": [
+          10,
+          20,
+          30
+        ]
+      }
+    },
+    "collapsed_camera": {
+      "base": {
+        "axes": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "origin": [
+          10,
+          20,
+          30
+        ]
+      },
+      "local": [
+        5.0,
+        2.0,
+        4.0
+      ],
+      "reason": null,
+      "status": "base-ready",
+      "view": null
+    },
+    "collinear": {
+      "base": null,
+      "local": null,
+      "reason": "plane-condition",
+      "status": "unknown",
+      "view": null
+    },
+    "missing_up": {
+      "base": null,
+      "local": null,
+      "reason": "up-witness",
+      "status": "unknown",
+      "view": null
+    },
+    "near_collinear": {
+      "base": null,
+      "local": null,
+      "reason": "plane-condition",
+      "status": "unknown",
+      "view": null
+    },
+    "no_camera": {
+      "base": {
+        "axes": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "origin": [
+          10,
+          20,
+          30
+        ]
+      },
+      "local": [
+        5.0,
+        2.0,
+        4.0
+      ],
+      "reason": null,
+      "status": "base-ready",
+      "view": null
+    },
+    "offset_plane": {
+      "base": {
+        "axes": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "origin": [
+          10,
+          20,
+          30
+        ]
+      },
+      "local": [
+        5.0,
+        2.0,
+        4.0
+      ],
+      "reason": null,
+      "status": "base-ready",
+      "view": {
+        "distance_squared": 169,
+        "eye": [
+          10,
+          8,
+          35
+        ],
+        "look_at": [
+          10,
+          20,
+          30
+        ]
+      }
+    },
+    "rotated": {
+      "base": {
+        "axes": [
+          [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "origin": [
+          -20,
+          10,
+          30
+        ]
+      },
+      "local": [
+        5.0,
+        2.0,
+        4.0
+      ],
+      "reason": null,
+      "status": "base-ready",
+      "view": {
+        "distance_squared": 169,
+        "eye": [
+          -8,
+          10,
+          35
+        ],
+        "look_at": [
+          -20,
+          10,
+          30
+        ]
+      }
+    },
+    "same": {
+      "base": null,
+      "local": null,
+      "reason": "coincident",
+      "status": "unknown",
+      "view": null
+    },
+    "swapped": {
+      "base": null,
+      "local": null,
+      "reason": "orientation",
+      "status": "unknown",
+      "view": null
+    },
+    "tilted_view": {
+      "base": {
+        "axes": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "origin": [
+          10,
+          20,
+          30
+        ]
+      },
+      "local": [
+        5.0,
+        2.0,
+        4.0
+      ],
+      "reason": null,
+      "status": "base-ready",
+      "view": {
+        "distance_squared": 153,
+        "eye": [
+          22,
+          20,
+          33
+        ],
+        "look_at": [
+          10,
+          20,
+          30
+        ]
+      }
+    },
+    "translated": {
+      "base": {
+        "axes": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "origin": [
+          17,
+          18,
+          35
+        ]
+      },
+      "local": [
+        5.0,
+        2.0,
+        4.0
+      ],
+      "reason": null,
+      "status": "base-ready",
+      "view": {
+        "distance_squared": 169,
+        "eye": [
+          17,
+          6,
+          40
+        ],
+        "look_at": [
+          17,
+          18,
+          35
+        ]
+      }
+    },
+    "view_only": {
+      "base": {
+        "axes": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "origin": [
+          10,
+          20,
+          30
+        ]
+      },
+      "local": [
+        5.0,
+        2.0,
+        4.0
+      ],
+      "reason": null,
+      "status": "base-ready",
+      "view": {
+        "distance_squared": 169,
+        "eye": [
+          8,
+          13,
+          39
+        ],
+        "look_at": [
+          8,
+          25,
+          34
+        ]
+      }
+    }
+  }
+}

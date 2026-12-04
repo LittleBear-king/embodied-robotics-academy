@@ -1,0 +1,110 @@
+{
+  "bilateral": {
+    "bands": {
+      "gap": [
+        "9/5",
+        "11/5"
+      ],
+      "left_out": [
+        "9/5",
+        "11/5"
+      ],
+      "left_up": [
+        "4/5",
+        "6/5"
+      ],
+      "right_out": [
+        "9/5",
+        "11/5"
+      ],
+      "right_up": [
+        "4/5",
+        "6/5"
+      ]
+    },
+    "right_out": "compatible"
+  },
+  "no_projection_bound": {
+    "bands": null,
+    "right_out": "unknown"
+  },
+  "one_sided_same_total": {
+    "bands": {
+      "gap": [
+        "9/5",
+        "11/5"
+      ],
+      "left_out": [
+        "19/5",
+        "21/5"
+      ],
+      "left_up": [
+        "4/5",
+        "6/5"
+      ],
+      "right_out": [
+        "-1/5",
+        "1/5"
+      ],
+      "right_up": [
+        "4/5",
+        "6/5"
+      ]
+    },
+    "right_out": "contradicted"
+  },
+  "open_not_lifted": {
+    "bands": {
+      "gap": [
+        "9/5",
+        "11/5"
+      ],
+      "left_out": [
+        "-1/5",
+        "1/5"
+      ],
+      "left_up": [
+        "-1/5",
+        "1/5"
+      ],
+      "right_out": [
+        "-1/5",
+        "1/5"
+      ],
+      "right_up": [
+        "-1/5",
+        "1/5"
+      ]
+    },
+    "right_out": "contradicted"
+  },
+  "right_uncertain": {
+    "bands": {
+      "gap": [
+        "9/5",
+        "11/5"
+      ],
+      "left_out": [
+        "9/5",
+        "11/5"
+      ],
+      "left_up": [
+        "4/5",
+        "6/5"
+      ],
+      "right_out": [
+        "7/5",
+        "12/5"
+      ],
+      "right_up": [
+        "1/2",
+        "3/2"
+      ]
+    },
+    "right_out": "unknown"
+  },
+  "wrong_reference": {
+    "bands": null,
+    "right_out": "unknown"
+  }
+}

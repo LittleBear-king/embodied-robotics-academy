@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="338" viewBox="0 0 720 338">
+<rect width="720" height="338" fill="white"/>
+<text x="235" y="23">Front: x, y</text><text x="492" y="23">Side: z, y</text>
+<text x="25" y="99">Toy A</text>
+<circle aria-label="rigid-ref" cx="256" cy="123" r="4" fill="#ae531b"/>
+<circle aria-label="left-corner" cx="184" cy="99" r="4" fill="#888"/>
+<circle aria-label="right-corner" cx="376" cy="99" r="4" fill="#888"/>
+<circle aria-label="upper-mid" cx="280" cy="83" r="4" fill="#888"/>
+<circle aria-label="lower-mid" cx="280" cy="115" r="4" fill="#888"/>
+<circle aria-label="rigid-ref" cx="256" cy="123" r="4" fill="#ae531b"/>
+<circle aria-label="left-corner" cx="208" cy="99" r="4" fill="#16598c"/>
+<circle aria-label="right-corner" cx="352" cy="99" r="4" fill="#16598c"/>
+<circle aria-label="upper-mid" cx="280" cy="91" r="4" fill="#16598c"/>
+<circle aria-label="lower-mid" cx="280" cy="107" r="4" fill="#16598c"/>
+<circle aria-label="rigid-ref" cx="520" cy="123" r="4" fill="#ae531b"/>
+<circle aria-label="left-corner" cx="528" cy="99" r="4" fill="#888"/>
+<circle aria-label="right-corner" cx="528" cy="99" r="4" fill="#888"/>
+<circle aria-label="upper-mid" cx="536" cy="83" r="4" fill="#888"/>
+<circle aria-label="lower-mid" cx="536" cy="115" r="4" fill="#888"/>
+<circle aria-label="rigid-ref" cx="520" cy="123" r="4" fill="#ae531b"/>
+<circle aria-label="left-corner" cx="536" cy="99" r="4" fill="#16598c"/>
+<circle aria-label="right-corner" cx="536" cy="99" r="4" fill="#16598c"/>
+<circle aria-label="upper-mid" cx="552" cy="91" r="4" fill="#16598c"/>
+<circle aria-label="lower-mid" cx="552" cy="107" r="4" fill="#16598c"/>
+<text x="25" y="244">Toy B</text>
+<circle aria-label="rigid-ref" cx="256" cy="268" r="4" fill="#ae531b"/>
+<circle aria-label="left-corner" cx="184" cy="244" r="4" fill="#888"/>
+<circle aria-label="right-corner" cx="376" cy="244" r="4" fill="#888"/>
+<circle aria-label="upper-mid" cx="280" cy="228" r="4" fill="#888"/>
+<circle aria-label="lower-mid" cx="280" cy="260" r="4" fill="#888"/>
+<circle aria-label="rigid-ref" cx="256" cy="268" r="4" fill="#ae531b"/>
+<circle aria-label="left-corner" cx="208" cy="244" r="4" fill="#16598c"/>
+<circle aria-label="right-corner" cx="352" cy="244" r="4" fill="#16598c"/>
+<circle aria-label="upper-mid" cx="280" cy="236" r="4" fill="#16598c"/>
+<circle aria-label="lower-mid" cx="280" cy="252" r="4" fill="#16598c"/>
+<circle aria-label="rigid-ref" cx="520" cy="268" r="4" fill="#ae531b"/>
+<circle aria-label="left-corner" cx="528" cy="244" r="4" fill="#888"/>
+<circle aria-label="right-corner" cx="528" cy="244" r="4" fill="#888"/>
+<circle aria-label="upper-mid" cx="536" cy="228" r="4" fill="#888"/>
+<circle aria-label="lower-mid" cx="536" cy="260" r="4" fill="#888"/>
+<circle aria-label="rigid-ref" cx="520" cy="268" r="4" fill="#ae531b"/>
+<circle aria-label="left-corner" cx="536" cy="244" r="4" fill="#16598c"/>
+<circle aria-label="right-corner" cx="536" cy="244" r="4" fill="#16598c"/>
+<circle aria-label="upper-mid" cx="584" cy="236" r="4" fill="#16598c"/>
+<circle aria-label="lower-mid" cx="584" cy="252" r="4" fill="#16598c"/>
+<text x="22" y="318">Orange: rigid reference. Grey: rest. Blue: peak. Synthetic points only.</text>
+</svg>

@@ -1,0 +1,56 @@
+{
+  "cache_resent": {
+    "axis": "stale",
+    "current_observation_agrees": false,
+    "surface": "stale",
+    "target_only": 2
+  },
+  "fresh_miss": {
+    "axis": "fresh_agrees",
+    "current_observation_agrees": false,
+    "surface": "fresh_disagrees",
+    "target_only": 2
+  },
+  "future_sample": {
+    "axis": "fresh_agrees",
+    "current_observation_agrees": false,
+    "surface": "impossible_order",
+    "target_only": 2
+  },
+  "good": {
+    "axis": "fresh_agrees",
+    "current_observation_agrees": true,
+    "surface": "fresh_agrees",
+    "target_only": 2
+  },
+  "no_surface": {
+    "axis": "fresh_agrees",
+    "current_observation_agrees": false,
+    "surface": "missing",
+    "target_only": 2
+  },
+  "other_clock": {
+    "axis": "fresh_agrees",
+    "current_observation_agrees": false,
+    "surface": "untrusted_basis",
+    "target_only": 2
+  },
+  "refresh_without_new_sample": {
+    "axis": "stale",
+    "current_observation_agrees": false,
+    "surface": "stale",
+    "target_only": 2
+  },
+  "slot_recreated": {
+    "axis": "wrong_run",
+    "current_observation_agrees": false,
+    "surface": "fresh_agrees",
+    "target_only": 2
+  },
+  "unchanged_number_wrong_run": {
+    "axis": "wrong_run",
+    "current_observation_agrees": false,
+    "surface": "fresh_agrees",
+    "target_only": 2
+  }
+}

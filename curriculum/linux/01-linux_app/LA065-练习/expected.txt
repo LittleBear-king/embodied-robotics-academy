@@ -1,0 +1,4 @@
+armed=1 delivered=1 disabled=0 retained=A
+rearm-pending=2 byte=B
+new-byte-muted=0 rearm=3 byte=C
+empty-rearm=0 later-byte=4 byte=D

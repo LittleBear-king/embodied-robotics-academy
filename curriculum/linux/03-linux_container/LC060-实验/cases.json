@@ -1,0 +1,11 @@
+[
+ {"name":"full","rounds":[[8,"green","unknown","free",false,false,"none"],[8,"green","ready","free",true,false,"none"],[8,"green","ready","free",false,false,"none"],[8,"blue","ready","ours",false,false,"confirm"]],"expected":["hold-dependency","resample","propose","closed-confirmed"],"proposed":[3]},
+ {"name":"restart-unsafe-duplicate","used":1,"pending":true,"rounds":[[8,"green","ready","free",false,false,"none"],[8,"blue","ready","ours",false,false,"confirm"]],"expected":["hold-receipt","closed-confirmed"],"proposed":[]},
+ {"name":"release-then-retry","used":1,"pending":true,"rounds":[[8,"green","ready","free",false,false,"not-applied"],[8,"green","ready","free",false,false,"none"],[8,"blue","ready","ours",false,false,"confirm"]],"expected":["released","propose","closed-confirmed"],"proposed":[2]},
+ {"name":"cancel-inflight","used":1,"pending":true,"rounds":[[8,"green","ready","free",false,true,"none"],[8,"blue","no","ours",false,false,"confirm"]],"expected":["hold-receipt","closed-confirmed"],"proposed":[]},
+ {"name":"cancel-before","rounds":[[8,"green","ready","free",false,true,"none"]],"expected":["cancelled"],"proposed":[]},
+ {"name":"foreign-also-blue","rounds":[[8,"blue","ready","other",false,false,"none"]],"expected":["name-conflict"],"proposed":[]},
+ {"name":"same-snapshot-old-generation","rounds":[[7,"blue","ready","ours",false,false,"confirm"],[8,"blue","no","ours",false,false,"none"]],"expected":["resample","already-equal"],"proposed":[]},
+ {"name":"historical-budget","used":2,"pending":true,"rounds":[[8,"green","ready","free",false,false,"not-applied"],[8,"green","ready","free",false,false,"none"]],"expected":["released","exhausted"],"proposed":[]},
+ {"name":"incomplete","rounds":[[8,null,"ready","ours",false,false,"none"]],"expected":["hold-observation"],"proposed":[]}
+]

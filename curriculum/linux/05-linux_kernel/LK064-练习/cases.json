@@ -1,0 +1,13 @@
+{
+  "published":["paper","main","face",2,7],
+  "cards":[
+    {"id":"paired","write_before":true,"read_after":true,"publisher":"release","consumer":"acquire","observed":["paper","main","face",2,7],"signal":1,"seen":1},
+    {"id":"stale_same_value","write_before":true,"read_after":true,"publisher":"release","consumer":"acquire","observed":["paper","main","face",1,7],"signal":1,"seen":1},
+    {"id":"same_ordinal_other_channel","write_before":true,"read_after":true,"publisher":"release","consumer":"acquire","observed":["paper","aux","face",2,7],"signal":1,"seen":1},
+    {"id":"unknown_source","write_before":true,"read_after":true,"publisher":"release","consumer":"acquire","observed":null,"signal":1,"seen":1},
+    {"id":"plain_consumer","write_before":true,"read_after":true,"publisher":"release","consumer":"plain","observed":["paper","main","face",2,7],"signal":1,"seen":1},
+    {"id":"plain_publisher","write_before":true,"read_after":true,"publisher":"plain","consumer":"acquire","observed":["paper","main","face",2,7],"signal":1,"seen":1},
+    {"id":"payload_not_covered","write_before":false,"read_after":true,"publisher":"release","consumer":"acquire","observed":["paper","main","face",2,7],"signal":1,"seen":1},
+    {"id":"consumer_read_not_covered","write_before":true,"read_after":false,"publisher":"release","consumer":"acquire","observed":["paper","main","face",2,7],"signal":1,"seen":1}
+  ]
+}

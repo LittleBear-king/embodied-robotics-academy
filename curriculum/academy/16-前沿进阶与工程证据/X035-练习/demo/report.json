@@ -1,0 +1,137 @@
+{
+  "continuous": {
+    "linear_at_6": "4",
+    "past_at_6": "2"
+  },
+  "downsample": {
+    "even": [
+      1,
+      1,
+      1
+    ],
+    "odd": [
+      -1,
+      -1,
+      -1
+    ],
+    "pair_means": [
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "grid": [
+    {
+      "measured": false,
+      "tag": "A",
+      "time": 0
+    },
+    {
+      "measured": false,
+      "tag": "A",
+      "time": 5
+    },
+    {
+      "measured": false,
+      "tag": "B",
+      "time": 10
+    },
+    {
+      "measured": false,
+      "tag": "B",
+      "time": 15
+    },
+    {
+      "measured": false,
+      "tag": "C",
+      "time": 20
+    },
+    {
+      "measured": false,
+      "tag": "C",
+      "time": 25
+    },
+    {
+      "measured": false,
+      "tag": null,
+      "time": 30
+    }
+  ],
+  "rows": {
+    "丁": {
+      "arrival_proxy": "B",
+      "bounds": [
+        "10",
+        "11"
+      ],
+      "tag": "B",
+      "why": "mapped"
+    },
+    "丙": {
+      "arrival_proxy": "B",
+      "bounds": [
+        "9",
+        "10"
+      ],
+      "tag": null,
+      "why": "uncertain_boundary"
+    },
+    "乙": {
+      "arrival_proxy": "B",
+      "bounds": [
+        "10",
+        "10"
+      ],
+      "tag": "B",
+      "why": "mapped"
+    },
+    "壬": {
+      "arrival_proxy": null,
+      "bounds": null,
+      "tag": null,
+      "why": "outside_calibration"
+    },
+    "己": {
+      "arrival_proxy": null,
+      "bounds": [
+        "30",
+        "30"
+      ],
+      "tag": null,
+      "why": "outside_window"
+    },
+    "庚": {
+      "arrival_proxy": "A",
+      "bounds": [
+        "-5/2",
+        "1/2"
+      ],
+      "tag": null,
+      "why": "uncertain_boundary"
+    },
+    "戊": {
+      "arrival_proxy": "C",
+      "bounds": [
+        "20",
+        "20"
+      ],
+      "tag": "C",
+      "why": "mapped"
+    },
+    "甲": {
+      "arrival_proxy": "B",
+      "bounds": [
+        "7/2",
+        "9/2"
+      ],
+      "tag": "A",
+      "why": "mapped"
+    },
+    "辛": {
+      "arrival_proxy": "B",
+      "bounds": null,
+      "tag": null,
+      "why": "era_mismatch"
+    }
+  }
+}

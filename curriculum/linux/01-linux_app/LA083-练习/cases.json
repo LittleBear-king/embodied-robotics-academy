@@ -1,0 +1,9 @@
+{
+ "examples":[
+  {"id":"P01","kind":"sample","quantity":7,"memo":"PAPER-ONLY-A"},
+  {"id":"P02","kind":"sample","quantity":-1,"memo":"PAPER-ONLY-B"},
+  {"id":"P03","kind":"other","quantity":7,"memo":"PAPER-ONLY-C"},
+  {"id":"P04","kind":"sample","quantity":true,"memo":"PAPER-ONLY-D"}
+ ],
+ "modes":["minimal","full-copy"]
+}

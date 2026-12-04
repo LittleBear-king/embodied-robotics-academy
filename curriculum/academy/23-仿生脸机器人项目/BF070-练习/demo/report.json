@@ -1,0 +1,29 @@
+{
+  "files": {
+    "model.json": "3dc0fe2000643c763c23ed6de68313f4bfcfbc494dcc2d01891b2f369511fbd3",
+    "witness.json": "819268dfce89951bde78ce84050fe461140a4d19a63b479bfcefb647fe535a1b"
+  },
+  "headless": true,
+  "lesson": "BF070",
+  "manifest_sha256": "6e8cc77d4a1abdb408a73e2f08e8e2c88bc806ed078351d0be20cc77c02a74f1",
+  "probe": {
+    "return_error": 0,
+    "signed_track": [
+      0,
+      2,
+      -2,
+      0
+    ],
+    "target": "sled"
+  },
+  "scope": "toy_only",
+  "synthetic": true,
+  "unverified": [
+    "durability",
+    "load",
+    "real_contact",
+    "material",
+    "timing",
+    "assembly"
+  ]
+}

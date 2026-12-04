@@ -1,0 +1,10 @@
+Synthetic instantaneous x speed 1 mm/s, y speed 0 mm/s
+t=tan(q2/2); peak absolute rate rad/s; one # about 0.02 rad/s
+paper cap 0.1 rad/s (~5 #), not device data
+   1 | 0.033333 | ##
+ 1/2 | 0.060417 | ###
+ 1/4 | 0.117708 | ######
+ 1/8 | 0.233854 | ############
+1/16 | 0.466927 | #######################
+1/32 | 0.933464 | ######################################
+   0 | no direction | --

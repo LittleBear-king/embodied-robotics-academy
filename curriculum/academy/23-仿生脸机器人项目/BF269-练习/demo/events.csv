@@ -1,0 +1,10 @@
+case,reference_onset,forecast_available,visual_onset,source,clock_verified
+predict_and_sync,28,20,28,forecast,True
+predict_but_late,28,20,34,forecast,True
+reactive_copy,28,,33,reactive_copy,True
+coincident_script,28,,28,fixed_script,True
+lead_output,28,20,24,forecast,True
+forecast_at_target,28,28,30,forecast,True
+missing_output,28,20,,forecast,True
+false_alarm,,20,28,forecast,True
+bad_clock,28,20,28,forecast,False

@@ -1,0 +1,100 @@
+[
+  {
+    "key": [
+      "duck",
+      1
+    ],
+    "token": "a",
+    "window": [
+      0,
+      4
+    ],
+    "history": 1,
+    "multiplicity": 1,
+    "keep": true
+  },
+  {
+    "key": [
+      "duck",
+      2
+    ],
+    "token": "a",
+    "window": [
+      0,
+      4
+    ],
+    "history": 2,
+    "multiplicity": 1,
+    "keep": true
+  },
+  {
+    "key": [
+      "duck",
+      3
+    ],
+    "token": "a",
+    "window": [
+      0,
+      4
+    ],
+    "history": 3,
+    "multiplicity": 2,
+    "keep": true
+  },
+  {
+    "key": [
+      "duck",
+      3
+    ],
+    "token": "a",
+    "window": [
+      2,
+      6
+    ],
+    "history": 1,
+    "multiplicity": 2,
+    "keep": false
+  },
+  {
+    "key": [
+      "duck",
+      4
+    ],
+    "token": "a",
+    "window": [
+      2,
+      6
+    ],
+    "history": 2,
+    "multiplicity": 1,
+    "keep": true
+  },
+  {
+    "key": [
+      "duck",
+      5
+    ],
+    "token": "E",
+    "window": [
+      2,
+      6
+    ],
+    "history": 3,
+    "multiplicity": 2,
+    "keep": true
+  },
+  {
+    "key": [
+      "duck",
+      5
+    ],
+    "token": "E",
+    "window": [
+      4,
+      6
+    ],
+    "history": 1,
+    "multiplicity": 2,
+    "keep": false
+  }
+]

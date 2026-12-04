@@ -1,0 +1,10 @@
+{
+ "policy":{"identity":"paper-service","epoch":"r1","allowed":["read-card","emit-result"],"required":["read-card","emit-result"],"probe":"edit-master"},
+ "expected":{"identity":"paper-service","epoch":"r1","capabilities":["read-card","emit-result"],"no_gain":true},
+ "variants":{
+   "extra":{"capabilities":["read-card","emit-result","edit-master"]},
+   "missing":{"capabilities":["read-card"]},
+   "wrong_epoch":{"epoch":"r2"},
+   "allow_new":{"no_gain":false}
+ }
+}

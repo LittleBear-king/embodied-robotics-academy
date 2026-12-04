@@ -1,0 +1,18 @@
+{
+ "base":{
+  "left":["paper-volume",8,1,21,"note"],
+  "right":["paper-volume",8,101,201,"note"],
+  "maps":[[[0,1000,4]],[[20,3000,4]],[[100,1000,4]],[[200,3000,4]]]
+ },
+ "cases":[
+  {"name":"same-owner-different-display","expect":["equal","equal","equal"]},
+  {"name":"same-display-no-route","edit":{"right":[[2,1]]},"expect":["equal","unproved","equal"]},
+  {"name":"same-display-different-owner","edit":{"right":[[2,1]],"maps":[[2,[[0,2000,4]]]]},"expect":["equal","different","equal"]},
+  {"name":"group-not-owner","edit":{"right":[[3,202]]},"expect":["equal","different","equal"]},
+  {"name":"content-only-changed","edit":{"right":[[4,"note-new"]]},"expect":["equal","equal","different"]},
+  {"name":"upper-bound","edit":{"right":[[2,104]]},"expect":["equal","unproved","equal"]},
+  {"name":"overlapping-map","edit":{"maps":[[2,[[100,1000,4],[101,5000,1]]]]},"expect":["equal","unproved","equal"]},
+  {"name":"new-generation","edit":{"right":[[1,9]]},"expect":["different","unproved","unproved"]},
+  {"name":"different-volume","edit":{"right":[[0,"paper-other"]]},"expect":["different","unproved","unproved"]}
+ ]
+}

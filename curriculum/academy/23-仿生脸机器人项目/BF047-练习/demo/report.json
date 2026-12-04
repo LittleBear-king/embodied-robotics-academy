@@ -1,0 +1,659 @@
+{
+  "bursts": {
+    "absent_gap": [],
+    "border": [],
+    "clear": [
+      [
+        1,
+        1
+      ]
+    ],
+    "forged": [],
+    "missing": [],
+    "negative_gap": [],
+    "not_labeled": [],
+    "one_contour": [],
+    "open_covered_inner": [],
+    "reopen_unknown": [],
+    "run": [
+      [
+        1,
+        2
+      ]
+    ],
+    "screen": [],
+    "small_open": [
+      [
+        1,
+        1
+      ]
+    ],
+    "split": [],
+    "wider": []
+  },
+  "masks": {
+    "absent_gap": [
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ],
+      [
+        0,
+        1,
+        null,
+        "invalid-gap"
+      ],
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ]
+    ],
+    "border": [
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ],
+      [
+        1,
+        0,
+        null,
+        "indeterminate-gap"
+      ],
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ]
+    ],
+    "clear": [
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ],
+      [
+        1,
+        0,
+        "closed",
+        "direct"
+      ],
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ]
+    ],
+    "forged": [
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ],
+      [
+        0,
+        0,
+        null,
+        "inferred"
+      ],
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ]
+    ],
+    "missing": [
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ],
+      [
+        null,
+        null,
+        null,
+        "missing-frame"
+      ],
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ]
+    ],
+    "negative_gap": [
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ],
+      [
+        0,
+        1,
+        null,
+        "invalid-gap"
+      ],
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ]
+    ],
+    "not_labeled": [
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ],
+      [
+        0,
+        null,
+        null,
+        "unlabeled"
+      ],
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ]
+    ],
+    "one_contour": [
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ],
+      [
+        0,
+        0,
+        null,
+        "partial"
+      ],
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ]
+    ],
+    "open_covered_inner": [
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ],
+      [
+        1,
+        0,
+        "open",
+        "direct"
+      ],
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ]
+    ],
+    "reopen_unknown": [
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ],
+      [
+        1,
+        0,
+        "closed",
+        "direct"
+      ],
+      [
+        null,
+        null,
+        null,
+        "missing-frame"
+      ]
+    ],
+    "run": [
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ],
+      [
+        1,
+        0,
+        "closed",
+        "direct"
+      ],
+      [
+        1,
+        0,
+        "closed",
+        "direct"
+      ],
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ]
+    ],
+    "screen": [
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ],
+      [
+        0,
+        0,
+        null,
+        "occluded"
+      ],
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ]
+    ],
+    "small_open": [
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ],
+      [
+        1,
+        0,
+        "closed",
+        "direct"
+      ],
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ]
+    ],
+    "split": [
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ],
+      [
+        1,
+        0,
+        "closed",
+        "direct"
+      ],
+      [
+        null,
+        null,
+        null,
+        "missing-frame"
+      ],
+      [
+        1,
+        0,
+        "closed",
+        "direct"
+      ],
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ]
+    ],
+    "wider": [
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ],
+      [
+        1,
+        0,
+        "open",
+        "direct"
+      ],
+      [
+        1,
+        1,
+        "open",
+        "direct"
+      ]
+    ]
+  },
+  "raw": {
+    "absent_gap": [
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      },
+      {
+        "contour": "visible",
+        "gap": null,
+        "inner": "visible",
+        "reason": "synthetic"
+      },
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      }
+    ],
+    "border": [
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      },
+      {
+        "contour": "visible",
+        "gap": 2,
+        "inner": "occluded",
+        "reason": "synthetic"
+      },
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      }
+    ],
+    "clear": [
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      },
+      {
+        "contour": "visible",
+        "gap": 0,
+        "inner": "occluded",
+        "reason": "lid-covers-inner"
+      },
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      }
+    ],
+    "forged": [
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      },
+      {
+        "contour": "inferred",
+        "gap": 0,
+        "inner": "occluded",
+        "reason": "synthetic"
+      },
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      }
+    ],
+    "missing": [
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      },
+      null,
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      }
+    ],
+    "negative_gap": [
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      },
+      {
+        "contour": "visible",
+        "gap": -1,
+        "inner": "visible",
+        "reason": "synthetic"
+      },
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      }
+    ],
+    "not_labeled": [
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      },
+      {
+        "contour": "unlabeled",
+        "gap": 0,
+        "inner": "unlabeled",
+        "reason": "synthetic"
+      },
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      }
+    ],
+    "one_contour": [
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      },
+      {
+        "contour": "partial",
+        "gap": 0,
+        "inner": "occluded",
+        "reason": "synthetic"
+      },
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      }
+    ],
+    "open_covered_inner": [
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      },
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "occluded",
+        "reason": "synthetic"
+      },
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      }
+    ],
+    "reopen_unknown": [
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      },
+      {
+        "contour": "visible",
+        "gap": 0,
+        "inner": "occluded",
+        "reason": "lid-covers-inner"
+      },
+      null
+    ],
+    "run": [
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      },
+      {
+        "contour": "visible",
+        "gap": 0,
+        "inner": "occluded",
+        "reason": "lid-covers-inner"
+      },
+      {
+        "contour": "visible",
+        "gap": 0,
+        "inner": "occluded",
+        "reason": "lid-covers-inner"
+      },
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      }
+    ],
+    "screen": [
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      },
+      {
+        "contour": "occluded",
+        "gap": 0,
+        "inner": "occluded",
+        "reason": "toy-screen"
+      },
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      }
+    ],
+    "small_open": [
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      },
+      {
+        "contour": "visible",
+        "gap": 1,
+        "inner": "occluded",
+        "reason": "synthetic"
+      },
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      }
+    ],
+    "split": [
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      },
+      {
+        "contour": "visible",
+        "gap": 0,
+        "inner": "occluded",
+        "reason": "lid-covers-inner"
+      },
+      null,
+      {
+        "contour": "visible",
+        "gap": 0,
+        "inner": "occluded",
+        "reason": "lid-covers-inner"
+      },
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      }
+    ],
+    "wider": [
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      },
+      {
+        "contour": "visible",
+        "gap": 3,
+        "inner": "occluded",
+        "reason": "synthetic"
+      },
+      {
+        "contour": "visible",
+        "gap": 6,
+        "inner": "visible",
+        "reason": "synthetic"
+      }
+    ]
+  }
+}

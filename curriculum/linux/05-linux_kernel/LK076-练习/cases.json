@@ -1,0 +1,12 @@
+{
+  "mode":"external",
+  "module":{"found":true,"compatible":true,"trusted":true,"dependencies":true,"init":true},
+  "builtin":false,
+  "match":true,
+  "provider":"ready",
+  "device":"甲","attempt":9,"expected":["影","蓝"],
+  "request":["影","蓝"],
+  "handoff":["甲",9,"影","蓝","yes"],
+  "device_report":["甲",9,"影","蓝","yes"],
+  "borrows":0
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80">
+<rect width="120" height="80" fill="#eee"/>
+<path id="datum" d="M60 10V70" stroke="blue"/>
+<path id="observed" d="M80 20V60" stroke="red"/>
+<circle cx="15" cy="20" r="3" fill="black"/>
+</svg>

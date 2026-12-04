@@ -1,0 +1,10 @@
+case,target_delta,matrix,det,condition_inf,paper_solution,holdout_residual,state,effects
+coupled,3;0,2;1;1;2,3,3,2;-1,0;0,paper-only,0
+diagonal,2;1,2;0;0;1,2,2,1;1,0;0,paper-only,0
+near-parallel,1;0,10;10;10;11,10,441/10,,,condition-blocked,0
+singular,1;0,1;2;2;4,0,,,,singular,0
+missing,3;0,,,,,,missing-evidence,0
+old-reference,3;0,,,,,,unqualified,0
+outside,9;0,2;1;1;2,3,3,6;-3,,outside-local-model,0
+interaction,3;0,2;1;1;2,3,3,2;-1,-2;0,failed-holdout,0
+condition-edge,0;1,8;0;0;1,8,8,0;1,0;0,paper-only,0

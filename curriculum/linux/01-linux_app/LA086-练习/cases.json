@@ -1,0 +1,5 @@
+{
+ "contract":{"generation":3,"thread":"paper-A","elapsed":"mono","cpu":"thread","budget":5},
+ "baseline":{"generation":3,"thread":"paper-A","elapsed":{"domain":"mono","ends":[2,12]},"cpu":{"domain":"thread","ends":[7,10]},"civil":[100,94]},
+ "modes":{"waiting-heavy":{},"cpu-heavy":{"cpu":{"domain":"thread","ends":[7,15]}}}
+}

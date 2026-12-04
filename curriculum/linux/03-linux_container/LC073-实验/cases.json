@@ -1,0 +1,19 @@
+{
+ "regions":[["lower",0,16,"ram",20],["sensor",16,8,"device",null],
+            ["spare",28,4,"reserved",null],["upper",32,16,"ram",16]],
+ "cases":[
+  {"name":"initial","query":[0,1],"expect":["ram","lower"]},
+  {"name":"exclusive-end","query":[16,1],"expect":["device","sensor"]},
+  {"name":"exact-bound","query":[12,4],"expect":["ram","lower"]},
+  {"name":"cross-ram-device","query":[15,2],"expect":["cross-edge","lower"]},
+  {"name":"unlisted","query":[24,4],"expect":["unlisted",null]},
+  {"name":"reserved","query":[28,1],"expect":["reserved","spare"]},
+  {"name":"cross-gap-edge","query":[27,2],"expect":["cross-edge",null]},
+  {"name":"limit","query":[63,2],"expect":["invalid-query",null]},
+  {"name":"zero","query":[0,0],"expect":["invalid-query",null]},
+  {"name":"backing-too-small","query":[0,1],"edit":[[0,4,12]],"expect":["invalid-layout",null]},
+  {"name":"overlap","query":[7,1],"edit":[[1,1,12]],"expect":["invalid-layout",null]},
+  {"name":"unaligned","query":[7,1],"edit":[[2,1,27]],"expect":["invalid-layout",null]},
+  {"name":"duplicate-slot","query":[7,1],"edit":[[3,0,"lower"]],"expect":["invalid-layout",null]}
+ ]
+}

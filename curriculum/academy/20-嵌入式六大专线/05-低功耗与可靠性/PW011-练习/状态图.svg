@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="340" viewBox="0 0 750 340" role="img" aria-label="虚构睡眠等级与恢复主线">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#345987"/></marker></defs>
+<rect width="750" height="340" fill="#f7f9fc"/>
+<g fill="#e5efff" stroke="#345987" stroke-width="2">
+<rect x="300" y="24" width="150" height="46" rx="7"/><rect x="54" y="120" width="150" height="46" rx="7"/>
+<rect x="300" y="120" width="150" height="46" rx="7"/><rect x="550" y="120" width="150" height="46" rx="7"/>
+<rect x="82" y="231" width="364" height="48" rx="7"/><rect x="510" y="231" width="192" height="48" rx="7"/>
+</g>
+<g fill="none" stroke="#345987" stroke-width="2" marker-end="url(#a)">
+<path d="M310 70L136 119"/><path d="M375 71V119"/><path d="M442 70L624 119"/>
+<path d="M130 168L190 230"/><path d="M373 168L310 230"/><path d="M626 168V230"/>
+<path d="M510 251H448"/><path d="M82 254H24V47H299"/>
+</g>
+<g font-family="sans-serif" font-size="15" fill="#192a44" text-anchor="middle">
+<text x="375" y="54">活动 / 进入前检查</text><text x="130" y="149">浅睡</text><text x="375" y="149">停止</text><text x="625" y="149">待机</text>
+<text x="210" y="209">定时或外部事件</text><text x="623" y="209">外部事件</text>
+<text x="256" y="260">核验恢复状态，再交回活动服务</text><text x="605" y="260">重新初始化</text>
+<text x="375" y="315">只表示本课程虚构状态，不对应任何真实芯片模式或配置。</text>
+</g></svg>

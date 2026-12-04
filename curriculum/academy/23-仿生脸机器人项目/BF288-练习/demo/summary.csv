@@ -1,0 +1,8 @@
+case,state,units,last_supported_tick,last_estimate
+mixed,descriptive,6,8,4/9
+no_failure,descriptive,3,5,1
+all_failure,descriptive,3,5,0
+one_unknown,incomplete,3,,
+duplicate,duplicate,2,,
+empty,empty,0,,
+late_tie,descriptive,3,3,1/2

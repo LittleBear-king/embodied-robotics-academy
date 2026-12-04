@@ -1,0 +1,5 @@
+{
+ "contract":{"version":"rb-v1","round":7,"unit":"paper-count","maximum":9,"verb":"reflect"},
+ "baseline":{"version":"rb-v1","round":7,"id":"trial-A","verb":"reflect","unit":"paper-count","amount":4},
+ "modes":{"frozen":{},"same-words-new-version":{"version":"rb-v2"}}
+}

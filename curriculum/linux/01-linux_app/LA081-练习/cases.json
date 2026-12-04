@@ -1,0 +1,5 @@
+{
+ "contract":{"operation":"inspect","object":"paper-sample","generation":7,"rights":["read"]},
+ "baseline":{"operation":"inspect","object":"paper-sample","generation":7,"fd":12,"rights":["read"],"closed_on_exec":true,"control_truncated":false,"attachments":1,"owned":true},
+ "modes":{"narrow":{},"overbroad":{"rights":["read","write"]}}
+}

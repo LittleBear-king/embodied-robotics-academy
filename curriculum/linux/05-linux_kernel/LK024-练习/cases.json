@@ -1,0 +1,8 @@
+{
+  "balanced":{"retained_slots":4,"events":[["checkout","note",1],["publish","note",1],["retire","note",1]]},
+  "hold_only":{"retained_slots":4,"events":[["checkout","note",1],["retire","note",1]]},
+  "missing_retire":{"retained_slots":4,"events":[["checkout","note",1],["publish","note",1]]},
+  "same_label_new_cycle":{"retained_slots":4,"events":[["checkout","note",1],["retire","note",1],["checkout","note",2],["retire","note",1],["publish","note",2],["retire","note",2]]},
+  "bad_transitions":{"retained_slots":4,"events":[["publish","note",1],["checkout","note",1],["checkout","note",1],["publish","note",1],["publish","note",1],["retire","note",1],["retire","note",1]]},
+  "equal_end_different_history":{"retained_slots":4,"events":[["checkout","note",1],["retire","note",1],["checkout","card",1],["publish","card",1],["retire","card",1]]}
+}

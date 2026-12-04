@@ -1,0 +1,4 @@
+{"key":["甲",7,9,"蓝"],"permutations":[
+ ["complete",[0,1,2,3,4,5,6,7,8]],
+ ["unmap-before-quiet",[0,1,2,3,4,5,7,6,8]],
+ ["wrong-package-same-name",[0,1,2,-3,4]]]}

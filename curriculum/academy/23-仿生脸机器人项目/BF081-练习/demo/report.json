@@ -1,0 +1,207 @@
+{
+  "checks": {
+    "clean": [],
+    "diagnostic_loop": [
+      "non_forward",
+      "unexpected_edge"
+    ],
+    "duplicated_edge": [
+      "duplicate_edge"
+    ],
+    "intent_shortcut": [
+      "unexpected_edge"
+    ],
+    "missing_sample_edge": [
+      "missing_edge"
+    ],
+    "rewired_receipt": [
+      "unexpected_edge"
+    ],
+    "second_owner": [
+      "writer_count",
+      "writer_identity"
+    ],
+    "spoofed_observed": [
+      "unexpected_edge",
+      "missing_edge"
+    ]
+  },
+  "edges": [
+    [
+      "proposal",
+      "intent",
+      "trajectory"
+    ],
+    [
+      "reference",
+      "trajectory",
+      "execution"
+    ],
+    [
+      "reference",
+      "trajectory",
+      "diagnostic"
+    ],
+    [
+      "receipt",
+      "execution",
+      "diagnostic"
+    ],
+    [
+      "sample",
+      "probe",
+      "observation"
+    ],
+    [
+      "observed",
+      "observation",
+      "diagnostic"
+    ]
+  ],
+  "events": [
+    [
+      "reference",
+      "trajectory",
+      4,
+      0,
+      2
+    ],
+    [
+      "receipt",
+      "execution",
+      4,
+      0,
+      2
+    ],
+    [
+      "observed",
+      "observation",
+      4,
+      0,
+      1
+    ],
+    [
+      "reference",
+      "trajectory",
+      4,
+      1,
+      3
+    ],
+    [
+      "receipt",
+      "execution",
+      4,
+      1,
+      3
+    ],
+    [
+      "observed",
+      "execution",
+      4,
+      1,
+      3
+    ],
+    [
+      "observed",
+      "observation",
+      3,
+      1,
+      3
+    ],
+    [
+      "reference",
+      "trajectory",
+      4,
+      2,
+      4
+    ],
+    [
+      "observed",
+      "observation",
+      4,
+      2,
+      4
+    ],
+    [
+      "observed",
+      "observation",
+      4,
+      0,
+      9
+    ]
+  ],
+  "lesson": "BF081",
+  "owners": [
+    [
+      "proposal",
+      "intent"
+    ],
+    [
+      "reference",
+      "trajectory"
+    ],
+    [
+      "receipt",
+      "execution"
+    ],
+    [
+      "sample",
+      "probe"
+    ],
+    [
+      "observed",
+      "observation"
+    ],
+    [
+      "status",
+      "diagnostic"
+    ]
+  ],
+  "ranks": {
+    "diagnostic": 4,
+    "execution": 2,
+    "intent": 0,
+    "observation": 3,
+    "probe": 2,
+    "trajectory": 1
+  },
+  "replay": {
+    "diagnosis": [
+      {
+        "observed": 1,
+        "receipt": 2,
+        "reference": 2,
+        "residual": -1,
+        "slot": 0
+      },
+      {
+        "observed": null,
+        "receipt": 3,
+        "reference": 3,
+        "residual": null,
+        "slot": 1
+      },
+      {
+        "observed": 4,
+        "receipt": null,
+        "reference": 4,
+        "residual": 0,
+        "slot": 2
+      }
+    ],
+    "event_verdicts": [
+      "saved",
+      "saved",
+      "saved",
+      "saved",
+      "saved",
+      "wrong_producer",
+      "wrong_generation",
+      "saved",
+      "saved",
+      "duplicate"
+    ]
+  },
+  "ros_executed": false,
+  "synthetic": true
+}

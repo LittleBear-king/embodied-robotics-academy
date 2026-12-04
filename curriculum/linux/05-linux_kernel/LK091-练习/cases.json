@@ -1,0 +1,100 @@
+{
+  "policy": {
+    "frozen": {
+      "source": "源甲",
+      "tool": "工具组乙",
+      "config": "表灰",
+      "arch": "虚构架构",
+      "machine": "房间甲",
+      "cpus": 2,
+      "memory": 4,
+      "clock": "钟甲",
+      "workload": "纸面采集",
+      "window": 16
+    },
+    "artifacts": {
+      "说明": "3b58fb9f845a418d968b5b5e4bc7a5dda4ae6dde21e877e77f78d2ab1a5a012f",
+      "规则": "8a5acfe0249c39e6a1aec5157d5a85920f72fcd909345937f9333c7be8d40a86"
+    },
+    "change": {
+      "axis": "memory",
+      "value": 6
+    },
+    "identities": [
+      "基线纸",
+      "候选纸"
+    ]
+  },
+  "baseline": {
+    "identity": "基线纸",
+    "plan": {
+      "source": "源甲",
+      "tool": "工具组乙",
+      "config": "表灰",
+      "arch": "虚构架构",
+      "machine": "房间甲",
+      "cpus": 2,
+      "memory": 4,
+      "clock": "钟甲",
+      "workload": "纸面采集",
+      "window": 16
+    },
+    "observed": {
+      "source": "源甲",
+      "tool": "工具组乙",
+      "config": "表灰",
+      "arch": "虚构架构",
+      "machine": "房间甲",
+      "cpus": 2,
+      "memory": 4,
+      "clock": "钟甲",
+      "workload": "纸面采集",
+      "window": 16
+    },
+    "attested": true,
+    "declared": {
+      "说明": "3b58fb9f845a418d968b5b5e4bc7a5dda4ae6dde21e877e77f78d2ab1a5a012f",
+      "规则": "8a5acfe0249c39e6a1aec5157d5a85920f72fcd909345937f9333c7be8d40a86"
+    },
+    "attachments": {
+      "说明": "虚构材料一",
+      "规则": "虚构材料二"
+    }
+  },
+  "candidate": {
+    "identity": "候选纸",
+    "plan": {
+      "source": "源甲",
+      "tool": "工具组乙",
+      "config": "表灰",
+      "arch": "虚构架构",
+      "machine": "房间甲",
+      "cpus": 2,
+      "memory": 6,
+      "clock": "钟甲",
+      "workload": "纸面采集",
+      "window": 16
+    },
+    "observed": {
+      "source": "源甲",
+      "tool": "工具组乙",
+      "config": "表灰",
+      "arch": "虚构架构",
+      "machine": "房间甲",
+      "cpus": 2,
+      "memory": 6,
+      "clock": "钟甲",
+      "workload": "纸面采集",
+      "window": 16
+    },
+    "attested": true,
+    "declared": {
+      "说明": "3b58fb9f845a418d968b5b5e4bc7a5dda4ae6dde21e877e77f78d2ab1a5a012f",
+      "规则": "8a5acfe0249c39e6a1aec5157d5a85920f72fcd909345937f9333c7be8d40a86"
+    },
+    "attachments": {
+      "说明": "虚构材料一",
+      "规则": "虚构材料二"
+    }
+  }
+}

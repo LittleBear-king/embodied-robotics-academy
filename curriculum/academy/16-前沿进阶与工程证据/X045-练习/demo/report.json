@@ -1,0 +1,206 @@
+{
+  "-1/10": {
+    "delta": "-1/10",
+    "known": 3,
+    "max_abs": "3",
+    "mean_abs": "7/4",
+    "passed": 2,
+    "planned_pass_band": [
+      "2/3",
+      "2/3"
+    ],
+    "rows": {
+      "F": {
+        "passed": true,
+        "perturbed": "-33/4",
+        "reference": "-15/2",
+        "residual": "-3/4",
+        "status": "observed"
+      },
+      "M": {
+        "passed": true,
+        "perturbed": "27/2",
+        "reference": "15",
+        "residual": "-3/2",
+        "status": "observed"
+      },
+      "Q": {
+        "passed": false,
+        "perturbed": "27",
+        "reference": "30",
+        "residual": "-3",
+        "status": "observed"
+      }
+    }
+  },
+  "0": {
+    "delta": "0",
+    "known": 3,
+    "max_abs": "0",
+    "mean_abs": "0",
+    "passed": 3,
+    "planned_pass_band": [
+      "1",
+      "1"
+    ],
+    "rows": {
+      "F": {
+        "passed": true,
+        "perturbed": "-15/2",
+        "reference": "-15/2",
+        "residual": "0",
+        "status": "observed"
+      },
+      "M": {
+        "passed": true,
+        "perturbed": "15",
+        "reference": "15",
+        "residual": "0",
+        "status": "observed"
+      },
+      "Q": {
+        "passed": true,
+        "perturbed": "30",
+        "reference": "30",
+        "residual": "0",
+        "status": "observed"
+      }
+    }
+  },
+  "1/10": {
+    "delta": "1/10",
+    "known": 3,
+    "max_abs": "3",
+    "mean_abs": "7/4",
+    "passed": 2,
+    "planned_pass_band": [
+      "2/3",
+      "2/3"
+    ],
+    "rows": {
+      "F": {
+        "passed": true,
+        "perturbed": "-27/4",
+        "reference": "-15/2",
+        "residual": "3/4",
+        "status": "observed"
+      },
+      "M": {
+        "passed": true,
+        "perturbed": "33/2",
+        "reference": "15",
+        "residual": "3/2",
+        "status": "observed"
+      },
+      "Q": {
+        "passed": false,
+        "perturbed": "33",
+        "reference": "30",
+        "residual": "3",
+        "status": "observed"
+      }
+    }
+  },
+  "1/20": {
+    "delta": "1/20",
+    "known": 3,
+    "max_abs": "3/2",
+    "mean_abs": "7/8",
+    "passed": 3,
+    "planned_pass_band": [
+      "1",
+      "1"
+    ],
+    "rows": {
+      "F": {
+        "passed": true,
+        "perturbed": "-57/8",
+        "reference": "-15/2",
+        "residual": "3/8",
+        "status": "observed"
+      },
+      "M": {
+        "passed": true,
+        "perturbed": "63/4",
+        "reference": "15",
+        "residual": "3/4",
+        "status": "observed"
+      },
+      "Q": {
+        "passed": true,
+        "perturbed": "63/2",
+        "reference": "30",
+        "residual": "3/2",
+        "status": "observed"
+      }
+    }
+  },
+  "1/5": {
+    "delta": "1/5",
+    "known": 3,
+    "max_abs": "6",
+    "mean_abs": "7/2",
+    "passed": 1,
+    "planned_pass_band": [
+      "1/3",
+      "1/3"
+    ],
+    "rows": {
+      "F": {
+        "passed": true,
+        "perturbed": "-6",
+        "reference": "-15/2",
+        "residual": "3/2",
+        "status": "observed"
+      },
+      "M": {
+        "passed": false,
+        "perturbed": "18",
+        "reference": "15",
+        "residual": "3",
+        "status": "observed"
+      },
+      "Q": {
+        "passed": false,
+        "perturbed": "36",
+        "reference": "30",
+        "residual": "6",
+        "status": "observed"
+      }
+    }
+  },
+  "outside": {
+    "delta": "1/10",
+    "known": 2,
+    "max_abs": "3/2",
+    "mean_abs": "9/8",
+    "passed": 2,
+    "planned_pass_band": [
+      "2/3",
+      "1"
+    ],
+    "rows": {
+      "F": {
+        "passed": true,
+        "perturbed": "-27/4",
+        "reference": "-15/2",
+        "residual": "3/4",
+        "status": "observed"
+      },
+      "M": {
+        "passed": true,
+        "perturbed": "33/2",
+        "reference": "15",
+        "residual": "3/2",
+        "status": "observed"
+      },
+      "Q": {
+        "passed": null,
+        "perturbed": null,
+        "reference": null,
+        "residual": null,
+        "status": "outside_domain"
+      }
+    }
+  }
+}

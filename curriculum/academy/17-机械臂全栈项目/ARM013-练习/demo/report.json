@@ -1,0 +1,154 @@
+{
+  "cases": {
+    "combined_range": {
+      "A": [
+        "-23/2",
+        "-6",
+        "-3/2"
+      ],
+      "B": [
+        "23/2",
+        "18",
+        "51/2"
+      ],
+      "peak_abs": [
+        "23/2",
+        "51/2"
+      ],
+      "state": "PAPER_REACTIONS"
+    },
+    "end_overhang": {
+      "A": [
+        "-6",
+        "-6",
+        "-6"
+      ],
+      "B": [
+        "18",
+        "18",
+        "18"
+      ],
+      "peak_abs": [
+        "6",
+        "18"
+      ],
+      "state": "PAPER_REACTIONS"
+    },
+    "inside": {
+      "A": [
+        "6",
+        "6",
+        "6"
+      ],
+      "B": [
+        "6",
+        "6",
+        "6"
+      ],
+      "peak_abs": [
+        "6",
+        "6"
+      ],
+      "state": "PAPER_REACTIONS"
+    },
+    "invalid_range": {
+      "state": "LOAD_INPUT_REJECT"
+    },
+    "left_extreme": {
+      "A": [
+        "21",
+        "21",
+        "21"
+      ],
+      "B": [
+        "-9",
+        "-9",
+        "-9"
+      ],
+      "peak_abs": [
+        "21",
+        "9"
+      ],
+      "state": "PAPER_REACTIONS"
+    },
+    "pure_couple": {
+      "A": [
+        "2",
+        "2",
+        "2"
+      ],
+      "B": [
+        "-2",
+        "-2",
+        "-2"
+      ],
+      "peak_abs": [
+        "2",
+        "2"
+      ],
+      "state": "PAPER_REACTIONS"
+    },
+    "unknown_arm": {
+      "state": "MISSING_LOAD_EVIDENCE"
+    },
+    "up_only_model": {
+      "A": [
+        "-6",
+        "-6",
+        "-6"
+      ],
+      "B": [
+        "18",
+        "18",
+        "18"
+      ],
+      "peak_abs": [
+        "6",
+        "18"
+      ],
+      "state": "CONTACT_UNPROVEN"
+    },
+    "wide_keep_force_coordinate": {
+      "A": [
+        "3",
+        "3",
+        "3"
+      ],
+      "B": [
+        "9",
+        "9",
+        "9"
+      ],
+      "peak_abs": [
+        "3",
+        "9"
+      ],
+      "state": "PAPER_REACTIONS"
+    },
+    "wide_keep_overhang": {
+      "A": [
+        "-3",
+        "-3",
+        "-3"
+      ],
+      "B": [
+        "15",
+        "15",
+        "15"
+      ],
+      "peak_abs": [
+        "3",
+        "15"
+      ],
+      "state": "PAPER_REACTIONS"
+    },
+    "wrong_frame": {
+      "state": "CONTEXT_REJECT"
+    },
+    "zero_span": {
+      "state": "DEGENERATE_SPAN"
+    }
+  },
+  "contract": "ARM013-paper-v1",
+  "hardware": "NOT_RUN"
+}

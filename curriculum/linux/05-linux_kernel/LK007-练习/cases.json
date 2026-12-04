@@ -1,0 +1,13 @@
+{
+  "identity": ["paper-7", "tree-2", "build-9"],
+  "host": "x86-64",
+  "target": [64, "little", 183, 1],
+  "compiler": ["fiction cc", "edition-3", "aarch64-linux-gnu"],
+  "cases": {
+    "target": ["64le/183/1", "ok"],
+    "host-leak": ["64le/62/1", "machine-mismatch"],
+    "width": ["32le/183/1", "class-mismatch"],
+    "endian": ["64be/183/1", "endian-mismatch"],
+    "kind": ["64le/183/2", "type-mismatch"]
+  }
+}

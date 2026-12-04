@@ -1,0 +1,1 @@
+Synthetic ramdisk role, plain text only.

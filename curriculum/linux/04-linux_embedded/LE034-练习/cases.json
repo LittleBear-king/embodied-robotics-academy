@@ -1,0 +1,287 @@
+{
+  "cases": [
+    {
+      "name": "release",
+      "plan": "release",
+      "supply": [
+        "base",
+        "board",
+        "research",
+        "release"
+      ]
+    },
+    {
+      "name": "quiet",
+      "plan": "quiet",
+      "supply": [
+        "base",
+        "board",
+        "quiet"
+      ]
+    },
+    {
+      "name": "limited",
+      "plan": "limited",
+      "supply": [
+        "limited",
+        "board",
+        "quiet"
+      ]
+    },
+    {
+      "name": "unapproved",
+      "plan": "unapproved",
+      "supply": [
+        "base",
+        "board",
+        "research",
+        "unapproved"
+      ]
+    },
+    {
+      "name": "stale",
+      "plan": "stale",
+      "supply": [
+        "base",
+        "board",
+        "research",
+        "reaffirm",
+        "release"
+      ]
+    },
+    {
+      "name": "reordered",
+      "plan": "release",
+      "supply": [
+        "base",
+        "board",
+        "release",
+        "research"
+      ]
+    },
+    {
+      "name": "same-name-new-bytes",
+      "plan": "release",
+      "supply": [
+        "base",
+        "changed",
+        "research",
+        "release"
+      ]
+    },
+    {
+      "context": [
+        "paper-source-B",
+        "paper-arch",
+        "paper-rules-1"
+      ],
+      "name": "foreign-source",
+      "plan": "quiet",
+      "supply": [
+        "base",
+        "board",
+        "quiet"
+      ]
+    }
+  ],
+  "catalog": {
+    "base": {
+      "name": "base",
+      "replace": {},
+      "writes": {
+        "CORE": "y"
+      }
+    },
+    "board": {
+      "name": "board",
+      "replace": {},
+      "writes": {
+        "BUS": "y",
+        "FS": "y"
+      }
+    },
+    "changed": {
+      "name": "board",
+      "replace": {},
+      "writes": {
+        "BUS": "y",
+        "FS": "m"
+      }
+    },
+    "limited": {
+      "name": "base",
+      "replace": {},
+      "writes": {
+        "CORE": "m"
+      }
+    },
+    "quiet": {
+      "name": "quiet",
+      "replace": {},
+      "writes": {
+        "DIAG": "n"
+      }
+    },
+    "reaffirm": {
+      "name": "reaffirm",
+      "replace": {},
+      "writes": {
+        "DIAG": "m"
+      }
+    },
+    "release": {
+      "name": "release",
+      "replace": {
+        "DIAG": [
+          "research",
+          "m"
+        ]
+      },
+      "writes": {
+        "DIAG": "n"
+      }
+    },
+    "research": {
+      "name": "research",
+      "replace": {},
+      "writes": {
+        "DIAG": "m"
+      }
+    },
+    "unapproved": {
+      "name": "release",
+      "replace": {},
+      "writes": {
+        "DIAG": "n"
+      }
+    }
+  },
+  "context": [
+    "paper-source-A",
+    "paper-arch",
+    "paper-rules-1"
+  ],
+  "plans": {
+    "limited": {
+      "context": [
+        "paper-source-A",
+        "paper-arch",
+        "paper-rules-1"
+      ],
+      "steps": [
+        [
+          "base",
+          "744e39ca3bd0b02cba42488a2b16296995cf47ca36e3357b29aeceb1379d819a"
+        ],
+        [
+          "board",
+          "14137dc5fe3a6df9fcc642a8b7dee67dc9f7e8c33282ec039ac81d46482ec6f9"
+        ],
+        [
+          "quiet",
+          "f01f8f20ab0fe10d8c60782698ebbd121c86e62eadfcc945254ac0f7dd49364a"
+        ]
+      ]
+    },
+    "quiet": {
+      "context": [
+        "paper-source-A",
+        "paper-arch",
+        "paper-rules-1"
+      ],
+      "steps": [
+        [
+          "base",
+          "c6fda67771bc729e2246bfe76eb35501b4cc2d1228730e672b652b0170503660"
+        ],
+        [
+          "board",
+          "14137dc5fe3a6df9fcc642a8b7dee67dc9f7e8c33282ec039ac81d46482ec6f9"
+        ],
+        [
+          "quiet",
+          "f01f8f20ab0fe10d8c60782698ebbd121c86e62eadfcc945254ac0f7dd49364a"
+        ]
+      ]
+    },
+    "release": {
+      "context": [
+        "paper-source-A",
+        "paper-arch",
+        "paper-rules-1"
+      ],
+      "steps": [
+        [
+          "base",
+          "c6fda67771bc729e2246bfe76eb35501b4cc2d1228730e672b652b0170503660"
+        ],
+        [
+          "board",
+          "14137dc5fe3a6df9fcc642a8b7dee67dc9f7e8c33282ec039ac81d46482ec6f9"
+        ],
+        [
+          "research",
+          "e182c4cfe0d28947356ce7441026ca2226d38c2e52ab0c2ebbc0714de9ade76e"
+        ],
+        [
+          "release",
+          "65eea60a1173e82da5ad41a036deb5f949996f0292a9bcfd5b5e8c0b7951c861"
+        ]
+      ]
+    },
+    "stale": {
+      "context": [
+        "paper-source-A",
+        "paper-arch",
+        "paper-rules-1"
+      ],
+      "steps": [
+        [
+          "base",
+          "c6fda67771bc729e2246bfe76eb35501b4cc2d1228730e672b652b0170503660"
+        ],
+        [
+          "board",
+          "14137dc5fe3a6df9fcc642a8b7dee67dc9f7e8c33282ec039ac81d46482ec6f9"
+        ],
+        [
+          "research",
+          "e182c4cfe0d28947356ce7441026ca2226d38c2e52ab0c2ebbc0714de9ade76e"
+        ],
+        [
+          "reaffirm",
+          "a1f79ce143742c566642c050bf614fdc81529e47794b6b215a8b275f8c2599ae"
+        ],
+        [
+          "release",
+          "65eea60a1173e82da5ad41a036deb5f949996f0292a9bcfd5b5e8c0b7951c861"
+        ]
+      ]
+    },
+    "unapproved": {
+      "context": [
+        "paper-source-A",
+        "paper-arch",
+        "paper-rules-1"
+      ],
+      "steps": [
+        [
+          "base",
+          "c6fda67771bc729e2246bfe76eb35501b4cc2d1228730e672b652b0170503660"
+        ],
+        [
+          "board",
+          "14137dc5fe3a6df9fcc642a8b7dee67dc9f7e8c33282ec039ac81d46482ec6f9"
+        ],
+        [
+          "research",
+          "e182c4cfe0d28947356ce7441026ca2226d38c2e52ab0c2ebbc0714de9ade76e"
+        ],
+        [
+          "release",
+          "0ff9fb52ac189cca2ed926ad6960528ffc9c332d418d920c8baa726485a7db14"
+        ]
+      ]
+    }
+  }
+}

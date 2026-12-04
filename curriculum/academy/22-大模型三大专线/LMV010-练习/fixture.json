@@ -1,0 +1,9 @@
+[
+ {"id":"a","identity":"same","modalities":"complete","clock":"common","lag":[5,12]},
+ {"id":"b","identity":"different","modalities":"complete","clock":"common","lag":[6,9]},
+ {"id":"c","identity":"same","modalities":"missing","clock":"unknown","lag":null},
+ {"id":"d","identity":"same","modalities":"complete","clock":"unknown","lag":null},
+ {"id":"e","identity":"same","modalities":"complete","clock":"common","lag":[12,14]},
+ {"id":"f","identity":"unknown","modalities":"complete","clock":"common","lag":[6,9]},
+ {"id":"g","identity":"same","modalities":"complete","clock":"common","lag":[-2,4]}
+]

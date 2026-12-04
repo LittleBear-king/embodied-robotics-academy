@@ -1,0 +1,13 @@
+/dts-v1/;
+/plugin/;
+/ {
+    fragment@0 {
+        target-path = "/scene";
+        __overlay__ {
+            paper,mode = "marked";
+            note {
+                paper,text = "review";
+            };
+        };
+    };
+};

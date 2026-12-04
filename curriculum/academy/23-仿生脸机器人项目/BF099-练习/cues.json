@@ -1,0 +1,1 @@
+{"bundle":"paper-face-v1","period":"one-paper-slot","units":"integer-proxy","actions":[{"id":"smile","target":"mouth","values":[0,2,4,2,0]},{"id":"blink","target":"lid","values":[0,3,0]}]}

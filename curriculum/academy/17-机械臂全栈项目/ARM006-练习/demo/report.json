@@ -1,0 +1,240 @@
+{
+  "cases": {
+    "bad_uncertainty": {
+      "state": "UNCERTAINTY_REJECT"
+    },
+    "duplicate_point": {
+      "state": "INVENTORY_REJECT"
+    },
+    "larger_box": {
+      "bounds": {
+        "A": [
+          "17/16",
+          "85/8"
+        ],
+        "B": [
+          "9/8",
+          "105/8"
+        ],
+        "C": [
+          "-4",
+          "-23/8"
+        ]
+      },
+      "coverage_unknown": [],
+      "covered": [
+        "A",
+        "B"
+      ],
+      "excluded": [
+        "C"
+      ],
+      "not_orderable": [
+        [
+          "A",
+          "B"
+        ]
+      ],
+      "state": "PAPER_SCREEN",
+      "strict_dominance": []
+    },
+    "missing_point": {
+      "state": "INVENTORY_REJECT"
+    },
+    "nominal": {
+      "bounds": {
+        "A": [
+          "5",
+          "5"
+        ],
+        "B": [
+          "6",
+          "6"
+        ],
+        "C": [
+          "-4",
+          "-4"
+        ]
+      },
+      "coverage_unknown": [],
+      "covered": [
+        "A",
+        "B"
+      ],
+      "excluded": [
+        "C"
+      ],
+      "not_orderable": [],
+      "state": "PAPER_SCREEN",
+      "strict_dominance": [
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    "straddles_inner": {
+      "bounds": {
+        "A": [
+          "-15/16",
+          "125/8"
+        ],
+        "B": [
+          "-15/16",
+          "153/8"
+        ],
+        "C": [
+          "-4",
+          "-7/8"
+        ]
+      },
+      "coverage_unknown": [
+        "A",
+        "B"
+      ],
+      "covered": [],
+      "excluded": [
+        "C"
+      ],
+      "not_orderable": [],
+      "state": "PAPER_SCREEN",
+      "strict_dominance": []
+    },
+    "usual_box": {
+      "bounds": {
+        "A": [
+          "57/16",
+          "53/8"
+        ],
+        "B": [
+          "33/8",
+          "65/8"
+        ],
+        "C": [
+          "-4",
+          "-31/8"
+        ]
+      },
+      "coverage_unknown": [],
+      "covered": [
+        "A",
+        "B"
+      ],
+      "excluded": [
+        "C"
+      ],
+      "not_orderable": [
+        [
+          "A",
+          "B"
+        ]
+      ],
+      "state": "PAPER_SCREEN",
+      "strict_dominance": []
+    },
+    "wrong_frame": {
+      "state": "FRAME_REJECT"
+    }
+  },
+  "column_order": [
+    "r2_lo",
+    "r2_hi",
+    "margin_lo",
+    "margin_hi",
+    "margin_nominal"
+  ],
+  "contract": "ARM006-paper-v1",
+  "detailed": {
+    "A": {
+      "P": [
+        "121/16",
+        "85/8",
+        "57/16",
+        "53/8",
+        "5"
+      ],
+      "Q": [
+        "361/16",
+        "221/8",
+        "297/16",
+        "189/8",
+        "21"
+      ],
+      "R": [
+        "241/8",
+        "305/8",
+        "207/8",
+        "30",
+        "30"
+      ],
+      "S": [
+        "137/8",
+        "185/8",
+        "105/8",
+        "153/8",
+        "16"
+      ]
+    },
+    "B": {
+      "P": [
+        "65/8",
+        "97/8",
+        "33/8",
+        "65/8",
+        "6"
+      ],
+      "Q": [
+        "185/8",
+        "233/8",
+        "153/8",
+        "201/8",
+        "22"
+      ],
+      "R": [
+        "205/8",
+        "261/8",
+        "173/8",
+        "229/8",
+        "25"
+      ],
+      "S": [
+        "85/8",
+        "125/8",
+        "53/8",
+        "93/8",
+        "9"
+      ]
+    },
+    "C": {
+      "P": [
+        "0",
+        "1/8",
+        "-4",
+        "-31/8",
+        "-4"
+      ],
+      "Q": [
+        "49/16",
+        "41/8",
+        "-15/16",
+        "9/8",
+        "0"
+      ],
+      "R": [
+        "85/8",
+        "125/8",
+        "53/8",
+        "93/8",
+        "9"
+      ],
+      "S": [
+        "117/8",
+        "157/8",
+        "85/8",
+        "125/8",
+        "13"
+      ]
+    }
+  },
+  "hardware": "NOT_RUN"
+}

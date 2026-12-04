@@ -1,0 +1,29 @@
+{
+  "next_hypothesis": {
+    "design": "new unseen groups; freeze IDs before viewing; pair all planned cases",
+    "guards": "absolute known sync count no lower; no baseline-known sync lost; no new known shape/style failures; invariant case identities",
+    "primary": "at least two fewer known sync failures on common audio-gap cases",
+    "unknown_rule": "missing or conflicting protocol/identity blocks conclusion",
+    "version": "FUTURE-1, not evaluated"
+  },
+  "origin": "synthetic-symbolic-only",
+  "scope": "nine fictional holdout cases; no real people, audio, video or device",
+  "splits": {
+    "development": [
+      "D1",
+      "D2"
+    ],
+    "holdout": [
+      "G1",
+      "G2",
+      "G3",
+      "G4",
+      "G5"
+    ]
+  },
+  "thresholds": {
+    "shape": 1,
+    "style": 1,
+    "sync": 2
+  }
+}

@@ -1,0 +1,12 @@
+{
+ "capacity":2,
+ "cases":[
+  {"id":"base-a","group":"regression","input":[1,1],"expected":"ok"},
+  {"id":"base-b","group":"regression","input":[0,1],"expected":"ok"},
+  {"id":"edge-zero","group":"boundary","input":[0],"expected":"ok"},
+  {"id":"stress-one","group":"pressure","input":[1,1,1],"expected":"capacity"},
+  {"id":"stress-two","group":"pressure","input":[1,1,1,1],"expected":"capacity"},
+  {"id":"drained","group":"boundary","input":[1,-1,1],"expected":"ok"}
+ ],
+ "modes":{"baseline":{},"same-count-wrong-gate":{"stress-one":[1,1,2]}}
+}

@@ -1,0 +1,5 @@
+paper-replay-v1
+input=events.csv
+offset=mouth-audio
+missing=exclude-from-offset-only
+output=metrics.csv

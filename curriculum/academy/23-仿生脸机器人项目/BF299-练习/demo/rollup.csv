@@ -1,0 +1,5 @@
+reading,planned,pass,fail,unknown,known_pass_fraction
+before_author,9,5,2,2,5/7
+before_reviewer,9,3,4,2,3/7
+after_author,9,5,2,2,5/7
+after_reviewer,9,5,2,2,5/7

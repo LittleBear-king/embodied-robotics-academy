@@ -1,0 +1,10 @@
+[
+ ["normal",["desk","note"],[["validate","round-a",null,null],["stage","round-a","desk","ok"],["stage","round-a","note","ok"],["commit","round-a",null,"observed"],["cleanup","round-a","note","released"],["cleanup","round-a","desk","released"]],[[["VALIDATED","OK"],["STAGING","OK"],["STAGING","OK"],["ACTIVE","OK"],["CLEANING","RECEIPT"],["CLEAN","RECEIPT"]],[],["note","desk"],["root"]]],
+ ["wrong-parent-order",["note","desk"],[["validate","round-a",null,null]],[[["NEW","PLAN"]],[],[],["root"]]],
+ ["duplicate-target",["desk","desk"],[["validate","round-a",null,null]],[[["NEW","PLAN"]],[],[],["root"]]],
+ ["outside",["external"],[["validate","round-a",null,null]],[[["NEW","PLAN"]],[],[],["root"]]],
+ ["partial-prefix",["desk","note","side"],[["validate","round-a",null,null],["stage","round-a","desk","ok"],["stage","round-a","note","failed"],["commit","round-a",null,"observed"],["cleanup","round-a","note","released"],["cleanup","round-a","desk","released"]],[[["VALIDATED","OK"],["STAGING","OK"],["PARTIAL","STAGE_ERROR"],["PARTIAL","ORDER"],["PARTIAL","ORDER"],["CLEAN","RECEIPT"]],[],["desk"],["root"]]],
+ ["not-observed",["side"],[["validate","round-a",null,null],["stage","round-a","side","ok"],["commit","round-a",null,null]],[[["VALIDATED","OK"],["STAGING","OK"],["STAGING","EVIDENCE"]],["side"],[],["root"]]],
+ ["wrong-cleanup",["desk","note"],[["validate","round-a",null,null],["stage","round-a","desk","ok"],["stage","round-a","note","ok"],["cleanup","round-a","desk","released"],["cleanup","old","note","released"],["cleanup","round-a","note",null]],[[["VALIDATED","OK"],["STAGING","OK"],["STAGING","OK"],["STAGING","ORDER"],["STAGING","IDENTITY"],["STAGING","EVIDENCE"]],["desk","note"],[],["root"]]],
+ ["empty-is-evidence",[],[["validate","round-a",null,null],["cleanup","round-a",null,"released"]],[[["VALIDATED","OK"],["CLEAN","EMPTY_RECEIPT"]],[],[],["root"]]]
+]

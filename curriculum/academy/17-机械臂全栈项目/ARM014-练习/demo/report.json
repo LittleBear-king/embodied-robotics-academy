@@ -1,0 +1,90 @@
+{
+  "cases": {
+    "clamp_not_added_as_branch": {
+      "state": "FLOW_INPUT_REJECT"
+    },
+    "clamp_or_pilot_not_a_path": {
+      "state": "NO_DECLARED_TORSION_PATH"
+    },
+    "contact_unproven": {
+      "state": "PATH_EVIDENCE_UNKNOWN"
+    },
+    "duplicate": {
+      "state": "INVENTORY_REJECT"
+    },
+    "face_only": {
+      "capacity": "NOT_CHECKED",
+      "endpoint": 8,
+      "excluded_roles": {
+        "clamp": "clamping",
+        "pilot": "locating"
+      },
+      "state": "PAPER_FLOW_CONSERVED",
+      "torsion_flow": {
+        "face": 8,
+        "shaft": 8
+      }
+    },
+    "feature_only": {
+      "capacity": "NOT_CHECKED",
+      "endpoint": 8,
+      "excluded_roles": {
+        "clamp": "clamping",
+        "pilot": "locating"
+      },
+      "state": "PAPER_FLOW_CONSERVED",
+      "torsion_flow": {
+        "feature": 8,
+        "shaft": 8
+      }
+    },
+    "guess_from_missing_flow": {
+      "state": "FLOW_EVIDENCE_UNKNOWN"
+    },
+    "parallel_double_count": {
+      "state": "TORQUE_BALANCE_REJECT"
+    },
+    "parallel_known_2_6": {
+      "capacity": "NOT_CHECKED",
+      "endpoint": 8,
+      "excluded_roles": {
+        "clamp": "clamping",
+        "pilot": "locating"
+      },
+      "state": "PAPER_FLOW_CONSERVED",
+      "torsion_flow": {
+        "face": 2,
+        "feature": 6,
+        "shaft": 8
+      }
+    },
+    "parallel_known_6_2": {
+      "capacity": "NOT_CHECKED",
+      "endpoint": 8,
+      "excluded_roles": {
+        "clamp": "clamping",
+        "pilot": "locating"
+      },
+      "state": "PAPER_FLOW_CONSERVED",
+      "torsion_flow": {
+        "face": 6,
+        "feature": 2,
+        "shaft": 8
+      }
+    },
+    "parallel_unknown": {
+      "state": "DISTRIBUTION_UNKNOWN"
+    },
+    "pilot_mislabelled": {
+      "state": "ROLE_CONFLICT"
+    },
+    "unproven_button": {
+      "state": "FLOW_INPUT_REJECT"
+    },
+    "wrong_revision": {
+      "state": "REFERENCE_REJECT"
+    }
+  },
+  "contract": "ARM014-paper-v1",
+  "hardware": "NOT_RUN"
+}

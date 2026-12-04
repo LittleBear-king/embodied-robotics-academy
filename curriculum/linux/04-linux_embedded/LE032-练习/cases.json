@@ -1,0 +1,11 @@
+{
+  "base":{"bus":"y","power":"y","codec":"m","reveal":true,"quiet":false,"fast":false,"request":null},
+  "cases":[
+    {"name":"request-y","before":{},"after":{"request":"y"}},
+    {"name":"power-off","before":{},"after":{"power":"n"}},
+    {"name":"priority","before":{"fast":true},"after":{"fast":true,"quiet":true}},
+    {"name":"hidden-request","before":{"fast":true,"reveal":false},"after":{"fast":true,"reveal":false,"request":"n"}},
+    {"name":"different-origin-only","before":{"bus":"m","fast":true},"after":{"bus":"m","fast":true,"request":"y"}},
+    {"name":"explicit-off","before":{"fast":true},"after":{"fast":true,"request":"n"}}
+  ]
+}

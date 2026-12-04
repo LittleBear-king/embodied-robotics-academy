@@ -1,0 +1,9 @@
+{
+ "key":["paper-kernel","config-q","image-f","boot-2"],
+ "items":{"indexer":{"level":2},"meter":{"level":5,"needs":["index","indexer"]}},
+ "records":[
+  ["indexer","start",10,null],["indexer","return",20,0],
+  ["index","ready",30,"indexer"],
+  ["meter","start",40,null],["meter","return",50,0]
+ ]
+}

@@ -1,0 +1,253 @@
+{
+  "cards": {
+    "checkpoint_origin": {
+      "bytes_hex": "02000000ffffffff",
+      "encoding": "i32-le",
+      "optimizer": "zero",
+      "order": [
+        "bias",
+        "gain"
+      ],
+      "origin": "resume",
+      "seed": 7,
+      "sha256": "05a38ce0e7c0669349f922173148afb07968d00b6ab677d4d121a1671d2215a2",
+      "shape": [
+        2
+      ],
+      "stream": "init-only-v1"
+    },
+    "different_seed_same_payload": {
+      "bytes_hex": "02000000ffffffff",
+      "encoding": "i32-le",
+      "optimizer": "zero",
+      "order": [
+        "bias",
+        "gain"
+      ],
+      "origin": "fresh",
+      "seed": 9,
+      "sha256": "05a38ce0e7c0669349f922173148afb07968d00b6ab677d4d121a1671d2215a2",
+      "shape": [
+        2
+      ],
+      "stream": "init-only-v1"
+    },
+    "identical": {
+      "bytes_hex": "02000000ffffffff",
+      "encoding": "i32-le",
+      "optimizer": "zero",
+      "order": [
+        "bias",
+        "gain"
+      ],
+      "origin": "fresh",
+      "seed": 7,
+      "sha256": "05a38ce0e7c0669349f922173148afb07968d00b6ab677d4d121a1671d2215a2",
+      "shape": [
+        2
+      ],
+      "stream": "init-only-v1"
+    },
+    "offset_stream_changed_values": {
+      "bytes_hex": "0100000002000000",
+      "encoding": "i32-le",
+      "optimizer": "zero",
+      "order": [
+        "bias",
+        "gain"
+      ],
+      "origin": "fresh",
+      "seed": 7,
+      "sha256": "34fb5c825de7ca4aea6e712f19d439c1da0c92c37b423936c5f618545ca4fa1f",
+      "shape": [
+        2
+      ],
+      "stream": "advance-v1"
+    },
+    "other_endian": {
+      "bytes_hex": "00000002ffffffff",
+      "encoding": "i32-be",
+      "optimizer": "zero",
+      "order": [
+        "bias",
+        "gain"
+      ],
+      "origin": "fresh",
+      "seed": 7,
+      "sha256": "dcbc8a96b332d7b2b126d401d47d72c1daf86ddd7102704c197ee0a8ac66d034",
+      "shape": [
+        2
+      ],
+      "stream": "init-only-v1"
+    },
+    "restored_optimizer": {
+      "bytes_hex": "02000000ffffffff",
+      "encoding": "i32-le",
+      "optimizer": "retained",
+      "order": [
+        "bias",
+        "gain"
+      ],
+      "origin": "fresh",
+      "seed": 7,
+      "sha256": "05a38ce0e7c0669349f922173148afb07968d00b6ab677d4d121a1671d2215a2",
+      "shape": [
+        2
+      ],
+      "stream": "init-only-v1"
+    },
+    "same_seed_same_stream_other_bytes": {
+      "bytes_hex": "ffffffff02000000",
+      "encoding": "i32-le",
+      "optimizer": "zero",
+      "order": [
+        "bias",
+        "gain"
+      ],
+      "origin": "fresh",
+      "seed": 7,
+      "sha256": "baa856a945932888a0ab188dede7e3f62f1c4cbdf3277ef9c8bf6dea9c43f424",
+      "shape": [
+        2
+      ],
+      "stream": "init-only-v1"
+    },
+    "same_values_other_order": {
+      "bytes_hex": "02000000ffffffff",
+      "encoding": "i32-le",
+      "optimizer": "zero",
+      "order": [
+        "gain",
+        "bias"
+      ],
+      "origin": "fresh",
+      "seed": 7,
+      "sha256": "05a38ce0e7c0669349f922173148afb07968d00b6ab677d4d121a1671d2215a2",
+      "shape": [
+        2
+      ],
+      "stream": "init-only-v1"
+    }
+  },
+  "comparisons": {
+    "checkpoint_origin": {
+      "differences": [
+        "origin"
+      ],
+      "initial_package_match": false,
+      "same_bytes": true,
+      "same_seed": true,
+      "same_stream": true
+    },
+    "different_seed_same_payload": {
+      "differences": [],
+      "initial_package_match": true,
+      "same_bytes": true,
+      "same_seed": false,
+      "same_stream": true
+    },
+    "identical": {
+      "differences": [],
+      "initial_package_match": true,
+      "same_bytes": true,
+      "same_seed": true,
+      "same_stream": true
+    },
+    "offset_stream_changed_values": {
+      "differences": [
+        "sha256"
+      ],
+      "initial_package_match": false,
+      "same_bytes": false,
+      "same_seed": true,
+      "same_stream": false
+    },
+    "other_endian": {
+      "differences": [
+        "encoding",
+        "sha256"
+      ],
+      "initial_package_match": false,
+      "same_bytes": false,
+      "same_seed": true,
+      "same_stream": true
+    },
+    "restored_optimizer": {
+      "differences": [
+        "optimizer"
+      ],
+      "initial_package_match": false,
+      "same_bytes": true,
+      "same_seed": true,
+      "same_stream": true
+    },
+    "same_seed_same_stream_other_bytes": {
+      "differences": [
+        "sha256"
+      ],
+      "initial_package_match": false,
+      "same_bytes": false,
+      "same_seed": true,
+      "same_stream": true
+    },
+    "same_values_other_order": {
+      "differences": [
+        "order"
+      ],
+      "initial_package_match": false,
+      "same_bytes": true,
+      "same_seed": true,
+      "same_stream": true
+    }
+  },
+  "grid": {
+    "-2,-1": [
+      6,
+      5
+    ],
+    "-2,0": [
+      5,
+      4
+    ],
+    "-2,1": [
+      4,
+      3
+    ],
+    "0,-1": [
+      12,
+      11
+    ],
+    "0,0": [
+      11,
+      10
+    ],
+    "0,1": [
+      10,
+      9
+    ],
+    "2,-1": [
+      18,
+      17
+    ],
+    "2,0": [
+      17,
+      16
+    ],
+    "2,1": [
+      16,
+      15
+    ]
+  },
+  "scope": "synthetic-init-cards-only",
+  "scores": {
+    "A_high": 18,
+    "A_low": 4,
+    "B_high": 17,
+    "B_low": 3,
+    "paired_differences": [
+      1,
+      1
+    ],
+    "unmatched_A_low_vs_B_high": -13
+  }
+}

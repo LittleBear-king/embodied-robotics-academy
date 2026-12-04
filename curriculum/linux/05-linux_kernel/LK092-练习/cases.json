@@ -1,0 +1,66 @@
+{
+  "recipe": {
+    "identity": [
+      "源甲",
+      "配方乙",
+      "工具纸",
+      "配置灰"
+    ],
+    "environment": "虚构交付甲",
+    "roots": [
+      "入口"
+    ],
+    "graph": {
+      "入口": [
+        "解释"
+      ],
+      "解释": [
+        "单位"
+      ],
+      "单位": [],
+      "备用": []
+    },
+    "pinned": {
+      "入口": "61bae9852cfd0685de96d7d6249b13e0add203407b014e21015eda75b49357cd",
+      "解释": "c3856458972fd48627fe17f769e64b9ba0e44b3e2063f100e46d4acafe42bf90",
+      "单位": "ba7df6ffd785019bfb3b888ec197cc5d28c5d8a6bac2255420103925698b3744"
+    },
+    "requires": {
+      "arch": "纸甲",
+      "abi": "接口乙",
+      "loader": "方式灰"
+    }
+  },
+  "bundle": {
+    "identity": [
+      "源甲",
+      "配方乙",
+      "工具纸",
+      "配置灰"
+    ],
+    "environment": "虚构交付甲",
+    "attachments": {
+      "入口": {
+        "text": "虚构入口",
+        "digest": "61bae9852cfd0685de96d7d6249b13e0add203407b014e21015eda75b49357cd"
+      },
+      "解释": {
+        "text": "纸面规则",
+        "digest": "c3856458972fd48627fe17f769e64b9ba0e44b3e2063f100e46d4acafe42bf90"
+      },
+      "单位": {
+        "text": "逻辑格",
+        "digest": "ba7df6ffd785019bfb3b888ec197cc5d28c5d8a6bac2255420103925698b3744"
+      }
+    }
+  },
+  "target": {
+    "environment": "虚构交付甲",
+    "witness": true,
+    "provides": {
+      "arch": "纸甲",
+      "abi": "接口乙",
+      "loader": "方式灰"
+    }
+  }
+}

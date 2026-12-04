@@ -1,0 +1,47 @@
+{
+  "connector_is_not_a_drive": {
+    "camera_is_actuator": false,
+    "left_drive_reaches_plate": false,
+    "paper_paths_complete": false,
+    "plate_has_optic_readout": true,
+    "plate_has_support_to_mount": true,
+    "right_drive_reaches_plate": true,
+    "yaw_drive_reaches_carrier": true
+  },
+  "mislabelled_camera": {
+    "camera_is_actuator": true,
+    "left_drive_reaches_plate": true,
+    "paper_paths_complete": false,
+    "plate_has_optic_readout": true,
+    "plate_has_support_to_mount": true,
+    "right_drive_reaches_plate": true,
+    "yaw_drive_reaches_carrier": true
+  },
+  "missing_rod": {
+    "camera_is_actuator": false,
+    "left_drive_reaches_plate": false,
+    "paper_paths_complete": false,
+    "plate_has_optic_readout": true,
+    "plate_has_support_to_mount": true,
+    "right_drive_reaches_plate": true,
+    "yaw_drive_reaches_carrier": true
+  },
+  "reference": {
+    "camera_is_actuator": false,
+    "left_drive_reaches_plate": true,
+    "paper_paths_complete": true,
+    "plate_has_optic_readout": true,
+    "plate_has_support_to_mount": true,
+    "right_drive_reaches_plate": true,
+    "yaw_drive_reaches_carrier": true
+  },
+  "support_missing": {
+    "camera_is_actuator": false,
+    "left_drive_reaches_plate": true,
+    "paper_paths_complete": false,
+    "plate_has_optic_readout": true,
+    "plate_has_support_to_mount": false,
+    "right_drive_reaches_plate": true,
+    "yaw_drive_reaches_carrier": true
+  }
+}

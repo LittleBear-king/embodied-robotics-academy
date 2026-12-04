@@ -1,0 +1,6 @@
+{
+ "parent":{"round":4,"policy":"NORMAL","nice":-3,"affinity":[0,2],"spent":19,"reset_on_fork":false},
+ "fork":4,
+ "first":{"parent":5,"child":7},
+ "modes":{"ordinary":false,"reset":true}
+}

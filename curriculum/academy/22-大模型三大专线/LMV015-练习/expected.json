@@ -1,0 +1,11 @@
+{
+  "same_host_stamp": true,
+  "exposure_gap_ms": [
+    1,
+    1
+  ],
+  "timing_status": "outside",
+  "raw_disparity": 1,
+  "naive_depth": "20",
+  "certified_by_this_gate": false
+}

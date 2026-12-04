@@ -1,0 +1,25 @@
+{
+  "revision": "paper-2",
+  "round": "run-a",
+  "phase": "work",
+  "declarations": {
+    "gate": {"pad": "A", "mux": "gpio", "direction": "out", "polarity": "low", "drive": "push-pull", "logical": 1},
+    "lamp": {"pad": "B", "mux": "gpio", "direction": "out", "polarity": "high", "drive": "push-pull", "logical": 1},
+    "notice": {"pad": "C", "mux": "gpio", "direction": "out", "polarity": "low", "drive": "open-drain", "logical": 0},
+    "sense": {"pad": "D", "mux": "gpio", "direction": "in", "polarity": "low"},
+    "stream": {"pad": "E", "mux": "serial", "direction": "out", "polarity": "low", "drive": "push-pull", "logical": 1},
+    "unseen": {"pad": "F", "mux": "gpio", "direction": "in", "polarity": "high"},
+    "mismatch": {"pad": "G", "mux": "gpio", "direction": "out", "polarity": "low", "drive": "push-pull", "logical": 1}
+  },
+  "observations": [
+    ["paper-2", "run-a", "work", "A", "pad", "low"],
+    ["paper-2", "run-a", "work", "B", "pad", "high"],
+    ["paper-2", "run-a", "work", "C", "pad", "high"],
+    ["paper-2", "run-a", "work", "D", "pad", "low"],
+    ["paper-2", "run-a", "work", "E", "pad", "high"],
+    ["paper-2", "run-b", "work", "F", "pad", "high"],
+    ["paper-2", "run-a", "sleep", "F", "pad", "high"],
+    ["paper-2", "run-a", "work", "F", "peer", "high"],
+    ["paper-2", "run-a", "work", "G", "pad", "high"]
+  ]
+}

@@ -1,0 +1,7 @@
+[
+ {"clip":"a0","origin":"sim-01","episode":"alpha","split":"train","start":0,"poses":[[0,1],[2,3],[4,5]]},
+ {"clip":"a1","origin":"sim-01","episode":"alpha","split":"test","start":2,"poses":[[4,5],[6,7]]},
+ {"clip":"a2","origin":"sim-01","episode":"alpha","split":"test","start":8,"poses":[[12,13],[14,15]]},
+ {"clip":"b0","origin":"sim-02","episode":"beta","split":"test","start":0,"poses":[[2,3],[9,10]]},
+ {"clip":"c0","origin":"sim-03","episode":"gamma","split":"train","start":0,"poses":[[4,5],[20,21]]}
+]

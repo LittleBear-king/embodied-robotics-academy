@@ -1,0 +1,6 @@
+draft,fixture,findings,result
+W01,matched,0,paper_contract_pass
+W02,early_speech,3,hold
+W03,false_recovery,2,hold
+W04,stale_generation,1,hold
+W05,missing_lip_receipt,1,hold

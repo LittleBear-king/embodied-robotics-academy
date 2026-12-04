@@ -1,0 +1,26 @@
+{
+  "scope": "SYNTHETIC-NO-ENDPOINTS",
+  "window": {"id":"W0", "ticks":8, "unit":"work_per_window"},
+  "nodes":["SA","SB","R","ZA","ZB"],
+  "ports":[
+    ["sa","SA","tx"],["sb","SB","tx"],
+    ["ria","R","rx"],["rib","R","rx"],["roa","R","tx"],["rob","R","tx"],
+    ["za","ZA","rx"],["zb","ZB","rx"]
+  ],
+  "transits":[["ria","roa"],["rib","rob"]],
+  "edges":[
+    ["A0","sa","ria","feedA",1],["B0","sb","rib","feedB",1],
+    ["A1","roa","za","branchA",1],["B1","rob","zb","branchB",1]
+  ],
+  "routes":[["A","sa","za",["A0","A1"],3],["B","sb","zb",["B0","B1"],3]],
+  "topologies":{
+    "shared":[["feedA",8],["feedB",8],["shared",4]],
+    "split":[["feedA",8],["feedB",8],["left",4],["right",4]],
+    "unknown":[["feedA",8],["feedB",8],["shared",null]]
+  },
+  "backing":{
+    "shared":{"branchA":"shared","branchB":"shared"},
+    "split":{"branchA":"left","branchB":"right"},
+    "unknown":{"branchA":"shared","branchB":"shared"}
+  }
+}

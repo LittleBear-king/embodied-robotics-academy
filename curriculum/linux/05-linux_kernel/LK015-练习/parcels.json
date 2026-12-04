@@ -1,0 +1,11 @@
+{
+ "identity":["desk-board","rev-f","kernel-3","round-4","attempt-a"],
+ "candidate":{"edition":"tree-p","part":"sensor","value":"leaf"},
+ "reference":"blue-tag",
+ "rows":[
+  ["select",10,{"edition":"tree-p"}],
+  ["handoff",20,{"reference":"blue-tag","edition":"tree-p"}],
+  ["early",30,{"reference":"blue-tag","edition":"tree-p","chosen":"leaf"}],
+  ["online",40,{"edition":"tree-p","node":"sensor","value":"leaf"}]
+ ]
+}

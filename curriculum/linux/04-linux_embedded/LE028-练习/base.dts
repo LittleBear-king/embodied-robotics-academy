@@ -1,0 +1,11 @@
+/dts-v1/;
+/ {
+    model = "Desk model";
+    scene {
+        paper,mode = "plain";
+        paper,keep = "fixed";
+    };
+    margin {
+        paper,mark = "outside";
+    };
+};

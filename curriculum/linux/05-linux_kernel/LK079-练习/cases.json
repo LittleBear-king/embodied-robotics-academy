@@ -1,0 +1,8 @@
+{
+ "device":"甲", "epoch":7,
+ "events":[["submit","甲",7,"青"],["begin","甲",7,"detach"],
+ ["submit","甲",7,"白"],["quiesce","甲",7,true],["finish","甲",6,"青"],
+ ["finish","甲",7,"青"],["quiesce","甲",7,true],["release","甲",7,true],
+ ["unbind","甲",7,true],["probe","甲",8,true],["finish","甲",7,"青"],
+ ["publish","甲",8,true],["submit","甲",8,"青"]]
+}

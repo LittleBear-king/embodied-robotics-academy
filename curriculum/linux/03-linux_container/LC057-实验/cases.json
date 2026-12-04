@@ -1,0 +1,9 @@
+[
+ {"name":"early","events":[["cancel"],["dispatch"],["cancel"]],"expect":[["skipped","skipped","skipped"],[0,0,0],["different","different","different"]]},
+ {"name":"late-success","events":[["dispatch"],["dispatch"],["cancel"],["dispatch"],["result","a",1,"ok"]],"expect":[["matched","inflight","skipped"],[1,1,0],["equal","unknown","different"]]},
+ {"name":"late-failure","events":[["dispatch"],["cancel"],["result","a",1,"retryable"],["dispatch"]],"expect":[["cancelled-retry","skipped","skipped"],[1,0,0],["different","different","different"]]},
+ {"name":"retry-succeeds","events":[["dispatch"],["result","a",1,"retryable"],["dispatch"],["result","a",1,"ok"],["result","a",2,"ok"]],"expect":[["matched","waiting","waiting"],[2,0,0],["equal","different","different"]]},
+ {"name":"limit","events":[["dispatch"],["result","a",1,"retryable"],["dispatch"],["result","a",2,"retryable"],["dispatch"],["result","b",1,"terminal"]],"expect":[["failed","failed","waiting"],[2,1,0],["different","different","different"]]},
+ {"name":"cancel-queued-retry","events":[["dispatch"],["result","a",1,"retryable"],["cancel"],["dispatch"],["result","a",1,"ok"]],"expect":[["cancelled-retry","skipped","skipped"],[1,0,0],["different","different","different"]]},
+ {"name":"after-complete","events":[["dispatch"],["result","a",1,"ok"],["dispatch"],["result","b",1,"ok"],["dispatch"],["result","c",1,"ok"],["cancel"]],"expect":[["matched","matched","matched"],[1,1,1],["equal","equal","equal"]]}
+]

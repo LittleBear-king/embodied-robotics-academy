@@ -1,0 +1,215 @@
+{
+  "split": {
+    "missing": {
+      "fully_disjoint": true,
+      "missing": [
+        "C2"
+      ],
+      "observed_rate": "0",
+      "planned_band": [
+        "0",
+        "1/4"
+      ],
+      "same_plan": true,
+      "shared": {
+        "family": [],
+        "room": [],
+        "station": []
+      },
+      "test": [
+        "C1",
+        "C2",
+        "D1",
+        "D2"
+      ],
+      "train": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ]
+    },
+    "moved": {
+      "fully_disjoint": false,
+      "missing": [],
+      "observed_rate": "0",
+      "planned_band": [
+        "0",
+        "0"
+      ],
+      "same_plan": false,
+      "shared": {
+        "family": [],
+        "room": [
+          "S"
+        ],
+        "station": [
+          "C"
+        ]
+      },
+      "test": [
+        "C1",
+        "D1",
+        "D2"
+      ],
+      "train": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C2"
+      ]
+    },
+    "room": {
+      "fully_disjoint": true,
+      "missing": [],
+      "observed_rate": "1/4",
+      "planned_band": [
+        "1/4",
+        "1/4"
+      ],
+      "same_plan": true,
+      "shared": {
+        "family": [],
+        "room": [],
+        "station": []
+      },
+      "test": [
+        "C1",
+        "C2",
+        "D1",
+        "D2"
+      ],
+      "train": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ]
+    },
+    "row": {
+      "fully_disjoint": false,
+      "missing": [],
+      "observed_rate": "1/2",
+      "planned_band": [
+        "1/2",
+        "1/2"
+      ],
+      "same_plan": false,
+      "shared": {
+        "family": [],
+        "room": [
+          "N",
+          "S"
+        ],
+        "station": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "test": [
+        "A2",
+        "B2",
+        "C2",
+        "D2"
+      ],
+      "train": [
+        "A1",
+        "B1",
+        "C1",
+        "D1"
+      ]
+    },
+    "station": {
+      "fully_disjoint": false,
+      "missing": [],
+      "observed_rate": "0",
+      "planned_band": [
+        "0",
+        "0"
+      ],
+      "same_plan": false,
+      "shared": {
+        "family": [
+          "K"
+        ],
+        "room": [
+          "S"
+        ],
+        "station": []
+      },
+      "test": [
+        "D1",
+        "D2"
+      ],
+      "train": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ]
+    }
+  },
+  "transition": {
+    "negative": {
+      "accepted": false,
+      "after": {
+        "test": [
+          "C1",
+          "C2",
+          "D1",
+          "D2"
+        ],
+        "version": 7
+      },
+      "before": {
+        "test": [
+          "C1",
+          "C2",
+          "D1",
+          "D2"
+        ],
+        "version": 7
+      },
+      "requested": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "valid": true
+    },
+    "positive": {
+      "accepted": true,
+      "after": {
+        "test": [
+          "A1",
+          "A2",
+          "B1",
+          "B2"
+        ],
+        "version": 8
+      },
+      "before": {
+        "test": [
+          "C1",
+          "C2",
+          "D1",
+          "D2"
+        ],
+        "version": 7
+      },
+      "requested": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "valid": true
+    }
+  }
+}

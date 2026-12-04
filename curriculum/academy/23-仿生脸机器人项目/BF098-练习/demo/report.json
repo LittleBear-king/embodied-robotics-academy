@@ -1,0 +1,105 @@
+{
+  "abstract_sha256": "68b95bfe29be87c29497828520e728bdee0a21b0e7b93a49505f28bbb46678bd",
+  "cases": {
+    "cycle": {
+      "state": "CYCLE"
+    },
+    "fiction_eve": {
+      "sources": {
+        "fiction-shot": "PAPER_ALLOWED"
+      },
+      "state": "PAPER_ALLOWED"
+    },
+    "fiction_expiry_boundary": {
+      "sources": {
+        "fiction-shot": "OUTSIDE_TERM"
+      },
+      "state": "PAPER_BLOCKED"
+    },
+    "fiction_unknown_time": {
+      "state": "UNKNOWN_TIME"
+    },
+    "fiction_withdrawal_boundary": {
+      "sources": {
+        "fiction-shot": "WITHDRAWN"
+      },
+      "state": "PAPER_BLOCKED"
+    },
+    "fiction_wrong_channel": {
+      "sources": {
+        "fiction-shot": "SCOPE_DENIED"
+      },
+      "state": "PAPER_BLOCKED"
+    },
+    "fiction_wrong_use": {
+      "sources": {
+        "fiction-shot": "SCOPE_DENIED"
+      },
+      "state": "PAPER_BLOCKED"
+    },
+    "missing_parent": {
+      "state": "UNKNOWN_ORIGIN"
+    },
+    "mixed_denied_withdrawn": {
+      "sources": {
+        "fiction-score": "PAPER_ALLOWED",
+        "fiction-shot": "WITHDRAWN"
+      },
+      "state": "PAPER_BLOCKED"
+    },
+    "selfmade": {
+      "sources": {
+        "paper-cues": "PAPER_ALLOWED",
+        "paper-geometry": "PAPER_ALLOWED"
+      },
+      "state": "PAPER_ALLOWED"
+    },
+    "selfmade_conflicting_geometry": {
+      "sources": {
+        "paper-cues": "PAPER_ALLOWED",
+        "paper-geometry": "AMBIGUOUS_GRANT"
+      },
+      "state": "PAPER_BLOCKED"
+    },
+    "selfmade_expired": {
+      "sources": {
+        "paper-cues": "OUTSIDE_TERM",
+        "paper-geometry": "OUTSIDE_TERM"
+      },
+      "state": "PAPER_BLOCKED"
+    },
+    "selfmade_missing_geometry_grant": {
+      "sources": {
+        "paper-cues": "PAPER_ALLOWED",
+        "paper-geometry": "UNPROVEN_GRANT"
+      },
+      "state": "PAPER_BLOCKED"
+    },
+    "selfmade_wrong_audience": {
+      "sources": {
+        "paper-cues": "SCOPE_DENIED",
+        "paper-geometry": "SCOPE_DENIED"
+      },
+      "state": "PAPER_BLOCKED"
+    }
+  },
+  "cues": [
+    [
+      0,
+      0
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      6,
+      0
+    ]
+  ],
+  "version": "BF098-paper-v1"
+}

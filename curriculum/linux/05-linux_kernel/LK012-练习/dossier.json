@@ -1,0 +1,16 @@
+{
+  "key":["paper-board","rev-d","loader-s","kernel-t","round-1","attempt-2"],
+  "sources":{
+    "defaults":["paper.mode=quiet","paper.stamp=leaf"],
+    "entry":["paper.mode=quiet","paper.tag=desk"]
+  },
+  "ledger":[
+    [0,"defaults",0,"paper.mode=quiet"], [1,"defaults",1,"paper.stamp=leaf"],
+    [2,"entry",0,"paper.mode=quiet"], [3,"entry",1,"paper.tag=desk"]
+  ],
+  "receipts":{
+    "handoff":["paper.mode=quiet","paper.stamp=leaf","paper.mode=quiet","paper.tag=desk"],
+    "capture":["paper.mode=quiet","paper.stamp=leaf","paper.mode=quiet","paper.tag=desk"]
+  },
+  "consumer":{"slot":2,"token":"paper.mode=quiet","outcome":"noted"}
+}

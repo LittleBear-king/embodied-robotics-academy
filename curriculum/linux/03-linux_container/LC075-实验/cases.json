@@ -1,0 +1,10 @@
+{
+  "capacity": 4,
+  "events": [
+    [0,"offer","A",2], [1,"offer","B",1], [2,"offer","C",2],
+    [3,"kick","",0], [4,"used","B",0], [5,"used","A",0],
+    [6,"notify","",0], [7,"offer","D",2],
+    [8,"reclaim","B",0], [9,"reclaim","A",0],
+    [10,"offer","E",2], [11,"used","E",0], [12,"reclaim","E",0]
+  ]
+}

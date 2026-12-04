@@ -1,0 +1,6 @@
+case,train_rows,test_rows,decision
+whole-D,24,8,grouped
+interleaved,16,16,shared-take
+same-source-new-name,32,8,shared-origin
+cropped-test,24,7,incomplete-take
+empty-test,24,0,empty-split

@@ -1,0 +1,9 @@
+asset,grant,parents
+voice,G-V,
+shape,G-S,
+other_shape,G-B,
+cut,,voice
+combo,,cut;shape
+unknown,,
+broken,,ghost
+loop,,loop

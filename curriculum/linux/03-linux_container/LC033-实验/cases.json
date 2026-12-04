@@ -1,0 +1,10 @@
+[
+ ["readonly",false,[["read","card",null]],[[["read","card","alpha","m0","L","L",[]]],{"copy_meta":0,"copy_data":0,"read":1,"write":0}]],
+ ["intent-without-update",false,[["intent","card",null]],[ [["intent","card","alpha","m0","U","U",["card"]]],{"copy_meta":1,"copy_data":1,"read":0,"write":0}]],
+ ["full-meta",false,[["meta","card","m1"],["read","card",null]],[ [["meta","card","alpha","m1","U","U",["card"]],["read","card","alpha","m1","U","U",["card"]]],{"copy_meta":1,"copy_data":1,"read":1,"write":0}]],
+ ["split-then-write",true,[["read","card",null],["meta","card","m1"],["read","card",null],["update","card","beta"],["update","card","gamma"]],[ [["read","card","alpha","m0","L","L",[]],["meta","card","alpha","m1","L","U",["card"]],["read","card","alpha","m1","L","U",["card"]],["update","card","beta","m1","U","U",["card"]],["update","card","gamma","m1","U","U",["card"]]],{"copy_meta":1,"copy_data":1,"read":2,"write":2}]],
+ ["same-value-write",true,[["update","guide","notes"]],[ [["update","guide","notes","n0","U","U",["guide"]]],{"copy_meta":1,"copy_data":1,"read":0,"write":1}]],
+ ["still-split",true,[["meta","guide","n1"],["meta","guide","n2"]],[ [["meta","guide","notes","n1","L","U",["guide"]],["meta","guide","notes","n2","L","U",["guide"]]],{"copy_meta":1,"copy_data":0,"read":0,"write":0}]],
+ ["bad-key",true,[["read","not-in-model",null]],"UNKNOWN"],
+ ["bad-op",false,[["unlink","card",null]],"OP"]
+]

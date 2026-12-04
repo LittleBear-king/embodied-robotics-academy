@@ -1,0 +1,79 @@
+{
+  "reference": {
+    "identity": [
+      "paper-6",
+      "tree-a",
+      "target-q",
+      "batch-3"
+    ],
+    "profile": {
+      "threads": true,
+      "versions": true
+    },
+    "exports": {
+      "paper_sample": "a1000001",
+      "paper_ready": "a1000002",
+      "unneeded": "a1000003"
+    }
+  },
+  "case": {
+    "identity": [
+      "paper-6",
+      "tree-a",
+      "target-q",
+      "batch-3"
+    ],
+    "expected_name": "paper-reader",
+    "expected_imports": [
+      "paper_sample",
+      "paper_ready"
+    ]
+  },
+  "inventory": {
+    "matching": {
+      "identity": [
+        "paper-6",
+        "tree-a",
+        "target-q",
+        "batch-3"
+      ],
+      "sha256": "b6690ad03bdc9aa1fd12a49494caf55721a74b36e64850557151f46473304199"
+    },
+    "stamp-mismatch": {
+      "identity": [
+        "paper-6",
+        "tree-a",
+        "target-q",
+        "batch-3"
+      ],
+      "sha256": "bc31efc93a87e382cc64ea112d3943d0779b5250bef0fe5a7744d29ee76c557a"
+    },
+    "symbol-mismatch": {
+      "identity": [
+        "paper-6",
+        "tree-a",
+        "target-q",
+        "batch-3"
+      ],
+      "sha256": "af89d6ca919a1fb36bea085af4e92189bf3999bd0edc69330a786865b0c5fdfa"
+    },
+    "missing-symbol": {
+      "identity": [
+        "paper-6",
+        "tree-a",
+        "target-q",
+        "batch-3"
+      ],
+      "sha256": "001bff6eb85ec46390b78b8a5c88f6f6c71d6530d932f9f6f391a45e5966d090"
+    },
+    "unstamped": {
+      "identity": [
+        "paper-6",
+        "tree-a",
+        "target-q",
+        "batch-3"
+      ],
+      "sha256": "0db3e664a9a72fe82249762fd949654fc22b12ae1ebddb3e119ac83c574a6d02"
+    }
+  }
+}

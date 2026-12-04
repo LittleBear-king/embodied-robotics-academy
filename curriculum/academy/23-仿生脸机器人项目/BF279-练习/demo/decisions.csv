@@ -1,0 +1,17 @@
+case,diagnosis,linked_path,blind_nearest_observation
+closed,closed_observed,s;a;d;o,closed_observed
+miss,observed_open_after_accept,s;a;d;o,open_observed
+arb_reject,not_selected,s;a,
+driver_reject,driver_rejected,s;a;d,
+missing_speech,speech_missing,,open_observed
+missing_arb,arb_missing,s,open_observed
+missing_driver,driver_missing,s;a,open_observed
+missing_obs,obs_missing,s;a;d,
+wrong_link,obs_link_mismatch,s;a;d,open_observed
+other_key,obs_scope_mismatch,s;a;d,open_observed
+other_epoch,obs_scope_mismatch,s;a;d,open_observed
+early_obs,obs_outside_window,s;a;d;o,open_observed
+end_excluded,obs_outside_window,s;a;d;o,open_observed
+occluded,obs_unreadable,s;a;d;o,occluded
+duplicate_obs,obs_ambiguous,s;a;d,open_observed
+decoy_then_match,closed_observed,s;a;d;o,open_observed

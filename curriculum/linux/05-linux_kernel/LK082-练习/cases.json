@@ -1,0 +1,13 @@
+{
+ "environment":["灰一","事件卡乙","虚拟目标"],
+ "scope":["接纳点","答复点"],
+ "baseline":{"environment":["灰一","事件卡乙","虚拟目标"],"enabled":["基线点"],"window":["负载甲",40,"钟甲"],"complete":true},
+ "requested":{"environment":["灰一","事件卡乙","虚拟目标"],"enabled":["接纳点","答复点"]},
+ "actual":{"environment":["灰一","事件卡乙","虚拟目标"],"enabled":["基线点","接纳点","答复点"]},
+ "capture":{"window":["负载甲",40,"钟甲"],"complete":true,"events":[
+  ["接纳点","钟甲",[4,"甲",7,"青"],10,12,null],
+  ["答复点","钟甲",[4,"甲",6,"青"],12,14,"ok"],
+  ["答复点","钟甲",[4,"甲",7,"青"],19,21,"reject"]]},
+ "key":[4,"甲",7,"青"],
+ "restored":{"environment":["灰一","事件卡乙","虚拟目标"],"enabled":["基线点"]}
+}

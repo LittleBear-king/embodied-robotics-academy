@@ -1,0 +1,9 @@
+[
+ ["straight",[["delete","A","x"],["confirm","A","x"]],[["ACCEPTED","DONE"],{},{},{"x":["A",["paper-root","paper-ticket"]]},1,["shared-guide"]]],
+ ["repeat-before-after",[["delete","A","x"],["delete","A","x"],["confirm","A","x"],["delete","A","x"],["confirm","A","x"]],[["ACCEPTED","PENDING","DONE","REPLAY","REPLAY"],{},{},{"x":["A",["paper-root","paper-ticket"]]},1,["shared-guide"]]],
+ ["unbound",[["confirm","A","x"],["delete","Z","x"]],[["UNMATCHED","STALE"],{"A":"STOPPED"},{},{},0,["shared-guide"]]],
+ ["pending-no-receipt",[["delete","A","x"],["confirm","B","x"],["delete","A","y"]],[["ACCEPTED","UNMATCHED","OTHER_PENDING"],{"A":"STOPPED"},{"x":"A"},{},0,["shared-guide"]]],
+ ["no-proof-when-absent",[["delete","A","x"],["confirm","A","x"],["delete","A","y"]],[["ACCEPTED","DONE","NO_PROOF"],{},{},{"x":["A",["paper-root","paper-ticket"]]},1,["shared-guide"]]],
+ ["keep-new-generation",[["delete","A","x"],["confirm","A","x"],["register","B",null],["delete","A","x"],["delete","A","y"],["delete","B","x"],["delete","B","z"]],[["ACCEPTED","DONE","REGISTERED","REPLAY","STALE","CONFLICT","ORDER"],{"B":"RUNNING"},{},{"x":["A",["paper-root","paper-ticket"]]},1,["shared-guide"]]],
+ ["two-receipts",[["delete","A","x"],["confirm","A","x"],["register","B",null],["stop","B",null],["delete","B","y"],["confirm","B","y"]],[["ACCEPTED","DONE","REGISTERED","STOPPED","ACCEPTED","DONE"],{},{},{"x":["A",["paper-root","paper-ticket"]],"y":["B",["paper-root","paper-ticket"]]},2,["shared-guide"]]]
+]

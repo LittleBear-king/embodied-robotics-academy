@@ -1,0 +1,109 @@
+{
+  "additive": {
+    "cells_naive": {
+      "mean": "3",
+      "support": [
+        "0",
+        "1/2",
+        "1",
+        "3/2",
+        "2",
+        "5/2",
+        "3",
+        "7/2",
+        "4",
+        "9/2",
+        "5",
+        "11/2",
+        "6"
+      ],
+      "variance": "5/4",
+      "worlds": 256
+    },
+    "col_only": {
+      "mean": "3",
+      "support": [
+        "2",
+        "3",
+        "4"
+      ],
+      "variance": "1/2",
+      "worlds": 4
+    },
+    "crossed": {
+      "mean": "3",
+      "support": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "variance": "5/2",
+      "worlds": 16
+    },
+    "row_only": {
+      "mean": "3",
+      "support": [
+        "1",
+        "3",
+        "5"
+      ],
+      "variance": "2",
+      "worlds": 4
+    }
+  },
+  "interaction": {
+    "cells_naive": {
+      "mean": "2",
+      "support": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "variance": "1",
+      "worlds": 256
+    },
+    "col_only": {
+      "mean": "2",
+      "support": [
+        "2"
+      ],
+      "variance": "0",
+      "worlds": 4
+    },
+    "crossed": {
+      "mean": "2",
+      "support": [
+        "0",
+        "2",
+        "4"
+      ],
+      "variance": "1",
+      "worlds": 16
+    },
+    "row_only": {
+      "mean": "2",
+      "support": [
+        "2"
+      ],
+      "variance": "0",
+      "worlds": 4
+    }
+  },
+  "sparse": {
+    "full_target_bounds": [
+      "3/2",
+      "9/2"
+    ],
+    "missing_per_world": {
+      "0": 2,
+      "2": 12,
+      "4": 2
+    }
+  }
+}

@@ -1,0 +1,8 @@
+[
+ {"id":"late_reader","events":[["enter","A"],["lookup","A"],["unlink",null],["start",null],["enter","B"],["lookup","B"],["use","A"],["reclaim",null],["exit","A"],["reclaim",null],["exit","B"]]},
+ {"id":"nesting","events":[["enter","A"],["enter","A"],["lookup","A"],["unlink",null],["start",null],["exit","A"],["reclaim",null],["use","A"],["exit","A"],["reclaim",null]]},
+ {"id":"between_cut_and_start","events":[["unlink",null],["enter","B"],["lookup","B"],["start",null],["reclaim",null],["exit","B"],["reclaim",null]]},
+ {"id":"no_window_or_lookup","events":[["lookup","A"],["enter","A"],["use","A"],["lookup","A"],["exit","A"],["use","A"],["unlink",null],["reclaim",null],["start",null],["reclaim",null]]},
+ {"id":"reentry","events":[["enter","A"],["lookup","A"],["unlink",null],["start",null],["exit","A"],["enter","A"],["use","A"],["reclaim",null],["exit","A"]]},
+ {"id":"closing_before_queue","events":[["start",null],["unlink",null],["reclaim",null],["start",null],["start",null],["reclaim",null],["reclaim",null]]}
+]

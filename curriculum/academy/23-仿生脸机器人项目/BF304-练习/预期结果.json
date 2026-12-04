@@ -1,0 +1,8 @@
+{
+  "last_command_ms": 90,
+  "nominal_timeout_ms": 114,
+  "coarse_timeout_ms": 116,
+  "nominal_hold_units": 57,
+  "coarse_hold_units": 29,
+  "trials": 4
+}

@@ -1,0 +1,5 @@
+case,required,evaluated,leaks,unknown,naive_leaks,result
+matched,2,2,0,0,2,closure_check_pass
+missing_semantics,2,2,1,0,2,hold
+stale_ownership,2,0,0,2,2,hold
+infeasible_base,2,1,0,1,2,hold

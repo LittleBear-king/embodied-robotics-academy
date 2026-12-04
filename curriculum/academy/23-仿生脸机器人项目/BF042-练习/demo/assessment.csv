@@ -1,0 +1,11 @@
+case,projected_delta,qualified_horizontal,state,effects
+base,0,0,paper-horizontal,0
+slide,0,0,paper-horizontal,0
+local-move,2,2,paper-horizontal,0
+slide-local,2,2,paper-horizontal,0
+yaw-static,-6/5,,rotated,0
+yaw-hidden,4/5,,rotated,0
+yaw-unknown,4/5,,pose-unknown,0
+anchor-slip,-2,,wrong-anchor,0
+lost-anchor,,,missing,0
+lost-target,,,missing,0

@@ -1,0 +1,253 @@
+{
+  "alpha_ok": {
+    "run": "r-alpha",
+    "intended_slot": "alpha",
+    "events": [
+      {
+        "seq": 1,
+        "run": "r-alpha",
+        "step": "selection",
+        "source": "selection-note",
+        "value": {
+          "slot": "alpha"
+        }
+      },
+      {
+        "seq": 2,
+        "run": "r-alpha",
+        "step": "handoff",
+        "source": "receiver-note",
+        "value": {
+          "slot": "alpha",
+          "image": "alpha-image-demo"
+        }
+      },
+      {
+        "seq": 3,
+        "run": "r-alpha",
+        "step": "root",
+        "source": "root-observer",
+        "value": {
+          "root": "alpha-root-ref"
+        }
+      },
+      {
+        "seq": 4,
+        "run": "r-alpha",
+        "step": "service",
+        "source": "receipt-observer",
+        "value": {
+          "name": "joint-demo",
+          "version": "1.2",
+          "status": "ready-receipt"
+        }
+      }
+    ]
+  },
+  "beta_ok": {
+    "run": "r-beta",
+    "intended_slot": "beta",
+    "events": [
+      {
+        "seq": 1,
+        "run": "r-beta",
+        "step": "selection",
+        "source": "selection-note",
+        "value": {
+          "slot": "beta"
+        }
+      },
+      {
+        "seq": 2,
+        "run": "r-beta",
+        "step": "handoff",
+        "source": "receiver-note",
+        "value": {
+          "slot": "beta",
+          "image": "beta-image-demo"
+        }
+      },
+      {
+        "seq": 3,
+        "run": "r-beta",
+        "step": "root",
+        "source": "root-observer",
+        "value": {
+          "root": "beta-root-ref"
+        }
+      },
+      {
+        "seq": 4,
+        "run": "r-beta",
+        "step": "service",
+        "source": "receipt-observer",
+        "value": {
+          "name": "joint-demo",
+          "version": "2.3",
+          "status": "ready-receipt"
+        }
+      }
+    ]
+  },
+  "wrong_root": {
+    "run": "r-root",
+    "intended_slot": "beta",
+    "events": [
+      {
+        "seq": 1,
+        "run": "r-root",
+        "step": "selection",
+        "source": "selection-note",
+        "value": {
+          "slot": "beta"
+        }
+      },
+      {
+        "seq": 2,
+        "run": "r-root",
+        "step": "handoff",
+        "source": "receiver-note",
+        "value": {
+          "slot": "beta",
+          "image": "beta-image-demo"
+        }
+      },
+      {
+        "seq": 3,
+        "run": "r-root",
+        "step": "root",
+        "source": "root-observer",
+        "value": {
+          "root": "alpha-root-ref"
+        }
+      },
+      {
+        "seq": 4,
+        "run": "r-root",
+        "step": "service",
+        "source": "receipt-observer",
+        "value": {
+          "name": "joint-demo",
+          "version": "2.3",
+          "status": "ready-receipt"
+        }
+      }
+    ]
+  },
+  "missing_handoff": {
+    "run": "r-gap",
+    "intended_slot": "alpha",
+    "events": [
+      {
+        "seq": 1,
+        "run": "r-gap",
+        "step": "selection",
+        "source": "selection-note",
+        "value": {
+          "slot": "alpha"
+        }
+      },
+      {
+        "seq": 3,
+        "run": "r-gap",
+        "step": "root",
+        "source": "root-observer",
+        "value": {
+          "root": "alpha-root-ref"
+        }
+      },
+      {
+        "seq": 4,
+        "run": "r-gap",
+        "step": "service",
+        "source": "receipt-observer",
+        "value": {
+          "name": "joint-demo",
+          "version": "1.2",
+          "status": "ready-receipt"
+        }
+      }
+    ]
+  },
+  "wrong_service": {
+    "run": "r-service",
+    "intended_slot": "beta",
+    "events": [
+      {
+        "seq": 1,
+        "run": "r-service",
+        "step": "selection",
+        "source": "selection-note",
+        "value": {
+          "slot": "beta"
+        }
+      },
+      {
+        "seq": 2,
+        "run": "r-service",
+        "step": "handoff",
+        "source": "receiver-note",
+        "value": {
+          "slot": "beta",
+          "image": "beta-image-demo"
+        }
+      },
+      {
+        "seq": 3,
+        "run": "r-service",
+        "step": "root",
+        "source": "root-observer",
+        "value": {
+          "root": "beta-root-ref"
+        }
+      },
+      {
+        "seq": 4,
+        "run": "r-service",
+        "step": "service",
+        "source": "receipt-observer",
+        "value": {
+          "name": "joint-demo",
+          "version": "1.2",
+          "status": "ready-receipt"
+        }
+      }
+    ]
+  },
+  "no_selection": {
+    "run": "r-select",
+    "intended_slot": "alpha",
+    "events": [
+      {
+        "seq": 2,
+        "run": "r-select",
+        "step": "handoff",
+        "source": "receiver-note",
+        "value": {
+          "slot": "alpha",
+          "image": "alpha-image-demo"
+        }
+      },
+      {
+        "seq": 3,
+        "run": "r-select",
+        "step": "root",
+        "source": "root-observer",
+        "value": {
+          "root": "alpha-root-ref"
+        }
+      },
+      {
+        "seq": 4,
+        "run": "r-select",
+        "step": "service",
+        "source": "receipt-observer",
+        "value": {
+          "name": "joint-demo",
+          "version": "1.2",
+          "status": "ready-receipt"
+        }
+      }
+    ]
+  }
+}

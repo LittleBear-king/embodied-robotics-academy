@@ -1,0 +1,12 @@
+[
+  {"name":"defer-then-pass","events":"PSZDPSCTBQMUXR"},
+  {"name":"unregistered-still-held","events":"PSCTBQMU"},
+  {"name":"premature-remove","events":"PSCTBMQUXR"},
+  {"name":"premature-release","events":"PSCTQBMURX"},
+  {"name":"cancel-waiting","events":"PDAUXR"},
+  {"name":"probe-failure","events":"PSZFUXR"},
+  {"name":"rebind-without-unregister","events":"PSCBMPCBMUXR"},
+  {"name":"new-work-after-close","events":"PSCBT"},
+  {"name":"defer-with-debt","events":"PSD"},
+  {"name":"early-observer-finished","events":"XPSCTQBMUR"}
+]

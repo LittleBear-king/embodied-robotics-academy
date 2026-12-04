@@ -1,0 +1,3 @@
+{"policy":{"name":"entry","version":2,"size":24,"convention":"paper-c","request":7,"reply":14,"generation":"run-b"},
+"modes":{"matched":{"visible":true,"lookup":"found","name":"entry","version":2,"size":24,"convention":"paper-c","generation":"run-b","warm":[7,14]},
+"same-symbol-wrong-abi":{"visible":true,"lookup":"found","name":"entry","version":2,"size":16,"convention":"paper-c","generation":"run-b","warm":[7,14]}}}

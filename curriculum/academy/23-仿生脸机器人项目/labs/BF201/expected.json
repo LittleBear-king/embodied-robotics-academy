@@ -1,0 +1,27 @@
+{
+  "fixture": "synthetic",
+  "nominal": {
+    "matches": 4,
+    "miss": 0,
+    "extra": 0,
+    "signed_ms": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "median_abs_ms": 0.0
+  },
+  "late": {
+    "matches": 4,
+    "miss": 0,
+    "extra": 0,
+    "signed_ms": [
+      40,
+      40,
+      40,
+      40
+    ],
+    "median_abs_ms": 40.0
+  }
+}

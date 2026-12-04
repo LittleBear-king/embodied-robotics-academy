@@ -1,0 +1,42 @@
+{
+  "buses": {
+    "/host": {
+      "address_cells": 2,
+      "size_cells": 1,
+      "window": [
+        4294967296,
+        4294975488
+      ]
+    },
+    "/host/channel@100001800": {
+      "address_cells": 1,
+      "size_cells": 0
+    },
+    "/narrow": {
+      "address_cells": 1,
+      "size_cells": 1,
+      "window": [
+        4294963200,
+        4294967296
+      ]
+    }
+  },
+  "nodes": [
+    {
+      "path": "/host/buffer@100000400",
+      "reg_hex": "000000010000040000000080000000010000100000000000"
+    },
+    {
+      "path": "/host/channel@100001800",
+      "reg_hex": "000000010000180000000020"
+    },
+    {
+      "path": "/host/channel@100001800/sensor@2a",
+      "reg_hex": "0000002a"
+    },
+    {
+      "path": "/narrow/last@ffffffff",
+      "reg_hex": "ffffffff00000001"
+    }
+  ]
+}

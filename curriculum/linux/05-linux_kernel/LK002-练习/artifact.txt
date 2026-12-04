@@ -1,0 +1,2 @@
+SYNTHETIC INVENTORY ONLY
+module paper_meter.ko

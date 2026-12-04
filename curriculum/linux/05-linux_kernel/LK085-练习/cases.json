@@ -1,0 +1,15 @@
+{
+ "environment":["构建灰","目标虚","范围甲"],
+ "contract":["任务负载乙",8,"钟甲"],
+ "target":[4,7,"青"],
+ "scope":["progress","state","dependency"],
+ "limit":5,
+ "baseline":{"environment":["构建灰","目标虚","范围甲"],"contract":["任务负载乙",8,"钟甲"],
+  "scope":["progress","state","dependency"],"coverage":true,
+  "slots":[["yes",null,null],["no","ready",null],["no","blocked","pending"],["no","running",null],
+           [null,"ready",null],["yes",null,null],["no","blocked",null],[null,null,null]]},
+ "sample":{"environment":["构建灰","目标虚","范围甲"],"contract":["任务负载乙",8,"钟甲"],
+  "scope":["progress","state","dependency"],"coverage":true,
+  "slots":[["yes",null,null],["no","blocked","pending"],["no","ready",null],["no","ready",null],
+           [null,"ready",null],["yes",null,null],["no","blocked","pending"],[null,null,null]]}
+}

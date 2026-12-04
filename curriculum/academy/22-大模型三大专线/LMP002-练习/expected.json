@@ -1,0 +1,340 @@
+{
+  "baseline": {
+    "us": {
+      "wire": 2000,
+      "body": 4000,
+      "token": 12000,
+      "content_frame": 13000,
+      "printable": 13000
+    },
+    "trace": [
+      [
+        2000,
+        "http_header",
+        ""
+      ],
+      [
+        4000,
+        "role",
+        ""
+      ],
+      [
+        12000,
+        "token",
+        "1"
+      ],
+      [
+        13000,
+        "content",
+        "41"
+      ],
+      [
+        24000,
+        "token",
+        "2"
+      ],
+      [
+        25000,
+        "content",
+        "42"
+      ],
+      [
+        36000,
+        "token",
+        "3"
+      ],
+      [
+        37000,
+        "content",
+        "43"
+      ]
+    ]
+  },
+  "late_role": {
+    "us": {
+      "wire": 2000,
+      "body": 13000,
+      "token": 12000,
+      "content_frame": 13000,
+      "printable": 13000
+    },
+    "trace": [
+      [
+        2000,
+        "http_header",
+        ""
+      ],
+      [
+        12000,
+        "token",
+        "1"
+      ],
+      [
+        13000,
+        "content",
+        "41"
+      ],
+      [
+        18000,
+        "role",
+        ""
+      ],
+      [
+        24000,
+        "token",
+        "2"
+      ],
+      [
+        25000,
+        "content",
+        "42"
+      ],
+      [
+        36000,
+        "token",
+        "3"
+      ],
+      [
+        37000,
+        "content",
+        "43"
+      ]
+    ]
+  },
+  "heartbeat": {
+    "us": {
+      "wire": 2000,
+      "body": 3000,
+      "token": 12000,
+      "content_frame": 13000,
+      "printable": 13000
+    },
+    "trace": [
+      [
+        2000,
+        "http_header",
+        ""
+      ],
+      [
+        3000,
+        "heartbeat",
+        ""
+      ],
+      [
+        9000,
+        "role",
+        ""
+      ],
+      [
+        12000,
+        "token",
+        "1"
+      ],
+      [
+        13000,
+        "content",
+        "41"
+      ],
+      [
+        24000,
+        "token",
+        "2"
+      ],
+      [
+        25000,
+        "content",
+        "42"
+      ],
+      [
+        36000,
+        "token",
+        "3"
+      ],
+      [
+        37000,
+        "content",
+        "43"
+      ]
+    ]
+  },
+  "batch3": {
+    "us": {
+      "wire": 2000,
+      "body": 4000,
+      "token": 12000,
+      "content_frame": 37000,
+      "printable": 37000
+    },
+    "trace": [
+      [
+        2000,
+        "http_header",
+        ""
+      ],
+      [
+        4000,
+        "role",
+        ""
+      ],
+      [
+        12000,
+        "token",
+        "1"
+      ],
+      [
+        24000,
+        "token",
+        "2"
+      ],
+      [
+        36000,
+        "token",
+        "3"
+      ],
+      [
+        37000,
+        "content",
+        "414243"
+      ]
+    ]
+  },
+  "empty": {
+    "us": {
+      "wire": 2000,
+      "body": 4000,
+      "token": null,
+      "content_frame": null,
+      "printable": null
+    },
+    "trace": [
+      [
+        2000,
+        "http_header",
+        ""
+      ],
+      [
+        4000,
+        "role",
+        ""
+      ]
+    ]
+  },
+  "cancel": {
+    "us": {
+      "wire": 2000,
+      "body": 4000,
+      "token": 12000,
+      "content_frame": null,
+      "printable": null
+    },
+    "trace": [
+      [
+        2000,
+        "http_header",
+        ""
+      ],
+      [
+        4000,
+        "role",
+        ""
+      ],
+      [
+        12000,
+        "token",
+        "1"
+      ]
+    ]
+  },
+  "utf8": {
+    "us": {
+      "wire": 2000,
+      "body": 4000,
+      "token": 12000,
+      "content_frame": 13000,
+      "printable": 37000
+    },
+    "trace": [
+      [
+        2000,
+        "http_header",
+        ""
+      ],
+      [
+        4000,
+        "role",
+        ""
+      ],
+      [
+        12000,
+        "token",
+        "1"
+      ],
+      [
+        13000,
+        "content",
+        "e9"
+      ],
+      [
+        24000,
+        "token",
+        "2"
+      ],
+      [
+        25000,
+        "content",
+        "b8"
+      ],
+      [
+        36000,
+        "token",
+        "3"
+      ],
+      [
+        37000,
+        "content",
+        "ad"
+      ]
+    ]
+  },
+  "space": {
+    "us": {
+      "wire": 2000,
+      "body": 4000,
+      "token": 12000,
+      "content_frame": 13000,
+      "printable": 25000
+    },
+    "trace": [
+      [
+        2000,
+        "http_header",
+        ""
+      ],
+      [
+        4000,
+        "role",
+        ""
+      ],
+      [
+        12000,
+        "token",
+        "1"
+      ],
+      [
+        13000,
+        "content",
+        "20"
+      ],
+      [
+        24000,
+        "token",
+        "2"
+      ],
+      [
+        25000,
+        "content",
+        "78"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "fixture_sha256": "e4437d7a9c9784999d1c9076e362acd4342435d69136e59c2db33e20a9768a90",
+  "results": {
+    "changed_weight": {
+      "status": "contract_mismatch"
+    },
+    "duplicate": {
+      "status": "identity_inventory"
+    },
+    "invented_completion": {
+      "status": "completion_contract"
+    },
+    "invented_observation": {
+      "status": "observation_contract"
+    },
+    "late_freeze": {
+      "status": "not_preobserved"
+    },
+    "original": {
+      "passing": 1,
+      "status": "some_pass",
+      "worlds": [
+        {
+          "completion": 0,
+          "gain": "1/4",
+          "guard": "1/4",
+          "joint_gate": false
+        },
+        {
+          "completion": 1,
+          "gain": "3/8",
+          "guard": "1/8",
+          "joint_gate": true
+        }
+      ]
+    },
+    "reordered": {
+      "passing": 1,
+      "status": "some_pass",
+      "worlds": [
+        {
+          "completion": 0,
+          "gain": "1/4",
+          "guard": "1/4",
+          "joint_gate": false
+        },
+        {
+          "completion": 1,
+          "gain": "3/8",
+          "guard": "1/8",
+          "joint_gate": true
+        }
+      ]
+    },
+    "reused": {
+      "status": "confirmation_reused"
+    }
+  }
+}

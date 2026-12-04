@@ -1,0 +1,10 @@
+trial,status,differences,valid_a,valid_b,shared,mae_a_shared,mae_b_shared
+matched,comparable,,5,6,5,1/5,1/5
+capture_shift,condition_different,capture,,,,,
+compute_shift,condition_different,compute,,,,,
+calibration_shift,condition_different,calibration,,,,,
+post_shift,condition_different,post,,,,,
+unknown_post,missing_condition,post,,,,,
+two_shifts,condition_different,compute;post,,,,,
+equal_missing,comparable,,5,5,4,1/4,1/4
+none,no_shared_outcome,,0,0,0,,

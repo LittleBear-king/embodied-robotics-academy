@@ -1,0 +1,8 @@
+{
+  "units": "quarter-turn",
+  "poses": {
+    "A": {"shoulder": 0, "wrist_yaw": 0},
+    "B": {"shoulder": 1, "wrist_yaw": 0},
+    "C": {"shoulder": 0, "wrist_yaw": -1}
+  }
+}

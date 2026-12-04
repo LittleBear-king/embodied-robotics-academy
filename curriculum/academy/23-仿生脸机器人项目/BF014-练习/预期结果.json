@@ -1,0 +1,15 @@
+{
+  "inboard_pair": {
+    "function": "pucker",
+    "status": "fictional_match"
+  },
+  "outer_cam": {
+    "missing": [
+      "isolated_motion"
+    ],
+    "status": "insufficient"
+  },
+  "unknown": {
+    "status": "no_evidence"
+  }
+}

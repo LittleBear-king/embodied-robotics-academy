@@ -1,0 +1,5 @@
+{
+ "contract":{"generation":8,"deadline":9,"roles":{"spawn":"manager","init":"worker","ready":"worker","probe":"reviewer"}},
+ "events":[[8,"spawn",1,"manager"],[8,"init",4,"worker"],[8,"ready",5,"worker"],[8,"probe",9,"reviewer"]],
+ "modes":{"in-time":9,"too-late":10}
+}

@@ -1,0 +1,1 @@
+{"schema":1,"synthetic":true,"root":"base","axis":"+up","unit":"paper_tick","nodes":[["base",null],["sled","base"],["skin","sled"]],"target":"sled","gain":2,"commands":[0,1,-1,0],"local_link":[0,0],"missing_physical":["durability","load","real_contact","material","timing","assembly"]}

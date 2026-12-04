@@ -1,0 +1,359 @@
+{
+  "full": {
+    "target": [
+      "paper-boot",
+      "group-a",
+      "round-one",
+      "note-v1"
+    ],
+    "rows": [
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "-",
+        "pressure",
+        1
+      ],
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "-",
+        "oom-domain",
+        2
+      ],
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "note-v1",
+        "oom-victim",
+        3
+      ],
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "note-v1",
+        "exit",
+        4
+      ]
+    ]
+  },
+  "pressure_only": {
+    "target": [
+      "paper-boot",
+      "group-a",
+      "round-one",
+      "note-v1"
+    ],
+    "rows": [
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "-",
+        "pressure",
+        1
+      ]
+    ]
+  },
+  "exit_only": {
+    "target": [
+      "paper-boot",
+      "group-a",
+      "round-one",
+      "note-v1"
+    ],
+    "rows": [
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "note-v1",
+        "exit",
+        4
+      ]
+    ]
+  },
+  "domain_other_actor": {
+    "target": [
+      "paper-boot",
+      "group-a",
+      "round-one",
+      "note-v1"
+    ],
+    "rows": [
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "-",
+        "pressure",
+        1
+      ],
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "-",
+        "oom-domain",
+        2
+      ],
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "note-v2",
+        "oom-victim",
+        3
+      ]
+    ]
+  },
+  "wrong_scope": {
+    "target": [
+      "paper-boot",
+      "group-a",
+      "round-one",
+      "note-v1"
+    ],
+    "rows": [
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "-",
+        "pressure",
+        1
+      ],
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "-",
+        "oom-domain",
+        2
+      ],
+      [
+        "paper-boot",
+        "group-b",
+        "round-one",
+        "note-v1",
+        "oom-victim",
+        3
+      ],
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "note-v1",
+        "exit",
+        4
+      ]
+    ]
+  },
+  "wrong_boot": {
+    "target": [
+      "paper-boot",
+      "group-a",
+      "round-one",
+      "note-v1"
+    ],
+    "rows": [
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "-",
+        "pressure",
+        1
+      ],
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "-",
+        "oom-domain",
+        2
+      ],
+      [
+        "other-boot",
+        "group-a",
+        "round-one",
+        "note-v1",
+        "oom-victim",
+        3
+      ],
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "note-v1",
+        "exit",
+        4
+      ]
+    ]
+  },
+  "wrong_episode": {
+    "target": [
+      "paper-boot",
+      "group-a",
+      "round-one",
+      "note-v1"
+    ],
+    "rows": [
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "-",
+        "pressure",
+        1
+      ],
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "-",
+        "oom-domain",
+        2
+      ],
+      [
+        "paper-boot",
+        "group-a",
+        "round-two",
+        "note-v1",
+        "oom-victim",
+        3
+      ],
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "note-v1",
+        "exit",
+        4
+      ]
+    ]
+  },
+  "bad_order": {
+    "target": [
+      "paper-boot",
+      "group-a",
+      "round-one",
+      "note-v1"
+    ],
+    "rows": [
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "-",
+        "pressure",
+        1
+      ],
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "-",
+        "oom-domain",
+        2
+      ],
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "note-v1",
+        "oom-victim",
+        3
+      ],
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "note-v1",
+        "exit",
+        2
+      ]
+    ]
+  },
+  "duplicate": {
+    "target": [
+      "paper-boot",
+      "group-a",
+      "round-one",
+      "note-v1"
+    ],
+    "rows": [
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "-",
+        "pressure",
+        1
+      ],
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "-",
+        "oom-domain",
+        2
+      ],
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "note-v1",
+        "oom-victim",
+        3
+      ],
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "note-v1",
+        "exit",
+        4
+      ],
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "note-v1",
+        "oom-victim",
+        3
+      ]
+    ]
+  },
+  "victim_only": {
+    "target": [
+      "paper-boot",
+      "group-a",
+      "round-one",
+      "note-v1"
+    ],
+    "rows": [
+      [
+        "paper-boot",
+        "group-a",
+        "round-one",
+        "note-v1",
+        "oom-victim",
+        3
+      ]
+    ]
+  },
+  "no_evidence": {
+    "target": [
+      "paper-boot",
+      "group-a",
+      "round-one",
+      "note-v1"
+    ],
+    "rows": []
+  }
+}

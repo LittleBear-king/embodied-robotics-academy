@@ -1,0 +1,76 @@
+{
+  "cases": {
+    "B_apparent_match_unproven": {
+      "state": "REFERENCE_UNKNOWN"
+    },
+    "bad_reading_order": {
+      "state": "READING_CONTRACT_REJECT"
+    },
+    "different_object": {
+      "state": "CONTEXT_REJECT"
+    },
+    "fixture_A": {
+      "beam_only": [
+        "15/2",
+        "17/2"
+      ],
+      "capacity": "NOT_CHECKED",
+      "gap": [
+        "-1/2",
+        "1/2"
+      ],
+      "model": "8",
+      "state": "PAPER_COMPARABLE_WITHIN"
+    },
+    "fixture_B_corrected": {
+      "beam_only": [
+        "7",
+        "9"
+      ],
+      "capacity": "NOT_CHECKED",
+      "gap": [
+        "-1",
+        "1"
+      ],
+      "model": "8",
+      "state": "PAPER_COMPARABLE_WITHIN"
+    },
+    "fixture_B_without_monitor": {
+      "state": "REFERENCE_UNKNOWN"
+    },
+    "fully_outside": {
+      "beam_only": [
+        "10",
+        "11"
+      ],
+      "capacity": "NOT_CHECKED",
+      "gap": [
+        "2",
+        "3"
+      ],
+      "model": "8",
+      "state": "PAPER_COMPARABLE_OUTSIDE"
+    },
+    "orthogonal_monitor": {
+      "state": "REFERENCE_UNKNOWN"
+    },
+    "straddle": {
+      "beam_only": [
+        "17/2",
+        "19/2"
+      ],
+      "capacity": "NOT_CHECKED",
+      "gap": [
+        "1/2",
+        "3/2"
+      ],
+      "model": "8",
+      "state": "PAPER_BOUNDARY_UNCERTAIN"
+    },
+    "wrong_load_position": {
+      "state": "CONTEXT_REJECT"
+    }
+  },
+  "contract": "ARM016-paper-v1",
+  "hardware": "NOT_RUN"
+}

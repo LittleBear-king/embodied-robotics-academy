@@ -1,0 +1,113 @@
+{
+  "shared_wire": {
+    "run": "demo-1",
+    "records": [
+      {
+        "run": "demo-1",
+        "seq": 1,
+        "source": "loader-transcript",
+        "text": "Classroom loader announcement",
+        "endpoint": "wire-one"
+      },
+      {
+        "run": "demo-1",
+        "seq": 2,
+        "source": "early-driver-note",
+        "text": "Early path visible",
+        "endpoint": "wire-one"
+      },
+      {
+        "run": "demo-1",
+        "seq": 3,
+        "source": "regular-console-note",
+        "text": "Regular path visible",
+        "endpoint": "wire-one"
+      },
+      {
+        "run": "demo-1",
+        "seq": 4,
+        "source": "login-service-note",
+        "text": "Classroom sign-in prompt shown",
+        "endpoint": "wire-one"
+      }
+    ]
+  },
+  "console_only": {
+    "run": "demo-2",
+    "records": [
+      {
+        "run": "demo-2",
+        "seq": 1,
+        "source": "loader-transcript",
+        "text": "Loader present",
+        "endpoint": "wire-one"
+      },
+      {
+        "run": "demo-2",
+        "seq": 2,
+        "source": "early-driver-note",
+        "text": "Early path visible",
+        "endpoint": "wire-one"
+      },
+      {
+        "run": "demo-2",
+        "seq": 3,
+        "source": "regular-console-note",
+        "text": "Regular path visible",
+        "endpoint": "wire-one"
+      },
+      {
+        "run": "demo-2",
+        "seq": 4,
+        "source": "unattributed",
+        "text": "login: classroom text with no producer evidence",
+        "endpoint": "wire-one"
+      }
+    ]
+  },
+  "login_only": {
+    "run": "demo-3",
+    "records": [
+      {
+        "run": "demo-3",
+        "seq": 1,
+        "source": "login-service-note",
+        "text": "Classroom sign-in prompt shown",
+        "endpoint": "wire-one"
+      }
+    ]
+  },
+  "different_outputs": {
+    "run": "demo-4",
+    "records": [
+      {
+        "run": "demo-4",
+        "seq": 1,
+        "source": "loader-transcript",
+        "text": "Loader present",
+        "endpoint": "wire-one"
+      },
+      {
+        "run": "demo-4",
+        "seq": 2,
+        "source": "early-driver-note",
+        "text": "Identical visible phrase",
+        "endpoint": "wire-one"
+      },
+      {
+        "run": "demo-4",
+        "seq": 3,
+        "source": "regular-console-note",
+        "text": "Identical visible phrase",
+        "endpoint": "wire-two"
+      },
+      {
+        "run": "demo-4",
+        "seq": 4,
+        "source": "login-service-note",
+        "text": "Classroom sign-in prompt shown",
+        "endpoint": "wire-one"
+      }
+    ]
+  }
+}

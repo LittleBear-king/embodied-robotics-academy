@@ -1,0 +1,314 @@
+{
+  "complete": {
+    "run": "r1",
+    "image": "a1",
+    "events": [
+      [
+        "r1",
+        "a1",
+        1,
+        "unpack-ok"
+      ],
+      [
+        "r1",
+        "a1",
+        2,
+        "check-present"
+      ],
+      [
+        "r1",
+        "a1",
+        3,
+        "exec-ok"
+      ],
+      [
+        "r1",
+        "a1",
+        4,
+        "early-ready"
+      ],
+      [
+        "r1",
+        "a1",
+        5,
+        "handoff-ok"
+      ],
+      [
+        "r1",
+        "a1",
+        6,
+        "service-ready"
+      ]
+    ]
+  },
+  "archive_failed": {
+    "run": "r1",
+    "image": "a1",
+    "events": [
+      [
+        "r1",
+        "a1",
+        1,
+        "unpack-failed"
+      ]
+    ]
+  },
+  "absent": {
+    "run": "r1",
+    "image": "a1",
+    "events": [
+      [
+        "r1",
+        "a1",
+        1,
+        "unpack-ok"
+      ],
+      [
+        "r1",
+        "a1",
+        2,
+        "check-missing"
+      ]
+    ]
+  },
+  "exec_error": {
+    "run": "r1",
+    "image": "a1",
+    "events": [
+      [
+        "r1",
+        "a1",
+        1,
+        "unpack-ok"
+      ],
+      [
+        "r1",
+        "a1",
+        2,
+        "check-present"
+      ],
+      [
+        "r1",
+        "a1",
+        3,
+        "exec-failed"
+      ]
+    ]
+  },
+  "no_exec_witness": {
+    "run": "r1",
+    "image": "a1",
+    "events": [
+      [
+        "r1",
+        "a1",
+        1,
+        "unpack-ok"
+      ],
+      [
+        "r1",
+        "a1",
+        2,
+        "check-present"
+      ]
+    ]
+  },
+  "handoff_error": {
+    "run": "r1",
+    "image": "a1",
+    "events": [
+      [
+        "r1",
+        "a1",
+        1,
+        "unpack-ok"
+      ],
+      [
+        "r1",
+        "a1",
+        2,
+        "check-present"
+      ],
+      [
+        "r1",
+        "a1",
+        3,
+        "exec-ok"
+      ],
+      [
+        "r1",
+        "a1",
+        4,
+        "early-ready"
+      ],
+      [
+        "r1",
+        "a1",
+        5,
+        "handoff-failed"
+      ]
+    ]
+  },
+  "skipped": {
+    "run": "r1",
+    "image": "a1",
+    "events": [
+      [
+        "r1",
+        "a1",
+        1,
+        "unpack-ok"
+      ],
+      [
+        "r1",
+        "a1",
+        2,
+        "check-present"
+      ],
+      [
+        "r1",
+        "a1",
+        3,
+        "exec-ok"
+      ],
+      [
+        "r1",
+        "a1",
+        4,
+        "handoff-ok"
+      ],
+      [
+        "r1",
+        "a1",
+        5,
+        "service-ready"
+      ]
+    ]
+  },
+  "mixed_run": {
+    "run": "r1",
+    "image": "a1",
+    "events": [
+      [
+        "r1",
+        "a1",
+        1,
+        "unpack-ok"
+      ],
+      [
+        "r1",
+        "a1",
+        2,
+        "check-present"
+      ],
+      [
+        "r1",
+        "a1",
+        3,
+        "exec-ok"
+      ],
+      [
+        "r1",
+        "a1",
+        4,
+        "early-ready"
+      ],
+      [
+        "r1",
+        "a1",
+        5,
+        "handoff-ok"
+      ],
+      [
+        "r2",
+        "a1",
+        6,
+        "service-ready"
+      ]
+    ]
+  },
+  "mixed_image": {
+    "run": "r1",
+    "image": "a1",
+    "events": [
+      [
+        "r1",
+        "a1",
+        1,
+        "unpack-ok"
+      ],
+      [
+        "r1",
+        "a1",
+        2,
+        "check-present"
+      ],
+      [
+        "r1",
+        "a1",
+        3,
+        "exec-ok"
+      ],
+      [
+        "r1",
+        "a1",
+        4,
+        "early-ready"
+      ],
+      [
+        "r1",
+        "a1",
+        5,
+        "handoff-ok"
+      ],
+      [
+        "r1",
+        "b2",
+        6,
+        "service-ready"
+      ]
+    ]
+  },
+  "reversed": {
+    "run": "r1",
+    "image": "a1",
+    "events": [
+      [
+        "r1",
+        "a1",
+        6,
+        "service-ready"
+      ],
+      [
+        "r1",
+        "a1",
+        5,
+        "handoff-ok"
+      ],
+      [
+        "r1",
+        "a1",
+        4,
+        "early-ready"
+      ],
+      [
+        "r1",
+        "a1",
+        3,
+        "exec-ok"
+      ],
+      [
+        "r1",
+        "a1",
+        2,
+        "check-present"
+      ],
+      [
+        "r1",
+        "a1",
+        1,
+        "unpack-ok"
+      ]
+    ]
+  }
+}

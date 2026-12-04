@@ -1,0 +1,27 @@
+{
+ "base":{
+   "config":[["hall",8,["alpha.test","beta.test"],1,"R"],["lab",8,["beta.test"],2,"S"]],
+   "path":[["hall",8,"R","available"],["lab",8,"S","available"]],
+   "answers":[["hall",8,"R","card.alpha.test.","A","nxdomain"],
+      ["hall",8,"R","card.beta.test.","A","answer"],["hall",8,"R","card.","A","nxdomain"],
+      ["lab",8,"S","card.beta.test.","A","nodata"],["lab",8,"S","card.","A","answer"],
+      ["hall",8,"R","cards.room.","A","answer"],
+      ["lab",8,"S","cards.room.beta.test.","A","timeout"],
+      ["hall",8,"R","card.alpha.test.","AAAA","nodata"],
+      ["hall",8,"R","card.beta.test.","AAAA","nodata"],["hall",8,"R","card.","AAAA","nxdomain"]]
+ },
+ "cases":[
+  {"name":"search-hall","query":["hall",8,"card","A"],"expect":["answer",[["card.alpha.test.","nxdomain"],["card.beta.test.","answer"]]]},
+  {"name":"search-lab","query":["lab",8,"card","A"],"expect":["answer",[["card.beta.test.","nodata"],["card.","answer"]]]},
+  {"name":"absolute","query":["hall",8,"card.","A"],"expect":["nxdomain",[["card.","nxdomain"]]]},
+  {"name":"dots-equal","query":["hall",8,"cards.room","A"],"expect":["answer",[["cards.room.","answer"]]]},
+  {"name":"dots-less","query":["lab",8,"cards.room","A"],"expect":["timeout",[["cards.room.beta.test.","timeout"]]]},
+  {"name":"other-qtype","query":["hall",8,"card","AAAA"],"expect":["nxdomain",[["card.alpha.test.","nodata"],["card.beta.test.","nodata"],["card.","nxdomain"]]]},
+  {"name":"missing-observation","query":["hall",8,"missing","A"],"expect":["missing-record",[["missing.alpha.test.","missing-record"]]]},
+  {"name":"path-blocks","query":["hall",8,"card","A"],"edit":{"path":[[0,3,"blocked"]]},"expect":["path-blocked",[]]},
+  {"name":"old-path","query":["hall",8,"card","A"],"edit":{"path":[[0,1,7]]},"expect":["path-unknown",[]]},
+  {"name":"wrong-scope","query":["missing",8,"card","A"],"expect":["config-unknown",[]]},
+  {"name":"wrong-resolver","query":["hall",8,"card","A"],"edit":{"config":[[0,4,"S"]]},"expect":["path-unknown",[]]},
+  {"name":"duplicate-answer","query":["hall",8,"card","A"],"add":{"answers":[["hall",8,"R","card.alpha.test.","A","answer"]]},"expect":["ambiguous",[["card.alpha.test.","ambiguous"]]]}
+ ]
+}

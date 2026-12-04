@@ -1,0 +1,595 @@
+{
+  "raw": {
+    "aim_error": {
+      "clock": "shared",
+      "eye": [
+        0,
+        3,
+        5,
+        6,
+        4,
+        3,
+        3,
+        3
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        2,
+        4,
+        5,
+        5,
+        5
+      ],
+      "scope": "same-yaw",
+      "stage": "observed",
+      "target": 10
+    },
+    "clock_unknown": {
+      "clock": "arrival",
+      "eye": [
+        0,
+        3,
+        5,
+        6,
+        4,
+        3,
+        3,
+        3
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        2,
+        4,
+        5,
+        5,
+        5
+      ],
+      "scope": "same-yaw",
+      "stage": "observed",
+      "target": 8
+    },
+    "different_axes": {
+      "clock": "shared",
+      "eye": [
+        0,
+        3,
+        5,
+        6,
+        4,
+        3,
+        3,
+        3
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        2,
+        4,
+        5,
+        5,
+        5
+      ],
+      "scope": "world-eye",
+      "stage": "observed",
+      "target": 8
+    },
+    "eye_only": {
+      "clock": "shared",
+      "eye": [
+        0,
+        3,
+        5,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scope": "same-yaw",
+      "stage": "observed",
+      "target": 8
+    },
+    "eye_reversal": {
+      "clock": "shared",
+      "eye": [
+        0,
+        -3,
+        -5,
+        -6,
+        4,
+        3,
+        3,
+        3
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        2,
+        4,
+        5,
+        5,
+        5
+      ],
+      "scope": "same-yaw",
+      "stage": "observed",
+      "target": 8
+    },
+    "head_first": {
+      "clock": "shared",
+      "eye": [
+        0,
+        0,
+        0,
+        3,
+        4,
+        3,
+        3,
+        3
+      ],
+      "head": [
+        0,
+        2,
+        3,
+        4,
+        4,
+        5,
+        5,
+        5
+      ],
+      "scope": "same-yaw",
+      "stage": "observed",
+      "target": 8
+    },
+    "humanless_baseline": {
+      "clock": "shared",
+      "eye": [
+        0,
+        3,
+        5,
+        6,
+        4,
+        3,
+        3,
+        3
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        2,
+        4,
+        5,
+        5,
+        5
+      ],
+      "scope": "same-yaw",
+      "stage": "observed",
+      "target": 8
+    },
+    "negative_target": {
+      "clock": "shared",
+      "eye": [
+        0,
+        -3,
+        -5,
+        -6,
+        -4,
+        -3,
+        -3,
+        -3
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        -2,
+        -4,
+        -5,
+        -5,
+        -5
+      ],
+      "scope": "same-yaw",
+      "stage": "observed",
+      "target": -8
+    },
+    "occluded_onset": {
+      "clock": "shared",
+      "eye": [
+        0,
+        null,
+        5,
+        6,
+        4,
+        3,
+        3,
+        3
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        2,
+        4,
+        5,
+        5,
+        5
+      ],
+      "scope": "same-yaw",
+      "stage": "observed",
+      "target": 8
+    },
+    "occluded_tail": {
+      "clock": "shared",
+      "eye": [
+        0,
+        3,
+        5,
+        6,
+        4,
+        3,
+        3,
+        3
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        2,
+        4,
+        5,
+        5,
+        null
+      ],
+      "scope": "same-yaw",
+      "stage": "observed",
+      "target": 8
+    },
+    "one_hit": {
+      "clock": "shared",
+      "eye": [
+        0,
+        3,
+        0,
+        6,
+        4,
+        3,
+        3,
+        3
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        2,
+        4,
+        5,
+        5,
+        5
+      ],
+      "scope": "same-yaw",
+      "stage": "observed",
+      "target": 8
+    },
+    "request_only": {
+      "clock": "shared",
+      "eye": [
+        0,
+        3,
+        5,
+        6,
+        4,
+        3,
+        3,
+        3
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        2,
+        4,
+        5,
+        5,
+        5
+      ],
+      "scope": "same-yaw",
+      "stage": "desired",
+      "target": 8
+    },
+    "shared_tail_not_same": {
+      "clock": "shared",
+      "eye": [
+        0,
+        3,
+        5,
+        6,
+        4,
+        4,
+        4,
+        4
+      ],
+      "head": [
+        0,
+        0,
+        0,
+        2,
+        4,
+        5,
+        5,
+        5
+      ],
+      "scope": "same-yaw",
+      "stage": "observed",
+      "target": 8
+    },
+    "simultaneous": {
+      "clock": "shared",
+      "eye": [
+        0,
+        3,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3
+      ],
+      "head": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        5,
+        5,
+        5
+      ],
+      "scope": "same-yaw",
+      "stage": "observed",
+      "target": 8
+    }
+  },
+  "results": {
+    "aim_error": {
+      "aim": "off-band",
+      "eye_onset": 1,
+      "gaze": [
+        0,
+        3,
+        5,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "head_minus_eye": 2,
+      "head_onset": 3,
+      "pattern": "reference-style",
+      "reason": null
+    },
+    "clock_unknown": {
+      "aim": "unknown",
+      "eye_onset": null,
+      "gaze": null,
+      "head_minus_eye": null,
+      "head_onset": null,
+      "pattern": "unknown",
+      "reason": "qualification"
+    },
+    "different_axes": {
+      "aim": "unknown",
+      "eye_onset": null,
+      "gaze": null,
+      "head_minus_eye": null,
+      "head_onset": null,
+      "pattern": "unknown",
+      "reason": "qualification"
+    },
+    "eye_only": {
+      "aim": "in-band",
+      "eye_onset": 1,
+      "gaze": [
+        0,
+        3,
+        5,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "head_minus_eye": null,
+      "head_onset": null,
+      "pattern": "outside-style",
+      "reason": "no-confirmed-onset"
+    },
+    "eye_reversal": {
+      "aim": "in-band",
+      "eye_onset": 4,
+      "gaze": [
+        0,
+        -3,
+        -5,
+        -4,
+        8,
+        8,
+        8,
+        8
+      ],
+      "head_minus_eye": -1,
+      "head_onset": 3,
+      "pattern": "outside-style",
+      "reason": "relative-order"
+    },
+    "head_first": {
+      "aim": "in-band",
+      "eye_onset": 3,
+      "gaze": [
+        0,
+        2,
+        3,
+        7,
+        8,
+        8,
+        8,
+        8
+      ],
+      "head_minus_eye": -2,
+      "head_onset": 1,
+      "pattern": "outside-style",
+      "reason": "relative-order"
+    },
+    "humanless_baseline": {
+      "aim": "in-band",
+      "eye_onset": 1,
+      "gaze": [
+        0,
+        3,
+        5,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "head_minus_eye": 2,
+      "head_onset": 3,
+      "pattern": "reference-style",
+      "reason": null
+    },
+    "negative_target": {
+      "aim": "in-band",
+      "eye_onset": 1,
+      "gaze": [
+        0,
+        -3,
+        -5,
+        -8,
+        -8,
+        -8,
+        -8,
+        -8
+      ],
+      "head_minus_eye": 2,
+      "head_onset": 3,
+      "pattern": "reference-style",
+      "reason": null
+    },
+    "occluded_onset": {
+      "aim": "in-band",
+      "eye_onset": null,
+      "gaze": [
+        0,
+        null,
+        5,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "head_minus_eye": null,
+      "head_onset": 3,
+      "pattern": "unknown",
+      "reason": "missing-track"
+    },
+    "occluded_tail": {
+      "aim": "unknown",
+      "eye_onset": 1,
+      "gaze": [
+        0,
+        3,
+        5,
+        8,
+        8,
+        8,
+        8,
+        null
+      ],
+      "head_minus_eye": 2,
+      "head_onset": 3,
+      "pattern": "unknown",
+      "reason": "missing-track"
+    },
+    "one_hit": {
+      "aim": "in-band",
+      "eye_onset": 3,
+      "gaze": [
+        0,
+        3,
+        0,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "head_minus_eye": 0,
+      "head_onset": 3,
+      "pattern": "outside-style",
+      "reason": "relative-order"
+    },
+    "request_only": {
+      "aim": "unknown",
+      "eye_onset": null,
+      "gaze": null,
+      "head_minus_eye": null,
+      "head_onset": null,
+      "pattern": "unknown",
+      "reason": "qualification"
+    },
+    "shared_tail_not_same": {
+      "aim": "in-band",
+      "eye_onset": 1,
+      "gaze": [
+        0,
+        3,
+        5,
+        8,
+        8,
+        9,
+        9,
+        9
+      ],
+      "head_minus_eye": 2,
+      "head_onset": 3,
+      "pattern": "reference-style",
+      "reason": null
+    },
+    "simultaneous": {
+      "aim": "in-band",
+      "eye_onset": 1,
+      "gaze": [
+        0,
+        5,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "head_minus_eye": 0,
+      "head_onset": 1,
+      "pattern": "outside-style",
+      "reason": "relative-order"
+    }
+  }
+}

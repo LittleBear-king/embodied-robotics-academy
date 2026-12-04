@@ -1,0 +1,4 @@
+case,duration_seconds,observed_samples,verified_onsets,active_samples,shortest_exact_candidate,coverage,interview_status
+loop,600,600,20,40,30,complete,not_collected
+spaced_variant,600,600,20,40,,complete,not_collected
+late_unobserved,600,540,18,36,30,partial,not_collected

@@ -1,0 +1,1 @@
+{"variants":{"baseline":{},"uncovered":{"mask":1},"latch":{"path":"latch"},"unknown_polarity":{"low":null},"wrong_generation":{"generation":2},"released":{"time":20},"read_error":{"ok":false},"first":{"offset":7,"low":false}}}

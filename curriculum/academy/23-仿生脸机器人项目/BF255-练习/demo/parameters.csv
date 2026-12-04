@@ -1,0 +1,10 @@
+case,peak,onset_duration,hold_duration,release_duration,start
+reference,6,2,2,2,0
+long_hold,6,2,5,2,0
+slow_onset,6,4,2,2,0
+slow_release,6,2,2,4,0
+shifted_hold,6,2,5,2,7
+zero_hold,6,2,0,2,0
+zero_onset,6,0,2,2,0
+negative_release,6,2,2,-1,0
+invalid_peak,0,2,2,2,0

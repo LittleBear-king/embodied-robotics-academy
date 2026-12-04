@@ -1,0 +1,16 @@
+scene,node,start,tx_end,listen,cutoff,first,last,outcome,terminal,release,adopted
+nominal,chalk-A,0,3,5,13,5,9,ok,9,10,9
+nominal,chalk-B,10,14,16,25,17,22,ok,22,24,22
+nominal,chalk-C,24,27,28,35,28,31,ok,31,32,31
+silent,chalk-A,0,3,5,13,5,9,ok,9,10,9
+silent,chalk-B,10,14,16,25,,,silent,25,27,
+silent,chalk-C,27,30,31,38,31,34,ok,34,35,34
+late,chalk-A,0,3,5,13,5,9,ok,9,10,9
+late,chalk-B,10,14,16,25,21,26,late,25,27,
+late,chalk-C,27,30,31,38,31,34,ok,34,35,34
+bad,chalk-A,0,3,5,13,5,9,ok,9,10,9
+bad,chalk-B,10,14,16,25,17,22,invalid,25,27,
+bad,chalk-C,27,30,31,38,31,34,ok,34,35,34
+boundary,chalk-A,0,3,5,13,5,9,ok,9,10,9
+boundary,chalk-B,10,14,16,25,20,25,ok,25,27,25
+boundary,chalk-C,27,30,31,38,31,34,ok,34,35,34

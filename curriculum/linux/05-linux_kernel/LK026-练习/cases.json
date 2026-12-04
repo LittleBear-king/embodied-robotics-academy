@@ -1,0 +1,8 @@
+{
+  "normal":[["edit",1],["read",null],["submit",1],["complete",1],["stable",1]],
+  "edited_while_pending":[["edit",1],["submit",1],["edit",2],["complete",1],["submit",2],["complete",2]],
+  "explicit_failure":[["edit",1],["submit",1],["fail",1],["submit",1],["complete",1]],
+  "receipt_missing":[["edit",1],["submit",1]],
+  "wrong_version":[["edit",1],["submit",1],["complete",2],["complete",1]],
+  "never_submitted":[["edit",1],["read",null],["complete",1]]
+}

@@ -1,0 +1,6 @@
+stage,start,end,rule,script_note
+phrase_a,0,4,protected,虚构说明：先把方格移到标线旁
+ack_a,4,6,ack_window,作者标一处简短反馈空档
+phrase_b,6,10,protected,虚构说明：下一格留给蓝色标记
+ack_b,10,12,ack_window,作者标第二处简短反馈空档
+reply,12,15,own_turn,虚构回应：收到两项安排

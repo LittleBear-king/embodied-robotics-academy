@@ -1,0 +1,503 @@
+{
+  "good": {
+    "run": "paper-run",
+    "root": "paper-B",
+    "view": "paper-view",
+    "rows": [
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 0,
+        "status": "ok",
+        "stage": "select"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 1,
+        "status": "ok",
+        "stage": "prepare"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 2,
+        "status": "ok",
+        "stage": "switch"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 3,
+        "status": "ok",
+        "stage": "observe-root"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 4,
+        "status": "ok",
+        "stage": "observe-service"
+      }
+    ]
+  },
+  "not_prepared": {
+    "run": "paper-run",
+    "root": "paper-B",
+    "view": "paper-view",
+    "rows": [
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 0,
+        "status": "ok",
+        "stage": "select"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 2,
+        "status": "ok",
+        "stage": "switch"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 3,
+        "status": "ok",
+        "stage": "observe-root"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 4,
+        "status": "ok",
+        "stage": "observe-service"
+      }
+    ]
+  },
+  "switch_failed": {
+    "run": "paper-run",
+    "root": "paper-B",
+    "view": "paper-view",
+    "rows": [
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 0,
+        "status": "ok",
+        "stage": "select"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 1,
+        "status": "ok",
+        "stage": "prepare"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 2,
+        "status": "failed",
+        "stage": "switch"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 3,
+        "status": "ok",
+        "stage": "observe-root"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 4,
+        "status": "ok",
+        "stage": "observe-service"
+      }
+    ]
+  },
+  "request_only": {
+    "run": "paper-run",
+    "root": "paper-B",
+    "view": "paper-view",
+    "rows": [
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 0,
+        "status": "ok",
+        "stage": "select"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 1,
+        "status": "ok",
+        "stage": "prepare"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 3,
+        "status": "ok",
+        "stage": "observe-root"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 4,
+        "status": "ok",
+        "stage": "observe-service"
+      }
+    ]
+  },
+  "preparation_failed": {
+    "run": "paper-run",
+    "root": "paper-B",
+    "view": "paper-view",
+    "rows": [
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 0,
+        "status": "ok",
+        "stage": "select"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 1,
+        "status": "failed",
+        "stage": "prepare"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 2,
+        "status": "ok",
+        "stage": "switch"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 3,
+        "status": "ok",
+        "stage": "observe-root"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 4,
+        "status": "ok",
+        "stage": "observe-service"
+      }
+    ]
+  },
+  "old_root": {
+    "run": "paper-run",
+    "root": "paper-B",
+    "view": "paper-view",
+    "rows": [
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 0,
+        "status": "ok",
+        "stage": "select"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 1,
+        "status": "ok",
+        "stage": "prepare"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 2,
+        "status": "ok",
+        "stage": "switch"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-A",
+        "view": "paper-view",
+        "seq": 3,
+        "status": "ok",
+        "stage": "observe-root"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 4,
+        "status": "ok",
+        "stage": "observe-service"
+      }
+    ]
+  },
+  "foreign_view": {
+    "run": "paper-run",
+    "root": "paper-B",
+    "view": "paper-view",
+    "rows": [
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 0,
+        "status": "ok",
+        "stage": "select"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 1,
+        "status": "ok",
+        "stage": "prepare"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 2,
+        "status": "ok",
+        "stage": "switch"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "other-view",
+        "seq": 3,
+        "status": "ok",
+        "stage": "observe-root"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 4,
+        "status": "ok",
+        "stage": "observe-service"
+      }
+    ]
+  },
+  "foreign_round": {
+    "run": "paper-run",
+    "root": "paper-B",
+    "view": "paper-view",
+    "rows": [
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 0,
+        "status": "ok",
+        "stage": "select"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 1,
+        "status": "ok",
+        "stage": "prepare"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 2,
+        "status": "ok",
+        "stage": "switch"
+      },
+      {
+        "run": "other-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 3,
+        "status": "ok",
+        "stage": "observe-root"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 4,
+        "status": "ok",
+        "stage": "observe-service"
+      }
+    ]
+  },
+  "no_service": {
+    "run": "paper-run",
+    "root": "paper-B",
+    "view": "paper-view",
+    "rows": [
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 0,
+        "status": "ok",
+        "stage": "select"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 1,
+        "status": "ok",
+        "stage": "prepare"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 2,
+        "status": "ok",
+        "stage": "switch"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 3,
+        "status": "ok",
+        "stage": "observe-root"
+      }
+    ]
+  },
+  "out_of_order": {
+    "run": "paper-run",
+    "root": "paper-B",
+    "view": "paper-view",
+    "rows": [
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 0,
+        "status": "ok",
+        "stage": "select"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 1,
+        "status": "ok",
+        "stage": "prepare"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 2,
+        "status": "ok",
+        "stage": "switch"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 2,
+        "status": "ok",
+        "stage": "observe-root"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 4,
+        "status": "ok",
+        "stage": "observe-service"
+      }
+    ]
+  },
+  "ambiguous": {
+    "run": "paper-run",
+    "root": "paper-B",
+    "view": "paper-view",
+    "rows": [
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 0,
+        "status": "ok",
+        "stage": "select"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 1,
+        "status": "ok",
+        "stage": "prepare"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 2,
+        "status": "ok",
+        "stage": "switch"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 3,
+        "status": "ok",
+        "stage": "observe-root"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 4,
+        "status": "ok",
+        "stage": "observe-service"
+      },
+      {
+        "run": "paper-run",
+        "root": "paper-B",
+        "view": "paper-view",
+        "seq": 3,
+        "status": "ok",
+        "stage": "observe-root"
+      }
+    ]
+  }
+}

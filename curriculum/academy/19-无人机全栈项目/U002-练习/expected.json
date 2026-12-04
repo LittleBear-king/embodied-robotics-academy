@@ -1,0 +1,36 @@
+{
+  "layers": {
+    "lower": {
+      "planned": 3,
+      "observed": 3,
+      "paired": 3,
+      "within": 2,
+      "ready": 3,
+      "joint": 2
+    },
+    "middle": {
+      "planned": 3,
+      "observed": 3,
+      "paired": 2,
+      "within": 2,
+      "ready": 2,
+      "joint": 1
+    },
+    "upper": {
+      "planned": 3,
+      "observed": 2,
+      "paired": 2,
+      "within": 2,
+      "ready": 1,
+      "joint": 1
+    }
+  },
+  "reasons": {
+    "out_of_band": 1,
+    "missing_pair": 1,
+    "settling": 1,
+    "unknown": 1,
+    "missing_record": 1
+  },
+  "pass": false
+}

@@ -1,0 +1,9 @@
+[
+ {"id":"unchecked_gap","policy":"unchecked","steps":["probe","publish","notify","register","dispatch"]},
+ {"id":"guarded_gap","policy":"guarded","steps":["probe","publish","notify","register","dispatch"]},
+ {"id":"spurious","policy":"guarded","steps":["register","notify","dispatch","publish","notify","dispatch"]},
+ {"id":"other_reader_wins","policy":"guarded","steps":["register","publish","notify","other_take","dispatch"]},
+ {"id":"published_no_notify","policy":"guarded","steps":["register","publish","dispatch"]},
+ {"id":"coalesced_hint","policy":"guarded","steps":["register","publish","notify","notify","dispatch","dispatch"]},
+ {"id":"condition_survives","policy":"guarded","steps":["publish","register","dispatch"]}
+]

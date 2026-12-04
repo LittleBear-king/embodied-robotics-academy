@@ -1,0 +1,15 @@
+case,isolation,profile,version,integrity,declared,neutral_left,neutral_right,observed_left,observed_right,obs_epoch,epoch,request
+good,paper_isolated,asset-A,cal-2,verified,signed_contract,0,0,0,0,2,2,none
+good_manual,paper_isolated,asset-A,cal-2,verified,signed_contract,0,0,0,0,2,2,manual
+isolation_missing,unknown,asset-A,cal-2,verified,signed_contract,0,0,0,0,2,2,none
+asset_mismatch,paper_isolated,asset-B,cal-2,verified,signed_contract,0,0,0,0,2,2,none
+version_mismatch,paper_isolated,asset-A,cal-1,verified,signed_contract,0,0,0,0,2,2,none
+integrity_failure,paper_isolated,asset-A,cal-2,invalid,signed_contract,0,0,0,0,2,2,none
+unsigned_neutral,paper_isolated,asset-A,cal-2,verified,unknown,0,0,0,0,2,2,none
+neutral_missing,paper_isolated,asset-A,cal-2,verified,signed_contract,0,,0,0,2,2,none
+neutral_wrong,paper_isolated,asset-A,cal-2,verified,signed_contract,0,1,0,0,2,2,none
+observation_missing,paper_isolated,asset-A,cal-2,verified,signed_contract,0,0,0,,2,2,none
+observation_disagrees,paper_isolated,asset-A,cal-2,verified,signed_contract,0,0,1,0,2,2,none
+observation_old,paper_isolated,asset-A,cal-2,verified,signed_contract,0,0,0,0,1,2,none
+manual_wrong_version,paper_isolated,asset-A,cal-1,verified,signed_contract,0,0,0,0,2,2,manual
+automatic_attempt,paper_isolated,asset-A,cal-2,verified,signed_contract,0,0,0,0,2,2,automatic

@@ -1,0 +1,44 @@
+{
+  "rows": [
+    {
+      "lo": 4096,
+      "hi": 20480,
+      "flags": "r--p",
+      "name": "/toy weights",
+      "Size": 16,
+      "Rss": 8,
+      "Pss": 4,
+      "Anonymous": 0,
+      "Private_Dirty": 0
+    },
+    {
+      "lo": 20480,
+      "hi": 36864,
+      "flags": "rw-p",
+      "name": "",
+      "Size": 16,
+      "Rss": 12,
+      "Pss": 12,
+      "Anonymous": 12,
+      "Private_Dirty": 12
+    },
+    {
+      "lo": 36864,
+      "hi": 40960,
+      "flags": "rw-p",
+      "name": "/toy copied",
+      "Size": 4,
+      "Rss": 4,
+      "Pss": 4,
+      "Anonymous": 4,
+      "Private_Dirty": 4
+    }
+  ],
+  "totals": {
+    "Size": 36,
+    "Rss": 24,
+    "Pss": 20,
+    "Anonymous": 16,
+    "Private_Dirty": 16
+  }
+}

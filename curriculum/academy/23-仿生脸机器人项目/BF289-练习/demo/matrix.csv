@@ -1,0 +1,17 @@
+severity,detectability,blind_product,known_measure,stale_measure
+1,1,1,track,obtain_detection_evidence
+1,2,2,feature_detection,obtain_detection_evidence
+1,3,3,feature_detection,obtain_detection_evidence
+1,4,4,feature_detection,obtain_detection_evidence
+2,1,2,track,obtain_detection_evidence
+2,2,4,feature_detection,obtain_detection_evidence
+2,3,6,feature_detection,obtain_detection_evidence
+2,4,8,feature_detection,obtain_detection_evidence
+3,1,3,review_control,block_pending_evidence
+3,2,6,review_control,block_pending_evidence
+3,3,9,block_and_rework,block_pending_evidence
+3,4,12,block_and_rework,block_pending_evidence
+4,1,4,retain_independent_gate,block_pending_evidence
+4,2,8,block_and_rework,block_pending_evidence
+4,3,12,block_and_rework,block_pending_evidence
+4,4,16,block_and_rework,block_pending_evidence

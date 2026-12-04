@@ -1,0 +1,8 @@
+{
+  "bundle": "paper-face-v1",
+  "digest": "67ba5b4a49d940908ced15f60b892a97eb5488b62d56f18df806d0d686aad1e4",
+  "file": "cues.json",
+  "hardware_qualified": false,
+  "min_main_contract": "v1",
+  "mode": "offline"
+}

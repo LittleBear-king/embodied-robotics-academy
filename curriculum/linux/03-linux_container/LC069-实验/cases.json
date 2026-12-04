@@ -1,0 +1,21 @@
+{
+ "base":{
+   "generation":8,
+   "before":[["local","A",8,"scratch","aa"],["local","B",8,"volume","bb"],["shared","C",8,"scratch","cc"],["local","D",7,"scratch","dd"]],
+   "after":[["local","B",8,"volume","bb"],["shared","C",8,"scratch","cc"],["local","D",7,"scratch","dd"]],
+   "old":[["A",8,"gone"],["B",8,"skip"],["C",8,"skip"],["D",7,"skip"]],
+   "new":[{"key":"A","gen":8,"verdict":"released"},{"key":"B","gen":8,"verdict":"retained"},{"key":"C","gen":8,"verdict":"retained"},{"key":"D","gen":7,"verdict":"retained"}]
+ },
+ "cases":[
+  {"name":"compatible","expect":"verified"},
+  {"name":"volume-lost","after":[["shared","C",8,"scratch","cc"],["local","D",7,"scratch","dd"]],"expect":"retention-failed"},
+  {"name":"volume-name-unchanged-content-not","after":[["local","B",8,"volume","xx"],["shared","C",8,"scratch","cc"],["local","D",7,"scratch","dd"]],"expect":"retention-failed"},
+  {"name":"shared-lost","after":[["local","B",8,"volume","bb"],["local","D",7,"scratch","dd"]],"expect":"retention-failed"},
+  {"name":"old-generation-lost","after":[["local","B",8,"volume","bb"],["shared","C",8,"scratch","cc"]],"expect":"retention-failed"},
+  {"name":"no-effect","after":[["local","A",8,"scratch","aa"],["local","B",8,"volume","bb"],["shared","C",8,"scratch","cc"],["local","D",7,"scratch","dd"]],"expect":"unreleased"},
+  {"name":"extra-object","after":[["local","B",8,"volume","bb"],["shared","C",8,"scratch","cc"],["local","D",7,"scratch","dd"],["local","Q",8,"scratch","qq"]],"expect":"unexpected-object"},
+  {"name":"format-mismatch","old":[["A",8,"skip"],["B",8,"skip"],["C",8,"skip"],["D",7,"skip"]],"expect":"incompatible"},
+  {"name":"both-incomplete","old":[["A",8,"gone"]],"new":[{"key":"A","gen":8,"verdict":"released"}],"expect":"receipt-disagrees"},
+  {"name":"duplicate-receipt","old":[["A",8,"gone"],["A",8,"gone"]],"expect":"bad-receipt"}
+ ]
+}

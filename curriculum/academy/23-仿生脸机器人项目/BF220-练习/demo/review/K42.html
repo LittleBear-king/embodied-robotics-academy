@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8">
+<title>K42</title><h1>K42</h1>
+<p>合成标记音与矩形动作。点击播放，不要用本页面测设备呈现误差。</p>
+<svg viewBox="0 0 160 100" width="480" role="img" aria-label="简化机器人图形">
+<rect width="160" height="100" fill="#101624"/>
+<rect x="20" y="15" width="120" height="70" fill="#1f2a44"/>
+<rect x="58" y="38" width="7" height="7" fill="#ccd9f5"/>
+<rect x="95" y="38" width="7" height="7" fill="#ccd9f5"/>
+<rect id="mark" x="60" y="61" width="40" height="3" fill="#ccd9f5"/>
+</svg><br><audio id="player" controls src="cue.wav"></audio>
+<script>
+const player = document.getElementById('player');
+const mark = document.getElementById('mark');
+function frame() {
+ const i = Math.floor(player.currentTime * 25);
+ const active = 18 <= i && i < 20;
+ mark.setAttribute('height', active ? '12' : '3');
+ mark.setAttribute('fill', active ? '#50d68b' : '#ccd9f5');
+ requestAnimationFrame(frame);
+}
+frame();
+</script>

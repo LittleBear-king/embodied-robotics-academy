@@ -1,0 +1,621 @@
+{
+  "raw": {
+    "derived_body": {
+      "asset": "panel-A",
+      "basis": "common-translation",
+      "body": [
+        12,
+        22
+      ],
+      "body_source": "command",
+      "body_tick": 12,
+      "end_tick": 12,
+      "joint": [
+        0,
+        3
+      ],
+      "receipt": true,
+      "request": [
+        0,
+        6
+      ],
+      "root": [
+        10,
+        14
+      ],
+      "scope": "fixture-v1",
+      "spool": [
+        0,
+        6
+      ],
+      "start_tick": 10
+    },
+    "joint_only": {
+      "asset": "panel-A",
+      "basis": "common-translation",
+      "body": [
+        12,
+        16
+      ],
+      "body_source": "independent",
+      "body_tick": 12,
+      "end_tick": 12,
+      "joint": [
+        0,
+        3
+      ],
+      "receipt": true,
+      "request": [
+        0,
+        6
+      ],
+      "root": [
+        10,
+        14
+      ],
+      "scope": "fixture-v1",
+      "spool": [
+        0,
+        6
+      ],
+      "start_tick": 10
+    },
+    "legitimate_zero": {
+      "asset": "panel-A",
+      "basis": "common-translation",
+      "body": [
+        12,
+        16
+      ],
+      "body_source": "independent",
+      "body_tick": 12,
+      "end_tick": 12,
+      "joint": [
+        0,
+        0
+      ],
+      "receipt": true,
+      "request": [
+        0,
+        0
+      ],
+      "root": [
+        10,
+        14
+      ],
+      "scope": "fixture-v1",
+      "spool": [
+        0,
+        0
+      ],
+      "start_tick": 10
+    },
+    "no_body": {
+      "asset": "panel-A",
+      "basis": "common-translation",
+      "body": null,
+      "body_source": "independent",
+      "body_tick": 12,
+      "end_tick": 12,
+      "joint": [
+        0,
+        3
+      ],
+      "receipt": true,
+      "request": [
+        0,
+        6
+      ],
+      "root": [
+        10,
+        14
+      ],
+      "scope": "fixture-v1",
+      "spool": [
+        0,
+        6
+      ],
+      "start_tick": 10
+    },
+    "no_joint": {
+      "asset": "panel-A",
+      "basis": "common-translation",
+      "body": [
+        12,
+        22
+      ],
+      "body_source": "independent",
+      "body_tick": 12,
+      "end_tick": 12,
+      "joint": null,
+      "receipt": true,
+      "request": [
+        0,
+        6
+      ],
+      "root": [
+        10,
+        14
+      ],
+      "scope": "fixture-v1",
+      "spool": [
+        0,
+        6
+      ],
+      "start_tick": 10
+    },
+    "normal": {
+      "asset": "panel-A",
+      "basis": "common-translation",
+      "body": [
+        12,
+        22
+      ],
+      "body_source": "independent",
+      "body_tick": 12,
+      "end_tick": 12,
+      "joint": [
+        0,
+        3
+      ],
+      "receipt": true,
+      "request": [
+        0,
+        6
+      ],
+      "root": [
+        10,
+        14
+      ],
+      "scope": "fixture-v1",
+      "spool": [
+        0,
+        6
+      ],
+      "start_tick": 10
+    },
+    "receipt_missing": {
+      "asset": "panel-A",
+      "basis": "common-translation",
+      "body": [
+        12,
+        22
+      ],
+      "body_source": "independent",
+      "body_tick": 12,
+      "end_tick": 12,
+      "joint": [
+        0,
+        3
+      ],
+      "receipt": false,
+      "request": [
+        0,
+        6
+      ],
+      "root": [
+        10,
+        14
+      ],
+      "scope": "fixture-v1",
+      "spool": [
+        0,
+        6
+      ],
+      "start_tick": 10
+    },
+    "reverse": {
+      "asset": "panel-A",
+      "basis": "common-translation",
+      "body": [
+        18,
+        16
+      ],
+      "body_source": "independent",
+      "body_tick": 12,
+      "end_tick": 12,
+      "joint": [
+        3,
+        0
+      ],
+      "receipt": true,
+      "request": [
+        6,
+        0
+      ],
+      "root": [
+        10,
+        14
+      ],
+      "scope": "fixture-v1",
+      "spool": [
+        6,
+        0
+      ],
+      "start_tick": 10
+    },
+    "spool_only": {
+      "asset": "panel-A",
+      "basis": "common-translation",
+      "body": [
+        12,
+        16
+      ],
+      "body_source": "independent",
+      "body_tick": 12,
+      "end_tick": 12,
+      "joint": [
+        0,
+        0
+      ],
+      "receipt": true,
+      "request": [
+        0,
+        6
+      ],
+      "root": [
+        10,
+        14
+      ],
+      "scope": "fixture-v1",
+      "spool": [
+        0,
+        6
+      ],
+      "start_tick": 10
+    },
+    "spool_unknown": {
+      "asset": "panel-A",
+      "basis": "common-translation",
+      "body": [
+        12,
+        22
+      ],
+      "body_source": "independent",
+      "body_tick": 12,
+      "end_tick": 12,
+      "joint": [
+        0,
+        3
+      ],
+      "receipt": true,
+      "request": [
+        0,
+        6
+      ],
+      "root": [
+        10,
+        14
+      ],
+      "scope": "fixture-v1",
+      "spool": null,
+      "start_tick": 10
+    },
+    "too_small": {
+      "asset": "panel-A",
+      "basis": "common-translation",
+      "body": [
+        12,
+        20
+      ],
+      "body_source": "independent",
+      "body_tick": 12,
+      "end_tick": 12,
+      "joint": [
+        0,
+        3
+      ],
+      "receipt": true,
+      "request": [
+        0,
+        6
+      ],
+      "root": [
+        10,
+        14
+      ],
+      "scope": "fixture-v1",
+      "spool": [
+        0,
+        6
+      ],
+      "start_tick": 10
+    },
+    "world_wrong": {
+      "asset": "panel-A",
+      "basis": "unmapped",
+      "body": [
+        12,
+        22
+      ],
+      "body_source": "independent",
+      "body_tick": 12,
+      "end_tick": 12,
+      "joint": [
+        0,
+        3
+      ],
+      "receipt": true,
+      "request": [
+        0,
+        6
+      ],
+      "root": [
+        10,
+        14
+      ],
+      "scope": "fixture-v1",
+      "spool": [
+        0,
+        6
+      ],
+      "start_tick": 10
+    },
+    "wrong_body": {
+      "asset": "panel-B",
+      "basis": "common-translation",
+      "body": [
+        12,
+        22
+      ],
+      "body_source": "independent",
+      "body_tick": 12,
+      "end_tick": 12,
+      "joint": [
+        0,
+        3
+      ],
+      "receipt": true,
+      "request": [
+        0,
+        6
+      ],
+      "root": [
+        10,
+        14
+      ],
+      "scope": "fixture-v1",
+      "spool": [
+        0,
+        6
+      ],
+      "start_tick": 10
+    },
+    "wrong_direction": {
+      "asset": "panel-A",
+      "basis": "common-translation",
+      "body": [
+        12,
+        10
+      ],
+      "body_source": "independent",
+      "body_tick": 12,
+      "end_tick": 12,
+      "joint": [
+        0,
+        3
+      ],
+      "receipt": true,
+      "request": [
+        0,
+        6
+      ],
+      "root": [
+        10,
+        14
+      ],
+      "scope": "fixture-v1",
+      "spool": [
+        0,
+        6
+      ],
+      "start_tick": 10
+    },
+    "wrong_epoch": {
+      "asset": "panel-A",
+      "basis": "common-translation",
+      "body": [
+        12,
+        22
+      ],
+      "body_source": "independent",
+      "body_tick": 12,
+      "end_tick": 12,
+      "joint": [
+        0,
+        3
+      ],
+      "receipt": true,
+      "request": [
+        0,
+        6
+      ],
+      "root": [
+        10,
+        14
+      ],
+      "scope": "fixture-v0",
+      "spool": [
+        0,
+        6
+      ],
+      "start_tick": 10
+    },
+    "wrong_slot": {
+      "asset": "panel-A",
+      "basis": "common-translation",
+      "body": [
+        12,
+        22
+      ],
+      "body_source": "independent",
+      "body_tick": 11,
+      "end_tick": 12,
+      "joint": [
+        0,
+        3
+      ],
+      "receipt": true,
+      "request": [
+        0,
+        6
+      ],
+      "root": [
+        10,
+        14
+      ],
+      "scope": "fixture-v1",
+      "spool": [
+        0,
+        6
+      ],
+      "start_tick": 10
+    }
+  },
+  "result": {
+    "derived_body": {
+      "body": null,
+      "joint": 3,
+      "model_residual": null,
+      "reason": "body-qualification",
+      "request": 6,
+      "spool": 6,
+      "state": "unknown"
+    },
+    "joint_only": {
+      "body": 0,
+      "joint": 3,
+      "model_residual": -6,
+      "reason": null,
+      "request": 6,
+      "spool": 6,
+      "state": "joint-no-target"
+    },
+    "legitimate_zero": {
+      "body": 0,
+      "joint": 0,
+      "model_residual": 0,
+      "reason": null,
+      "request": 0,
+      "spool": 0,
+      "state": "stationary-control"
+    },
+    "no_body": {
+      "body": null,
+      "joint": 3,
+      "model_residual": null,
+      "reason": "missing",
+      "request": 6,
+      "spool": 6,
+      "state": "unknown"
+    },
+    "no_joint": {
+      "body": null,
+      "joint": null,
+      "model_residual": null,
+      "reason": "missing",
+      "request": 6,
+      "spool": 6,
+      "state": "unknown"
+    },
+    "normal": {
+      "body": 6,
+      "joint": 3,
+      "model_residual": 0,
+      "reason": null,
+      "request": 6,
+      "spool": 6,
+      "state": "matched"
+    },
+    "receipt_missing": {
+      "body": null,
+      "joint": 3,
+      "model_residual": null,
+      "reason": "receipt",
+      "request": 6,
+      "spool": 6,
+      "state": "unknown"
+    },
+    "reverse": {
+      "body": -6,
+      "joint": -3,
+      "model_residual": 0,
+      "reason": null,
+      "request": -6,
+      "spool": -6,
+      "state": "matched"
+    },
+    "spool_only": {
+      "body": 0,
+      "joint": 0,
+      "model_residual": 0,
+      "reason": null,
+      "request": 6,
+      "spool": 6,
+      "state": "spool-only"
+    },
+    "spool_unknown": {
+      "body": null,
+      "joint": 3,
+      "model_residual": null,
+      "reason": "missing",
+      "request": 6,
+      "spool": null,
+      "state": "unknown"
+    },
+    "too_small": {
+      "body": 4,
+      "joint": 3,
+      "model_residual": -2,
+      "reason": null,
+      "request": 6,
+      "spool": 6,
+      "state": "disagree"
+    },
+    "world_wrong": {
+      "body": null,
+      "joint": 3,
+      "model_residual": null,
+      "reason": "identity",
+      "request": 6,
+      "spool": 6,
+      "state": "unknown"
+    },
+    "wrong_body": {
+      "body": null,
+      "joint": 3,
+      "model_residual": null,
+      "reason": "identity",
+      "request": 6,
+      "spool": 6,
+      "state": "unknown"
+    },
+    "wrong_direction": {
+      "body": -6,
+      "joint": 3,
+      "model_residual": -12,
+      "reason": null,
+      "request": 6,
+      "spool": 6,
+      "state": "disagree"
+    },
+    "wrong_epoch": {
+      "body": null,
+      "joint": 3,
+      "model_residual": null,
+      "reason": "identity",
+      "request": 6,
+      "spool": 6,
+      "state": "unknown"
+    },
+    "wrong_slot": {
+      "body": null,
+      "joint": 3,
+      "model_residual": null,
+      "reason": "body-qualification",
+      "request": 6,
+      "spool": 6,
+      "state": "unknown"
+    }
+  }
+}

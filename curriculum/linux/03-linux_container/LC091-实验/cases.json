@@ -1,0 +1,12 @@
+{
+  "contract":{"release":"R2","target":"paper-arm","epoch":"run-7",
+              "image":"image-B","schema":"schema-2","config":"cfg-19","effective":"projection-9"},
+  "observed":{"release":"R2","target":"paper-arm","epoch":"run-7",
+              "image":"image-B","schema":"schema-2","config":"cfg-19","effective":"projection-9"},
+  "variants":{
+    "same_tag_wrong_image":{"image":"image-A"},
+    "same_schema_wrong_config":{"config":"cfg-18"},
+    "correct_delivery_not_adopted":{"effective":"projection-8"},
+    "foreign_epoch":{"epoch":"run-6"}
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "cases": {
+    "height_bit_wrong": {
+      "point": "key",
+      "residual": [
+        0,
+        0,
+        1
+      ],
+      "state": "WITNESS_REJECT"
+    },
+    "missing_key": {
+      "state": "WITNESS_MISSING"
+    },
+    "new_verified": {
+      "flange_origin_of_tool": [
+        2,
+        2,
+        4
+      ],
+      "predict": {
+        "axis": [
+          4,
+          2,
+          4
+        ],
+        "center": [
+          2,
+          2,
+          4
+        ],
+        "key": [
+          3,
+          3,
+          5
+        ]
+      },
+      "rotation_quarters": 0,
+      "state": "PAPER_GEOMETRY_PASS"
+    },
+    "old_epoch": {
+      "field": "epoch",
+      "state": "IDENTITY_REJECT"
+    },
+    "old_version": {
+      "field": "version",
+      "state": "IDENTITY_REJECT"
+    },
+    "prior_verified": {
+      "flange_origin_of_tool": [
+        1,
+        3,
+        3
+      ],
+      "predict": {
+        "axis": [
+          -1,
+          3,
+          3
+        ],
+        "center": [
+          1,
+          3,
+          3
+        ],
+        "key": [
+          0,
+          2,
+          4
+        ]
+      },
+      "rotation_quarters": 2,
+      "state": "PAPER_GEOMETRY_PASS"
+    },
+    "reversed_local_frame": {
+      "state": "CHAIN_FRAME_REJECT"
+    },
+    "same_center_wrong_heading": {
+      "point": "axis",
+      "residual": [
+        -4,
+        0,
+        0
+      ],
+      "state": "WITNESS_REJECT"
+    },
+    "stale_transform_claims_new": {
+      "point": "center",
+      "residual": [
+        -1,
+        1,
+        -1
+      ],
+      "state": "WITNESS_REJECT"
+    },
+    "unsupported_angle": {
+      "state": "ROTATION_UNSUPPORTED"
+    },
+    "wrong_serial": {
+      "field": "serial",
+      "state": "IDENTITY_REJECT"
+    }
+  },
+  "contract": "ARM007-paper-v1",
+  "hardware": "NOT_RUN"
+}

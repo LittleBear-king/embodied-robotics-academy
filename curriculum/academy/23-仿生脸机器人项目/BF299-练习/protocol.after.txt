@@ -1,0 +1,6 @@
+paper-review revision 2
+Use reference-clock signed mouth-minus-anchor difference.
+Input differences are exact integer ticks. For known values, absolute differences less than 2 pass; greater than 2 fail.
+Accept exactly when absolute difference is at most 2 ticks, including -2 and +2.
+Missing evidence or another clock yields unknown.
+Only known outcomes enter the pass fraction; keep planned count separately.

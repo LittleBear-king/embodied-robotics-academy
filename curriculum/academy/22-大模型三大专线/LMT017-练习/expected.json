@@ -1,0 +1,122 @@
+{
+  "0.5": {
+    "empty": {
+      "count": 0,
+      "weight": 0.0,
+      "expected_draws": 0.0,
+      "effective_repeat": null,
+      "expected_unique": 0
+    },
+    "en": {
+      "count": 81,
+      "weight": 0.008031366519692211,
+      "expected_draws": 8.031366519692211,
+      "effective_repeat": 0.0991526730826199,
+      "expected_unique": 7.646401283732582
+    },
+    "rare": {
+      "count": 19,
+      "weight": 0.00044190265410896023,
+      "expected_draws": 0.44190265410896024,
+      "effective_repeat": 0.02325803442678738,
+      "expected_unique": 0.43680839097781
+    },
+    "zh": {
+      "count": 900,
+      "weight": 0.9915267308261988,
+      "expected_draws": 991.5267308261988,
+      "effective_repeat": 1.1016963675846654,
+      "expected_unique": 601.1053762911818
+    }
+  },
+  "1": {
+    "empty": {
+      "count": 0,
+      "weight": 0.0,
+      "expected_draws": 0.0,
+      "effective_repeat": null,
+      "expected_unique": 0
+    },
+    "en": {
+      "count": 81,
+      "weight": 0.081,
+      "expected_draws": 81.0,
+      "effective_repeat": 1.0,
+      "expected_unique": 51.21667059355194
+    },
+    "rare": {
+      "count": 19,
+      "weight": 0.019,
+      "expected_draws": 19.0,
+      "effective_repeat": 1.0,
+      "expected_unique": 12.013786929351689
+    },
+    "zh": {
+      "count": 900,
+      "weight": 0.9,
+      "expected_draws": 900.0,
+      "effective_repeat": 1.0,
+      "expected_unique": 569.0741177061326
+    }
+  },
+  "2": {
+    "empty": {
+      "count": 0,
+      "weight": 0.0,
+      "expected_draws": 0.0,
+      "effective_repeat": null,
+      "expected_unique": 0
+    },
+    "en": {
+      "count": 81,
+      "weight": 0.2075698465433648,
+      "expected_draws": 207.5698465433648,
+      "effective_repeat": 2.562590698066232,
+      "expected_unique": 74.77502515823345
+    },
+    "rare": {
+      "count": 19,
+      "weight": 0.10053066497875252,
+      "expected_draws": 100.53066497875251,
+      "effective_repeat": 5.291087630460659,
+      "expected_unique": 18.905645473053298
+    },
+    "zh": {
+      "count": 900,
+      "weight": 0.6918994884778827,
+      "expected_draws": 691.8994884778828,
+      "effective_repeat": 0.7687772094198697,
+      "expected_unique": 482.9017134593718
+    }
+  },
+  "100": {
+    "empty": {
+      "count": 0,
+      "weight": 0.0,
+      "expected_draws": 0.0,
+      "effective_repeat": null,
+      "expected_unique": 0
+    },
+    "en": {
+      "count": 81,
+      "weight": 0.33222853771167155,
+      "expected_draws": 332.22853771167155,
+      "effective_repeat": 4.1015868853292785,
+      "expected_unique": 79.67099878956728
+    },
+    "rare": {
+      "count": 19,
+      "weight": 0.3274459479240452,
+      "expected_draws": 327.4459479240452,
+      "effective_repeat": 17.233997259160272,
+      "expected_unique": 18.999999464353923
+    },
+    "zh": {
+      "count": 900,
+      "weight": 0.3403255143642833,
+      "expected_draws": 340.3255143642833,
+      "effective_repeat": 0.37813946040475926,
+      "expected_unique": 283.422644395964
+    }
+  }
+}

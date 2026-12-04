@@ -1,0 +1,6 @@
+{
+ "contract":{"scope":"paper-owner","generation":7,"verb":"reflect"},
+ "first":{"scope":"paper-owner","generation":7,"link":"paper-line-A","key":"k1","verb":"reflect","value":4},
+ "retry_link":"paper-line-B",
+ "modes":{"retry-same":4,"same-key-different-intent":5}
+}

@@ -1,0 +1,27 @@
+{
+  "baseline": null,
+  "mask": {
+    "window": 0,
+    "field": "keys",
+    "expected": "[('A', 1), ('A', 2)]",
+    "actual": "[('A', 1), ('A', 2), ('A', 3)]"
+  },
+  "duplicate": {
+    "window": 1,
+    "field": "keys",
+    "expected": "[('B', 1)]",
+    "actual": "[('B', 1), ('B', 1)]"
+  },
+  "denominator": {
+    "window": 0,
+    "field": "gradient",
+    "expected": "-5/2",
+    "actual": "-5/3"
+  },
+  "empty-step": {
+    "window": 2,
+    "field": "gradient",
+    "expected": "None",
+    "actual": "0"
+  }
+}

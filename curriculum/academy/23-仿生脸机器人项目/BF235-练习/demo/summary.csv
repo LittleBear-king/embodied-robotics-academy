@@ -1,0 +1,3 @@
+group,total,visible,published,correct,wrong,abstain_visible,abstain_occluded,wrong_per_published,wrong_per_attempt,publish_rate
+plain,8,6,3,2,1,4,1,1/3,1/8,3/8
+marked,8,6,4,4,0,2,2,0/4,0/8,4/8

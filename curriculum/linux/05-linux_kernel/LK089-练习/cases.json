@@ -1,0 +1,18 @@
+{
+ "environment":["采集虚","政策书甲","观察窗乙"],
+ "scope":["看摘要","更新作业","不授手工"],
+ "roles":{
+  "看摘要":{"key":["读者","摘要","读","日常"],"before":true,"after":true},
+  "更新作业":{"key":["读者","作业牌","改","日常"],"before":true,"after":false},
+  "不授手工":{"key":["读者","审计牌","改","日常"],"before":false,"after":false}
+ },
+ "baseline":{"environment":["采集虚","政策书甲","观察窗乙"],"build":"基线纸",
+  "scope":["看摘要","更新作业","不授手工"],"covered":true,
+  "responses":{"看摘要":["allow","seen"],"更新作业":["allow","set"],"不授手工":["deny","none"]}},
+ "candidate":{"environment":["采集虚","政策书甲","观察窗乙"],"build":"新纸",
+  "scope":["看摘要","更新作业","不授手工"],"covered":true,
+  "responses":{"看摘要":["allow","seen"],"更新作业":["deny","none"],"不授手工":["deny","none"]}},
+ "expected_effect":{"看摘要":"seen","更新作业":"set","不授手工":"set"},
+ "recovery":{"environment":["采集虚","政策书甲","观察窗乙"],"build":"基线纸",
+  "confirmed":true,"allow_rows":["看摘要","更新作业"]}
+}

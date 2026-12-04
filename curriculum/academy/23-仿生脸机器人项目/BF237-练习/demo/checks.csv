@@ -1,0 +1,15 @@
+case,truth,gain,glint_pixels,has_missing,contrast_only,qualified,reason,contrast,gap_clipped_fraction,support_clipped_fraction
+open-dark,open,1/10,0,False,closed,unknown,dark-support,6,0,0
+open-nominal,open,1,0,False,open,open,none,60,0,0
+open-bright,open,3/2,0,False,open,open,none,90,0,0
+open-high,open,2,0,False,open,unknown,clipped-support,75,0,1
+open-clipped,open,3,0,False,closed,unknown,clipped-gap+clipped-support,0,1,1
+closed-dark,closed,1/10,0,False,closed,unknown,dark-support,0,0,0
+closed-nominal,closed,1,0,False,closed,closed,none,0,0,0
+closed-bright,closed,3/2,0,False,closed,closed,none,0,0,0
+closed-high,closed,2,0,False,closed,unknown,clipped-gap+clipped-support,0,1,1
+closed-clipped,closed,3,0,False,closed,unknown,clipped-gap+clipped-support,0,1,1
+open-local-glint,open,1,3,False,closed,unknown,clipped-gap,-75/7,3/7,0
+open-one-glint,open,1,1,False,open,open,none,255/7,1/7,0
+open-masked,open,1,0,True,unknown,unknown,missing-roi,unknown,unknown,unknown
+closed-masked,closed,1,0,True,unknown,unknown,missing-roi,unknown,unknown,unknown

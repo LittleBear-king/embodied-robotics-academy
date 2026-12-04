@@ -1,0 +1,7 @@
+case,unit,n,point,low_025,high_975
+base,speaker,4,5,1,9
+base,session,8,5,9/4,31/4
+base,frame,16,5,3,7
+copied_frames,speaker,4,5,1,9
+copied_frames,session,8,5,9/4,31/4
+copied_frames,frame,32,5,57/16,103/16

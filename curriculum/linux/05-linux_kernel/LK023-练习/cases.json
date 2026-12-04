@@ -1,0 +1,6 @@
+{
+  "fragmented": {"top":3,"events":[["take","a",1],["take","b",1],["take","c",1],["take","d",1],["return","b",null],["return","c",null],["take","big",2]]},
+  "merge": {"top":3,"events":[["take","a",1],["take","b",1],["take","c",1],["take","d",1],["return","a",null],["return","b",null],["take","big",2],["return","big",null],["return","c",null],["return","d",null]]},
+  "exhausted": {"top":3,"events":[["take","all",3],["take","small",0]]},
+  "invalid": {"top":3,"events":[["take","a",-1],["take","a",4],["take","a",0],["take","a",0],["return","a",null],["return","a",null]]}
+}

@@ -1,0 +1,89 @@
+{
+  "entries": [
+    "main.dts",
+    "alternate.dts"
+  ],
+  "files": {
+    "main.dts": [
+      {
+        "op": "declare",
+        "label": "witness",
+        "path": "/witness",
+        "props": {
+          "peer": {
+            "ref": "port0"
+          }
+        }
+      },
+      {
+        "op": "include",
+        "file": "board.dtsi"
+      },
+      {
+        "op": "include",
+        "file": "late.dtsi"
+      }
+    ],
+    "board.dtsi": [
+      {
+        "op": "include",
+        "file": "soc.dtsi"
+      },
+      {
+        "op": "edit",
+        "label": "port0",
+        "props": {
+          "status": "okay"
+        }
+      }
+    ],
+    "soc.dtsi": [
+      {
+        "op": "declare",
+        "label": "soc",
+        "path": "/soc",
+        "props": {}
+      },
+      {
+        "op": "declare",
+        "label": "port0",
+        "path": "/soc/port@20",
+        "props": {
+          "status": "reserved",
+          "description": "inert-classroom-port"
+        }
+      }
+    ],
+    "late.dtsi": [
+      {
+        "op": "edit",
+        "label": "port0",
+        "props": {
+          "status": "disabled"
+        }
+      }
+    ],
+    "alternate.dts": [
+      {
+        "op": "declare",
+        "label": "alternate_bus",
+        "path": "/other",
+        "props": {}
+      },
+      {
+        "op": "declare",
+        "label": "port0",
+        "path": "/other/port@20",
+        "props": {
+          "status": "okay"
+        }
+      },
+      {
+        "op": "declare",
+        "label": "other_only",
+        "path": "/other/helper",
+        "props": {}
+      }
+    ]
+  }
+}

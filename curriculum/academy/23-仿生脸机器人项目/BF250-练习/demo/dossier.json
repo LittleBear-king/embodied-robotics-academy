@@ -1,0 +1,250 @@
+{
+  "baseline": {
+    "artifact": "B0",
+    "fixture": "F1",
+    "loss": {
+      "common": 12,
+      "occlusion": 18,
+      "switch": 15
+    },
+    "policy": "P1"
+  },
+  "baseline_compute": {
+    "duration": {
+      "failed": 0,
+      "measure": 8
+    },
+    "latency": 30,
+    "memory": 5,
+    "session": "review-synthetic"
+  },
+  "cases": {
+    "eligible": {
+      "candidate": {
+        "artifact": "C-eligible",
+        "fixture": "F1",
+        "loss": {
+          "common": 9,
+          "occlusion": 18,
+          "switch": 14
+        },
+        "policy": "P1"
+      },
+      "ledger": {
+        "failed": 20,
+        "latency": 35,
+        "measure": 30,
+        "memory": 8
+      },
+      "negative_results": [
+        {
+          "record": "synthetic prior recipe rejected; not a real training result",
+          "status": "reviewed"
+        }
+      ]
+    },
+    "fixture_mismatch": {
+      "candidate": {
+        "artifact": "C-fixture_mismatch",
+        "fixture": "F2",
+        "loss": {
+          "common": 9,
+          "occlusion": 18,
+          "switch": 14
+        },
+        "policy": "P1"
+      },
+      "ledger": {
+        "failed": 20,
+        "latency": 35,
+        "measure": 30,
+        "memory": 8
+      },
+      "negative_results": [
+        {
+          "record": "synthetic prior recipe rejected; not a real training result",
+          "status": "reviewed"
+        }
+      ]
+    },
+    "negative_missing": {
+      "candidate": {
+        "artifact": "C-negative_missing",
+        "fixture": "F1",
+        "loss": {
+          "common": 9,
+          "occlusion": 18,
+          "switch": 14
+        },
+        "policy": "P1"
+      },
+      "ledger": {
+        "failed": 20,
+        "latency": 35,
+        "measure": 30,
+        "memory": 8
+      },
+      "negative_results": []
+    },
+    "protected_regression": {
+      "candidate": {
+        "artifact": "C-protected_regression",
+        "fixture": "F1",
+        "loss": {
+          "common": 8,
+          "occlusion": 22,
+          "switch": 12
+        },
+        "policy": "P1"
+      },
+      "ledger": {
+        "failed": 20,
+        "latency": 35,
+        "measure": 30,
+        "memory": 8
+      },
+      "negative_results": [
+        {
+          "record": "synthetic prior recipe rejected; not a real training result",
+          "status": "reviewed"
+        }
+      ]
+    },
+    "resource_stack": {
+      "candidate": {
+        "artifact": "C-resource_stack",
+        "fixture": "F1",
+        "loss": {
+          "common": 9,
+          "occlusion": 18,
+          "switch": 14
+        },
+        "policy": "P1"
+      },
+      "ledger": {
+        "failed": 36,
+        "latency": 35,
+        "measure": 45,
+        "memory": 13
+      },
+      "negative_results": [
+        {
+          "record": "synthetic prior recipe rejected; not a real training result",
+          "status": "reviewed"
+        }
+      ]
+    },
+    "runtime_budget": {
+      "candidate": {
+        "artifact": "C-runtime_budget",
+        "fixture": "F1",
+        "loss": {
+          "common": 9,
+          "occlusion": 18,
+          "switch": 14
+        },
+        "policy": "P1"
+      },
+      "ledger": {
+        "failed": 20,
+        "latency": 61,
+        "measure": 30,
+        "memory": 8
+      },
+      "negative_results": [
+        {
+          "record": "synthetic prior recipe rejected; not a real training result",
+          "status": "reviewed"
+        }
+      ]
+    },
+    "slice_missing": {
+      "candidate": {
+        "artifact": "C-slice_missing",
+        "fixture": "F1",
+        "loss": {
+          "common": 9,
+          "switch": 14
+        },
+        "policy": "P1"
+      },
+      "ledger": {
+        "failed": 20,
+        "latency": 35,
+        "measure": 30,
+        "memory": 8
+      },
+      "negative_results": [
+        {
+          "record": "synthetic prior recipe rejected; not a real training result",
+          "status": "reviewed"
+        }
+      ]
+    },
+    "tie": {
+      "candidate": {
+        "artifact": "C-tie",
+        "fixture": "F1",
+        "loss": {
+          "common": 12,
+          "occlusion": 18,
+          "switch": 15
+        },
+        "policy": "P1"
+      },
+      "ledger": {
+        "failed": 20,
+        "latency": 35,
+        "measure": 30,
+        "memory": 8
+      },
+      "negative_results": [
+        {
+          "record": "synthetic prior recipe rejected; not a real training result",
+          "status": "reviewed"
+        }
+      ]
+    },
+    "weak_gain": {
+      "candidate": {
+        "artifact": "C-weak_gain",
+        "fixture": "F1",
+        "loss": {
+          "common": 11,
+          "occlusion": 18,
+          "switch": 15
+        },
+        "policy": "P1"
+      },
+      "ledger": {
+        "failed": 20,
+        "latency": 35,
+        "measure": 30,
+        "memory": 8
+      },
+      "negative_results": [
+        {
+          "record": "synthetic prior recipe rejected; not a real training result",
+          "status": "reviewed"
+        }
+      ]
+    }
+  },
+  "fixtures": {
+    "frozen_slice_weights": {
+      "common": 8,
+      "occlusion": 1,
+      "switch": 1
+    },
+    "id": "F1"
+  },
+  "policy": {
+    "id": "P1",
+    "max_compute_total": 80,
+    "max_mem": 12,
+    "max_msec": 60,
+    "max_slice_regression": 1,
+    "min_gain": 10,
+    "protected": "occlusion"
+  }
+}

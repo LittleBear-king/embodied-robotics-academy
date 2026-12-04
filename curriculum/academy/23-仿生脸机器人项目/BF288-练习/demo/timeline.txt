@@ -1,0 +1,8 @@
+mixed: each position is one tick, 0 to 8. F=failure, C=censored, blank=not observed
+     012345678
+A    --F
+B    ----C
+C    ----F
+D    ------C
+E    -----F
+F    --------C

@@ -1,0 +1,7 @@
+case,events,inside,outside,unknown,covered_windows,uncovered_windows,status
+listening,2,2,0,0,2,0,timing_match
+random_phase_baseline,2,0,2,0,0,2,hold
+end_boundary,2,0,2,0,0,2,hold
+spills,2,0,2,0,0,2,hold
+lagged_receipt,2,0,2,0,0,2,hold
+missing_receipt,2,1,0,1,1,1,hold

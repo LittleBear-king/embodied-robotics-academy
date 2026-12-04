@@ -1,0 +1,12 @@
+mode,step,event,request[frames],acted[frames],capacity[frames],start_threshold[frames],avail_min[frames],used[frames],writable[frames],state,ready_hint,error_or_note
+auto,0,write,4,4,8,6,4,4,4,prepared,1,none
+auto,1,advance,1,0,8,6,4,4,4,prepared,1,not-running
+auto,2,write,2,2,8,6,4,6,2,running,0,none
+auto,3,advance,3,3,8,6,4,3,5,running,1,none
+auto,4,advance,5,3,8,6,4,0,8,xrun,0,underrun
+manual,0,write,4,4,8,9,4,4,4,prepared,1,none
+manual,1,advance,1,0,8,9,4,4,4,prepared,1,not-running
+manual,2,write,2,2,8,9,4,6,2,prepared,0,none
+manual,3,start,0,0,8,9,4,6,2,running,0,none
+manual,4,advance,3,3,8,9,4,3,5,running,1,none
+manual,5,advance,5,3,8,9,4,0,8,xrun,0,underrun

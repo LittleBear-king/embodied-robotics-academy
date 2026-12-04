@@ -1,0 +1,1 @@
+BF260|mock-only|logical-channel:corner|units:symbolic-level|version:1

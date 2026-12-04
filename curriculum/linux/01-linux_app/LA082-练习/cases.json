@@ -1,0 +1,8 @@
+{
+ "contract":{"subject":"worker-paper","generation":4,"cells":[["prepare","measure","permit"],["work","summarize","permit"],["work","publish","deny"],["finish","retire","permit"]]},
+ "baseline":{"subject":"worker-paper","generation":4,"coverage":"complete","rows":[["prepare","measure","permit",true],["work","summarize","permit",true],["work","publish","deny",true],["finish","retire","permit",false]]},
+ "modes":{
+  "bounded":{},
+  "audit-only":{"rows":[["prepare","measure","permit",true],["work","summarize","permit",true],["work","publish","permit",true],["finish","retire","permit",false]]}
+ }
+}

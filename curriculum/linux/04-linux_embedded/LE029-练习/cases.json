@@ -1,0 +1,22 @@
+{
+  "revision": "paper-1",
+  "round": "run-a",
+  "bus": "fiction",
+  "driver": "reader",
+  "cases": {
+    "node-only": [["description", "present"]],
+    "no-candidate": [["device", "present"], ["driver", "absent"]],
+    "id-miss": [["device", "present"], ["driver", "registered"], ["match", "rejected"]],
+    "waiting": [["device", "present"], ["driver", "registered"], ["match", "accepted"], ["dependency", "not-ready"]],
+    "init-error": [["device", "present"], ["driver", "registered"], ["match", "accepted"], ["dependency", "ready"], ["init", "error"]],
+    "unconfirmed": [["device", "present"], ["driver", "registered"], ["match", "accepted"], ["dependency", "ready"], ["init", "success"]],
+    "confirmed": [["device", "present"], ["driver", "registered"], ["match", "accepted"], ["dependency", "ready"], ["init", "success"], ["binding", "attached"]],
+    "ambiguous": [["device", "present"], ["driver", "registered"], ["match", "accepted"], ["match", "rejected"]]
+  },
+  "distractors": [
+    ["paper-1", "run-b", "fiction", "waiting", "reader", "trial-0", "dependency", "ready"],
+    ["paper-1", "run-a", "other-bus", "waiting", "reader", "trial-0", "dependency", "ready"],
+    ["paper-1", "run-a", "fiction", "waiting", "reader", "trial-1", "dependency", "ready"],
+    ["paper-1", "run-a", "fiction", "waiting", "other-reader", "trial-0", "dependency", "ready"]
+  ]
+}

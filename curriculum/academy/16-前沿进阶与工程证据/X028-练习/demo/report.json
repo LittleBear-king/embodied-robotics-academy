@@ -1,0 +1,83 @@
+{
+  "mixed": {
+    "methods": {
+      "bh": {
+        "fdr": "1/8",
+        "fwer": "11/32"
+      },
+      "bonferroni": {
+        "fdr": "21/512",
+        "fwer": "31/256"
+      },
+      "holm": {
+        "fdr": "11/128",
+        "fwer": "15/64"
+      },
+      "raw": {
+        "fdr": "5/32",
+        "fwer": "7/16"
+      }
+    },
+    "worlds": 256
+  },
+  "null_iid": {
+    "methods": {
+      "bh": {
+        "fdr": "1/4",
+        "fwer": "1/4"
+      },
+      "bonferroni": {
+        "fdr": "14911/65536",
+        "fwer": "14911/65536"
+      },
+      "holm": {
+        "fdr": "14911/65536",
+        "fwer": "14911/65536"
+      },
+      "raw": {
+        "fdr": "175/256",
+        "fwer": "175/256"
+      }
+    },
+    "worlds": 65536
+  },
+  "null_shared": {
+    "methods": {
+      "bh": {
+        "fdr": "1/4",
+        "fwer": "1/4"
+      },
+      "bonferroni": {
+        "fdr": "1/16",
+        "fwer": "1/16"
+      },
+      "holm": {
+        "fdr": "1/16",
+        "fwer": "1/16"
+      },
+      "raw": {
+        "fdr": "1/4",
+        "fwer": "1/4"
+      }
+    },
+    "worlds": 16
+  },
+  "step_trace": {
+    "bh": [
+      0,
+      1,
+      2
+    ],
+    "bonferroni": [
+      0
+    ],
+    "holm": [
+      0
+    ],
+    "raw": [
+      0,
+      1,
+      2
+    ]
+  }
+}

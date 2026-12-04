@@ -1,0 +1,13 @@
+{
+  "machine": "aarch64-linux-gnu",
+  "sysroot": "/kit/target",
+  "headers": [
+    "/kit/gcc/aarch64/include",
+    "/kit/target/usr/include"
+  ],
+  "library_dirs": [
+    "/kit/gcc/aarch64/lib",
+    "/kit/target/usr/lib"
+  ],
+  "crt1": "/kit/target/usr/lib/crt1.o"
+}

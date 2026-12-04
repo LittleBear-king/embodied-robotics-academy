@@ -1,0 +1,7 @@
+single-wrap forward Range(first=10, last=10, count=1) late
+threshold-inclusive forward Range(first=10, last=10, count=1) within
+alternate-history forward Range(first=10, last=266, count=2) unknown
+elapsed-vs-order backward Range(first=244, last=244, count=1) late
+out-of-bounds forward Range(first=None, last=None, count=0) inconsistent
+same-residue equal-residue Range(first=0, last=256, count=2) unknown
+half undefined-half Range(first=128, last=128, count=1) within

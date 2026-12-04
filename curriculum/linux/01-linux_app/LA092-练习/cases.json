@@ -1,0 +1,5 @@
+{
+ "contract":{"version":"rb-v1","round":7,"unit":"paper-count","maximum":9,"verb":"reflect"},
+ "parts":[["head"],["field","version","rb-v1"],["field","round",7],["field","id","trial-A"],["field","verb","reflect"],["field","unit","paper-count"],["field","amount",4]],
+ "modes":{"closed":[["end"]],"prefix-only":[["eof"]]}
+}

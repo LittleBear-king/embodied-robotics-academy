@@ -1,0 +1,8 @@
+{
+  "node": {"status":"okay","binding":true,"bits":[1,1],"reg":[16,4],"depends":["砂",2]},
+  "path": [
+    {"child-cap":64,"parent-cap":64,"ranges":[[12,40,8]]},
+    {"child-cap":64,"parent-cap":256,"ranges":[[40,100,16]]}
+  ],
+  "providers":{"砂":{"ports":[1,2],"ready":true}}
+}

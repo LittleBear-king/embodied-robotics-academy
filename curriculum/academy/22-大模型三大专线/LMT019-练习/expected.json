@@ -1,0 +1,51 @@
+{
+  "as_proposed": [
+    {
+      "kind": "anchor_mismatch",
+      "source": "p2",
+      "target": "q2",
+      "fields": [
+        "negative"
+      ]
+    },
+    {
+      "kind": "anchor_mismatch",
+      "source": "p3",
+      "target": "q3",
+      "fields": [
+        "unit"
+      ]
+    }
+  ],
+  "swapped": [
+    {
+      "kind": "anchor_mismatch",
+      "source": "p1",
+      "target": "q2",
+      "fields": [
+        "count",
+        "event",
+        "unit"
+      ]
+    },
+    {
+      "kind": "anchor_mismatch",
+      "source": "p2",
+      "target": "q1",
+      "fields": [
+        "count",
+        "event",
+        "negative",
+        "unit"
+      ]
+    },
+    {
+      "kind": "anchor_mismatch",
+      "source": "p3",
+      "target": "q3",
+      "fields": [
+        "unit"
+      ]
+    }
+  ]
+}

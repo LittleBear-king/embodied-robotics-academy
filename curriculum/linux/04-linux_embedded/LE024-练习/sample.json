@@ -1,0 +1,24 @@
+{
+  "snapshot": "sheet-1",
+  "round": "boot-1",
+  "domains": {
+    "D": {"path": "/model/door", "width": 2, "limit": 16, "flags": {"1": "rising", "2": "falling", "4": "high-level"}},
+    "M": {"path": "/model/motion", "width": 2, "limit": 16, "flags": {"1": "rising", "2": "falling", "4": "high-level"}},
+    "S": {"path": "/model/simple", "width": 1, "limit": 16},
+    "X": {"path": "/model/crossing", "kind": "nexus"}
+  },
+  "consumers": {
+    "panel": {"tree_parent": "M", "parent": "D", "interrupts": [7, 2]},
+    "light": {"tree_parent": "M", "interrupts": [7, 4]},
+    "bridge": {"tree_parent": "M", "interrupts": [0], "extended": ["D", 7, 2, "S", 9]},
+    "orphan": {"tree_parent": "Q", "interrupts": [7, 2]},
+    "short": {"parent": "D", "interrupts": [7]},
+    "alien": {"parent": "D", "interrupts": [7, 3]},
+    "crossing": {"parent": "X", "interrupts": [7, 2]},
+    "wide": {"parent": "D", "interrupts": [16, 2]}
+  },
+  "observations": [
+    {"snapshot": "sheet-1", "round": "boot-1", "consumer": "panel", "index": 0, "domain": "D", "local": 7, "linux_irq": 41, "handler": true},
+    {"snapshot": "sheet-1", "round": "boot-2", "consumer": "light", "index": 0, "domain": "M", "local": 7, "linux_irq": 41, "handler": true, "delivery": true}
+  ]
+}

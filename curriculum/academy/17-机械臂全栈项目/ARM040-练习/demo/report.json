@@ -1,0 +1,1034 @@
+{
+  "cards": {
+    "all": {
+      "decision": "paper_pass",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "conflict": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "conflict",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "duplicate": {
+      "decision": "paper_pass",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "fail_with_missing": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "fail",
+        "hold_margin": "pass",
+        "outage_trace": "unknown",
+        "supply_margin": "pass"
+      }
+    },
+    "fit_equal": {
+      "decision": "paper_pass",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "fit_fail": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "fail",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "known_no_outage_trace": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "fail",
+        "supply_margin": "pass"
+      }
+    },
+    "missing_duty": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "unknown",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "null_duty": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "unknown",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "wait_equal": {
+      "decision": "paper_pass",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "wait_fail": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "fail",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "wrong_era": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "pass",
+        "feedback_trace": "unknown",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "wrong_method": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "unknown",
+        "supply_margin": "pass"
+      }
+    },
+    "wrong_unit": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "unknown",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "wrong_ver": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "unknown",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    }
+  },
+  "grid": {
+    "FFF": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "fail",
+        "duty_margin": "fail",
+        "feedback_trace": "pass",
+        "fit_clearance": "fail",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "FFP": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "fail",
+        "feedback_trace": "pass",
+        "fit_clearance": "fail",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "FFU": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "unknown",
+        "duty_margin": "fail",
+        "feedback_trace": "pass",
+        "fit_clearance": "fail",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "FFX": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "conflict",
+        "duty_margin": "fail",
+        "feedback_trace": "pass",
+        "fit_clearance": "fail",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "FPF": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "fail",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "fail",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "FPP": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "fail",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "FPU": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "unknown",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "fail",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "FPX": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "conflict",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "fail",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "FUF": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "fail",
+        "duty_margin": "unknown",
+        "feedback_trace": "pass",
+        "fit_clearance": "fail",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "FUP": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "unknown",
+        "feedback_trace": "pass",
+        "fit_clearance": "fail",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "FUU": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "unknown",
+        "duty_margin": "unknown",
+        "feedback_trace": "pass",
+        "fit_clearance": "fail",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "FUX": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "conflict",
+        "duty_margin": "unknown",
+        "feedback_trace": "pass",
+        "fit_clearance": "fail",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "FXF": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "fail",
+        "duty_margin": "conflict",
+        "feedback_trace": "pass",
+        "fit_clearance": "fail",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "FXP": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "conflict",
+        "feedback_trace": "pass",
+        "fit_clearance": "fail",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "FXU": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "unknown",
+        "duty_margin": "conflict",
+        "feedback_trace": "pass",
+        "fit_clearance": "fail",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "FXX": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "conflict",
+        "duty_margin": "conflict",
+        "feedback_trace": "pass",
+        "fit_clearance": "fail",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "PFF": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "fail",
+        "duty_margin": "fail",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "PFP": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "fail",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "PFU": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "unknown",
+        "duty_margin": "fail",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "PFX": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "conflict",
+        "duty_margin": "fail",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "PPF": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "fail",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "PPP": {
+      "decision": "paper_pass",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "PPU": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "unknown",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "PPX": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "conflict",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "PUF": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "fail",
+        "duty_margin": "unknown",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "PUP": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "unknown",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "PUU": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "unknown",
+        "duty_margin": "unknown",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "PUX": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "conflict",
+        "duty_margin": "unknown",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "PXF": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "fail",
+        "duty_margin": "conflict",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "PXP": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "conflict",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "PXU": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "unknown",
+        "duty_margin": "conflict",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "PXX": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "conflict",
+        "duty_margin": "conflict",
+        "feedback_trace": "pass",
+        "fit_clearance": "pass",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "UFF": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "fail",
+        "duty_margin": "fail",
+        "feedback_trace": "pass",
+        "fit_clearance": "unknown",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "UFP": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "fail",
+        "feedback_trace": "pass",
+        "fit_clearance": "unknown",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "UFU": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "unknown",
+        "duty_margin": "fail",
+        "feedback_trace": "pass",
+        "fit_clearance": "unknown",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "UFX": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "conflict",
+        "duty_margin": "fail",
+        "feedback_trace": "pass",
+        "fit_clearance": "unknown",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "UPF": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "fail",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "unknown",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "UPP": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "unknown",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "UPU": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "unknown",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "unknown",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "UPX": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "conflict",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "unknown",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "UUF": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "fail",
+        "duty_margin": "unknown",
+        "feedback_trace": "pass",
+        "fit_clearance": "unknown",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "UUP": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "unknown",
+        "feedback_trace": "pass",
+        "fit_clearance": "unknown",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "UUU": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "unknown",
+        "duty_margin": "unknown",
+        "feedback_trace": "pass",
+        "fit_clearance": "unknown",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "UUX": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "conflict",
+        "duty_margin": "unknown",
+        "feedback_trace": "pass",
+        "fit_clearance": "unknown",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "UXF": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "fail",
+        "duty_margin": "conflict",
+        "feedback_trace": "pass",
+        "fit_clearance": "unknown",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "UXP": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "conflict",
+        "feedback_trace": "pass",
+        "fit_clearance": "unknown",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "UXU": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "unknown",
+        "duty_margin": "conflict",
+        "feedback_trace": "pass",
+        "fit_clearance": "unknown",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "UXX": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "conflict",
+        "duty_margin": "conflict",
+        "feedback_trace": "pass",
+        "fit_clearance": "unknown",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "XFF": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "fail",
+        "duty_margin": "fail",
+        "feedback_trace": "pass",
+        "fit_clearance": "conflict",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "XFP": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "fail",
+        "feedback_trace": "pass",
+        "fit_clearance": "conflict",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "XFU": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "unknown",
+        "duty_margin": "fail",
+        "feedback_trace": "pass",
+        "fit_clearance": "conflict",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "XFX": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "conflict",
+        "duty_margin": "fail",
+        "feedback_trace": "pass",
+        "fit_clearance": "conflict",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "XPF": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "fail",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "conflict",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "XPP": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "conflict",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "XPU": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "unknown",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "conflict",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "XPX": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "conflict",
+        "duty_margin": "pass",
+        "feedback_trace": "pass",
+        "fit_clearance": "conflict",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "XUF": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "fail",
+        "duty_margin": "unknown",
+        "feedback_trace": "pass",
+        "fit_clearance": "conflict",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "XUP": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "unknown",
+        "feedback_trace": "pass",
+        "fit_clearance": "conflict",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "XUU": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "unknown",
+        "duty_margin": "unknown",
+        "feedback_trace": "pass",
+        "fit_clearance": "conflict",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "XUX": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "conflict",
+        "duty_margin": "unknown",
+        "feedback_trace": "pass",
+        "fit_clearance": "conflict",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "XXF": {
+      "decision": "paper_reject",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "fail",
+        "duty_margin": "conflict",
+        "feedback_trace": "pass",
+        "fit_clearance": "conflict",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "XXP": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "pass",
+        "duty_margin": "conflict",
+        "feedback_trace": "pass",
+        "fit_clearance": "conflict",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "XXU": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "unknown",
+        "duty_margin": "conflict",
+        "feedback_trace": "pass",
+        "fit_clearance": "conflict",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    },
+    "XXX": {
+      "decision": "pending",
+      "real_procurement_authority": "none",
+      "rows": {
+        "bus_wait": "conflict",
+        "duty_margin": "conflict",
+        "feedback_trace": "pass",
+        "fit_clearance": "conflict",
+        "hold_margin": "pass",
+        "outage_trace": "pass",
+        "supply_margin": "pass"
+      }
+    }
+  },
+  "scope": "synthetic-course-only"
+}

@@ -1,0 +1,10 @@
+case,rows,train,test,findings,status
+clean,8,4,4,0,eligible
+same_identity_new_session,8,3,5,1,blocked
+same_session_other_identity,8,4,4,1,blocked
+same_background_other_groups,8,4,4,1,blocked
+renamed_origin,8,4,4,1,blocked
+mirror_renamed_origin,8,4,4,1,blocked
+exact_renamed_origin,8,4,4,1,blocked
+unknown_identity,8,4,4,1,blocked
+empty_test,8,8,0,1,blocked

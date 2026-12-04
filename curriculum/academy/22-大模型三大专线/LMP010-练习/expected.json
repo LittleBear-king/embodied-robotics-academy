@@ -1,0 +1,69 @@
+{
+  "contract": {
+    "version": "toy-1",
+    "clock": "client-monotonic",
+    "unit": "ms",
+    "start": 0,
+    "stop": 100,
+    "budget": 30,
+    "success_kind": "useful",
+    "cohort": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  "counts": {
+    "pass": 1,
+    "fail": 2,
+    "unknown": 1
+  },
+  "rows": [
+    {
+      "ticket": "a",
+      "timeline": {
+        "offered": 0,
+        "admitted": 2,
+        "visible": 8,
+        "useful": 25,
+        "complete": 45
+      },
+      "first_visible": 8,
+      "useful_latency": 25,
+      "verdict": "pass"
+    },
+    {
+      "ticket": "b",
+      "timeline": {
+        "offered": 10,
+        "admitted": 12,
+        "abandon": 50
+      },
+      "first_visible": null,
+      "useful_latency": null,
+      "verdict": "fail"
+    },
+    {
+      "ticket": "c",
+      "timeline": {
+        "offered": 20,
+        "reject": 21
+      },
+      "first_visible": null,
+      "useful_latency": null,
+      "verdict": "fail"
+    },
+    {
+      "ticket": "d",
+      "timeline": {
+        "offered": 90,
+        "admitted": 91,
+        "visible": 98
+      },
+      "first_visible": 8,
+      "useful_latency": null,
+      "verdict": "unknown"
+    }
+  ]
+}

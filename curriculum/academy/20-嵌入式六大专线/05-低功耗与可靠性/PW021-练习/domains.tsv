@@ -1,0 +1,10 @@
+component	domain	role	kind	stable_uj
+cpu	logic	control	consumer	180
+ram	logic	memory	consumer	30
+pullups	logic	bus idle	consumer	10
+current_probe	sense	diagnostics	consumer	15
+imu	sense	motion	consumer	90
+reference	sense	reference	consumer	25
+transceiver	link	communications	consumer	80
+status_lamp	link	indicator	consumer	12
+supply_stage	aux	upstream measurement	boundary	500

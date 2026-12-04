@@ -1,0 +1,39 @@
+{
+  "display_inverse_sign": -1,
+  "observations": {
+    "A": {
+      "mirror": [
+        "300",
+        "240"
+      ],
+      "raw": [
+        "340",
+        "240"
+      ],
+      "robot": "robot_left"
+    },
+    "B": {
+      "mirror": [
+        "360",
+        "240"
+      ],
+      "raw": [
+        "280",
+        "240"
+      ],
+      "robot": "robot_right"
+    },
+    "C": {
+      "mirror": [
+        "320",
+        "220"
+      ],
+      "raw": [
+        "320",
+        "220"
+      ],
+      "robot": "midline"
+    }
+  },
+  "rigid_det": 1
+}

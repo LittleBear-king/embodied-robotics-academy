@@ -1,0 +1,6 @@
+case,events,unique_cards,first_baseline_cards,short,hold,output_changed,choice_flipped,missing_receipt,different_bundle,conclusion
+same_output_disagreement,6,4,4,2,2,0,0,0,0,no_population_claim
+unstable_output,4,2,2,2,0,1,0,0,0,no_population_claim
+stable_output_flip,4,2,2,1,1,0,1,0,0,no_population_claim
+missing_receipt,3,2,1,1,0,0,0,1,0,no_population_claim
+different_bundle,4,2,2,2,0,0,0,0,1,no_population_claim

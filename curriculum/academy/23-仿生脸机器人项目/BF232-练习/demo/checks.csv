@@ -1,0 +1,13 @@
+case,state,front_width,upper_relative_protrusion,upper_xyz
+front-only,view-missing,18,unknown,unknown
+side-only,view-missing,unknown,8,unknown
+side-upper-occluded,partial-pair,18,unknown,unknown
+side-lower-occluded,partial-pair,18,8,"('0', '1', '8')"
+front-corner-occluded,partial-pair,unknown,8,"('0', '1', '8')"
+reference-occluded,partial-pair,18,unknown,"('0', '1', '8')"
+wrong-time,pair-key,18,unknown,unknown
+wrong-scene,pair-key,18,unknown,unknown
+shared-axis-conflict,shared-axis-conflict,18,unknown,unknown
+wrong-unit,frame-or-unit,18,unknown,unknown
+wrong-frame,frame-or-unit,18,unknown,unknown
+wrong-axis,wrong-axis,18,unknown,unknown

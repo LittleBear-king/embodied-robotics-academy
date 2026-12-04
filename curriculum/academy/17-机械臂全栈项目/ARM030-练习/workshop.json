@@ -1,0 +1,14 @@
+{"batch":"paper-workstations-B1","unit":"paper-length","lengths":[4,3],"rows":[
+{"id":"B01","target":[3,4],"allow":["L","R"],"near":[0,4]},
+{"id":"B02","target":[3,4],"allow":["R"],"near":[0,4]},
+{"id":"B03","target":[-3,4],"allow":["L","R"],"near":[0,0]},
+{"id":"B04","target":[7,0],"allow":["M"],"near":[0,0]},
+{"id":"B05","target":[1,0],"allow":["R"],"near":[0,0]},
+{"id":"B06","target":[8,0],"allow":["L","R","M"],"near":[0,0]},
+{"id":"B07","target":[0,0],"allow":["L","R","M"],"near":[0,0]},
+{"id":"B08","target":[2,0],"allow":["L","R"],"near":[0,0]},
+{"id":"B09","target":[2,0],"allow":[],"near":[0,0]},
+{"id":"B10","target":[0,-7],"allow":["M"],"near":[1,1]},
+{"id":"B11","target":[4,-3],"allow":["R"],"near":[0,0]},
+{"id":"B12","target":[-7,1],"allow":["M"],"near":[0,0]}
+]}

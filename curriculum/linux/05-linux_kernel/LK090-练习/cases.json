@@ -1,0 +1,15 @@
+{
+ "environment":["采集虚","合同甲","架构纸"],
+ "window":["工况乙",8,"钟甲"],
+ "scope":["业务摘要","端点卡"],
+ "limit":2,
+ "baseline":{"environment":["采集虚","合同甲","架构纸"],"build":"旧纸","window":["工况乙",8,"钟甲"],
+  "scope":["业务摘要","端点卡"],"coverage":true,"elapsed":[4,6]},
+ "candidate":{"environment":["采集虚","合同甲","架构纸"],"build":"新纸","window":["工况乙",8,"钟甲"],
+  "scope":["业务摘要","端点卡"],"coverage":true,"elapsed":[3,5],
+  "actual_scope":{"environment":["采集虚","合同甲","架构纸"],"build":"新纸","window":["工况乙",8,"钟甲"],
+    "value":["业务摘要","端点卡"]},
+  "abi":{"environment":["采集虚","合同甲","架构纸"],"build":"新纸","window":["工况乙",8,"钟甲"],"value":true},
+  "service":{"environment":["采集虚","合同甲","架构纸"],"build":"新纸","window":["工况乙",8,"钟甲"],"value":true},
+  "deny_effect":{"environment":["采集虚","合同甲","架构纸"],"build":"新纸","window":["工况乙",8,"钟甲"],"value":true}}
+}

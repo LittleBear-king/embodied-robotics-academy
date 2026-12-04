@@ -1,0 +1,69 @@
+{
+  "complete": true,
+  "era": "run-2",
+  "events": [
+    [
+      "fetch",
+      "run-2",
+      "43e4a1fc5b4eb523206aa34221b09baec8969a5790a4e010f34255e489a192ba"
+    ],
+    [
+      "extract",
+      "run-2",
+      "43e4a1fc5b4eb523206aa34221b09baec8969a5790a4e010f34255e489a192ba"
+    ],
+    [
+      "patch1",
+      "run-2",
+      "43e4a1fc5b4eb523206aa34221b09baec8969a5790a4e010f34255e489a192ba"
+    ],
+    [
+      "patch2",
+      "run-2",
+      "43e4a1fc5b4eb523206aa34221b09baec8969a5790a4e010f34255e489a192ba"
+    ],
+    [
+      "configure",
+      "run-2",
+      "43e4a1fc5b4eb523206aa34221b09baec8969a5790a4e010f34255e489a192ba"
+    ],
+    [
+      "build",
+      "run-2",
+      "43e4a1fc5b4eb523206aa34221b09baec8969a5790a4e010f34255e489a192ba"
+    ],
+    [
+      "install",
+      "run-2",
+      "43e4a1fc5b4eb523206aa34221b09baec8969a5790a4e010f34255e489a192ba"
+    ]
+  ],
+  "input": {
+    "deps": [
+      "generator",
+      "library"
+    ],
+    "install": "target/diagnostic",
+    "license": "7d4ec175efe47ab712306414d836191ff36be157649a90f44b87d44b3f5449ee",
+    "patches": [
+      "357c585b046eaf0258dea531cddce32a52909a25c381655d18ef1cee365e9b44",
+      "8f85f12cd2b23ce75813d44f8b577ff1f19160677b942fe57e36e095044eba51"
+    ],
+    "source": "e8f9967f4cb7b1b19f35312aeec5923cd37b6250af5fc148a2e110ddc3314be3",
+    "target": "arch-A",
+    "tool": "tool-A",
+    "tree": "toy-tree",
+    "version": "toy-2"
+  },
+  "output": "target/diagnostic",
+  "raw": {
+    "license": "toy notice",
+    "p1": "toy patch one",
+    "p2": "toy patch two",
+    "source": "toy source"
+  },
+  "ready": {
+    "generator": true,
+    "library": true
+  }
+}

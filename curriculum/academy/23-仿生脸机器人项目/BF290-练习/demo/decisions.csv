@@ -1,0 +1,13 @@
+case,status,chain,blind_categories_present
+complete,trace_complete,P-A;INSTALL-2;BATCH-2;IMAGE-2;CAL-2;REB-1;PASS-2,yes
+no_batch,skin_scope_mismatch,P-A;INSTALL-2,yes
+missing_install,installation_missing,P-A,yes
+no_cal,calibration_missing,P-A;INSTALL-2;BATCH-2;IMAGE-2,no
+prior_fw_only,firmware_scope_mismatch,P-A;INSTALL-2;BATCH-2,yes
+wrong_cal_base,calibration_wrong_anchor,P-A;INSTALL-2;BATCH-2;IMAGE-2,yes
+no_service,service_missing,P-A;INSTALL-2;BATCH-2;IMAGE-2;CAL-2,no
+historic_test_only,test_scope_mismatch,P-A;INSTALL-2;BATCH-2;IMAGE-2;CAL-2;REB-1,yes
+test_wrong_anchor,test_wrong_anchor,P-A;INSTALL-2;BATCH-2;IMAGE-2;CAL-2;REB-1,yes
+duplicate_skin,skin_ambiguous,P-A;INSTALL-2,yes
+wrong_product_scope,product_scope_mismatch,,yes
+duplicate_record,skin_ambiguous,P-A;INSTALL-2,yes

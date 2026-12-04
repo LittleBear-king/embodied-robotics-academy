@@ -1,0 +1,398 @@
+{
+  "base": {
+    "layers": 3,
+    "head_dim": 4,
+    "kv_dim": 8,
+    "per_layer": {
+      "q": {
+        "shape": [
+          16,
+          16
+        ],
+        "parameters": 256,
+        "raw_bytes": 512
+      },
+      "k": {
+        "shape": [
+          8,
+          16
+        ],
+        "parameters": 128,
+        "raw_bytes": 256
+      },
+      "v": {
+        "shape": [
+          8,
+          16
+        ],
+        "parameters": 128,
+        "raw_bytes": 256
+      },
+      "o": {
+        "shape": [
+          16,
+          16
+        ],
+        "parameters": 256,
+        "raw_bytes": 512
+      },
+      "up": {
+        "shape": [
+          32,
+          16
+        ],
+        "parameters": 512,
+        "raw_bytes": 1024
+      },
+      "down": {
+        "shape": [
+          16,
+          32
+        ],
+        "parameters": 512,
+        "raw_bytes": 1024
+      },
+      "norm_a": {
+        "shape": [
+          16
+        ],
+        "parameters": 16,
+        "raw_bytes": 32
+      },
+      "norm_b": {
+        "shape": [
+          16
+        ],
+        "parameters": 16,
+        "raw_bytes": 32
+      },
+      "gate": {
+        "shape": [
+          32,
+          16
+        ],
+        "parameters": 512,
+        "raw_bytes": 1024
+      }
+    },
+    "one_off": {
+      "embedding": {
+        "shape": [
+          100,
+          16
+        ],
+        "parameters": 1600,
+        "raw_bytes": 3200
+      },
+      "final_norm": {
+        "shape": [
+          16
+        ],
+        "parameters": 16,
+        "raw_bytes": 32
+      }
+    },
+    "tied": true,
+    "raw_bytes": 17248,
+    "parameters": 8624
+  },
+  "untied": {
+    "layers": 3,
+    "head_dim": 4,
+    "kv_dim": 8,
+    "per_layer": {
+      "q": {
+        "shape": [
+          16,
+          16
+        ],
+        "parameters": 256,
+        "raw_bytes": 512
+      },
+      "k": {
+        "shape": [
+          8,
+          16
+        ],
+        "parameters": 128,
+        "raw_bytes": 256
+      },
+      "v": {
+        "shape": [
+          8,
+          16
+        ],
+        "parameters": 128,
+        "raw_bytes": 256
+      },
+      "o": {
+        "shape": [
+          16,
+          16
+        ],
+        "parameters": 256,
+        "raw_bytes": 512
+      },
+      "up": {
+        "shape": [
+          32,
+          16
+        ],
+        "parameters": 512,
+        "raw_bytes": 1024
+      },
+      "down": {
+        "shape": [
+          16,
+          32
+        ],
+        "parameters": 512,
+        "raw_bytes": 1024
+      },
+      "norm_a": {
+        "shape": [
+          16
+        ],
+        "parameters": 16,
+        "raw_bytes": 32
+      },
+      "norm_b": {
+        "shape": [
+          16
+        ],
+        "parameters": 16,
+        "raw_bytes": 32
+      },
+      "gate": {
+        "shape": [
+          32,
+          16
+        ],
+        "parameters": 512,
+        "raw_bytes": 1024
+      }
+    },
+    "one_off": {
+      "embedding": {
+        "shape": [
+          100,
+          16
+        ],
+        "parameters": 1600,
+        "raw_bytes": 3200
+      },
+      "final_norm": {
+        "shape": [
+          16
+        ],
+        "parameters": 16,
+        "raw_bytes": 32
+      },
+      "lm_head": {
+        "shape": [
+          100,
+          16
+        ],
+        "parameters": 1600,
+        "raw_bytes": 3200
+      }
+    },
+    "tied": false,
+    "raw_bytes": 20448,
+    "parameters": 10224
+  },
+  "full_heads": {
+    "layers": 3,
+    "head_dim": 4,
+    "kv_dim": 16,
+    "per_layer": {
+      "q": {
+        "shape": [
+          16,
+          16
+        ],
+        "parameters": 256,
+        "raw_bytes": 512
+      },
+      "k": {
+        "shape": [
+          16,
+          16
+        ],
+        "parameters": 256,
+        "raw_bytes": 512
+      },
+      "v": {
+        "shape": [
+          16,
+          16
+        ],
+        "parameters": 256,
+        "raw_bytes": 512
+      },
+      "o": {
+        "shape": [
+          16,
+          16
+        ],
+        "parameters": 256,
+        "raw_bytes": 512
+      },
+      "up": {
+        "shape": [
+          32,
+          16
+        ],
+        "parameters": 512,
+        "raw_bytes": 1024
+      },
+      "down": {
+        "shape": [
+          16,
+          32
+        ],
+        "parameters": 512,
+        "raw_bytes": 1024
+      },
+      "norm_a": {
+        "shape": [
+          16
+        ],
+        "parameters": 16,
+        "raw_bytes": 32
+      },
+      "norm_b": {
+        "shape": [
+          16
+        ],
+        "parameters": 16,
+        "raw_bytes": 32
+      },
+      "gate": {
+        "shape": [
+          32,
+          16
+        ],
+        "parameters": 512,
+        "raw_bytes": 1024
+      }
+    },
+    "one_off": {
+      "embedding": {
+        "shape": [
+          100,
+          16
+        ],
+        "parameters": 1600,
+        "raw_bytes": 3200
+      },
+      "final_norm": {
+        "shape": [
+          16
+        ],
+        "parameters": 16,
+        "raw_bytes": 32
+      }
+    },
+    "tied": true,
+    "raw_bytes": 18784,
+    "parameters": 9392
+  },
+  "toy_packed": {
+    "layers": 3,
+    "head_dim": 4,
+    "kv_dim": 8,
+    "per_layer": {
+      "q": {
+        "shape": [
+          16,
+          16
+        ],
+        "parameters": 256,
+        "raw_bytes": 128
+      },
+      "k": {
+        "shape": [
+          8,
+          16
+        ],
+        "parameters": 128,
+        "raw_bytes": 64
+      },
+      "v": {
+        "shape": [
+          8,
+          16
+        ],
+        "parameters": 128,
+        "raw_bytes": 64
+      },
+      "o": {
+        "shape": [
+          16,
+          16
+        ],
+        "parameters": 256,
+        "raw_bytes": 128
+      },
+      "up": {
+        "shape": [
+          32,
+          16
+        ],
+        "parameters": 512,
+        "raw_bytes": 256
+      },
+      "down": {
+        "shape": [
+          16,
+          32
+        ],
+        "parameters": 512,
+        "raw_bytes": 256
+      },
+      "norm_a": {
+        "shape": [
+          16
+        ],
+        "parameters": 16,
+        "raw_bytes": 8
+      },
+      "norm_b": {
+        "shape": [
+          16
+        ],
+        "parameters": 16,
+        "raw_bytes": 8
+      },
+      "gate": {
+        "shape": [
+          32,
+          16
+        ],
+        "parameters": 512,
+        "raw_bytes": 256
+      }
+    },
+    "one_off": {
+      "embedding": {
+        "shape": [
+          100,
+          16
+        ],
+        "parameters": 1600,
+        "raw_bytes": 800
+      },
+      "final_norm": {
+        "shape": [
+          16
+        ],
+        "parameters": 16,
+        "raw_bytes": 8
+      }
+    },
+    "tied": true,
+    "raw_bytes": 4312,
+    "parameters": 8624
+  }
+}

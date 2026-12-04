@@ -1,0 +1,443 @@
+{
+  "history": [
+    {
+      "decision": "QUEUED",
+      "emitted": [],
+      "epoch": 1,
+      "event": [
+        "submit",
+        1,
+        "A"
+      ],
+      "online": true,
+      "parent": null,
+      "seq": 1
+    },
+    {
+      "decision": "QUEUED",
+      "emitted": [],
+      "epoch": 1,
+      "event": [
+        "submit",
+        1,
+        "B"
+      ],
+      "online": true,
+      "parent": null,
+      "seq": 2
+    },
+    {
+      "decision": "PAPER_COMMIT",
+      "emitted": [],
+      "epoch": 1,
+      "event": [
+        "commit",
+        1,
+        "A"
+      ],
+      "online": true,
+      "parent": null,
+      "seq": 3
+    },
+    {
+      "decision": "FENCED",
+      "emitted": [
+        [
+          1,
+          "A"
+        ],
+        [
+          1,
+          "B"
+        ]
+      ],
+      "epoch": 1,
+      "event": [
+        "disconnect",
+        1,
+        null
+      ],
+      "online": false,
+      "parent": null,
+      "seq": 4
+    },
+    {
+      "decision": "NEW_SESSION",
+      "emitted": [],
+      "epoch": 2,
+      "event": [
+        "reconnect",
+        2,
+        null
+      ],
+      "online": true,
+      "parent": null,
+      "seq": 5
+    },
+    {
+      "decision": "STALE_GENERATION",
+      "emitted": [],
+      "epoch": 2,
+      "event": [
+        "submit",
+        1,
+        "B"
+      ],
+      "online": true,
+      "parent": null,
+      "seq": 6
+    },
+    {
+      "decision": "STALE_GENERATION",
+      "emitted": [],
+      "epoch": 2,
+      "event": [
+        "commit",
+        1,
+        "B"
+      ],
+      "online": true,
+      "parent": null,
+      "seq": 7
+    },
+    {
+      "decision": "QUEUED",
+      "emitted": [],
+      "epoch": 2,
+      "event": [
+        "submit",
+        2,
+        "A"
+      ],
+      "online": true,
+      "parent": null,
+      "seq": 8
+    },
+    {
+      "decision": "WAIT_CANCEL_EVIDENCE",
+      "emitted": [],
+      "epoch": 2,
+      "event": [
+        "commit",
+        2,
+        "A"
+      ],
+      "online": true,
+      "parent": null,
+      "seq": 9
+    },
+    {
+      "decision": "UNMATCHED_ACK",
+      "emitted": [],
+      "epoch": 2,
+      "event": [
+        "cancel_ack",
+        2,
+        "A"
+      ],
+      "online": true,
+      "parent": null,
+      "seq": 10
+    },
+    {
+      "decision": "CANCEL_ACKED",
+      "emitted": [],
+      "epoch": 2,
+      "event": [
+        "cancel_ack",
+        1,
+        "B"
+      ],
+      "online": true,
+      "parent": 4,
+      "seq": 11
+    },
+    {
+      "decision": "WAIT_CANCEL_EVIDENCE",
+      "emitted": [],
+      "epoch": 2,
+      "event": [
+        "commit",
+        2,
+        "A"
+      ],
+      "online": true,
+      "parent": null,
+      "seq": 12
+    },
+    {
+      "decision": "CANCEL_ACKED",
+      "emitted": [],
+      "epoch": 2,
+      "event": [
+        "cancel_ack",
+        1,
+        "A"
+      ],
+      "online": true,
+      "parent": 4,
+      "seq": 13
+    },
+    {
+      "decision": "DUPLICATE_ACK",
+      "emitted": [],
+      "epoch": 2,
+      "event": [
+        "cancel_ack",
+        1,
+        "A"
+      ],
+      "online": true,
+      "parent": 4,
+      "seq": 14
+    },
+    {
+      "decision": "DUPLICATE_SUBMIT",
+      "emitted": [],
+      "epoch": 2,
+      "event": [
+        "submit",
+        2,
+        "A"
+      ],
+      "online": true,
+      "parent": null,
+      "seq": 15
+    },
+    {
+      "decision": "IGNORED_DISCONNECT",
+      "emitted": [],
+      "epoch": 2,
+      "event": [
+        "disconnect",
+        1,
+        null
+      ],
+      "online": true,
+      "parent": null,
+      "seq": 16
+    },
+    {
+      "decision": "QUEUED",
+      "emitted": [],
+      "epoch": 2,
+      "event": [
+        "submit",
+        2,
+        "C"
+      ],
+      "online": true,
+      "parent": null,
+      "seq": 17
+    },
+    {
+      "decision": "FENCED",
+      "emitted": [
+        [
+          2,
+          "A"
+        ],
+        [
+          2,
+          "C"
+        ]
+      ],
+      "epoch": 2,
+      "event": [
+        "disconnect",
+        2,
+        null
+      ],
+      "online": false,
+      "parent": null,
+      "seq": 18
+    },
+    {
+      "decision": "OFFLINE",
+      "emitted": [],
+      "epoch": 2,
+      "event": [
+        "submit",
+        2,
+        "D"
+      ],
+      "online": false,
+      "parent": null,
+      "seq": 19
+    },
+    {
+      "decision": "REFUSED_RECONNECT",
+      "emitted": [],
+      "epoch": 2,
+      "event": [
+        "reconnect",
+        2,
+        null
+      ],
+      "online": false,
+      "parent": null,
+      "seq": 20
+    },
+    {
+      "decision": "NEW_SESSION",
+      "emitted": [],
+      "epoch": 3,
+      "event": [
+        "reconnect",
+        3,
+        null
+      ],
+      "online": true,
+      "parent": null,
+      "seq": 21
+    },
+    {
+      "decision": "UNMATCHED_ACK",
+      "emitted": [],
+      "epoch": 3,
+      "event": [
+        "cancel_ack",
+        3,
+        "C"
+      ],
+      "online": true,
+      "parent": null,
+      "seq": 22
+    },
+    {
+      "decision": "QUEUED",
+      "emitted": [],
+      "epoch": 3,
+      "event": [
+        "submit",
+        3,
+        "C"
+      ],
+      "online": true,
+      "parent": null,
+      "seq": 23
+    },
+    {
+      "decision": "CANCEL_ACKED",
+      "emitted": [],
+      "epoch": 3,
+      "event": [
+        "cancel_ack",
+        2,
+        "C"
+      ],
+      "online": true,
+      "parent": 18,
+      "seq": 24
+    },
+    {
+      "decision": "CANCEL_ACKED",
+      "emitted": [],
+      "epoch": 3,
+      "event": [
+        "cancel_ack",
+        2,
+        "A"
+      ],
+      "online": true,
+      "parent": 18,
+      "seq": 25
+    },
+    {
+      "decision": "PAPER_COMMIT",
+      "emitted": [],
+      "epoch": 3,
+      "event": [
+        "commit",
+        3,
+        "C"
+      ],
+      "online": true,
+      "parent": null,
+      "seq": 26
+    },
+    {
+      "decision": "QUEUED",
+      "emitted": [],
+      "epoch": 3,
+      "event": [
+        "submit",
+        3,
+        "D"
+      ],
+      "online": true,
+      "parent": null,
+      "seq": 27
+    },
+    {
+      "decision": "DUPLICATE_SUBMIT",
+      "emitted": [],
+      "epoch": 3,
+      "event": [
+        "submit",
+        3,
+        "D"
+      ],
+      "online": true,
+      "parent": null,
+      "seq": 28
+    },
+    {
+      "decision": "PAPER_COMMIT",
+      "emitted": [],
+      "epoch": 3,
+      "event": [
+        "commit",
+        3,
+        "D"
+      ],
+      "online": true,
+      "parent": null,
+      "seq": 29
+    },
+    {
+      "decision": "NOT_QUEUED",
+      "emitted": [],
+      "epoch": 3,
+      "event": [
+        "commit",
+        3,
+        "D"
+      ],
+      "online": true,
+      "parent": null,
+      "seq": 30
+    },
+    {
+      "decision": "UNMATCHED_ACK",
+      "emitted": [],
+      "epoch": 3,
+      "event": [
+        "cancel_ack",
+        2,
+        "B"
+      ],
+      "online": true,
+      "parent": null,
+      "seq": 31
+    }
+  ],
+  "kind": "BF089-paper-v1",
+  "paper_effects": [
+    [
+      3,
+      1,
+      "A"
+    ],
+    [
+      26,
+      3,
+      "C"
+    ],
+    [
+      29,
+      3,
+      "D"
+    ]
+  ]
+}

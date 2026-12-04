@@ -1,0 +1,15 @@
+{
+  "epoch":"capstone-1",
+  "rows":[
+    {"id":"A1","role":"A","arrival":0,"size":3,"body":"state-one"},
+    {"id":"B1","role":"B","arrival":0,"size":2,"body":"archive-one"},
+    {"id":"A2","role":"A","arrival":1,"size":3,"body":"state-two"},
+    {"id":"B2","role":"B","arrival":1,"size":2,"body":"archive-two"}
+  ],
+  "imported":["A1","B1","A2","B2","B1"],
+  "restart":{
+    "checkpoint":1,
+    "durable":[[1,"A1","state-one"],[2,"B1","archive-one"]],
+    "volatile_ack":null
+  }
+}

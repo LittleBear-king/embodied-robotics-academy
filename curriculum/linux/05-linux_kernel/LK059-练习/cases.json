@@ -1,0 +1,8 @@
+[
+ {"name":"both_losses","planned":["a","b","c","d"],"logged":["a","d"],"proved_done":["b"],"proved_drop":["c"],"proved_pending":[],"record_complete":false,"peak":2,"capacity":2},
+ {"name":"ambiguous_full","planned":["a","b","c","d"],"logged":["a","d"],"proved_done":[],"proved_drop":[],"proved_pending":[],"record_complete":false,"peak":2,"capacity":2},
+ {"name":"ambiguous_not_full","planned":["a","b","c","d"],"logged":["a","d"],"proved_done":[],"proved_drop":[],"proved_pending":[],"record_complete":false,"peak":1,"capacity":2},
+ {"name":"covered","planned":["a","b","c","d"],"logged":["a","d"],"proved_done":[],"proved_drop":["c"],"proved_pending":[],"record_complete":true,"peak":2,"capacity":2},
+ {"name":"cutoff_pending","planned":["a","b","c","d"],"logged":["a"],"proved_done":[],"proved_drop":["c"],"proved_pending":["b","d"],"record_complete":true,"peak":2,"capacity":2},
+ {"name":"zero_observed","planned":["a","b"],"logged":[],"proved_done":[],"proved_drop":[],"proved_pending":[],"record_complete":false,"peak":null,"capacity":2}
+]

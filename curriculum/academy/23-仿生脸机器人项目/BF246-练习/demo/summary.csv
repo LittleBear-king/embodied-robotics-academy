@@ -1,0 +1,9 @@
+case,lag_status,lag_ticks,lag_ms,pair_status
+pure_delay,estimate,2,20,complete
+branch_gap,estimate,2,20,complete
+missing_down,estimate,2,20,partial
+bad_clock,estimate,2,20,blocked
+constant,unexcited,,,not_applicable
+periodic,ambiguous,,,not_applicable
+out_of_range,no_exact_match,,,not_applicable
+sparse,insufficient,,,not_applicable

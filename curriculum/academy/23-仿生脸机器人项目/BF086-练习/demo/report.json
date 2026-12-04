@@ -1,0 +1,593 @@
+{
+  "cases": {
+    "absent_optional_dest": {
+      "result": {
+        "provenance": {
+          "accent_v2": "absent_optional",
+          "lift_v2": "source:lift",
+          "pucker_v2": "source:round"
+        },
+        "status": "degraded_optional",
+        "trace": [
+          {
+            "slot": 0,
+            "values": [
+              0,
+              1
+            ]
+          },
+          {
+            "slot": 1,
+            "values": [
+              2,
+              0
+            ]
+          },
+          {
+            "slot": 2,
+            "values": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "source": {
+        "asset": "paper-v1",
+        "channels": {
+          "lift": [
+            0,
+            2,
+            0
+          ],
+          "round": [
+            1,
+            0,
+            1
+          ]
+        },
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      },
+      "target": {
+        "asset": "paper-v2",
+        "channels": [
+          "lift_v2",
+          "pucker_v2"
+        ],
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      }
+    },
+    "absent_required_dest": {
+      "result": {
+        "provenance": {},
+        "status": "missing_required_destination",
+        "trace": null
+      },
+      "source": {
+        "asset": "paper-v1",
+        "channels": {
+          "lift": [
+            0,
+            2,
+            0
+          ],
+          "round": [
+            1,
+            0,
+            1
+          ]
+        },
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      },
+      "target": {
+        "asset": "paper-v2",
+        "channels": [
+          "lift_v2",
+          "accent_v2"
+        ],
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      }
+    },
+    "approved_default": {
+      "result": {
+        "provenance": {
+          "accent_v2": "approved_default",
+          "lift_v2": "source:lift",
+          "pucker_v2": "source:round"
+        },
+        "status": "mapped",
+        "trace": [
+          {
+            "slot": 0,
+            "values": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "slot": 1,
+            "values": [
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "slot": 2,
+            "values": [
+              1,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "source": {
+        "asset": "paper-v1",
+        "channels": {
+          "lift": [
+            0,
+            2,
+            0
+          ],
+          "round": [
+            1,
+            0,
+            1
+          ]
+        },
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      },
+      "target": {
+        "asset": "paper-v2",
+        "channels": [
+          "pucker_v2",
+          "accent_v2",
+          "lift_v2"
+        ],
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      }
+    },
+    "broken_sequence": {
+      "result": {
+        "provenance": {},
+        "status": "sequence",
+        "trace": null
+      },
+      "source": {
+        "asset": "paper-v1",
+        "channels": {
+          "lift": [
+            0,
+            2,
+            0
+          ],
+          "round": [
+            1,
+            0
+          ]
+        },
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      },
+      "target": {
+        "asset": "paper-v2",
+        "channels": [
+          "pucker_v2",
+          "accent_v2",
+          "lift_v2"
+        ],
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      }
+    },
+    "duplicate_alias": {
+      "result": {
+        "provenance": {},
+        "status": "duplicate_semantic_channel",
+        "trace": null
+      },
+      "source": {
+        "asset": "paper-v1",
+        "channels": {
+          "lift": [
+            0,
+            2,
+            0
+          ],
+          "lift_v2": [
+            0,
+            2,
+            0
+          ],
+          "round": [
+            1,
+            0,
+            1
+          ]
+        },
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      },
+      "target": {
+        "asset": "paper-v2",
+        "channels": [
+          "pucker_v2",
+          "accent_v2",
+          "lift_v2"
+        ],
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      }
+    },
+    "duplicate_destination": {
+      "result": {
+        "provenance": {},
+        "status": "destination_layout",
+        "trace": null
+      },
+      "source": {
+        "asset": "paper-v1",
+        "channels": {
+          "lift": [
+            0,
+            2,
+            0
+          ],
+          "round": [
+            1,
+            0,
+            1
+          ]
+        },
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      },
+      "target": {
+        "asset": "paper-v2",
+        "channels": [
+          "lift_v2",
+          "pucker_v2",
+          "lift_v2"
+        ],
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      }
+    },
+    "explicit_optional": {
+      "result": {
+        "provenance": {
+          "accent_v2": "source:accent",
+          "lift_v2": "source:lift",
+          "pucker_v2": "source:round"
+        },
+        "status": "mapped",
+        "trace": [
+          {
+            "slot": 0,
+            "values": [
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "slot": 1,
+            "values": [
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "slot": 2,
+            "values": [
+              1,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "source": {
+        "asset": "paper-v1",
+        "channels": {
+          "accent": [
+            1,
+            0,
+            1
+          ],
+          "lift": [
+            0,
+            2,
+            0
+          ],
+          "round": [
+            1,
+            0,
+            1
+          ]
+        },
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      },
+      "target": {
+        "asset": "paper-v2",
+        "channels": [
+          "pucker_v2",
+          "accent_v2",
+          "lift_v2"
+        ],
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      }
+    },
+    "missing_required_source": {
+      "result": {
+        "provenance": {},
+        "status": "missing_required_source",
+        "trace": null
+      },
+      "source": {
+        "asset": "paper-v1",
+        "channels": {
+          "lift": [
+            0,
+            2,
+            0
+          ]
+        },
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      },
+      "target": {
+        "asset": "paper-v2",
+        "channels": [
+          "pucker_v2",
+          "accent_v2",
+          "lift_v2"
+        ],
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      }
+    },
+    "nonzero_optional_lost": {
+      "result": {
+        "provenance": {},
+        "status": "nonneutral_optional_loss",
+        "trace": null
+      },
+      "source": {
+        "asset": "paper-v1",
+        "channels": {
+          "accent": [
+            1,
+            0,
+            1
+          ],
+          "lift": [
+            0,
+            2,
+            0
+          ],
+          "round": [
+            1,
+            0,
+            1
+          ]
+        },
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      },
+      "target": {
+        "asset": "paper-v2",
+        "channels": [
+          "lift_v2",
+          "pucker_v2"
+        ],
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      }
+    },
+    "same_name_wrong_id": {
+      "result": {
+        "provenance": {},
+        "status": "identity",
+        "trace": null
+      },
+      "source": {
+        "asset": "paper-v1",
+        "channels": {
+          "lift": [
+            0,
+            2,
+            0
+          ],
+          "round": [
+            1,
+            0,
+            1
+          ]
+        },
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      },
+      "target": {
+        "asset": "paper-v2",
+        "channels": [
+          "pucker_v2",
+          "accent_v2",
+          "lift_v2"
+        ],
+        "display": "smile",
+        "identity": "expression-08",
+        "unit": "paper_weight"
+      }
+    },
+    "unknown_channel": {
+      "result": {
+        "provenance": {},
+        "status": "unknown_channel",
+        "trace": null
+      },
+      "source": {
+        "asset": "paper-v1",
+        "channels": {
+          "lift": [
+            0,
+            2,
+            0
+          ],
+          "old_spare": [
+            0,
+            0,
+            0
+          ],
+          "round": [
+            1,
+            0,
+            1
+          ]
+        },
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      },
+      "target": {
+        "asset": "paper-v2",
+        "channels": [
+          "pucker_v2",
+          "accent_v2",
+          "lift_v2"
+        ],
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      }
+    },
+    "wrong_unit": {
+      "result": {
+        "provenance": {},
+        "status": "unit",
+        "trace": null
+      },
+      "source": {
+        "asset": "paper-v1",
+        "channels": {
+          "lift": [
+            0,
+            2,
+            0
+          ],
+          "round": [
+            1,
+            0,
+            1
+          ]
+        },
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      },
+      "target": {
+        "asset": "paper-v2",
+        "channels": [
+          "pucker_v2",
+          "accent_v2",
+          "lift_v2"
+        ],
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "other"
+      }
+    },
+    "wrong_version": {
+      "result": {
+        "provenance": {},
+        "status": "version",
+        "trace": null
+      },
+      "source": {
+        "asset": "paper-v1",
+        "channels": {
+          "lift": [
+            0,
+            2,
+            0
+          ],
+          "round": [
+            1,
+            0,
+            1
+          ]
+        },
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      },
+      "target": {
+        "asset": "paper-v3",
+        "channels": [
+          "pucker_v2",
+          "accent_v2",
+          "lift_v2"
+        ],
+        "display": "smile",
+        "identity": "expression-07",
+        "unit": "paper_weight"
+      }
+    }
+  },
+  "hardware_used": false,
+  "lesson": "BF086",
+  "rules": {
+    "aliases": {
+      "accent": "accent_v2",
+      "lift": "lift_v2",
+      "round": "pucker_v2"
+    },
+    "from": "paper-v1",
+    "identity": "expression-07",
+    "optional_defaults": {
+      "accent_v2": 0
+    },
+    "required": [
+      "lift_v2",
+      "pucker_v2"
+    ],
+    "slots": [
+      0,
+      1,
+      2
+    ],
+    "to": "paper-v2",
+    "unit": "paper_weight"
+  },
+  "synthetic": true
+}

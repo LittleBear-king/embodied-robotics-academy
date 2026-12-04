@@ -1,0 +1,10 @@
+case,audio_delay,lip_delay,qualified_listen_tick,lip_minus_audio,result,queue_ack_baseline_tick,baseline_unverified_or_early
+matched,2,4,8,2,within_budget,4,True
+reverse_order,4,2,8,-2,within_budget,4,True
+audio_overrun,5,3,9,-2,overrun,4,True
+lip_overrun,1,6,10,5,overrun,4,True
+missing_lip,2,,,,incomplete_receipts,4,True
+missing_audio,,2,,,incomplete_receipts,4,True
+different_clock,,,,,unqualified,4,True
+stale_scope,,,,,unqualified,4,True
+before_request,,4,,,invalid_order,4,True

@@ -1,0 +1,13 @@
+case,left,right,negative,zero,positive,scope
+normal,10,90,28,30,32,agreed
+mirrored,90,10,72,70,68,agreed
+reverse-mount,10,90,32,30,28,agreed
+reverse-mirror,90,10,68,70,72,agreed
+no-reference,,,72,70,68,missing
+wrong-reference,90,10,72,70,68,mismatch
+occluded,10,90,,30,32,agreed
+no-center,10,90,28,,32,agreed
+deadband,10,90,30,30,31,agreed
+same-side,10,90,31,30,32,agreed
+edge,10,90,29,30,31,agreed
+degenerate,50,50,28,30,32,agreed

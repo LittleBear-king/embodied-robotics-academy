@@ -1,0 +1,7 @@
+{"target":["map","instance-2","generation-4"],"cutoff":20,"max_age":4,"rows":[
+{"id":"a","channel":"runtime","target":["map","instance-2","generation-4"],"event":16,"seen":17,"value":"yes"},
+{"id":"b","channel":"route","target":["map","instance-2","generation-4"],"event":15,"seen":18,"value":"yes"},
+{"id":"c","channel":"business","target":["map","instance-2","generation-4"],"event":18,"seen":20,"value":"yes"},
+{"id":"d","channel":"business","target":["map","instance-1","generation-4"],"event":19,"seen":19,"value":"yes"},
+{"id":"e","channel":"route","target":["map","instance-2","generation-4"],"event":17,"seen":19,"value":"no"}
+]}

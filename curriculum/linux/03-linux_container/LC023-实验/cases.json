@@ -1,0 +1,20 @@
+{
+  "budgets":{
+    "weighted":[100,[["A",3,100,100],["B",1,100,100]]],
+    "quota_binds":[100,[["A",3,40,100],["B",1,100,100]]],
+    "demand_binds":[100,[["A",3,100,40],["B",1,100,100]]],
+    "idle_not_reserved":[100,[["A",3,100,0],["B",1,100,100]]],
+    "aggregate_budget":[60,[["A",3,90,100],["B",1,90,100]]],
+    "unused_budget":[100,[["A",3,40,100],["B",1,30,100]]],
+    "fractional":[10,[["A",2,10,10],["B",1,10,10]]]
+  },
+  "counters":{
+    "same_object":[["r","A","throttled","e",1,4],["r","A","throttled","e",4,11]],
+    "zero":[["r","A","throttled","e",1,4],["r","A","throttled","e",4,4]],
+    "other_object":[["r","A","throttled","e",1,4],["r","B","throttled","e",4,11]],
+    "other_counter":[["r","A","throttled","e",1,4],["r","A","usage","e",4,11]],
+    "other_epoch":[["r","A","throttled","e",1,4],["r","A","throttled","next",4,11]],
+    "same_stage":[["r","A","throttled","e",1,4],["r","A","throttled","e",1,11]],
+    "regressed":[["r","A","throttled","e",1,4],["r","A","throttled","e",4,3]]
+  }
+}

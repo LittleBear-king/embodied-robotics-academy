@@ -1,0 +1,96 @@
+{
+  "actual": [
+    [
+      {
+        "count": 4,
+        "denominator": 4,
+        "lr": "1/10",
+        "before": "0",
+        "after": "0",
+        "grad_sum": "0",
+        "status": "update"
+      },
+      {
+        "count": 1,
+        "denominator": 1,
+        "lr": "1/10",
+        "before": "0",
+        "after": "2/5",
+        "grad_sum": "-4",
+        "status": "update"
+      }
+    ],
+    []
+  ],
+  "fixed": [
+    [
+      {
+        "count": 4,
+        "denominator": 4,
+        "lr": "1/10",
+        "before": "0",
+        "after": "0",
+        "grad_sum": "0",
+        "status": "update"
+      },
+      {
+        "count": 1,
+        "denominator": 4,
+        "lr": "1/10",
+        "before": "0",
+        "after": "1/10",
+        "grad_sum": "-4",
+        "status": "update"
+      }
+    ],
+    []
+  ],
+  "drop": [
+    [
+      {
+        "count": 4,
+        "denominator": 4,
+        "lr": "1/10",
+        "before": "0",
+        "after": "0",
+        "grad_sum": "0",
+        "status": "update"
+      },
+      {
+        "count": 1,
+        "denominator": null,
+        "lr": "1/10",
+        "before": "0",
+        "after": "0",
+        "grad_sum": "-4",
+        "status": "drop"
+      }
+    ],
+    []
+  ],
+  "carry": [
+    [
+      {
+        "count": 4,
+        "denominator": 4,
+        "lr": "1/10",
+        "before": "0",
+        "after": "0",
+        "grad_sum": "0",
+        "status": "update"
+      },
+      {
+        "count": 1,
+        "denominator": null,
+        "lr": "1/10",
+        "before": "0",
+        "after": "0",
+        "grad_sum": "-4",
+        "status": "carry"
+      }
+    ],
+    [
+      4
+    ]
+  ]
+}

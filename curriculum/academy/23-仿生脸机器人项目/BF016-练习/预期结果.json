@@ -1,0 +1,7 @@
+{
+  "oblique": "misaligned",
+  "parallel_reversed": "wrong_side",
+  "parallel_same": "fixture_match",
+  "perpendicular_left": "fixture_match",
+  "perspective": "view_not_verified"
+}

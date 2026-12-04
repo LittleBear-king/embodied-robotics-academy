@@ -1,0 +1,4 @@
+name,scope,status
+paper-1,rev-A,accepted
+paper-old,rev-B,accepted
+paper-draft,rev-A,pending

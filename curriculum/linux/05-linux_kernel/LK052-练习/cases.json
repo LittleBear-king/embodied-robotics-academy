@@ -1,0 +1,15 @@
+{
+ "drain":[[0,"register","A"],[1,"open","A",1],[2,"arrive","A",1,"x"],[3,"enter","A",1,"x"],
+          [4,"ack","A",1,"x"],[5,"close","A",1],[5,"arrive","A",1,"y"],[6,"release","A",1],
+          [6,"finish","A",1,"x",true],[7,"release","A",1],[8,"worker_start","A",1,"x"],
+          [9,"release","A",1],[10,"worker_finish","A",1,"x"],[11,"release","A",1]],
+ "pending_drain":[[0,"register","A"],[0,"open","A",1],[0,"arrive","A",1,"x"],[1,"close","A",1],
+                  [1,"release","A",1],[2,"enter","A",1,"x"],[2,"ack","A",1,"x"],[3,"finish","A",1,"x",false],[3,"release","A",1]],
+ "shared":[[0,"register","A"],[0,"register","B"],[1,"open","A",1],[1,"open","B",1],[3,"close","A",1],
+           [3,"release","A",1],[3,"arrive","B",1,"same"],[4,"enter","B",1,"same"],[4,"ack","B",1,"same"],[5,"finish","B",1,"same",false]],
+ "generation":[[0,"register","A"],[1,"open","A",1],[2,"close","A",1],[3,"release","A",1],[4,"register","A"],
+               [4,"open","A",2],[5,"arrive","A",1,"late"],[5,"arrive","A",2,"x"]],
+ "wrong_order":[[0,"register","A"],[0,"open","A",1],[0,"arrive","A",1,"x"],[0,"ack","A",1,"x"],
+                [1,"enter","A",1,"x"],[2,"finish","A",1,"x",true],[2,"ack","A",1,"x"],
+                [3,"finish","A",1,"x",true],[3,"worker_finish","A",1,"x"],[4,"worker_start","A",1,"x"]]
+}

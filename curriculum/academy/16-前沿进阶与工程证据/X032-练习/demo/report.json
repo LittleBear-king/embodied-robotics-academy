@@ -1,0 +1,142 @@
+{
+  "baseline": {
+    "eligible": true,
+    "purpose": "public",
+    "rights_on_declared": [],
+    "scope": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "technical": []
+  },
+  "changed_bytes": {
+    "eligible": false,
+    "purpose": "public",
+    "rights_on_declared": [],
+    "scope": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "technical": [
+      [
+        "C",
+        "digest_mismatch"
+      ]
+    ]
+  },
+  "missing_notice": {
+    "eligible": false,
+    "purpose": "public",
+    "rights_on_declared": [
+      [
+        "D",
+        "notice_missing"
+      ]
+    ],
+    "scope": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "technical": []
+  },
+  "no_pin": {
+    "eligible": false,
+    "purpose": "public",
+    "rights_on_declared": [],
+    "scope": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "technical": [
+      [
+        "B",
+        "missing_pin"
+      ]
+    ]
+  },
+  "restricted_public": {
+    "eligible": false,
+    "purpose": "public",
+    "rights_on_declared": [
+      [
+        "E",
+        "denied"
+      ]
+    ],
+    "scope": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "technical": []
+  },
+  "same_restriction_internal": {
+    "eligible": true,
+    "purpose": "internal",
+    "rights_on_declared": [],
+    "scope": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "technical": []
+  },
+  "undeclared_edge": {
+    "eligible": false,
+    "purpose": "public",
+    "rights_on_declared": [
+      [
+        "Q",
+        "unknown_node"
+      ]
+    ],
+    "scope": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "Q"
+    ],
+    "technical": [
+      [
+        "Q",
+        "undeclared"
+      ]
+    ]
+  },
+  "unknown_public": {
+    "eligible": false,
+    "purpose": "public",
+    "rights_on_declared": [
+      [
+        "E",
+        "unknown_purpose"
+      ]
+    ],
+    "scope": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "technical": []
+  }
+}

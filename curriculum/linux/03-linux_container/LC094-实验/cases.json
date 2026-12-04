@@ -1,0 +1,8 @@
+{
+ "identity":"paper-r2",
+ "budget":8,
+ "stages":["request","process","config","ready","business"],
+ "events":[["paper-r2","request",1],["paper-r2","process",3],
+           ["paper-r2","config",5],["paper-r2","ready",7],
+           ["paper-r1","business",8],["paper-r2","business",10]]
+}

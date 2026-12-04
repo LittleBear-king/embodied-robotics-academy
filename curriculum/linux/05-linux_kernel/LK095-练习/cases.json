@@ -1,0 +1,10 @@
+{
+ "environment":["虚构单机","配置甲","钟甲"],
+ "contract":["同组作业",4,"左闭右开"],
+ "policies":["顺序甲","顺序乙"],
+ "jobs":{"甲":[0,0,2,3],"乙":[0,1,1,2],"丙":[0,2,1,4]},
+ "baseline":{"environment":["虚构单机","配置甲","钟甲"],"contract":["同组作业",4,"左闭右开"],
+             "policy":"顺序甲","coverage":true,"ticks":["甲","甲","乙","丙"]},
+ "candidate":{"environment":["虚构单机","配置甲","钟甲"],"contract":["同组作业",4,"左闭右开"],
+             "policy":"顺序乙","coverage":true,"ticks":["甲","乙","甲","丙"]}
+}

@@ -1,0 +1,30 @@
+{
+  "controllers":["budget","items"],
+  "nodes":{
+    "root":{"parent":null,"passes":["budget","items"],"available":["budget","items"],"limits":{"budget":"max","items":"max"}},
+    "branch":{"parent":"root","passes":["budget"],"available":["budget","items"],"limits":{"budget":70,"items":"max"}},
+    "leaf":{"parent":"branch","passes":[],"available":["budget"],"limits":{"budget":90,"items":15}},
+    "tight":{"parent":"branch","passes":[],"available":["budget"],"limits":{"budget":30}},
+    "unknown":{"parent":"branch","passes":[],"available":["budget"],"limits":{}},
+    "free":{"parent":"root","passes":[],"available":["budget"],"limits":{"budget":"max"}}
+  },
+  "limits":{
+    "ancestor_binds":["leaf","budget"],
+    "leaf_binds":["tight","budget"],
+    "no_finite_limit":["free","budget"],
+    "record_missing":["unknown","budget"],
+    "not_forwarded":["leaf","items"],
+    "not_in_model":["leaf","other"]
+  },
+  "pairs":{
+    "leaf_steps":[["r","leaf","local","busy","e1",1,10],["r","leaf","local","busy","e1",3,17]],
+    "branch_steps":[["r","branch","tree","busy","e1",1,30],["r","branch","tree","busy","e1",3,47]],
+    "mixed_object":[["r","leaf","local","busy","e1",1,10],["r","branch","local","busy","e1",3,47]],
+    "mixed_scope":[["r","leaf","local","busy","e1",1,10],["r","leaf","tree","busy","e1",3,47]],
+    "mixed_epoch":[["r","leaf","local","busy","e1",1,10],["r","leaf","local","busy","e2",3,17]],
+    "mixed_counter":[["r","leaf","local","busy","e1",1,10],["r","leaf","local","read","e1",3,17]],
+    "other_run":[["r","leaf","local","busy","e1",1,10],["s","leaf","local","busy","e1",3,17]],
+    "regressed":[["r","leaf","local","busy","e1",1,10],["r","leaf","local","busy","e1",3,9]],
+    "same_stage":[["r","leaf","local","busy","e1",1,10],["r","leaf","local","busy","e1",1,17]]
+  }
+}

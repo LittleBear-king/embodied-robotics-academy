@@ -1,0 +1,194 @@
+{
+  "base": {
+    "at_high": [],
+    "clipped": [],
+    "geometry": "G1",
+    "light": "1",
+    "max_cells": [
+      3
+    ],
+    "mean": "5",
+    "output": [
+      "2",
+      "5",
+      "8"
+    ],
+    "over_threshold": 1,
+    "preclip": [
+      "2",
+      "5",
+      "8"
+    ],
+    "readout": "1",
+    "scope": "reference",
+    "signature": [
+      "2",
+      "5",
+      "8"
+    ],
+    "unique_peak": 3
+  },
+  "geometry": {
+    "at_high": [],
+    "clipped": [],
+    "geometry": "G2",
+    "light": "1",
+    "max_cells": [
+      1
+    ],
+    "mean": "5",
+    "output": [
+      "8",
+      "5",
+      "2"
+    ],
+    "over_threshold": 1,
+    "preclip": [
+      "8",
+      "5",
+      "2"
+    ],
+    "readout": "1",
+    "scope": "geometry_changed",
+    "signature": [
+      "2",
+      "5",
+      "8"
+    ],
+    "unique_peak": 1
+  },
+  "light": {
+    "at_high": [
+      2,
+      3
+    ],
+    "clipped": [
+      3
+    ],
+    "geometry": "G1",
+    "light": "2",
+    "max_cells": [
+      2,
+      3
+    ],
+    "mean": "8",
+    "output": [
+      "4",
+      "10",
+      "10"
+    ],
+    "over_threshold": 2,
+    "preclip": [
+      "4",
+      "10",
+      "16"
+    ],
+    "readout": "1",
+    "scope": "illumination_only",
+    "signature": [
+      "4",
+      "10",
+      "10"
+    ],
+    "unique_peak": null
+  },
+  "missing_geometry": {
+    "at_high": [
+      2,
+      3
+    ],
+    "clipped": [
+      3
+    ],
+    "geometry": null,
+    "light": "2",
+    "max_cells": [
+      2,
+      3
+    ],
+    "mean": "8",
+    "output": [
+      "4",
+      "10",
+      "10"
+    ],
+    "over_threshold": 2,
+    "preclip": [
+      "4",
+      "10",
+      "16"
+    ],
+    "readout": "1",
+    "scope": "geometry_unknown",
+    "signature": [
+      "4",
+      "10",
+      "10"
+    ],
+    "unique_peak": null
+  },
+  "offset_product": {
+    "at_high": [],
+    "clipped": [],
+    "geometry": "G1",
+    "light": "1/2",
+    "max_cells": [
+      3
+    ],
+    "mean": "5",
+    "output": [
+      "2",
+      "5",
+      "8"
+    ],
+    "over_threshold": 1,
+    "preclip": [
+      "2",
+      "5",
+      "8"
+    ],
+    "readout": "2",
+    "scope": "readout_changed",
+    "signature": [
+      "2",
+      "5",
+      "8"
+    ],
+    "unique_peak": 3
+  },
+  "readout": {
+    "at_high": [
+      2,
+      3
+    ],
+    "clipped": [
+      3
+    ],
+    "geometry": "G1",
+    "light": "1",
+    "max_cells": [
+      2,
+      3
+    ],
+    "mean": "8",
+    "output": [
+      "4",
+      "10",
+      "10"
+    ],
+    "over_threshold": 2,
+    "preclip": [
+      "4",
+      "10",
+      "16"
+    ],
+    "readout": "2",
+    "scope": "readout_changed",
+    "signature": [
+      "4",
+      "10",
+      "10"
+    ],
+    "unique_peak": null
+  }
+}

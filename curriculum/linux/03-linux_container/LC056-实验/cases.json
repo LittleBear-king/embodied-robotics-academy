@@ -1,0 +1,12 @@
+[
+ {"name":"free","tries":["plain"],"expected":["claimed",1,["claimed"]]},
+ {"name":"own-exact","initial":[["hall","caption","reader",8,"id-08"]],"tries":["plain"],"expected":["matched",0,["matched"]]},
+ {"name":"other-scope","initial":[["annex","caption","other",2,"id-02"]],"tries":["plain"],"expected":["claimed",1,["claimed"]]},
+ {"name":"foreign-owner","initial":[["hall","caption","other",2,"id-02"]],"tries":["plain"],"expected":["blocked",0,["blocked"]]},
+ {"name":"old-generation","initial":[["hall","caption","reader",7,"id-07"]],"tries":["plain"],"expected":["blocked",0,["blocked"]]},
+ {"name":"wrong-object","initial":[["hall","caption","reader",8,"id-other"]],"tries":["plain"],"expected":["blocked",0,["blocked"]]},
+ {"name":"raced","tries":["contended","plain","plain"],"expected":["blocked",0,["retry","blocked"]]},
+ {"name":"unknown-then-claim","tries":["unknown","plain","plain"],"expected":["claimed",1,["retry","claimed"]]},
+ {"name":"unknown-limit","tries":["unknown","unknown","unknown"],"expected":["exhausted",0,["retry","retry","retry"]]},
+ {"name":"unknown-prefix","tries":["unknown"],"expected":["open",0,["retry"]]}
+]

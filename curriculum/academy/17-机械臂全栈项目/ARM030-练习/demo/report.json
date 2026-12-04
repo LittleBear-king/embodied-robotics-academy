@@ -1,0 +1,111 @@
+{
+  "batch": "paper-workstations-B1",
+  "hardware": "NOT_RUN",
+  "identity": "05e842dcffbff498f6144284d278e08cf859a40edc6a3e47a9c4e2396793f75e",
+  "path": "NOT_CHECKED",
+  "real_workcell": "NOT_CHECKED",
+  "rows": {
+    "B01": [
+      "CHOSEN",
+      [
+        [
+          "L",
+          "0",
+          "4"
+        ]
+      ],
+      "0"
+    ],
+    "B02": [
+      "CHOSEN",
+      [
+        [
+          "R",
+          "96/25",
+          "28/25"
+        ]
+      ],
+      "576/25"
+    ],
+    "B03": [
+      "TIED",
+      [
+        [
+          "L",
+          "-96/25",
+          "28/25"
+        ],
+        [
+          "R",
+          "0",
+          "4"
+        ]
+      ],
+      "16"
+    ],
+    "B04": [
+      "CHOSEN",
+      [
+        [
+          "M",
+          "4",
+          "0"
+        ]
+      ],
+      "16"
+    ],
+    "B05": [
+      "FILTERED_EMPTY",
+      [],
+      null
+    ],
+    "B06": [
+      "OUTSIDE",
+      [],
+      null
+    ],
+    "B07": [
+      "OUTSIDE",
+      [],
+      null
+    ],
+    "B08": [
+      "REPRESENTATION_UNSUPPORTED",
+      [],
+      null
+    ],
+    "B09": [
+      "FILTERED_EMPTY",
+      [],
+      null
+    ],
+    "B10": [
+      "CHOSEN",
+      [
+        [
+          "M",
+          "0",
+          "-4"
+        ]
+      ],
+      "26"
+    ],
+    "B11": [
+      "CHOSEN",
+      [
+        [
+          "R",
+          "28/25",
+          "-96/25"
+        ]
+      ],
+      "16"
+    ],
+    "B12": [
+      "OUTSIDE",
+      [],
+      null
+    ]
+  },
+  "scope": "PUBLIC_SYNTHETIC_REPLAY"
+}

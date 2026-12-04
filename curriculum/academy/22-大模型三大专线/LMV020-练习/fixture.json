@@ -1,0 +1,6 @@
+{"source":"tool-paper","target":"base-paper","axes":"right-handed","version":"exercise-1",
+ "parents":["ideal-transform-a","synthetic-evidence-b"],"lever_mm":250,"limit_mm":5,
+ "entries":[{"name":"base shift","unit":"mm","value":"3/2","evidence":"sheet-a"},
+            {"name":"frame rotation","unit":"mrad","value":4,"evidence":"sheet-b"},
+            {"name":"point mark","unit":"mm","value":"1/2","evidence":"sheet-c"},
+            {"name":"undefined shift","unit":"mm","value":null,"evidence":"not bounded in exercise"}]}

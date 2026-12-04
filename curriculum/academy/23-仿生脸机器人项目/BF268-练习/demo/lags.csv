@@ -1,0 +1,16 @@
+case,lag_seconds,active_pair_count,matching_pairs,diagnosis
+loop,20,78,0,not_exact
+loop,30,38,38,exact_on_observed_active_pairs
+loop,40,74,0,not_exact
+loop,60,36,36,exact_on_observed_active_pairs
+loop,120,32,32,exact_on_observed_active_pairs
+spaced_variant,20,75,2,not_exact
+spaced_variant,30,76,0,not_exact
+spaced_variant,40,74,0,not_exact
+spaced_variant,60,70,0,not_exact
+spaced_variant,120,62,0,not_exact
+late_unobserved,20,70,0,not_exact
+late_unobserved,30,34,34,exact_on_observed_active_pairs
+late_unobserved,40,66,0,not_exact
+late_unobserved,60,32,32,exact_on_observed_active_pairs
+late_unobserved,120,28,28,exact_on_observed_active_pairs

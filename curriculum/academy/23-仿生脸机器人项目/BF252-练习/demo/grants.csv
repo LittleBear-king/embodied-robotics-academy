@@ -1,0 +1,4 @@
+grant,fictional_owner,modality,purpose,boundary,start,stop,revoke
+G-V,A,sound,review,local,1,9,6
+G-S,A,shape,review,local,1,9,
+G-B,B,shape,review,local,2,5,

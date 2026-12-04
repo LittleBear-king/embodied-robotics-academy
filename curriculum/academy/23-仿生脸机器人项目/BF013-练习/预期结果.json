@@ -1,0 +1,11 @@
+{
+  "dominant": "common",
+  "positive": "opens_for_positive",
+  "slopes": {
+    "c": "6",
+    "d": "1",
+    "l": "7/2",
+    "r": "5/2"
+  },
+  "state": "identified_in_fixture"
+}

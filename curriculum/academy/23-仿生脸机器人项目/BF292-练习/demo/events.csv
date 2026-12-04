@@ -1,0 +1,15 @@
+case,expected_edge,enqueue,audio_anchor,mouth,obs_clock,observed_edge,quality
+late_close,close,80,100,110,ref,close,present
+early_close,close,80,100,94,ref,close,present
+late_release,release,90,125,131,ref,release,present
+early_release,release,90,125,120,ref,release,present
+zero_release,release,90,125,125,ref,release,present
+enqueue_only,close,80,,110,ref,close,enqueue
+wrong_clock,close,80,100,110,another,close,present
+wrong_edge,release,90,125,131,ref,close,present
+missing_mouth,release,90,125,,ref,release,present
+A2,close,60060,60100,60110,ref,close,present
+A3,close,120040,120100,120110,ref,close,present
+B2,close,60080,60100,60130,ref,close,present
+B3,close,120080,120100,120150,ref,close,present
+uncertain_anchor,release,90,125,131,ref,release,estimate

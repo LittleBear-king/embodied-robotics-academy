@@ -1,0 +1,7 @@
+[
+ {"stream":"virtual-camera","epoch":"boot-a","seq":8,"version":"pixels-v1","u":20},
+ {"stream":"virtual-camera","epoch":"boot-a","seq":8,"version":"pixels-v1","u":20},
+ {"stream":"virtual-camera","epoch":"boot-b","seq":8,"version":"tenths-v2","u":20},
+ {"stream":"second-camera","epoch":"boot-b","seq":8,"version":"pixels-v1","u":20},
+ {"stream":"virtual-camera","epoch":"boot-b","seq":9,"version":"tenths-v2","u":30}
+]

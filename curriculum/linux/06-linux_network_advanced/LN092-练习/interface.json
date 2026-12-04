@@ -1,0 +1,9 @@
+{
+  "scope": "offline-synthetic",
+  "schema": "timing/1",
+  "implementation": "2.4.1",
+  "origin": "request_admitted",
+  "destination": "application_visible",
+  "clock": "test-epoch-1",
+  "unit": "ms"
+}

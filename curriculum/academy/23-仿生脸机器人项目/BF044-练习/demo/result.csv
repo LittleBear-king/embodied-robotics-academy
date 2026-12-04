@@ -1,0 +1,16 @@
+case,state,side_mm,depth_mm,protrusion_mm,effects
+front-A,front-only,,,,0
+front-B,front-only,,,,0
+side-A,side-only,4,,4,0
+side-B,side-only,8,,8,0
+depth-A,depth-only,,4,4,0
+depth-B,depth-only,,8,8,0
+rigid-shift,paired,4,4,4,0
+bad-pair,wrong-identity,,,,0
+asynchronous,wrong-tick,,,,0
+side-occluded,no-valid-depth,,,,0
+invalid-depth,no-valid-depth,,,,0
+both-agree,paired,8,8,8,0
+both-conflict,conflict,8,4,,0
+wrong-scale,bad-scale,,,,0
+measured-zero,paired,0,0,0,0

@@ -1,0 +1,11 @@
+case,anchor_x,target_x,certificate
+base,0,3,frontal
+slide,4,7,frontal
+local-move,0,5,frontal
+slide-local,4,9,frontal
+yaw-static,0,9/5,rotated
+yaw-hidden,0,19/5,rotated
+yaw-unknown,0,19/5,pose-unknown
+anchor-slip,2,3,wrong-anchor
+lost-anchor,,9,no-anchor
+lost-target,4,,no-target

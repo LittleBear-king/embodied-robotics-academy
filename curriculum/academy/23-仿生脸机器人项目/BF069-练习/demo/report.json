@@ -1,0 +1,413 @@
+{
+  "base": [
+    0,
+    0,
+    4,
+    8,
+    8,
+    4,
+    0,
+    0
+  ],
+  "corrections": {
+    "delay": [
+      0,
+      0,
+      -4,
+      -4,
+      0,
+      4,
+      4,
+      0
+    ],
+    "friction": [
+      0,
+      0,
+      -1,
+      -1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "gap": [
+      0,
+      0,
+      -1,
+      -1,
+      0,
+      2,
+      2,
+      0
+    ],
+    "skin": [
+      0,
+      0,
+      2,
+      2,
+      2,
+      -5,
+      -7,
+      -2
+    ],
+    "zero": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ]
+  },
+  "excluded": [
+    {
+      "reason": "missing_target",
+      "residual": null,
+      "slot": 8
+    },
+    {
+      "reason": "not_surface_endpoint",
+      "residual": null,
+      "slot": 9
+    }
+  ],
+  "lesson": "BF069",
+  "scores": {
+    "bare": {
+      "hold": {
+        "peak_abs": 4,
+        "signed": [
+          2,
+          2,
+          4,
+          0
+        ],
+        "sum_abs": 8
+      },
+      "move": {
+        "peak_abs": 4,
+        "signed": [
+          -2,
+          -2,
+          4,
+          2
+        ],
+        "sum_abs": 10
+      },
+      "whole": {
+        "peak_abs": 4,
+        "signed": [
+          2,
+          2,
+          -2,
+          -2,
+          4,
+          4,
+          2,
+          0
+        ],
+        "sum_abs": 18
+      }
+    },
+    "delay": {
+      "hold": {
+        "peak_abs": 0,
+        "signed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sum_abs": 0
+      },
+      "move": {
+        "peak_abs": 4,
+        "signed": [
+          -4,
+          -4,
+          4,
+          4
+        ],
+        "sum_abs": 16
+      },
+      "whole": {
+        "peak_abs": 4,
+        "signed": [
+          0,
+          0,
+          -4,
+          -4,
+          0,
+          4,
+          4,
+          0
+        ],
+        "sum_abs": 16
+      }
+    },
+    "delay_skin": {
+      "hold": {
+        "peak_abs": 2,
+        "signed": [
+          0,
+          0,
+          2,
+          -2
+        ],
+        "sum_abs": 4
+      },
+      "move": {
+        "peak_abs": 3,
+        "signed": [
+          -2,
+          -2,
+          -1,
+          -3
+        ],
+        "sum_abs": 8
+      },
+      "whole": {
+        "peak_abs": 3,
+        "signed": [
+          0,
+          0,
+          -2,
+          -2,
+          2,
+          -1,
+          -3,
+          -2
+        ],
+        "sum_abs": 12
+      }
+    },
+    "friction": {
+      "hold": {
+        "peak_abs": 0,
+        "signed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sum_abs": 0
+      },
+      "move": {
+        "peak_abs": 1,
+        "signed": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "sum_abs": 4
+      },
+      "whole": {
+        "peak_abs": 1,
+        "signed": [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "sum_abs": 4
+      }
+    },
+    "full": {
+      "hold": {
+        "peak_abs": 0,
+        "signed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sum_abs": 0
+      },
+      "move": {
+        "peak_abs": 0,
+        "signed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sum_abs": 0
+      },
+      "whole": {
+        "peak_abs": 0,
+        "signed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sum_abs": 0
+      }
+    },
+    "gap": {
+      "hold": {
+        "peak_abs": 0,
+        "signed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sum_abs": 0
+      },
+      "move": {
+        "peak_abs": 2,
+        "signed": [
+          -1,
+          -1,
+          2,
+          2
+        ],
+        "sum_abs": 6
+      },
+      "whole": {
+        "peak_abs": 2,
+        "signed": [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          2,
+          2,
+          0
+        ],
+        "sum_abs": 6
+      }
+    },
+    "skin": {
+      "hold": {
+        "peak_abs": 2,
+        "signed": [
+          0,
+          0,
+          2,
+          -2
+        ],
+        "sum_abs": 4
+      },
+      "move": {
+        "peak_abs": 7,
+        "signed": [
+          2,
+          2,
+          -5,
+          -7
+        ],
+        "sum_abs": 16
+      },
+      "whole": {
+        "peak_abs": 7,
+        "signed": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          -5,
+          -7,
+          -2
+        ],
+        "sum_abs": 20
+      }
+    },
+    "zero": {
+      "hold": {
+        "peak_abs": 2,
+        "signed": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "sum_abs": 8
+      },
+      "move": {
+        "peak_abs": 2,
+        "signed": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "sum_abs": 8
+      },
+      "whole": {
+        "peak_abs": 2,
+        "signed": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sum_abs": 16
+      }
+    }
+  },
+  "slots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "synthetic": true,
+  "target": [
+    2,
+    2,
+    2,
+    6,
+    12,
+    8,
+    2,
+    0
+  ],
+  "unit": "paper_mark",
+  "windows": {
+    "hold": [
+      0,
+      1,
+      4,
+      7
+    ],
+    "move": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "whole": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+config PAPER_BUS
+    tristate "Paper bus"
+    default n
+
+config PAPER_METER
+    tristate "Paper meter"
+    depends on PAPER_BUS
+    default m if PAPER_BUS

@@ -1,0 +1,11 @@
+{
+ "ordered_redo":[["write","journal.data",11],["write","journal.idx",101],
+                    ["persist","journal.data","journal.idx"],["write","journal.commit","commit_for_T7"],
+                    ["persist","journal.commit"],["write","home.data",11],["persist","home.data"],
+                    ["write","home.idx",101],["persist","home.idx"]],
+ "unsafe_order":[["write","journal.data",11],["write","journal.idx",101],
+                    ["write","journal.commit","commit_for_T7"],["persist","journal.commit"]],
+ "buffer_only":[["write","home.data",11],["write","home.idx",101]],
+ "only_half_persisted":[["write","home.data",11],["write","home.idx",101],["persist","home.data"]],
+ "unjournaled_both_persisted":[["write","home.data",11],["write","home.idx",101],["persist","home.data","home.idx"]]
+}

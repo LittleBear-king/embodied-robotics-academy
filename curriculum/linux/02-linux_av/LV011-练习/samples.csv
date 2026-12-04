@@ -1,0 +1,12 @@
+direction,event,capacity[frames],period[frames],request[frames],processed[frames],used[frames],space[frames],state,epoch,error
+playback,create,8,2,0,0,0,8,prepared,0,none
+playback,fill,8,2,6,6,6,2,prepared,0,none
+playback,start,8,2,0,0,6,2,running,0,none
+playback,hardware,8,2,4,4,2,6,running,0,ok
+playback,hardware,8,2,6,2,0,8,xrun,0,underrun
+playback,recover,8,2,0,0,0,8,prepared,1,none
+capture,create,8,2,0,0,0,8,prepared,0,none
+capture,start,8,2,0,0,0,8,running,0,none
+capture,hardware,8,2,4,4,4,4,running,0,ok
+capture,hardware,8,2,6,4,8,0,xrun,0,overrun
+capture,recover,8,2,0,0,0,8,prepared,1,none

@@ -1,0 +1,25 @@
+{
+  "ends": [
+    {"id":"a","space":"amber","label":"port"},
+    {"id":"sw-a","space":"middle","label":"a-side"},
+    {"id":"b","space":"blue","label":"port"},
+    {"id":"sw-b","space":"middle","label":"b-side"},
+    {"id":"solo","space":"middle","label":"spare"},
+    {"id":"c","space":"coral","label":"port"},
+    {"id":"local","space":"amber","label":"loop"},
+    {"id":"remote","space":"blue","label":"loop"}
+  ],
+  "pairs":[["a","sw-a"],["b","sw-b"]],
+  "segments":[["sw-a","sw-b"]],
+  "queries":{
+    "across_segment":["amber","port","blue","port"],
+    "reverse_path":["blue","port","amber","port"],
+    "just_pair":["amber","port","middle","a-side"],
+    "spare_not_joined":["amber","port","middle","spare"],
+    "same_label_island":["coral","port","blue","port"],
+    "same_local_endpoint":["coral","port","coral","port"],
+    "same_space_no_link":["amber","loop","amber","port"],
+    "same_loop_labels":["amber","loop","blue","loop"],
+    "missing_scope":["elsewhere","port","amber","port"]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "cards": {
+    "after_observation": {
+      "status": "timing_unproven"
+    },
+    "equal_clock": {
+      "status": "timing_unproven"
+    },
+    "metric_switch": {
+      "status": "plan_changed"
+    },
+    "missing_pair": {
+      "status": "denominator_mismatch"
+    },
+    "planned": {
+      "denominator": 4,
+      "primary_bounds": [
+        "1/4",
+        "1/4"
+      ],
+      "secondary_latency_delta": "1/2",
+      "secondary_role": "descriptive_only",
+      "status": "locked_comparison"
+    },
+    "self_locked_alternative": {
+      "status": "different_scope"
+    },
+    "unknown": {
+      "denominator": 4,
+      "primary_bounds": [
+        "0",
+        "1/2"
+      ],
+      "secondary_latency_delta": "1/2",
+      "secondary_role": "descriptive_only",
+      "status": "locked_comparison"
+    }
+  },
+  "paper_sign_grid": {
+    "1": {
+      "any_all_positive": "1/8",
+      "sequences": 8
+    },
+    "2": {
+      "any_all_positive": "15/64",
+      "sequences": 64
+    },
+    "3": {
+      "any_all_positive": "169/512",
+      "sequences": 512
+    },
+    "4": {
+      "any_all_positive": "1695/4096",
+      "sequences": 4096
+    }
+  },
+  "plan": {
+    "direction": "higher",
+    "paired_ids": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "primary": "success_delta",
+    "secondary": [
+      "latency_delta"
+    ],
+    "unknown": "interval_keep_denominator",
+    "version": "paper-P1"
+  },
+  "plan_sha256": "27198ed5e1e43a321b4d2e80f61b0ceab2cd35e26336ed78b45fadcd855332ea",
+  "scope": "synthetic-lock-only"
+}

@@ -1,0 +1,46 @@
+{
+  "manifest": {
+    "recipe": {
+      "version": "toy-v1",
+      "seed": "paper",
+      "quotas": {
+        "a": 2,
+        "b": 1
+      },
+      "capacity": 2
+    },
+    "ordered_ids": [
+      "A1",
+      "A3",
+      "B2"
+    ],
+    "excluded": {
+      "A2": "duplicate",
+      "C1": "unreviewed",
+      "B1": "quota"
+    },
+    "input_hashes": {
+      "A1": "d28ea3ab025689be761632004869091c056cec3117b91993858c10d9b35a2982",
+      "A2": "bcb895e85b4affff8f2d4d22e900c10a0641db39f9f3f84b661f6a028b62e5bc",
+      "A3": "4c6a8b281b7b8d5a9d692f02304e67e7aef634ac742f84714d8f214c4898dde0",
+      "B1": "a969f48d6bb856b65555fff42b4c85eaae1884e917939f0c8b22bc56742d6b44",
+      "B2": "032c879427355fd312ac650773b344783976d086d47c64f2c5bd7d3727b558e4",
+      "C1": "1049c6dc5ce3c04e73c82ed9fcbdccaca1e340839249dd93490263412a4f6701"
+    },
+    "shard_ids": [
+      [
+        "A1",
+        "A3"
+      ],
+      [
+        "B2"
+      ]
+    ],
+    "shard_hashes": [
+      "d564787c3219aa5f8bcedc20fb9ac55e6ad9be7eac01fa3dfdd9cd198c3c2455",
+      "ad479d819ff7d8a7726804c7c9996c24403ab71495a22273ba4dbb3d0469667d"
+    ],
+    "manifest_hash": "047b6eea2792faf175e6b4caa3e2a91b48cb3892ad3c9ba74da8d299f6b111fd"
+  },
+  "replay": true
+}

@@ -1,0 +1,9 @@
+case,step,asked[frame],actual[frame],valid_before[B],valid_after[B],remaining[frame],status,state,retained_hex
+full,0,5,2,0,8,3,data,collecting,01 00 ff ff 02 00 fe ff
+full,1,3,0,8,8,3,wait,collecting,01 00 ff ff 02 00 fe ff
+full,2,3,1,8,12,2,data,collecting,01 00 ff ff 02 00 fe ff 03 00 fd ff
+full,3,2,2,12,20,0,data,complete,01 00 ff ff 02 00 fe ff 03 00 fd ff 04 00 fc ff 05 00 fb ff
+faulted,0,5,2,0,8,3,data,collecting,01 00 ff ff 02 00 fe ff
+faulted,1,3,0,8,8,3,fault,faulted,01 00 ff ff 02 00 fe ff
+early_end,0,5,1,0,4,4,data,collecting,03 00 fd ff
+early_end,1,4,0,4,4,4,end,ended-incomplete,03 00 fd ff

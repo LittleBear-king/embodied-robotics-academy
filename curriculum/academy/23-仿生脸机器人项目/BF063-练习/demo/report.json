@@ -1,0 +1,637 @@
+{
+  "raw": {
+    "all_solid": {
+      "batch": "toy-r1",
+      "density": 1200,
+      "fill": "1",
+      "marks": [
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ]
+      ],
+      "reference_mm": [
+        40,
+        30,
+        20
+      ],
+      "scale": [
+        "1/1000",
+        "1/1000",
+        "1/1000"
+      ],
+      "size": [
+        40,
+        30,
+        20
+      ],
+      "wall_mm": 2
+    },
+    "bad_mark": {
+      "batch": "toy-r1",
+      "density": 1200,
+      "fill": "1/4",
+      "marks": [
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ]
+      ],
+      "reference_mm": [
+        41,
+        30,
+        20
+      ],
+      "scale": [
+        "1/1000",
+        "1/1000",
+        "1/1000"
+      ],
+      "size": [
+        40,
+        30,
+        20
+      ],
+      "wall_mm": 2
+    },
+    "bad_scale": {
+      "batch": "toy-r1",
+      "density": 1200,
+      "fill": "1/4",
+      "marks": [
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ]
+      ],
+      "reference_mm": [
+        40,
+        30,
+        20
+      ],
+      "scale": [
+        "1",
+        "1",
+        "1"
+      ],
+      "size": [
+        40,
+        30,
+        20
+      ],
+      "wall_mm": 2
+    },
+    "base": {
+      "batch": "toy-r1",
+      "density": 1200,
+      "fill": "1/4",
+      "marks": [
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ]
+      ],
+      "reference_mm": [
+        40,
+        30,
+        20
+      ],
+      "scale": [
+        "1/1000",
+        "1/1000",
+        "1/1000"
+      ],
+      "size": [
+        40,
+        30,
+        20
+      ],
+      "wall_mm": 2
+    },
+    "double_scale": {
+      "batch": "toy-r1",
+      "density": 1200,
+      "fill": "1/4",
+      "marks": [
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ]
+      ],
+      "reference_mm": [
+        40,
+        30,
+        20
+      ],
+      "scale": [
+        "1/1000000",
+        "1/1000000",
+        "1/1000000"
+      ],
+      "size": [
+        40,
+        30,
+        20
+      ],
+      "wall_mm": 2
+    },
+    "empty_core": {
+      "batch": "toy-r1",
+      "density": 1200,
+      "fill": "0",
+      "marks": [
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ]
+      ],
+      "reference_mm": [
+        40,
+        30,
+        20
+      ],
+      "scale": [
+        "1/1000",
+        "1/1000",
+        "1/1000"
+      ],
+      "size": [
+        40,
+        30,
+        20
+      ],
+      "wall_mm": 2
+    },
+    "missing_marks": {
+      "batch": "toy-r1",
+      "density": 1200,
+      "fill": "1/4",
+      "marks": [
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ]
+      ],
+      "reference_mm": null,
+      "scale": [
+        "1/1000",
+        "1/1000",
+        "1/1000"
+      ],
+      "size": [
+        40,
+        30,
+        20
+      ],
+      "wall_mm": 2
+    },
+    "negative_wall": {
+      "batch": "toy-r1",
+      "density": 1200,
+      "fill": "1/4",
+      "marks": [
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ]
+      ],
+      "reference_mm": [
+        40,
+        30,
+        20
+      ],
+      "scale": [
+        "1/1000",
+        "1/1000",
+        "1/1000"
+      ],
+      "size": [
+        40,
+        30,
+        20
+      ],
+      "wall_mm": -1
+    },
+    "no_cavity": {
+      "batch": "toy-r1",
+      "density": 1200,
+      "fill": "1/4",
+      "marks": [
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ]
+      ],
+      "reference_mm": [
+        40,
+        30,
+        20
+      ],
+      "scale": [
+        "1/1000",
+        "1/1000",
+        "1/1000"
+      ],
+      "size": [
+        40,
+        30,
+        20
+      ],
+      "wall_mm": 10
+    },
+    "old_scope": {
+      "batch": "toy-r0",
+      "density": 1200,
+      "fill": "1/4",
+      "marks": [
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ]
+      ],
+      "reference_mm": [
+        40,
+        30,
+        20
+      ],
+      "scale": [
+        "1/1000",
+        "1/1000",
+        "1/1000"
+      ],
+      "size": [
+        40,
+        30,
+        20
+      ],
+      "wall_mm": 2
+    },
+    "one_axis": {
+      "batch": "toy-r1",
+      "density": 1200,
+      "fill": "1/4",
+      "marks": [
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ]
+      ],
+      "reference_mm": [
+        40,
+        30,
+        20
+      ],
+      "scale": [
+        "1/1000",
+        "1",
+        "1/1000"
+      ],
+      "size": [
+        40,
+        30,
+        20
+      ],
+      "wall_mm": 2
+    },
+    "other_density": {
+      "batch": "toy-r1",
+      "density": 1000,
+      "fill": "1/4",
+      "marks": [
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ]
+      ],
+      "reference_mm": [
+        40,
+        30,
+        20
+      ],
+      "scale": [
+        "1/1000",
+        "1/1000",
+        "1/1000"
+      ],
+      "size": [
+        40,
+        30,
+        20
+      ],
+      "wall_mm": 2
+    },
+    "overfilled": {
+      "batch": "toy-r1",
+      "density": 1200,
+      "fill": "5/4",
+      "marks": [
+        [
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ]
+      ],
+      "reference_mm": [
+        40,
+        30,
+        20
+      ],
+      "scale": [
+        "1/1000",
+        "1/1000",
+        "1/1000"
+      ],
+      "size": [
+        40,
+        30,
+        20
+      ],
+      "wall_mm": 2
+    }
+  },
+  "result": {
+    "all_solid": {
+      "physics": {
+        "core_m": [
+          "9/250",
+          "13/500",
+          "2/125"
+        ],
+        "inertia_kg_m2": [
+          "39/12500000",
+          "3/625000",
+          "3/500000"
+        ],
+        "infill_kg": "1404/78125",
+        "shell_kg": "846/78125",
+        "size_m": [
+          "1/25",
+          "3/100",
+          "1/50"
+        ],
+        "total_kg": "18/625"
+      },
+      "reason": null,
+      "status": "ready"
+    },
+    "bad_mark": {
+      "physics": null,
+      "reason": "scale",
+      "status": "withheld"
+    },
+    "bad_scale": {
+      "physics": null,
+      "reason": "scale",
+      "status": "withheld"
+    },
+    "base": {
+      "physics": {
+        "core_m": [
+          "9/250",
+          "13/500",
+          "2/125"
+        ],
+        "inertia_kg_m2": [
+          "161967/78125000000",
+          "59703/19531250000",
+          "295707/78125000000"
+        ],
+        "infill_kg": "351/78125",
+        "shell_kg": "846/78125",
+        "size_m": [
+          "1/25",
+          "3/100",
+          "1/50"
+        ],
+        "total_kg": "1197/78125"
+      },
+      "reason": null,
+      "status": "ready"
+    },
+    "double_scale": {
+      "physics": null,
+      "reason": "scale",
+      "status": "withheld"
+    },
+    "empty_core": {
+      "physics": {
+        "core_m": [
+          "9/250",
+          "13/500",
+          "2/125"
+        ],
+        "inertia_kg_m2": [
+          "67353/39062500000",
+          "24177/9765625000",
+          "119013/39062500000"
+        ],
+        "infill_kg": "0",
+        "shell_kg": "846/78125",
+        "size_m": [
+          "1/25",
+          "3/100",
+          "1/50"
+        ],
+        "total_kg": "846/78125"
+      },
+      "reason": null,
+      "status": "ready"
+    },
+    "missing_marks": {
+      "physics": null,
+      "reason": "missing-reference",
+      "status": "withheld"
+    },
+    "negative_wall": {
+      "physics": null,
+      "reason": "shell-core-domain",
+      "status": "withheld"
+    },
+    "no_cavity": {
+      "physics": null,
+      "reason": "shell-core-domain",
+      "status": "withheld"
+    },
+    "old_scope": {
+      "physics": null,
+      "reason": "identity",
+      "status": "withheld"
+    },
+    "one_axis": {
+      "physics": null,
+      "reason": "scale",
+      "status": "withheld"
+    },
+    "other_density": {
+      "physics": {
+        "core_m": [
+          "9/250",
+          "13/500",
+          "2/125"
+        ],
+        "inertia_kg_m2": [
+          "53989/31250000000",
+          "19901/7812500000",
+          "98569/31250000000"
+        ],
+        "infill_kg": "117/31250",
+        "shell_kg": "141/15625",
+        "size_m": [
+          "1/25",
+          "3/100",
+          "1/50"
+        ],
+        "total_kg": "399/31250"
+      },
+      "reason": null,
+      "status": "ready"
+    },
+    "overfilled": {
+      "physics": null,
+      "reason": "shell-core-domain",
+      "status": "withheld"
+    }
+  }
+}

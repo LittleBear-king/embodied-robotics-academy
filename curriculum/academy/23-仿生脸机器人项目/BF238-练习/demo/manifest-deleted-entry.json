@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "clock": "audio-v1",
+      "duration_ms": 200,
+      "kind": "audio",
+      "path": "p0-audio.wav",
+      "sha256": "f5539548f8b7a75ce4684c77296e381d03c0cdcdc22b4b3ba26b59c91d676a8b",
+      "slot": "p0",
+      "start_ms": 100,
+      "take": "synthetic-take-1"
+    },
+    {
+      "clock": "video-v1",
+      "duration_ms": 200,
+      "kind": "video",
+      "path": "p0-video.y4m",
+      "sha256": "9064ca5e881596d16da979c546895fd50d4cabc016d351d4ba3cddbb066a470a",
+      "slot": "p0",
+      "start_ms": 1000,
+      "take": "synthetic-take-1"
+    },
+    {
+      "clock": "audio-v1",
+      "duration_ms": 200,
+      "kind": "audio",
+      "path": "p1-audio.wav",
+      "sha256": "532f4dc90dac0df4ca034b103b35985dcf455a7abfdf41362089e6be07ef506f",
+      "slot": "p1",
+      "start_ms": 300,
+      "take": "synthetic-take-1"
+    },
+    {
+      "clock": "audio-v1",
+      "duration_ms": 200,
+      "kind": "audio",
+      "path": "p2-audio.wav",
+      "sha256": "4499d88c7348087c884f8bb3d572ee212fc493781a59695c2cbe72d72c1a0afb",
+      "slot": "p2",
+      "start_ms": 500,
+      "take": "synthetic-take-1"
+    },
+    {
+      "clock": "video-v1",
+      "duration_ms": 200,
+      "kind": "video",
+      "path": "p2-video.y4m",
+      "sha256": "c92c3bd3987028536b9fa5608330dfedf890278471c6dfdf9a5c414eb7417bfb",
+      "slot": "p2",
+      "start_ms": 1400,
+      "take": "synthetic-take-1"
+    }
+  ],
+  "schema": "pair-demo-v1"
+}

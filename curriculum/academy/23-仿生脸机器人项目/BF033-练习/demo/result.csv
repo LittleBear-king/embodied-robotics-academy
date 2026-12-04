@@ -1,0 +1,14 @@
+case,gate,adopted,paper_map,effects
+base,accepted,3,left-corner:axis-L:face-paper:ink-7:1;neck-bend:axis-N:neck-paper:ink-7:1;right-corner:axis-R:face-paper:ink-8:-1,0
+order,accepted,3,left-corner:axis-L:face-paper:ink-7:1;neck-bend:axis-N:neck-paper:ink-7:1;right-corner:axis-R:face-paper:ink-8:-1,0
+same-name,name-collision,0,,0
+duplicate-endpoint,endpoint-collision,0,,0
+missing-sign,direction,0,,0
+zero-sign,direction,0,,0
+axis-mismatch,axis-identity,0,,0
+stale-revision,revision,0,,0
+missing-row,name-roster,0,,0
+exact-duplicate,name-collision,0,,0
+unknown-name,name-roster,0,,0
+bad-domain,domain,0,,0
+swapped-domain,domain-identity,0,,0

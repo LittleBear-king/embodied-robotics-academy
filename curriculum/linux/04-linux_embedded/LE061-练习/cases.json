@@ -1,0 +1,1 @@
+{"logical":{"plane":"host","era":"r1","range":[2,4],"result":"failed"},"physical":{"plane":"raw","era":"r1","page":5,"associated":true,"ecc":"uncorrectable"},"worlds":[{"physical":1,"reason":"medium","host":[2,4,"failed"]},{"physical":2,"reason":"transport","host":[2,4,"failed"]}]}

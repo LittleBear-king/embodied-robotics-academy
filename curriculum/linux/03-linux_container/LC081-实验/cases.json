@@ -1,0 +1,23 @@
+{
+  "policy": {
+    "entry":"service",
+    "platform":"paper-a",
+    "required":["service","loader","library","trust","notice"],
+    "allow":["service","loader","library","trust","notice"],
+    "forbidden":["builder","shell","debug"],
+    "settings":{"user":"service-user","root":"readonly","scratch":"separate"}
+  },
+  "known": {
+    "platform":"paper-a",
+    "entry":"service",
+    "settings":{"user":"service-user","root":"readonly","scratch":"separate"},
+    "layers":[["loader","library","notice"],["service","trust"]]
+  },
+  "scenarios":[
+    ["baseline",{}],
+    ["missing_library",{"layers":[["loader","notice"],["service","trust"]]}],
+    ["retained_builder",{"layers":[["loader","library","notice","builder"],["service","trust"]]}],
+    ["wrong_user",{"settings":{"user":"owner","root":"readonly","scratch":"separate"}}],
+    ["different_platform",{"platform":"paper-b"}]
+  ]
+}

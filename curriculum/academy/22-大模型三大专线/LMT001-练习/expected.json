@@ -1,0 +1,12 @@
+{
+  "after_split_global": "1/10",
+  "after_split_naive": "0",
+  "fake_mean_reducer_3_ranks": "1/10",
+  "g_global": "1/10",
+  "g_mean_of_means": "-1/8",
+  "global_loss_at_zero": 0.693147181,
+  "loss_after_global_sgd_eta_1": 0.68439666,
+  "loss_after_naive_sgd_eta_1": 0.707599035,
+  "n": 5,
+  "positive": 2
+}

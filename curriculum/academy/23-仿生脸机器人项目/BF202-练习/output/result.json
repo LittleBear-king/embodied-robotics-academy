@@ -1,0 +1,85 @@
+{
+  "cases": [
+    {
+      "case": "ba",
+      "visual_sha256": "404cfc411520bc8b92d4c3e03470eeff09cb85b25e3946e01d311aebb91e1f9d",
+      "closure": [
+        [
+          30,
+          40
+        ],
+        [
+          100,
+          110
+        ]
+      ],
+      "burst_ms": 104,
+      "voice_ms": 116,
+      "vot_ms": 12
+    },
+    {
+      "case": "pa",
+      "visual_sha256": "404cfc411520bc8b92d4c3e03470eeff09cb85b25e3946e01d311aebb91e1f9d",
+      "closure": [
+        [
+          30,
+          40
+        ],
+        [
+          100,
+          110
+        ]
+      ],
+      "burst_ms": 104,
+      "voice_ms": 174,
+      "vot_ms": 70
+    },
+    {
+      "case": "ma",
+      "visual_sha256": "404cfc411520bc8b92d4c3e03470eeff09cb85b25e3946e01d311aebb91e1f9d",
+      "closure": [
+        [
+          30,
+          40
+        ],
+        [
+          100,
+          110
+        ]
+      ],
+      "burst_ms": null,
+      "voice_ms": 40,
+      "vot_ms": null
+    }
+  ],
+  "late_phase": [
+    [
+      25,
+      45
+    ],
+    [
+      85,
+      105
+    ]
+  ],
+  "occluded": [
+    [
+      30,
+      40
+    ],
+    [
+      90,
+      120
+    ]
+  ],
+  "release_right_censored": [
+    [
+      30,
+      40
+    ],
+    [
+      100,
+      null
+    ]
+  ]
+}

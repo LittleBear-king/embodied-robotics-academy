@@ -1,0 +1,10 @@
+case,interrupt_tick,audio_stop,lip_release,clock_qualified,current_scope,queue_ack
+matched,4,6,8,True,True,4
+reverse_order,4,8,6,True,True,4
+audio_overrun,4,9,7,True,True,4
+lip_overrun,4,5,10,True,True,4
+missing_lip,4,6,,True,True,4
+missing_audio,4,,6,True,True,4
+different_clock,4,6,8,False,True,4
+stale_scope,4,6,8,True,False,4
+before_request,4,3,8,True,True,4

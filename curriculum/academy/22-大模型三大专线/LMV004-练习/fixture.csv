@@ -1,0 +1,8 @@
+case,a0,a1,o0,o1,a_clock,o_clock
+exact_lower,100,100,105,105,r,r
+whole_band,100,102,107,112,r,r
+partial_upper,100,103,112,114,r,r
+too_early,100,102,101,104,r,r
+unknown_domain,100,102,107,112,r,s
+signed_span,100,102,98,105,r,r
+touch_upper,100,100,112,114,r,r

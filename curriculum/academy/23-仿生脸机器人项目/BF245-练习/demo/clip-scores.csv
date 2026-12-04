@@ -1,0 +1,9 @@
+episode,segment,common_frames,memoryless_mae,history_mae
+C,closure-like,4,2,0
+C,release-like,4,3,0
+C,steady-like,4,0,0
+C,changed-regime,4,2,4
+D,closure-like,4,2,0
+D,release-like,4,3,0
+D,steady-like,4,0,0
+D,changed-regime,4,2,4

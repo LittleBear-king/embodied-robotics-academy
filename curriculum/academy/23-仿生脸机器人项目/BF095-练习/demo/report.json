@@ -1,0 +1,676 @@
+{
+  "frame": {
+    "a": [
+      0,
+      0
+    ],
+    "b": [
+      4,
+      0
+    ],
+    "c": [
+      1,
+      2
+    ],
+    "w": [
+      3,
+      3
+    ]
+  },
+  "inputs": {
+    "accepted": {
+      "asset": "paper-head-r1",
+      "fit": [
+        [
+          -2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "fixture": "paper-jig-r3",
+      "generation": 2,
+      "hold": [
+        [
+          1,
+          0
+        ]
+      ],
+      "points": {
+        "a": [
+          10,
+          20
+        ],
+        "b": [
+          10,
+          24
+        ],
+        "c": [
+          8,
+          21
+        ],
+        "w": [
+          7,
+          23
+        ]
+      },
+      "replacement": "paper-servo-B",
+      "seated": true,
+      "slot": "left-lip"
+    },
+    "extrapolation": {
+      "asset": "paper-head-r1",
+      "fit": [
+        [
+          -2,
+          5
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "fixture": "paper-jig-r3",
+      "generation": 2,
+      "hold": [
+        [
+          1,
+          0
+        ]
+      ],
+      "points": {
+        "a": [
+          10,
+          20
+        ],
+        "b": [
+          10,
+          24
+        ],
+        "c": [
+          8,
+          21
+        ],
+        "w": [
+          7,
+          23
+        ]
+      },
+      "replacement": "paper-servo-B",
+      "seated": true,
+      "slot": "left-lip"
+    },
+    "fit_middle_deviation": {
+      "asset": "paper-head-r1",
+      "fit": [
+        [
+          -2,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "fixture": "paper-jig-r3",
+      "generation": 2,
+      "hold": [
+        [
+          1,
+          0
+        ]
+      ],
+      "points": {
+        "a": [
+          10,
+          20
+        ],
+        "b": [
+          10,
+          24
+        ],
+        "c": [
+          8,
+          21
+        ],
+        "w": [
+          7,
+          23
+        ]
+      },
+      "replacement": "paper-servo-B",
+      "seated": true,
+      "slot": "left-lip"
+    },
+    "mirror": {
+      "asset": "paper-head-r1",
+      "fit": [
+        [
+          -2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "fixture": "paper-jig-r3",
+      "generation": 2,
+      "hold": [
+        [
+          1,
+          0
+        ]
+      ],
+      "points": {
+        "a": [
+          10,
+          20
+        ],
+        "b": [
+          10,
+          24
+        ],
+        "c": [
+          12,
+          21
+        ],
+        "w": [
+          13,
+          23
+        ]
+      },
+      "replacement": "paper-servo-B",
+      "seated": true,
+      "slot": "left-lip"
+    },
+    "missing_holdout_point": {
+      "asset": "paper-head-r1",
+      "fit": [
+        [
+          -2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "fixture": "paper-jig-r3",
+      "generation": 2,
+      "hold": [
+        [
+          1,
+          0
+        ]
+      ],
+      "points": {
+        "a": [
+          10,
+          20
+        ],
+        "b": [
+          10,
+          24
+        ],
+        "c": [
+          8,
+          21
+        ]
+      },
+      "replacement": "paper-servo-B",
+      "seated": true,
+      "slot": "left-lip"
+    },
+    "missing_zero_observation": {
+      "asset": "paper-head-r1",
+      "fit": [
+        [
+          -2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "fixture": "paper-jig-r3",
+      "generation": 2,
+      "hold": [],
+      "points": {
+        "a": [
+          10,
+          20
+        ],
+        "b": [
+          10,
+          24
+        ],
+        "c": [
+          8,
+          21
+        ],
+        "w": [
+          7,
+          23
+        ]
+      },
+      "replacement": "paper-servo-B",
+      "seated": true,
+      "slot": "left-lip"
+    },
+    "moved_nonfit_point": {
+      "asset": "paper-head-r1",
+      "fit": [
+        [
+          -2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "fixture": "paper-jig-r3",
+      "generation": 2,
+      "hold": [
+        [
+          1,
+          0
+        ]
+      ],
+      "points": {
+        "a": [
+          10,
+          20
+        ],
+        "b": [
+          10,
+          24
+        ],
+        "c": [
+          8,
+          21
+        ],
+        "w": [
+          7,
+          24
+        ]
+      },
+      "replacement": "paper-servo-B",
+      "seated": true,
+      "slot": "left-lip"
+    },
+    "old_generation": {
+      "asset": "paper-head-r1",
+      "fit": [
+        [
+          -2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "fixture": "paper-jig-r3",
+      "generation": 1,
+      "hold": [
+        [
+          1,
+          0
+        ]
+      ],
+      "points": {
+        "a": [
+          10,
+          20
+        ],
+        "b": [
+          10,
+          24
+        ],
+        "c": [
+          8,
+          21
+        ],
+        "w": [
+          7,
+          23
+        ]
+      },
+      "replacement": "paper-servo-B",
+      "seated": true,
+      "slot": "left-lip"
+    },
+    "other_slot": {
+      "asset": "paper-head-r1",
+      "fit": [
+        [
+          -2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "fixture": "paper-jig-r3",
+      "generation": 2,
+      "hold": [
+        [
+          1,
+          0
+        ]
+      ],
+      "points": {
+        "a": [
+          10,
+          20
+        ],
+        "b": [
+          10,
+          24
+        ],
+        "c": [
+          8,
+          21
+        ],
+        "w": [
+          7,
+          23
+        ]
+      },
+      "replacement": "paper-servo-B",
+      "seated": true,
+      "slot": "right-lip"
+    },
+    "reversed": {
+      "asset": "paper-head-r1",
+      "fit": [
+        [
+          -2,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "fixture": "paper-jig-r3",
+      "generation": 2,
+      "hold": [
+        [
+          1,
+          0
+        ]
+      ],
+      "points": {
+        "a": [
+          10,
+          20
+        ],
+        "b": [
+          10,
+          24
+        ],
+        "c": [
+          8,
+          21
+        ],
+        "w": [
+          7,
+          23
+        ]
+      },
+      "replacement": "paper-servo-B",
+      "seated": true,
+      "slot": "left-lip"
+    },
+    "seat_unknown": {
+      "asset": "paper-head-r1",
+      "fit": [
+        [
+          -2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "fixture": "paper-jig-r3",
+      "generation": 2,
+      "hold": [
+        [
+          1,
+          0
+        ]
+      ],
+      "points": {
+        "a": [
+          10,
+          20
+        ],
+        "b": [
+          10,
+          24
+        ],
+        "c": [
+          8,
+          21
+        ],
+        "w": [
+          7,
+          23
+        ]
+      },
+      "replacement": "paper-servo-B",
+      "seated": null,
+      "slot": "left-lip"
+    },
+    "short_anchor": {
+      "asset": "paper-head-r1",
+      "fit": [
+        [
+          -2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "fixture": "paper-jig-r3",
+      "generation": 2,
+      "hold": [
+        [
+          1,
+          0
+        ]
+      ],
+      "points": {
+        "a": [
+          10,
+          20
+        ],
+        "b": [
+          10,
+          23
+        ],
+        "c": [
+          8,
+          21
+        ],
+        "w": [
+          7,
+          23
+        ]
+      },
+      "replacement": "paper-servo-B",
+      "seated": true,
+      "slot": "left-lip"
+    },
+    "zero_observation_wrong": {
+      "asset": "paper-head-r1",
+      "fit": [
+        [
+          -2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "fixture": "paper-jig-r3",
+      "generation": 2,
+      "hold": [
+        [
+          1,
+          1
+        ]
+      ],
+      "points": {
+        "a": [
+          10,
+          20
+        ],
+        "b": [
+          10,
+          24
+        ],
+        "c": [
+          8,
+          21
+        ],
+        "w": [
+          7,
+          23
+        ]
+      },
+      "replacement": "paper-servo-B",
+      "seated": true,
+      "slot": "left-lip"
+    }
+  },
+  "results": {
+    "accepted": {
+      "raw_zero": "1",
+      "rotation_quarters": 1,
+      "slope": "-1",
+      "state": "PAPER_RELEASE",
+      "translation": [
+        10,
+        20
+      ]
+    },
+    "extrapolation": {
+      "candidate": "3",
+      "state": "ZERO_OUTSIDE_INTERIOR"
+    },
+    "fit_middle_deviation": {
+      "state": "FIT_CONSISTENCY_REJECT"
+    },
+    "mirror": {
+      "residual": [
+        4,
+        0
+      ],
+      "state": "WITNESS_REJECT",
+      "witness": "c"
+    },
+    "missing_holdout_point": {
+      "state": "MISSING_POINT"
+    },
+    "missing_zero_observation": {
+      "candidate": "1",
+      "state": "NO_INDEPENDENT_ZERO_WITNESS"
+    },
+    "moved_nonfit_point": {
+      "residual": [
+        0,
+        1
+      ],
+      "state": "WITNESS_REJECT",
+      "witness": "w"
+    },
+    "old_generation": {
+      "field": "generation",
+      "state": "IDENTITY_REJECT"
+    },
+    "other_slot": {
+      "field": "slot",
+      "state": "IDENTITY_REJECT"
+    },
+    "reversed": {
+      "slope": "1",
+      "state": "CALIBRATION_DIRECTION_REJECT"
+    },
+    "seat_unknown": {
+      "state": "SEATING_UNPROVEN"
+    },
+    "short_anchor": {
+      "state": "UNSUPPORTED_ANCHOR"
+    },
+    "zero_observation_wrong": {
+      "observed": 1,
+      "state": "ZERO_WITNESS_REJECT"
+    }
+  },
+  "version": "BF095-paper-v1"
+}

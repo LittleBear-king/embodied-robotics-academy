@@ -1,0 +1,12 @@
+{
+ "epoch":"round2",
+ "initial":"planned",
+ "edges":[["planned","prepare","prepared"],["prepared","check","checked"],
+          ["checked","adopt","active"],["active","hold","held"],["held","resume","active"],
+          ["held","close","closed"],["active","close","closed"]],
+ "baseline":[["round2","prepare",true],["round2","check",true],["round2","adopt",true],
+             ["round2","hold",true],["round2","resume",true],["round2","close",true]],
+ "adversarial":[["round2","prepare",true],["round1","check",true],["round2","adopt",true],
+                ["round2","check",false],["round2","check",null],["round2","check",true],
+                ["round2","adopt",true],["round2","close",true]]
+}

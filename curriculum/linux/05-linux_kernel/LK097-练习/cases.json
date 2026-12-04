@@ -1,0 +1,8 @@
+[
+  {"name":"first-failure","failure":"A","outcomes":{}},
+  {"name":"commit","failure":null,"outcomes":{}},
+  {"name":"keep-C-and-A","failure":"final","outcomes":{"A":"ok","B":"ok","C":"held","D":"ok","E":"ok"}},
+  {"name":"unknown-D","failure":"final","outcomes":{"A":"ok","B":"ok","C":"ok","D":"unknown","E":"ok"}},
+  {"name":"clean-after-B","failure":"C","outcomes":{"A":"ok","B":"ok"}},
+  {"name":"invalid-unowned","failure":"B","outcomes":{"A":"ok","B":"ok"}}
+]

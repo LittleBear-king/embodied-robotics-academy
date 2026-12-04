@@ -1,0 +1,13 @@
+case,p0,v0,new_start,new_v,duration,cap,direct_position_jump,direct_speed_jump,proposal_status,peak_speed,connect_position,publish
+corner,0,2,0,-2,2,4,0,-4,certified,10/3,-4,yes
+small_target,0,0,4,0,3,4,4,0,certified,2,4,yes
+short_target,0,0,4,0,1,4,4,0,over_cap,6,4,no
+interior_peak,0,1,4,0,2,2,4,-1,over_cap,25/9,4,no
+peak_equals_cap,0,0,4,0,2,3,4,0,certified,3,4,yes
+negative_peak,0,0,-4,0,2,3,-4,0,certified,3,-4,yes
+initial_over_cap,0,5,0,0,2,4,0,-5,over_cap,5,0,no
+end_over_cap,0,0,0,-5,2,4,0,-5,over_cap,20/3,-10,no
+already_match,0,2,0,2,2,4,0,0,certified,2,4,yes
+missing_old_speed,0,,0,1,2,4,0,,missing,,,no
+zero_span,0,1,0,-1,0,4,0,-2,invalid_span,,,no
+position_and_rate,0,1,2,-1,2,4,2,-2,certified,1,0,yes

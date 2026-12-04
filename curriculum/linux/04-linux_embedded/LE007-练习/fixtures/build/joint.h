@@ -1,0 +1,1 @@
+#define JOINT_CONFIG_WIDTH 8

@@ -1,0 +1,68 @@
+{
+  "complete": {
+    "run": "lesson-1",
+    "default": "profile=factory\nchannel=gray\nlabel=demo\nunchanged=same\nnote=default\nhint=visible\ngone=old\n",
+    "saved": {
+      "state": "accepted",
+      "body": "profile=stable\nchannel=blue\n"
+    },
+    "session": {
+      "body": "profile=review\nunchanged=same\nnote=literal ${profile}; note=tag\nhint=\n",
+      "delete": [
+        "gone"
+      ]
+    },
+    "snapshot": {
+      "run": "lesson-1",
+      "body": "profile=review\nchannel=blue\nlabel=demo\nunchanged=same\nnote=literal ${profile}; note=tag\nhint=\n"
+    }
+  },
+  "invalid_import": {
+    "run": "lesson-2",
+    "default": "profile=factory\n",
+    "saved": {
+      "state": "accepted",
+      "body": "profile=stable\n"
+    },
+    "session": {
+      "body": "leaked=must-not-apply\nprofile=one\nprofile=two\n",
+      "delete": []
+    },
+    "snapshot": {
+      "run": "lesson-2",
+      "body": "profile=stable\n"
+    }
+  },
+  "unknown_saved": {
+    "run": "lesson-3",
+    "default": "profile=factory\n",
+    "saved": {
+      "state": "unknown",
+      "body": ""
+    },
+    "session": {
+      "body": "",
+      "delete": []
+    },
+    "snapshot": {
+      "run": "lesson-3",
+      "body": "profile=factory\n"
+    }
+  },
+  "saved_rejected": {
+    "run": "lesson-4",
+    "default": "profile=factory\n",
+    "saved": {
+      "state": "rejected",
+      "body": "profile=stable\n"
+    },
+    "session": {
+      "body": "",
+      "delete": []
+    },
+    "snapshot": {
+      "run": "lesson-4",
+      "body": "profile=unexpected\n"
+    }
+  }
+}

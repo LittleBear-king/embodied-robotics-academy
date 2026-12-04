@@ -1,0 +1,10 @@
+[
+ {"id":"park_independent","policy":"park","context":"task","owner":"independent","hold":4,"inside":2,"may_sleep":false,"budget":6},
+ {"id":"spin_independent","policy":"spin","context":"atomic","owner":"independent","hold":4,"inside":2,"may_sleep":false,"budget":6},
+ {"id":"park_in_atomic","policy":"park","context":"atomic","owner":"free","hold":0,"inside":2,"may_sleep":false,"budget":6},
+ {"id":"hidden_sleep_under_spin","policy":"spin","context":"task","owner":"free","hold":0,"inside":2,"may_sleep":true,"budget":6},
+ {"id":"cycle","policy":"spin","context":"atomic","owner":"needs_return","hold":4,"inside":2,"may_sleep":false,"budget":6},
+ {"id":"recursive","policy":"park","context":"task","owner":"self","hold":4,"inside":2,"may_sleep":false,"budget":6},
+ {"id":"late_free","policy":"park","context":"task","owner":"free","hold":0,"inside":2,"may_sleep":true,"budget":1},
+ {"id":"zero_but_spin","policy":"spin","context":"task","owner":"free","hold":0,"inside":1,"may_sleep":false,"budget":1}
+]

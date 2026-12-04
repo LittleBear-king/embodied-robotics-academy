@@ -1,0 +1,3 @@
+obj-$(CONFIG_DESK_METER) += desk_meter.o
+desk_meter-y := core.o codec.o
+desk_meter-$(CONFIG_DESK_NOTE) += note.o

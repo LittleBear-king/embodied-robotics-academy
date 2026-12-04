@@ -1,0 +1,8 @@
+{"profiles":{"left-a":{"joint":"left","zero":100,"cycle":400,"sign":1,"gear":1},
+             "right-a":{"joint":"right","zero":140,"cycle":400,"sign":-1,"gear":1},
+             "left-b":{"joint":"left","zero":120,"cycle":400,"sign":1,"gear":1},
+             "paper-wrap":{"joint":"fold","zero":390,"cycle":400,"sign":1,"gear":2}},
+ "cases":[{"id":"a","joint":"left","profile":"left-a","reading":140},
+          {"id":"b","joint":"right","profile":"right-a","reading":140},
+          {"id":"c","joint":"left","profile":"left-b","reading":140},
+          {"id":"d","joint":"fold","profile":"paper-wrap","reading":10}]}

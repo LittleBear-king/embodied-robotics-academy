@@ -1,0 +1,13 @@
+{
+  "baseline": {
+    "/": {"model": "Desk model"},
+    "/scene": {"paper,mode": "plain", "paper,keep": "fixed"},
+    "/margin": {"paper,mark": "outside"}
+  },
+  "first": {"target": "/scene", "set": {"paper,mode": "marked"},
+            "children": {"note": {"paper,text": "review"}}},
+  "second": {"target": "/scene/note", "set": {"paper,text": "revised"},
+             "children": {}},
+  "bad": {"target": "/missing", "set": {"paper,mode": "marked"},
+          "children": {}}
+}

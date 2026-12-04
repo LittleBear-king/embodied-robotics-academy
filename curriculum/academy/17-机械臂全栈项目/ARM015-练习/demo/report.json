@@ -1,0 +1,83 @@
+{
+  "cases": {
+    "crack_direction_missing": {
+      "diagnostic": "CRACK_RELATION_UNKNOWN",
+      "normal_component": 4,
+      "state": "PAPER_PROJECTION",
+      "strength": "NOT_CHECKED",
+      "tangent_squared": 9,
+      "total_squared": 25
+    },
+    "crack_label_invalid": {
+      "state": "OBSERVATION_REJECT"
+    },
+    "flipped_build_axes": {
+      "diagnostic": "COMPATIBLE_NOT_CAUSAL",
+      "normal_component": 3,
+      "state": "PAPER_PROJECTION",
+      "strength": "NOT_CHECKED",
+      "tangent_squared": 16,
+      "total_squared": 25
+    },
+    "in_plane_only": {
+      "diagnostic": "SUPPORTS_OTHER_HYPOTHESES",
+      "normal_component": 0,
+      "state": "PAPER_PROJECTION",
+      "strength": "NOT_CHECKED",
+      "tangent_squared": 25,
+      "total_squared": 25
+    },
+    "missing_normal": {
+      "state": "EVIDENCE_UNKNOWN"
+    },
+    "mixed_opening": {
+      "diagnostic": "COMPATIBLE_NOT_CAUSAL",
+      "normal_component": 4,
+      "state": "PAPER_PROJECTION",
+      "strength": "NOT_CHECKED",
+      "tangent_squared": 9,
+      "total_squared": 25
+    },
+    "normal_closing": {
+      "diagnostic": "SUPPORTS_OTHER_HYPOTHESES",
+      "normal_component": -5,
+      "state": "PAPER_PROJECTION",
+      "strength": "NOT_CHECKED",
+      "tangent_squared": 0,
+      "total_squared": 25
+    },
+    "normal_opening": {
+      "diagnostic": "COMPATIBLE_NOT_CAUSAL",
+      "normal_component": 5,
+      "state": "PAPER_PROJECTION",
+      "strength": "NOT_CHECKED",
+      "tangent_squared": 0,
+      "total_squared": 25
+    },
+    "support_image_missing": {
+      "state": "EVIDENCE_UNKNOWN"
+    },
+    "unapproved_diagonal": {
+      "state": "VECTOR_CONTRACT_REJECT"
+    },
+    "visible_across": {
+      "diagnostic": "SUPPORTS_OTHER_HYPOTHESES",
+      "normal_component": 4,
+      "state": "PAPER_PROJECTION",
+      "strength": "NOT_CHECKED",
+      "tangent_squared": 9,
+      "total_squared": 25
+    },
+    "whole_part_wrong_frame": {
+      "state": "CONTEXT_REJECT"
+    },
+    "wrong_print_lot": {
+      "state": "CONTEXT_REJECT"
+    },
+    "zero_force": {
+      "state": "NO_LOAD_PROJECTION"
+    }
+  },
+  "contract": "ARM015-paper-v1",
+  "hardware": "NOT_RUN"
+}

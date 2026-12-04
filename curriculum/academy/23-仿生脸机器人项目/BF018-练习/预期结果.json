@@ -1,0 +1,20 @@
+{
+  "results": {
+    "depth_flag": {
+      "mean_projected_change": "1/10",
+      "observed_depth_span": 2,
+      "spread": "0"
+    },
+    "smooth": {
+      "mean_projected_change": "1/10",
+      "observed_depth_span": 0,
+      "spread": "0"
+    },
+    "uneven": {
+      "mean_projected_change": "1/10",
+      "observed_depth_span": 0,
+      "spread": "1/5"
+    }
+  },
+  "state": "fictional_comparison"
+}

@@ -1,0 +1,112 @@
+{
+  "base": {
+    "content": {
+      "B": "matched",
+      "W": "matched"
+    },
+    "eligible": true,
+    "paper_outputs": [
+      2,
+      5,
+      7,
+      10
+    ],
+    "shape": "matched",
+    "source": "matched"
+  },
+  "different_bias": {
+    "content": {
+      "B": "mismatch",
+      "W": "matched"
+    },
+    "eligible": false,
+    "paper_outputs": [
+      3,
+      6,
+      8,
+      11
+    ],
+    "shape": "matched",
+    "source": "matched"
+  },
+  "member_order": {
+    "content": {
+      "B": "matched",
+      "W": "matched"
+    },
+    "eligible": true,
+    "paper_outputs": [
+      2,
+      5,
+      7,
+      10
+    ],
+    "shape": "matched",
+    "source": "matched"
+  },
+  "missing_bias": {
+    "content": {
+      "B": "missing",
+      "W": "matched"
+    },
+    "eligible": false,
+    "paper_outputs": null,
+    "shape": "missing_roles",
+    "source": "matched"
+  },
+  "short_weight": {
+    "content": {
+      "B": "matched",
+      "W": "mismatch"
+    },
+    "eligible": false,
+    "paper_outputs": null,
+    "shape": "invalid",
+    "source": "matched"
+  },
+  "swapped_coefficients": {
+    "content": {
+      "B": "matched",
+      "W": "mismatch"
+    },
+    "eligible": false,
+    "paper_outputs": [
+      2,
+      7,
+      5,
+      10
+    ],
+    "shape": "matched",
+    "source": "matched"
+  },
+  "unknown_source": {
+    "content": {
+      "B": "matched",
+      "W": "matched"
+    },
+    "eligible": false,
+    "paper_outputs": [
+      2,
+      5,
+      7,
+      10
+    ],
+    "shape": "matched",
+    "source": "unknown"
+  },
+  "wrong_source": {
+    "content": {
+      "B": "matched",
+      "W": "matched"
+    },
+    "eligible": false,
+    "paper_outputs": [
+      2,
+      5,
+      7,
+      10
+    ],
+    "shape": "matched",
+    "source": "mismatch"
+  }
+}

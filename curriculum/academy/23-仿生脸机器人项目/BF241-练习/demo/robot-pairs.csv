@@ -1,0 +1,4 @@
+record,feature_a,feature_b,logged_command
+r0,0,0,10
+r1,2,0,30
+r2,0,2,50

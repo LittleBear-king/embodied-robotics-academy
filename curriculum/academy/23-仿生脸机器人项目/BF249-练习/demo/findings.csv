@@ -1,0 +1,9 @@
+case,reason,left,right
+same_identity_new_session,identity,b0,b1
+same_session_other_identity,session,b0,c0
+same_background_other_groups,background,b1,c0
+renamed_origin,origin,a1,d0
+mirror_renamed_origin,mirror_glyph,a0,d0
+exact_renamed_origin,exact_glyph,a1,d0
+unknown_identity,invalid_record,,
+empty_test,invalid_partition,,

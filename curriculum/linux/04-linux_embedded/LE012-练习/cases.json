@@ -1,0 +1,108 @@
+{
+  "full": {
+    "run": "full-1",
+    "events": [
+      {
+        "seq": 1,
+        "run": "full-1",
+        "point": "rom",
+        "tag": "checkpoint",
+        "source": "stage-recorder"
+      },
+      {
+        "seq": 2,
+        "run": "full-1",
+        "point": "rom",
+        "tag": "rom-exec",
+        "source": "rom-observer"
+      },
+      {
+        "seq": 3,
+        "run": "full-1",
+        "point": "first",
+        "tag": "checkpoint",
+        "source": "stage-recorder"
+      },
+      {
+        "seq": 4,
+        "run": "full-1",
+        "point": "first",
+        "tag": "sram-read-ok",
+        "source": "memory-observer"
+      },
+      {
+        "seq": 5,
+        "run": "full-1",
+        "point": "training",
+        "tag": "checkpoint",
+        "source": "stage-recorder"
+      },
+      {
+        "seq": 6,
+        "run": "full-1",
+        "point": "training",
+        "tag": "ddr-read-ok",
+        "source": "memory-observer"
+      },
+      {
+        "seq": 7,
+        "run": "full-1",
+        "point": "ready",
+        "tag": "checkpoint",
+        "source": "memory-controller-note"
+      },
+      {
+        "seq": 8,
+        "run": "full-1",
+        "point": "later",
+        "tag": "checkpoint",
+        "source": "stage-recorder"
+      },
+      {
+        "seq": 9,
+        "run": "full-1",
+        "point": "later",
+        "tag": "ddr-read-ok",
+        "source": "memory-observer"
+      }
+    ]
+  },
+  "gap": {
+    "run": "gap-1",
+    "events": [
+      {
+        "seq": 1,
+        "run": "gap-1",
+        "point": "later",
+        "tag": "checkpoint",
+        "source": "stage-recorder"
+      },
+      {
+        "seq": 2,
+        "run": "gap-1",
+        "point": "later",
+        "tag": "ddr-read-ok",
+        "source": "memory-observer"
+      }
+    ]
+  },
+  "ready_only": {
+    "run": "ready-1",
+    "events": [
+      {
+        "seq": 1,
+        "run": "ready-1",
+        "point": "ready",
+        "tag": "checkpoint",
+        "source": "memory-controller-note"
+      },
+      {
+        "seq": 2,
+        "run": "ready-1",
+        "point": "later",
+        "tag": "checkpoint",
+        "source": "stage-recorder"
+      }
+    ]
+  }
+}

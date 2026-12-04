@@ -1,0 +1,3 @@
+{"scope":"r2","inventory":[["a","r2","temporary","A"],["b","r2","temporary","B"],["c","r2","protected","C"],["d","r1","temporary","D"]],
+"requested":["a","b"],"after":[["a","absent",null],["b","pending","B"],["c","present","C"],["d","present","D"]],
+"again":[["a","absent",null],["b","absent",null],["c","present","C"],["d","present","D"]]}

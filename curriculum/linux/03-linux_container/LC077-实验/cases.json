@@ -1,0 +1,14 @@
+{
+  "key":["paper-machine","lamp-front","desk-back","round-one"],
+  "attempts":{"a":"out","b":"in","c":"out","d":"out","e":"in"},
+  "stages":{
+    "out":["guest_send","backend_out","peer_receive","peer_adopt"],
+    "in":["peer_send","backend_in","guest_receive","guest_adopt"]
+  },
+  "events":[
+    ["a","out",1,"guest_send","seen"],["a","out",4,"backend_out","seen"],["a","out",7,"peer_receive","seen"],["a","out",9,"peer_adopt","seen"],
+    ["b","in",2,"peer_send","seen"],["b","in",5,"backend_in","refused"],
+    ["c","out",3,"guest_send","seen"],["c","out",6,"backend_out","seen"],
+    ["d","out",4,"guest_send","seen"],["d","out",8,"backend_out","seen"],["d","out",11,"peer_receive","seen"],["d","out",12,"peer_adopt","seen"]
+  ]
+}

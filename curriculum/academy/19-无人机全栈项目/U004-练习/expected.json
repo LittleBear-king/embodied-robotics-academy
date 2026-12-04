@@ -1,0 +1,22 @@
+{
+  "camera_origin_room": [
+    570,
+    900,
+    520
+  ],
+  "camera_point_room": [
+    590,
+    1200,
+    530
+  ],
+  "camera_point_probe": [
+    450,
+    -30,
+    -60
+  ],
+  "probe_origin_room": [
+    560,
+    750,
+    590
+  ]
+}

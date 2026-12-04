@@ -1,0 +1,30 @@
+[
+  {
+    "id": "a",
+    "raw": 140,
+    "turn": "1/10",
+    "joint": "left",
+    "calibration": "left-a"
+  },
+  {
+    "id": "b",
+    "raw": 140,
+    "turn": "0",
+    "joint": "right",
+    "calibration": "right-a"
+  },
+  {
+    "id": "c",
+    "raw": 140,
+    "turn": "1/20",
+    "joint": "left",
+    "calibration": "left-b"
+  },
+  {
+    "id": "d",
+    "raw": 10,
+    "turn": "1/40",
+    "joint": "fold",
+    "calibration": "paper-wrap"
+  }
+]

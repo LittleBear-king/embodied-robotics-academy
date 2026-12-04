@@ -1,0 +1,1 @@
+{"target":{"machine":"A","distro":"lab","image":"diagnostic","run":"run-2","artifact":"artifact-2"},"layers":{"core":"core-1","robot":"robot-2"},"roots":["diag-run"],"readback":{"identity":{"machine":"A","distro":"lab","image":"diagnostic","run":"run-2","artifact":"artifact-2"},"packages":["diag-run","lib-run"]}}

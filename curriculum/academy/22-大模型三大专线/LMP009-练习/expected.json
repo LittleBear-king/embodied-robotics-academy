@@ -1,0 +1,59 @@
+{
+  "pairs": [
+    {
+      "cycle": "a",
+      "workload": "short",
+      "first": {
+        "ready_wait": 80,
+        "ready_to_first": 20,
+        "ttfv": 100,
+        "total": 140
+      },
+      "warm": [
+        {
+          "ready_wait": 0,
+          "ready_to_first": 20,
+          "ttfv": 20,
+          "total": 60
+        },
+        {
+          "ready_wait": 0,
+          "ready_to_first": 25,
+          "ttfv": 25,
+          "total": 65
+        }
+      ],
+      "ttfv_delta": "155/2"
+    },
+    {
+      "cycle": "b",
+      "workload": "long",
+      "first": {
+        "ready_wait": 100,
+        "ready_to_first": 30,
+        "ttfv": 130,
+        "total": 200
+      },
+      "warm": [
+        {
+          "ready_wait": 0,
+          "ready_to_first": 30,
+          "ttfv": 30,
+          "total": 100
+        },
+        {
+          "ready_wait": 0,
+          "ready_to_first": 35,
+          "ttfv": 35,
+          "total": 105
+        }
+      ],
+      "ttfv_delta": "195/2"
+    }
+  ],
+  "first_count": 2,
+  "warm_count": 4,
+  "first_mean": "115",
+  "warm_mean": "55/2",
+  "paired_delta": "175/2"
+}

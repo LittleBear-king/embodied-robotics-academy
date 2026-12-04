@@ -1,0 +1,22 @@
+case,target,previous,policy,max_step,status,same_shape_candidates,eligible_candidates,chosen
+continuity,"(6, 2)","(5, 0, 2)",continuity,none,synthetic-choice,5,5,"(5, 1, 2)"
+energy,"(6, 2)","(5, 0, 2)",energy,none,synthetic-choice,5,5,"(3, 3, 2)"
+balanced,"(6, 2)","(5, 0, 2)",mixed,none,synthetic-choice,5,5,"(4, 2, 2)"
+weight-tie,"(6, 2)","(5, 0, 2)",tie-mixed,none,tied,5,5,unknown
+different-history,"(6, 2)","(0, 5, 2)",continuity,none,synthetic-choice,5,5,"(1, 5, 2)"
+one-step-bound,"(6, 2)","(5, 0, 2)",energy,1,synthetic-choice,5,1,"(5, 1, 2)"
+reachable-with-larger-bound,"(6, 2)","(5, 0, 2)",energy,2,synthetic-choice,5,2,"(4, 2, 2)"
+no-history-continuity,"(6, 2)",unknown,continuity,none,unknown-history,0,0,unknown
+stale-history,"(6, 2)","(5, 0, 2)",continuity,none,unknown-history,0,0,unknown
+energy-no-history,"(6, 2)",unknown,energy,none,synthetic-choice,5,5,"(3, 3, 2)"
+energy-with-bound-needs-history,"(6, 2)",unknown,energy,1,unknown-history,0,0,unknown
+no-geometry,"(11, 2)","(5, 0, 2)",energy,none,no-geometrical-solution,0,0,unknown
+no-transition,"(6, 2)","(0, 0, 0)",energy,1,no-reachable-solution,5,0,unknown
+next-from-greedy,"(8, 2)","(5, 1, 2)",energy,1,no-reachable-solution,3,0,unknown
+next-from-balanced,"(8, 2)","(4, 2, 2)",energy,1,synthetic-choice,3,1,"(5, 3, 2)"
+energy-tie,"(5, 2)","(5, 0, 2)",energy,none,tied,6,6,unknown
+unknown-opening,"(6, None)","(5, 0, 2)",energy,none,unknown-target,0,0,unknown
+fractional-contract,"(6.5, 2)","(5, 0, 2)",energy,none,invalid-target,0,0,unknown
+wrong-feature,"(6, 2)","(5, 0, 2)",energy,none,wrong-feature,0,0,unknown
+invalid-step,"(6, 2)","(5, 0, 2)",energy,-1,invalid-step,0,0,unknown
+wrong-policy,"(6, 2)","(5, 0, 2)",auto,none,unknown-policy,0,0,unknown

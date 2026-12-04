@@ -1,0 +1,9 @@
+{
+  "state":{"platform":"paper-a","schema":"data-2","protocol":"msg-2","config":"cfg-2","generation":"g7","watermark":8},
+  "candidates":{
+    "old":{"platform":"paper-a","read":["data-1"],"write":["data-1"],"protocol":["msg-1"],"config":["cfg-1"],"approved":true},
+    "read_only":{"platform":"paper-a","read":["data-2"],"write":[],"protocol":["msg-2"],"config":["cfg-2"],"approved":true},
+    "compatible":{"platform":"paper-a","read":["data-2"],"write":["data-2"],"protocol":["msg-2"],"config":["cfg-2"],"approved":true}
+  },
+  "checks":{"candidate":"compatible","generation":"g7","watermark":8,"read":true,"write":true,"business":true}
+}

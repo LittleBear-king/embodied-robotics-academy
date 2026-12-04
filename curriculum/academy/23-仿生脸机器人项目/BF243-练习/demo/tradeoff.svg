@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="280" viewBox="0 0 510 280">
+<rect width="510" height="280" fill="white"/>
+<path d="M50 38V222H468" fill="none" stroke="#555"/>
+<text x="58" y="23">Energy proxy (higher up)</text>
+<text x="90" y="255">Continuity cost from (5,0,2), increasing to the right</text>
+<circle cx="424" cy="110" r="5" fill="#717171"/>
+<text x="432" y="104">1,5,2</text>
+<circle cx="280" cy="182" r="5" fill="#717171"/>
+<text x="288" y="176">2,4,2</text>
+<circle cx="172" cy="206" r="5" fill="#145ca1"/>
+<text x="180" y="200">3,3,2</text>
+<circle cx="100" cy="182" r="5" fill="#145ca1"/>
+<text x="108" y="176">4,2,2</text>
+<circle cx="64" cy="110" r="5" fill="#145ca1"/>
+<text x="72" y="104">5,1,2</text>
+<text x="55" y="273" font-size="12">Blue: nondominated; grey: dominated. Toy costs only.</text>
+</svg>

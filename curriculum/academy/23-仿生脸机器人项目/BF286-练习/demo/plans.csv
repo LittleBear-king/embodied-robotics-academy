@@ -1,0 +1,11 @@
+case,ambient_fiction,activity,load,total_ticks,active_ticks,duty,max_consecutive,before,after,drift,missing
+cool_split,20,split,loaded,8,4,1/2,1,6,7,1,
+warm_split,30,split,loaded,8,4,1/2,1,9,10,1,
+cool_cluster,20,cluster,loaded,8,4,1/2,4,6,10,4,
+warm_cluster,30,cluster,loaded,8,4,1/2,4,9,13,4,
+cool_empty,20,cluster,unloaded,8,4,1/2,4,4,5,1,
+warm_empty,30,cluster,unloaded,8,4,1/2,4,7,8,1,
+cool_whole,20,whole,loaded,8,8,1,8,6,14,8,
+unknown_activity,20,gap,loaded,8,,,,6,10,4,activity
+unknown_env,,split,loaded,8,4,1/2,1,6,7,1,environment
+unknown_last,30,cluster,loaded,8,4,1/2,4,9,,,endpoint

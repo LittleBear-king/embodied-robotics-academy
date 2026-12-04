@@ -1,0 +1,8 @@
+case,lag_low_ms,lag_high_ms,status
+exact_lower,5,5,certain
+whole_band,5,12,certain
+partial_upper,9,14,possible
+too_early,-1,4,outside
+unknown_domain,,,incomparable_clock
+signed_span,-4,5,possible
+touch_upper,12,14,possible

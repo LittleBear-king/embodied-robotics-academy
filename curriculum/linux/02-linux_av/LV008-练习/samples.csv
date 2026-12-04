@@ -1,0 +1,26 @@
+view,plane,x[grid],y[grid],base[B],stride[B],cell_step[B],offset[B],raw_hex
+whole,Y,0,0,1,6,1,1,10
+whole,Y,1,0,1,6,1,2,11
+whole,Y,2,0,1,6,1,3,12
+whole,Y,3,0,1,6,1,4,13
+whole,Y,0,1,1,6,1,7,20
+whole,Y,1,1,1,6,1,8,21
+whole,Y,2,1,1,6,1,9,22
+whole,Y,3,1,1,6,1,10,23
+whole,Y,0,2,1,6,1,13,30
+whole,Y,1,2,1,6,1,14,31
+whole,Y,2,2,1,6,1,15,32
+whole,Y,3,2,1,6,1,16,33
+whole,Y,0,3,1,6,1,19,40
+whole,Y,1,3,1,6,1,20,41
+whole,Y,2,3,1,6,1,21,42
+whole,Y,3,3,1,6,1,22,43
+whole,CbCr,0,0,2,7,2,2,60 a0
+whole,CbCr,1,0,2,7,2,4,61 a1
+whole,CbCr,0,1,2,7,2,9,70 b0
+whole,CbCr,1,1,2,7,2,11,71 b1
+bottom_right,Y,0,0,15,6,1,15,32
+bottom_right,Y,1,0,15,6,1,16,33
+bottom_right,Y,0,1,15,6,1,21,42
+bottom_right,Y,1,1,15,6,1,22,43
+bottom_right,CbCr,0,0,11,7,2,11,71 b1

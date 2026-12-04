@@ -1,0 +1,6 @@
+phase	start_h	end_h	base_units	task_units	attempted	valid
+night	0	6	120	0	0	0
+startup	6	7	50	100	1	1
+work	7	17	500	400	20	18
+retry	17	18	60	90	3	0
+evening	18	24	180	0	0	0

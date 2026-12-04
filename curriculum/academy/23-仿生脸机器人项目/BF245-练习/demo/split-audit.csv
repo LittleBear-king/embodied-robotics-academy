@@ -1,0 +1,7 @@
+case,train_rows,test_rows,status
+whole-episodes,40,40,grouped
+alternate-frames,32,48,shared-episode
+renamed-copy,80,40,shared-root
+missing-context,40,39,incomplete-segment
+wrong-scope,40,40,wrong-scope
+missing-test,40,0,empty

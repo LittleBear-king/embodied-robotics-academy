@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "baseline": "edgeota-lab-0007",
+  "board": {
+    "family": "EDG-LAB",
+    "revision": "A",
+    "image": "lab-root-v3",
+    "abi": "edge-demo64"
+  },
+  "scope": "offline-handoff-only",
+  "handoff": {
+    "from_role": "classroom-builder",
+    "to_role": "classroom-reviewer",
+    "open_checks": [
+      "physical-board",
+      "runtime",
+      "deployment-approval"
+    ]
+  },
+  "sha256": {
+    "source": "36fade4739e8e702031cf47c8cda62f5867f7c089511388fddc19ecd3e3c764b",
+    "toolchain": "ba9e260be48784002843cf21c18ad219367eda4da2fc0af53263f7f591aead7f",
+    "config": "4d7149117f5615906d4fe4d254f136ef434525f963fe431ff680a929fcf11498",
+    "artifact": "9576e3cec2da5237c81fb3fcc306eacc66b4470bff2bdcbb5cca4ff67fc8f3ba"
+  }
+}

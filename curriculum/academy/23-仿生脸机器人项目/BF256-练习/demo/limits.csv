@@ -1,0 +1,13 @@
+version,check,actual,maximum,over
+still,active,0,6,False
+still,starts,0,2,False
+still,protected,0,0,False
+still,peak,0,2,False
+sparse,active,5,6,False
+sparse,starts,2,2,False
+sparse,protected,0,0,False
+sparse,peak,2,2,False
+busy,active,11,6,True
+busy,starts,4,2,True
+busy,protected,3,0,True
+busy,peak,3,2,True

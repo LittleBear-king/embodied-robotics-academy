@@ -1,0 +1,7 @@
+{
+ "thresholds":{"thresholds":[2,3],"steps":[["dirty","A"],["dirty","B"],["dirty","C"],["submit","A"],["submit","B"],["complete","A",1,true],["complete","B",1,true]]},
+ "redirty":{"thresholds":[1,2],"steps":[["dirty","A"],["submit","A"],["dirty","A"],["submit","A"],["complete","A",2,true],["complete","A",1,true],["submit","A"],["complete","A",2,true]]},
+ "retry":{"thresholds":[1,2],"steps":[["dirty","A"],["submit","A"],["complete","A",1,false],["submit","A"],["complete","A",1,true],["complete","A",1,true]]},
+ "obsolete_failure":{"thresholds":[1,2],"steps":[["dirty","A"],["submit","A"],["dirty","A"],["complete","A",1,false],["submit","A"],["complete","A",2,true]]},
+ "merge":{"thresholds":[1,2],"steps":[["dirty","A"],["dirty","A"],["dirty","A"],["submit","A"],["complete","A",3,true]]}
+}

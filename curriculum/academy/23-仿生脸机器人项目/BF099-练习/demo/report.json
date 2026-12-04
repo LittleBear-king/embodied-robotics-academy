@@ -1,0 +1,109 @@
+{
+  "cases": {
+    "bool_sample_rehashed": {
+      "hardware_witness": "NOT_RUN",
+      "state": "ACTION_EVIDENCE_REJECT"
+    },
+    "canonical": {
+      "hardware_witness": "NOT_RUN",
+      "profile": "v1",
+      "source_sha256": "67ba5b4a49d940908ced15f60b892a97eb5488b62d56f18df806d0d686aad1e4",
+      "state": "PAPER_OFFLINE_PASS",
+      "trace": [
+        {
+          "action": "smile",
+          "lid": 0,
+          "mouth": 0,
+          "tick": 0
+        },
+        {
+          "action": "smile",
+          "lid": 0,
+          "mouth": 2,
+          "tick": 1
+        },
+        {
+          "action": "smile",
+          "lid": 0,
+          "mouth": 4,
+          "tick": 2
+        },
+        {
+          "action": "smile",
+          "lid": 0,
+          "mouth": 2,
+          "tick": 3
+        },
+        {
+          "action": "smile",
+          "lid": 0,
+          "mouth": 0,
+          "tick": 4
+        },
+        {
+          "action": "blink",
+          "lid": 0,
+          "mouth": 0,
+          "tick": 5
+        },
+        {
+          "action": "blink",
+          "lid": 3,
+          "mouth": 0,
+          "tick": 6
+        },
+        {
+          "action": "blink",
+          "lid": 0,
+          "mouth": 0,
+          "tick": 7
+        }
+      ]
+    },
+    "false_hardware_approval": {
+      "hardware_witness": "NOT_RUN",
+      "state": "MODE_REJECT"
+    },
+    "no_peak_rehashed": {
+      "hardware_witness": "NOT_RUN",
+      "state": "ACTION_EVIDENCE_REJECT"
+    },
+    "nonneutral_rehashed": {
+      "hardware_witness": "NOT_RUN",
+      "state": "ACTION_EVIDENCE_REJECT"
+    },
+    "old_contract": {
+      "hardware_witness": "NOT_RUN",
+      "state": "MANIFEST_BOUNDARY_REJECT"
+    },
+    "path_mismatch": {
+      "hardware_witness": "NOT_RUN",
+      "state": "MANIFEST_BOUNDARY_REJECT"
+    },
+    "same_length_changed_bytes": {
+      "hardware_witness": "NOT_RUN",
+      "state": "INPUT_BYTES_MISMATCH"
+    },
+    "short_action_rehashed": {
+      "hardware_witness": "NOT_RUN",
+      "state": "ACTION_EVIDENCE_REJECT"
+    },
+    "swapped_order_rehashed": {
+      "hardware_witness": "NOT_RUN",
+      "state": "ACTION_ORDER_OR_TARGET_REJECT"
+    },
+    "wrong_mode": {
+      "hardware_witness": "NOT_RUN",
+      "state": "MODE_REJECT"
+    },
+    "wrong_target_rehashed": {
+      "hardware_witness": "NOT_RUN",
+      "state": "ACTION_ORDER_OR_TARGET_REJECT"
+    },
+    "wrong_units_rehashed": {
+      "hardware_witness": "NOT_RUN",
+      "state": "INPUT_CONTEXT_REJECT"
+    }
+  },
+  "contract": "BF099-paper-v1"
+}

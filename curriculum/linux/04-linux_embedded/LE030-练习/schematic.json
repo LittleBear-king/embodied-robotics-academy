@@ -1,0 +1,8 @@
+{
+  "kind":"fictional-schematic-index", "board":"PaperLeaf", "revision":"B",
+  "sheet":"sheet-8", "part":"U3", "notes": {
+    "address": ["S:2B", "bus-local/7bit/0x2a"],
+    "interrupt": ["S:3C", "paper-int/7/rising"],
+    "power": ["S:1A", "sense-rail"]
+  }
+}

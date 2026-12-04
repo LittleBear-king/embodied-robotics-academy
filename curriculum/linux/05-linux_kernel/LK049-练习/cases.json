@@ -1,0 +1,12 @@
+{
+ "direct_then_buffered":{"contract":[19,4,[8,4,4],"reject"],"reads":[
+   ["direct",16,4,8],["buffered",1,4,8],["buffered",1,4,8],["direct",16,4,8]]},
+ "fall_back":{"contract":[19,4,[8,4,4],"fallback"],"reads":[
+   ["direct",17,4,4],["direct",16,5,3],["direct",16,4,4]]},
+ "reject":{"contract":[19,4,[8,4,4],"reject"],"reads":[["direct",17,5,5],["buffered",17,5,5]]},
+ "unknown_contract":{"contract":[19,4,null,"reject"],"reads":[["direct",16,4,4]]},
+ "known_unsupported":{"contract":[19,4,[0,0,0],"fallback"],"reads":[["direct",16,4,4]]},
+ "unknown_outcome":{"contract":[19,4,[8,4,4],"unknown"],"reads":[["direct",17,4,4],["direct",16,4,4]]},
+ "short_return":{"contract":[19,4,[8,4,4],"reject"],"reads":[["direct",16,16,4],["direct",16,8,8,2],
+                                                            ["buffered",1,8,8,2],["buffered",1,8,8],["buffered",1,19,2]]}
+}

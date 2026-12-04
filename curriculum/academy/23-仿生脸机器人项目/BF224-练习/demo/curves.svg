@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="295" viewBox="0 0 760 295">
+<rect width="760" height="295" fill="white"/>
+<text x="34" y="22">Raw position</text>
+<path d="M34 40v175h300" fill="none" stroke="black"/>
+<text x="34" y="239">command 0, 1, 2, 3, 4; common y scale</text>
+<polyline aria-label="lowA" points="34,203 104,185 174,167 244,149 314,131" fill="none" stroke="#1461a8" stroke-width="3"/>
+<polyline aria-label="highA" points="34,173 104,155 174,137 244,119 314,101" fill="none" stroke="#bf590f" stroke-width="3" stroke-dasharray="8 5"/>
+<polyline aria-label="lowB" points="34,203 104,173 174,143 244,113 314,83" fill="none" stroke="#35733a" stroke-width="3"/>
+<polyline aria-label="highB" points="34,173 104,143 174,113 244,83 314,53" fill="none" stroke="#9f2561" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="408" y="22">Own-zero displacement</text>
+<path d="M408 40v175h300" fill="none" stroke="black"/>
+<text x="408" y="239">command 0, 1, 2, 3, 4; common y scale</text>
+<polyline aria-label="lowA" points="408,215 478,197 548,179 618,161 688,143" fill="none" stroke="#1461a8" stroke-width="3"/>
+<polyline aria-label="highA" points="408,215 478,197 548,179 618,161 688,143" fill="none" stroke="#bf590f" stroke-width="3" stroke-dasharray="8 5"/>
+<polyline aria-label="lowB" points="408,215 478,185 548,155 618,125 688,95" fill="none" stroke="#35733a" stroke-width="3"/>
+<polyline aria-label="highB" points="408,215 478,185 548,155 618,125 688,95" fill="none" stroke="#9f2561" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="36" y="270" fill="#1461a8">lowA</text>
+<text x="186" y="270" fill="#bf590f">highA</text>
+<text x="336" y="270" fill="#35733a">lowB</text>
+<text x="486" y="270" fill="#9f2561">highB</text>
+</svg>

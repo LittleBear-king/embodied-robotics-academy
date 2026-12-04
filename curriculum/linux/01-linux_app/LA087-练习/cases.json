@@ -1,0 +1,5 @@
+{
+ "contract":{"generation":4,"span":"task-window","cases":["a","b","c","d"],"cap":3},
+ "pairs":[["a",4,"task-window",10],["b",4,"task-window",12],["c",4,"task-window",10],["d",4,"task-window",12]],
+ "modes":{"even":[12,14,12,14],"burst":[10,12,12,18]}
+}

@@ -1,0 +1,334 @@
+{
+  "cases": {
+    "entry_resume": {
+      "decision": {
+        "first": "0",
+        "resume_cursor": 0,
+        "saved": 2,
+        "trace": [
+          {
+            "phase": 0,
+            "reference": "0",
+            "wall": 18
+          },
+          {
+            "phase": 1,
+            "reference": "1",
+            "wall": 19
+          },
+          {
+            "phase": 2,
+            "reference": "2",
+            "wall": 20
+          },
+          {
+            "phase": 3,
+            "reference": "3",
+            "wall": 21
+          },
+          {
+            "phase": 4,
+            "reference": "4",
+            "wall": 22
+          },
+          {
+            "phase": 5,
+            "reference": "5",
+            "wall": 23
+          },
+          {
+            "phase": 6,
+            "reference": "6",
+            "wall": 24
+          }
+        ],
+        "verdict": "ready"
+      },
+      "evidence": {
+        "config": "paper-v1",
+        "generation": 4,
+        "kind": "entry_complete",
+        "segment": "segment-A",
+        "stamp": 17,
+        "value": 0
+      },
+      "mode": "reenter"
+    },
+    "entry_without_receipt": {
+      "decision": {
+        "first": null,
+        "resume_cursor": null,
+        "saved": 2,
+        "trace": null,
+        "verdict": "wrong_evidence_kind"
+      },
+      "evidence": {
+        "config": "paper-v1",
+        "generation": 4,
+        "kind": "pose_sample",
+        "segment": "segment-A",
+        "stamp": 17,
+        "value": 0
+      },
+      "mode": "reenter"
+    },
+    "entry_wrong_anchor": {
+      "decision": {
+        "first": null,
+        "resume_cursor": null,
+        "saved": 2,
+        "trace": null,
+        "verdict": "wrong_entry_anchor"
+      },
+      "evidence": {
+        "config": "paper-v1",
+        "generation": 4,
+        "kind": "entry_complete",
+        "segment": "segment-A",
+        "stamp": 17,
+        "value": 1
+      },
+      "mode": "reenter"
+    },
+    "future_pose": {
+      "decision": {
+        "first": null,
+        "resume_cursor": null,
+        "saved": 2,
+        "trace": null,
+        "verdict": "outside_evidence_window"
+      },
+      "evidence": {
+        "config": "paper-v1",
+        "generation": 4,
+        "kind": "pose_sample",
+        "segment": "segment-A",
+        "stamp": 19,
+        "value": 5
+      },
+      "mode": "observed"
+    },
+    "no_pose": {
+      "decision": {
+        "first": null,
+        "resume_cursor": null,
+        "saved": 2,
+        "trace": null,
+        "verdict": "missing_evidence"
+      },
+      "evidence": null,
+      "mode": "observed"
+    },
+    "old_pose": {
+      "decision": {
+        "first": null,
+        "resume_cursor": null,
+        "saved": 2,
+        "trace": null,
+        "verdict": "outside_evidence_window"
+      },
+      "evidence": {
+        "config": "paper-v1",
+        "generation": 4,
+        "kind": "pose_sample",
+        "segment": "segment-A",
+        "stamp": 13,
+        "value": 5
+      },
+      "mode": "observed"
+    },
+    "receipt_not_pose": {
+      "decision": {
+        "first": null,
+        "resume_cursor": null,
+        "saved": 2,
+        "trace": null,
+        "verdict": "wrong_evidence_kind"
+      },
+      "evidence": {
+        "config": "paper-v1",
+        "generation": 4,
+        "kind": "command_receipt",
+        "segment": "segment-A",
+        "stamp": 17,
+        "value": 5
+      },
+      "mode": "observed"
+    },
+    "state_resume": {
+      "decision": {
+        "first": "5",
+        "resume_cursor": 2,
+        "saved": 2,
+        "trace": [
+          {
+            "phase": 2,
+            "reference": "5",
+            "wall": 18
+          },
+          {
+            "phase": 3,
+            "reference": "21/4",
+            "wall": 19
+          },
+          {
+            "phase": 4,
+            "reference": "11/2",
+            "wall": 20
+          },
+          {
+            "phase": 5,
+            "reference": "23/4",
+            "wall": 21
+          },
+          {
+            "phase": 6,
+            "reference": "6",
+            "wall": 22
+          }
+        ],
+        "verdict": "ready"
+      },
+      "evidence": {
+        "config": "paper-v1",
+        "generation": 4,
+        "kind": "pose_sample",
+        "segment": "segment-A",
+        "stamp": 17,
+        "value": 5
+      },
+      "mode": "observed"
+    },
+    "state_zero": {
+      "decision": {
+        "first": "0",
+        "resume_cursor": 2,
+        "saved": 2,
+        "trace": [
+          {
+            "phase": 2,
+            "reference": "0",
+            "wall": 18
+          },
+          {
+            "phase": 3,
+            "reference": "3/2",
+            "wall": 19
+          },
+          {
+            "phase": 4,
+            "reference": "3",
+            "wall": 20
+          },
+          {
+            "phase": 5,
+            "reference": "9/2",
+            "wall": 21
+          },
+          {
+            "phase": 6,
+            "reference": "6",
+            "wall": 22
+          }
+        ],
+        "verdict": "ready"
+      },
+      "evidence": {
+        "config": "paper-v1",
+        "generation": 4,
+        "kind": "pose_sample",
+        "segment": "segment-A",
+        "stamp": 17,
+        "value": 0
+      },
+      "mode": "observed"
+    },
+    "wrong_config": {
+      "decision": {
+        "first": null,
+        "resume_cursor": null,
+        "saved": 2,
+        "trace": null,
+        "verdict": "wrong_identity"
+      },
+      "evidence": {
+        "config": "paper-v2",
+        "generation": 4,
+        "kind": "pose_sample",
+        "segment": "segment-A",
+        "stamp": 17,
+        "value": 5
+      },
+      "mode": "observed"
+    },
+    "wrong_epoch": {
+      "decision": {
+        "first": null,
+        "resume_cursor": null,
+        "saved": 2,
+        "trace": null,
+        "verdict": "wrong_identity"
+      },
+      "evidence": {
+        "config": "paper-v1",
+        "generation": 3,
+        "kind": "pose_sample",
+        "segment": "segment-A",
+        "stamp": 17,
+        "value": 5
+      },
+      "mode": "observed"
+    },
+    "wrong_segment": {
+      "decision": {
+        "first": null,
+        "resume_cursor": null,
+        "saved": 2,
+        "trace": null,
+        "verdict": "wrong_identity"
+      },
+      "evidence": {
+        "config": "paper-v1",
+        "generation": 4,
+        "kind": "pose_sample",
+        "segment": "segment-B",
+        "stamp": 17,
+        "value": 5
+      },
+      "mode": "observed"
+    }
+  },
+  "clock": [
+    10,
+    12,
+    18
+  ],
+  "duration": 6,
+  "identity": [
+    4,
+    "segment-A",
+    "paper-v1"
+  ],
+  "lesson": "BF085",
+  "naive_wall_phase": 6,
+  "pause_snapshots": [
+    [
+      12,
+      2
+    ],
+    [
+      14,
+      2
+    ],
+    [
+      17,
+      2
+    ],
+    [
+      18,
+      2
+    ]
+  ],
+  "ros_executed": false,
+  "synthetic": true
+}

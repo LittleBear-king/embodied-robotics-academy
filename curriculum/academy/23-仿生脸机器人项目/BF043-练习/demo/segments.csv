@@ -1,0 +1,11 @@
+segment,landmark_mask,marker_mask,paired,state,effects
+clean,111,111,3,both-complete,0
+semantic-soft,100,111,1,marker-only-complete,0
+marker-slip,111,110,2,landmark-only-complete,0
+occluded-both,101,101,2,no-complete-route,0
+semantic-gap,101,111,2,marker-only-complete,0
+mark-gap,111,101,2,landmark-only-complete,0
+disagree-valid,111,111,3,pair-disagrees,0
+wrong-scope,111,010,1,landmark-only-complete,0
+side-slip,111,100,1,landmark-only-complete,0
+both-unseen,000,000,0,no-complete-route,0

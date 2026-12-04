@@ -1,0 +1,14 @@
+{
+  "mounts": [
+    {"id":"host","space":"outer","path":"/paper","kind":"linked","peer":"G","master_peer":null},
+    {"id":"mirror","space":"outer","path":"/second","kind":"linked","peer":"G","master_peer":null},
+    {"id":"branch","space":"worker","path":"/paper","kind":"linked","peer":"H","master_peer":"G"},
+    {"id":"branch-mate","space":"reader","path":"/other","kind":"linked","peer":"H","master_peer":"G"},
+    {"id":"leaf","space":"reader","path":"/leaf","kind":"linked","peer":null,"master_peer":"H"},
+    {"id":"one-way","space":"observer","path":"/paper","kind":"linked","peer":null,"master_peer":"G"},
+    {"id":"sealed","space":"observer","path":"/quiet","kind":"private","peer":null,"master_peer":null},
+    {"id":"unbound","space":"worker","path":"/quiet","kind":"unbindable","peer":null,"master_peer":null},
+    {"id":"same-path","space":"island","path":"/paper","kind":"private","peer":null,"master_peer":null}
+  ],
+  "origins":["host","mirror","branch","branch-mate","leaf","one-way","sealed","unbound","same-path"]
+}

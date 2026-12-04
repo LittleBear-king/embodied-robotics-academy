@@ -1,0 +1,516 @@
+{
+  "baseline": {
+    "plan": {
+      "run": "model-run-a",
+      "machine": "fictional-lab",
+      "kernel": "model-k",
+      "bundle": "model-i",
+      "root": "model-r"
+    },
+    "capture": {
+      "run": "model-run-a",
+      "end": "complete",
+      "events": [
+        [
+          1,
+          "loader",
+          "handoff-kernel",
+          "ok"
+        ],
+        [
+          2,
+          "kernel",
+          "initialized",
+          "ok"
+        ],
+        [
+          3,
+          "early",
+          "entry-observed",
+          "ok"
+        ],
+        [
+          4,
+          "early",
+          "target-ready",
+          "ok"
+        ],
+        [
+          5,
+          "receiver",
+          "root-observed",
+          "ok"
+        ],
+        [
+          6,
+          "service",
+          "ready",
+          "ok"
+        ]
+      ],
+      "plan_id": "bcef7005167995148d51eb18a1a2864b1883999e4fca35efbc600f937ba516fe"
+    }
+  },
+  "wrong_bundle": {
+    "plan": {
+      "run": "model-run-a",
+      "machine": "fictional-lab",
+      "kernel": "model-k",
+      "bundle": "model-j",
+      "root": "model-r"
+    },
+    "capture": {
+      "run": "model-run-a",
+      "end": "complete",
+      "events": [
+        [
+          1,
+          "loader",
+          "handoff-kernel",
+          "ok"
+        ],
+        [
+          2,
+          "kernel",
+          "initialized",
+          "ok"
+        ],
+        [
+          3,
+          "early",
+          "entry-observed",
+          "ok"
+        ],
+        [
+          4,
+          "early",
+          "target-ready",
+          "ok"
+        ],
+        [
+          5,
+          "receiver",
+          "root-observed",
+          "ok"
+        ],
+        [
+          6,
+          "service",
+          "ready",
+          "ok"
+        ]
+      ],
+      "plan_id": "bcef7005167995148d51eb18a1a2864b1883999e4fca35efbc600f937ba516fe"
+    }
+  },
+  "mixed_round": {
+    "plan": {
+      "run": "model-run-a",
+      "machine": "fictional-lab",
+      "kernel": "model-k",
+      "bundle": "model-i",
+      "root": "model-r"
+    },
+    "capture": {
+      "run": "model-run-b",
+      "end": "complete",
+      "events": [
+        [
+          1,
+          "loader",
+          "handoff-kernel",
+          "ok"
+        ],
+        [
+          2,
+          "kernel",
+          "initialized",
+          "ok"
+        ],
+        [
+          3,
+          "early",
+          "entry-observed",
+          "ok"
+        ],
+        [
+          4,
+          "early",
+          "target-ready",
+          "ok"
+        ],
+        [
+          5,
+          "receiver",
+          "root-observed",
+          "ok"
+        ],
+        [
+          6,
+          "service",
+          "ready",
+          "ok"
+        ]
+      ],
+      "plan_id": "bcef7005167995148d51eb18a1a2864b1883999e4fca35efbc600f937ba516fe"
+    }
+  },
+  "early_missing": {
+    "plan": {
+      "run": "model-run-a",
+      "machine": "fictional-lab",
+      "kernel": "model-k",
+      "bundle": "model-i",
+      "root": "model-r"
+    },
+    "capture": {
+      "run": "model-run-a",
+      "end": "complete",
+      "events": [
+        [
+          1,
+          "loader",
+          "handoff-kernel",
+          "ok"
+        ],
+        [
+          2,
+          "kernel",
+          "initialized",
+          "ok"
+        ],
+        [
+          4,
+          "early",
+          "target-ready",
+          "ok"
+        ],
+        [
+          5,
+          "receiver",
+          "root-observed",
+          "ok"
+        ],
+        [
+          6,
+          "service",
+          "ready",
+          "ok"
+        ]
+      ],
+      "plan_id": "bcef7005167995148d51eb18a1a2864b1883999e4fca35efbc600f937ba516fe"
+    }
+  },
+  "service_missing": {
+    "plan": {
+      "run": "model-run-a",
+      "machine": "fictional-lab",
+      "kernel": "model-k",
+      "bundle": "model-i",
+      "root": "model-r"
+    },
+    "capture": {
+      "run": "model-run-a",
+      "end": "complete",
+      "events": [
+        [
+          1,
+          "loader",
+          "handoff-kernel",
+          "ok"
+        ],
+        [
+          2,
+          "kernel",
+          "initialized",
+          "ok"
+        ],
+        [
+          3,
+          "early",
+          "entry-observed",
+          "ok"
+        ],
+        [
+          4,
+          "early",
+          "target-ready",
+          "ok"
+        ],
+        [
+          5,
+          "receiver",
+          "root-observed",
+          "ok"
+        ]
+      ],
+      "plan_id": "bcef7005167995148d51eb18a1a2864b1883999e4fca35efbc600f937ba516fe"
+    }
+  },
+  "root_failed": {
+    "plan": {
+      "run": "model-run-a",
+      "machine": "fictional-lab",
+      "kernel": "model-k",
+      "bundle": "model-i",
+      "root": "model-r"
+    },
+    "capture": {
+      "run": "model-run-a",
+      "end": "complete",
+      "events": [
+        [
+          1,
+          "loader",
+          "handoff-kernel",
+          "ok"
+        ],
+        [
+          2,
+          "kernel",
+          "initialized",
+          "ok"
+        ],
+        [
+          3,
+          "early",
+          "entry-observed",
+          "ok"
+        ],
+        [
+          4,
+          "early",
+          "target-ready",
+          "ok"
+        ],
+        [
+          5,
+          "receiver",
+          "root-observed",
+          "failed"
+        ],
+        [
+          6,
+          "service",
+          "ready",
+          "ok"
+        ]
+      ],
+      "plan_id": "bcef7005167995148d51eb18a1a2864b1883999e4fca35efbc600f937ba516fe"
+    }
+  },
+  "service_wrong_source": {
+    "plan": {
+      "run": "model-run-a",
+      "machine": "fictional-lab",
+      "kernel": "model-k",
+      "bundle": "model-i",
+      "root": "model-r"
+    },
+    "capture": {
+      "run": "model-run-a",
+      "end": "complete",
+      "events": [
+        [
+          1,
+          "loader",
+          "handoff-kernel",
+          "ok"
+        ],
+        [
+          2,
+          "kernel",
+          "initialized",
+          "ok"
+        ],
+        [
+          3,
+          "early",
+          "entry-observed",
+          "ok"
+        ],
+        [
+          4,
+          "early",
+          "target-ready",
+          "ok"
+        ],
+        [
+          5,
+          "receiver",
+          "root-observed",
+          "ok"
+        ],
+        [
+          6,
+          "early",
+          "ready",
+          "ok"
+        ]
+      ],
+      "plan_id": "bcef7005167995148d51eb18a1a2864b1883999e4fca35efbc600f937ba516fe"
+    }
+  },
+  "truncated_after_ready": {
+    "plan": {
+      "run": "model-run-a",
+      "machine": "fictional-lab",
+      "kernel": "model-k",
+      "bundle": "model-i",
+      "root": "model-r"
+    },
+    "capture": {
+      "run": "model-run-a",
+      "end": "truncated",
+      "events": [
+        [
+          1,
+          "loader",
+          "handoff-kernel",
+          "ok"
+        ],
+        [
+          2,
+          "kernel",
+          "initialized",
+          "ok"
+        ],
+        [
+          3,
+          "early",
+          "entry-observed",
+          "ok"
+        ],
+        [
+          4,
+          "early",
+          "target-ready",
+          "ok"
+        ],
+        [
+          5,
+          "receiver",
+          "root-observed",
+          "ok"
+        ],
+        [
+          6,
+          "service",
+          "ready",
+          "ok"
+        ]
+      ],
+      "plan_id": "bcef7005167995148d51eb18a1a2864b1883999e4fca35efbc600f937ba516fe"
+    }
+  },
+  "duplicate_number": {
+    "plan": {
+      "run": "model-run-a",
+      "machine": "fictional-lab",
+      "kernel": "model-k",
+      "bundle": "model-i",
+      "root": "model-r"
+    },
+    "capture": {
+      "run": "model-run-a",
+      "end": "complete",
+      "events": [
+        [
+          1,
+          "loader",
+          "handoff-kernel",
+          "ok"
+        ],
+        [
+          2,
+          "kernel",
+          "initialized",
+          "ok"
+        ],
+        [
+          2,
+          "early",
+          "entry-observed",
+          "ok"
+        ],
+        [
+          4,
+          "early",
+          "target-ready",
+          "ok"
+        ],
+        [
+          5,
+          "receiver",
+          "root-observed",
+          "ok"
+        ],
+        [
+          6,
+          "service",
+          "ready",
+          "ok"
+        ]
+      ],
+      "plan_id": "bcef7005167995148d51eb18a1a2864b1883999e4fca35efbc600f937ba516fe"
+    }
+  },
+  "extra_stage": {
+    "plan": {
+      "run": "model-run-a",
+      "machine": "fictional-lab",
+      "kernel": "model-k",
+      "bundle": "model-i",
+      "root": "model-r"
+    },
+    "capture": {
+      "run": "model-run-a",
+      "end": "complete",
+      "events": [
+        [
+          1,
+          "loader",
+          "handoff-kernel",
+          "ok"
+        ],
+        [
+          2,
+          "kernel",
+          "initialized",
+          "ok"
+        ],
+        [
+          3,
+          "early",
+          "entry-observed",
+          "ok"
+        ],
+        [
+          4,
+          "early",
+          "target-ready",
+          "ok"
+        ],
+        [
+          5,
+          "receiver",
+          "root-observed",
+          "ok"
+        ],
+        [
+          6,
+          "service",
+          "ready",
+          "ok"
+        ],
+        [
+          7,
+          "service",
+          "ready",
+          "ok"
+        ]
+      ],
+      "plan_id": "bcef7005167995148d51eb18a1a2864b1883999e4fca35efbc600f937ba516fe"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+origin,role,outcome
+robot-self-toy,action-target,supported
+generator-toy,visual-target,supported
+external-prior,generator-dependency,separate-upstream
+evaluation,assessment,evaluation-only
+human-upstream-metadata,action-target,blocked
+generator-toy,action-target,blocked
+evaluation,action-target,blocked

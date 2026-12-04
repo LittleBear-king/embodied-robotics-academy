@@ -1,0 +1,119 @@
+{
+  "full_heads": {
+    "positions": 1024,
+    "rows": [
+      {
+        "layer": 0,
+        "key_per_token": 1024,
+        "value_per_token": 1024,
+        "bytes_per_token": 2048,
+        "logical": 2097152,
+        "replicated": 2097152
+      },
+      {
+        "layer": 1,
+        "key_per_token": 1024,
+        "value_per_token": 1024,
+        "bytes_per_token": 2048,
+        "logical": 2097152,
+        "replicated": 2097152
+      },
+      {
+        "layer": 2,
+        "key_per_token": 1024,
+        "value_per_token": 1024,
+        "bytes_per_token": 2048,
+        "logical": 2097152,
+        "replicated": 2097152
+      },
+      {
+        "layer": 3,
+        "key_per_token": 1024,
+        "value_per_token": 1024,
+        "bytes_per_token": 2048,
+        "logical": 2097152,
+        "replicated": 2097152
+      }
+    ],
+    "logical": 8388608,
+    "replicated": 8388608
+  },
+  "grouped_heads": {
+    "positions": 1024,
+    "rows": [
+      {
+        "layer": 0,
+        "key_per_token": 256,
+        "value_per_token": 256,
+        "bytes_per_token": 512,
+        "logical": 524288,
+        "replicated": 524288
+      },
+      {
+        "layer": 1,
+        "key_per_token": 256,
+        "value_per_token": 256,
+        "bytes_per_token": 512,
+        "logical": 524288,
+        "replicated": 524288
+      },
+      {
+        "layer": 2,
+        "key_per_token": 256,
+        "value_per_token": 256,
+        "bytes_per_token": 512,
+        "logical": 524288,
+        "replicated": 524288
+      },
+      {
+        "layer": 3,
+        "key_per_token": 256,
+        "value_per_token": 256,
+        "bytes_per_token": 512,
+        "logical": 524288,
+        "replicated": 524288
+      }
+    ],
+    "logical": 2097152,
+    "replicated": 2097152
+  },
+  "one_byte": {
+    "positions": 1024,
+    "rows": [
+      {
+        "layer": 0,
+        "key_per_token": 128,
+        "value_per_token": 128,
+        "bytes_per_token": 256,
+        "logical": 262144,
+        "replicated": 262144
+      },
+      {
+        "layer": 1,
+        "key_per_token": 128,
+        "value_per_token": 128,
+        "bytes_per_token": 256,
+        "logical": 262144,
+        "replicated": 262144
+      },
+      {
+        "layer": 2,
+        "key_per_token": 128,
+        "value_per_token": 128,
+        "bytes_per_token": 256,
+        "logical": 262144,
+        "replicated": 262144
+      },
+      {
+        "layer": 3,
+        "key_per_token": 128,
+        "value_per_token": 128,
+        "bytes_per_token": 256,
+        "logical": 262144,
+        "replicated": 262144
+      }
+    ],
+    "logical": 1048576,
+    "replicated": 1048576
+  }
+}

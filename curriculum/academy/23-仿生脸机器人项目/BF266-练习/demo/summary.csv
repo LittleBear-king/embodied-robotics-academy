@@ -1,0 +1,6 @@
+case,cue_tick,yield_ticks,expiration,closure_failures,naive_closure_failures,result
+no_conflict,1,0,0,0,0,closure_check_pass
+defer,4,2,0,0,1,closure_check_pass
+expire,,2,1,0,1,expired_cue
+lost_closure_flag,2,0,0,1,1,closure_violation
+unqualified,,0,0,0,0,unqualified_request

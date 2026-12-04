@@ -1,0 +1,3 @@
+{"object":{"name":"atlas","abi":"toy-a","interp":"/paper/loader","needed":["libshape.so","libclock.so"]},"modes":{
+"ready":{"loaders":{"/paper/loader":"toy-a"},"libraries":[["red","libshape.so","toy-a"],["blue","libclock.so","toy-a"]]},
+"missing-interpreter":{"loaders":{"/paper/other":"toy-a"},"libraries":[["red","libshape.so","toy-a"],["blue","libclock.so","toy-a"]]}}}

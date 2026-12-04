@@ -1,0 +1,33 @@
+{
+ "base": {
+  "rules":{"scope":"studio-paper-1","valid":[0,2000000],"task_chain":[[12,11],[8,4]],"io_chain":["max",6000,8000],"paper_pressure":[500000,200000]},
+  "points":[
+    {"stage":"start","scope":"studio-paper-1","epoch":"E1","clock":"mono-us-paper","t":0,"tasks":4,"cpu":1000000,"mem_events":3,"io":4096,"pressure":100000},
+    {"stage":"ready","scope":"studio-paper-1","epoch":"E1","clock":"mono-us-paper","t":500000,"tasks":5,"cpu":1200000,"mem_events":3,"io":4096,"pressure":150000},
+    {"stage":"busy","scope":"studio-paper-1","epoch":"E1","clock":"mono-us-paper","t":1500000,"tasks":5,"cpu":1900000,"mem_events":5,"io":10512,"pressure":450000},
+    {"stage":"tail","scope":"studio-paper-1","epoch":"E1","clock":"mono-us-paper","t":2000000,"tasks":3,"cpu":2050000,"mem_events":5,"io":12048,"pressure":470000}
+  ]
+ },
+ "expected":{
+   "state":"QUALIFIED_SYNTHETIC","task_head":1,"io_ceiling":6000,
+   "deltas":[[200000,0,0,50000,1,500000],[700000,2,6416,300000,0,1000000],[150000,0,1536,20000,-2,500000]],
+   "total":[1050000,2,7952,370000,-1,2000000],
+   "busy_io_rate":"6416","busy_io_above_reference":true,"pressure":["UNRESOLVED",0,300000]
+ },
+ "alternatives":[
+   ["wrong-stage",["points",2,"stage"],"tail","LAYOUT"],
+   ["same-name-new-epoch",["points",2,"epoch"],"E2","IDENTITY"],
+   ["scope-changed",["points",2,"scope"],"studio-paper-2","IDENTITY"],
+   ["clock-changed",["points",1,"clock"],"other","IDENTITY"],
+   ["time-collision",["points",2,"t"],500000,"CLOCK"],
+   ["policy-only-late",["rules","valid"],[1500000,2000000],"POLICY_WINDOW"],
+   ["task-parent-missing",["rules","task_chain",0,1],null,"POLICY_MISSING"],
+   ["task-baseline-mismatch",["rules","task_chain",1,1],3,"TASK_BASELINE"],
+   ["io-parent-missing",["rules","io_chain",1],null,"POLICY_MISSING"],
+   ["negative-limit",["rules","task_chain",0,0],-1,"POLICY_VALUE"],
+   ["missing-event",["points",2,"mem_events"],null,"FIELD"],
+   ["counter-backward",["points",2,"io"],100,"COUNTER"],
+   ["impossible-pressure",["points",2,"pressure"],2000000,"COUNTER"],
+   ["outside-window",["rules","paper_pressure",0],1100000,"WINDOW"]
+ ]
+}

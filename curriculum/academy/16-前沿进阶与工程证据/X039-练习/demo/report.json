@@ -1,0 +1,241 @@
+{
+  "丁": {
+    "checks": {
+      "aggregate": "different",
+      "budget": "different",
+      "data": "matched",
+      "labels": "different",
+      "preprocess": "matched"
+    },
+    "first_layer": "budget",
+    "input": {
+      "aggregate": "2/3",
+      "budget": 6,
+      "data": "D1",
+      "labels": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "preprocess": "P1"
+    },
+    "overlap_changed": [],
+    "recomputed": "2/3",
+    "state": "different"
+  },
+  "丙": {
+    "checks": {
+      "aggregate": "different",
+      "budget": "matched",
+      "data": "matched",
+      "labels": "different",
+      "preprocess": "different"
+    },
+    "first_layer": "preprocess",
+    "input": {
+      "aggregate": "1/2",
+      "budget": 8,
+      "data": "D1",
+      "labels": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "preprocess": "P2"
+    },
+    "overlap_changed": [
+      "甲",
+      "乙"
+    ],
+    "recomputed": "1/2",
+    "state": "different"
+  },
+  "乙": {
+    "checks": {
+      "aggregate": "matched",
+      "budget": "matched",
+      "data": "different",
+      "labels": "matched",
+      "preprocess": "matched"
+    },
+    "first_layer": "data",
+    "input": {
+      "aggregate": "3/4",
+      "budget": 8,
+      "data": "D2",
+      "labels": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "preprocess": "P1"
+    },
+    "overlap_changed": [],
+    "recomputed": "3/4",
+    "state": "different"
+  },
+  "己": {
+    "checks": {
+      "aggregate": "different",
+      "budget": "matched",
+      "data": "matched",
+      "labels": "matched",
+      "preprocess": "matched"
+    },
+    "first_layer": "aggregate",
+    "input": {
+      "aggregate": "3/5",
+      "budget": 8,
+      "data": "D1",
+      "labels": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "preprocess": "P1"
+    },
+    "overlap_changed": [],
+    "recomputed": "3/4",
+    "state": "different"
+  },
+  "庚": {
+    "checks": {
+      "aggregate": "matched",
+      "budget": "matched",
+      "data": "matched",
+      "labels": "different",
+      "preprocess": "unwitnessed"
+    },
+    "first_layer": "preprocess",
+    "input": {
+      "aggregate": "3/4",
+      "budget": 8,
+      "data": "D1",
+      "labels": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "preprocess": null
+    },
+    "overlap_changed": [
+      "乙",
+      "丙"
+    ],
+    "recomputed": "3/4",
+    "state": "unwitnessed"
+  },
+  "戊": {
+    "checks": {
+      "aggregate": "matched",
+      "budget": "matched",
+      "data": "matched",
+      "labels": "different",
+      "preprocess": "matched"
+    },
+    "first_layer": "labels",
+    "input": {
+      "aggregate": "3/4",
+      "budget": 8,
+      "data": "D1",
+      "labels": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "preprocess": "P1"
+    },
+    "overlap_changed": [
+      "乙",
+      "丙"
+    ],
+    "recomputed": "3/4",
+    "state": "different"
+  },
+  "甲": {
+    "checks": {
+      "aggregate": "matched",
+      "budget": "matched",
+      "data": "matched",
+      "labels": "matched",
+      "preprocess": "matched"
+    },
+    "first_layer": null,
+    "input": {
+      "aggregate": "3/4",
+      "budget": 8,
+      "data": "D1",
+      "labels": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "preprocess": "P1"
+    },
+    "overlap_changed": [],
+    "recomputed": "3/4",
+    "state": "matched"
+  },
+  "辛": {
+    "checks": {
+      "aggregate": "unwitnessed",
+      "budget": "matched",
+      "data": "matched",
+      "labels": "matched",
+      "preprocess": "matched"
+    },
+    "first_layer": "aggregate",
+    "input": {
+      "aggregate": null,
+      "budget": 8,
+      "data": "D1",
+      "labels": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "preprocess": "P1"
+    },
+    "overlap_changed": [],
+    "recomputed": "3/4",
+    "state": "unwitnessed"
+  }
+}

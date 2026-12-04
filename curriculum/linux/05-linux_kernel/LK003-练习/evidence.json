@@ -1,0 +1,32 @@
+{
+  "identity": [
+    "paper-release-3",
+    "paper-tree-7",
+    "target-a",
+    "batch-5"
+  ],
+  "choices": {
+    "DESK_ROUTE": "y",
+    "DESK_METER": "m",
+    "DESK_NOTE": "y"
+  },
+  "inventory": {
+    "identity": [
+      "paper-release-3",
+      "paper-tree-7",
+      "target-a",
+      "batch-5"
+    ],
+    "kind": "module",
+    "target": "meter/desk_meter.ko",
+    "members": [
+      "core.o",
+      "codec.o",
+      "note.o"
+    ]
+  },
+  "rules": {
+    "parent.paper": "45b73c1d57dbc696ae9840fe9fcf2f355e761c757486e59550963b9e17a43c27",
+    "child.paper": "dbf24e06ec78910e9962872f1f9805e9024552462737e04f5f0e62a317d63820"
+  }
+}

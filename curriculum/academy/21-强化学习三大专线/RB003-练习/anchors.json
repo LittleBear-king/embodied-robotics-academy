@@ -1,0 +1,15 @@
+{
+  "version":"rb3.v1","units":["count","rad"],
+  "joints":{
+    "left_knee":{"sign":1,"zero_count":1024,"period":4096,"qref_rad":0.5},
+    "right_knee":{"sign":-1,"zero_count":4000,"period":4096,"qref_rad":0.5}
+  },
+  "samples":[
+    {"axis":"left_knee","tag":"datum","count":1024,"ref_rad":0.5},
+    {"axis":"left_knee","tag":"more_flexed","count":1280,"ref_rad":0.8926990816987241},
+    {"axis":"left_knee","tag":"less_flexed","count":768,"ref_rad":0.10730091830127586},
+    {"axis":"right_knee","tag":"datum","count":4000,"ref_rad":0.5},
+    {"axis":"right_knee","tag":"more_flexed","count":3744,"ref_rad":0.8926990816987241},
+    {"axis":"right_knee","tag":"less_flexed","count":160,"ref_rad":0.10730091830127586}
+  ]
+}

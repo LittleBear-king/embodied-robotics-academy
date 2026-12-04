@@ -1,0 +1,13 @@
+{
+  "identity": ["paper-9", "cfg-a", "object-12", "round-3"],
+  "cases": {
+    "plain": ["user", [["wrapper", "one"]]],
+    "call": ["user", [["enter-call", "one"],["exit-call", "one"]]],
+    "irq-from-user": ["user", [["enter-irq", "one"],["exit-irq", "one"]]],
+    "irq-from-kernel": ["kernel", [["enter-irq", "one"],["exit-irq", "one"]]],
+    "interrupted-call": ["user", [["enter-call", "one"],["enter-irq", "two"],["exit-irq", "two"],["exit-call", "one"]]],
+    "missing-return": ["user", [["enter-call", "one"]]],
+    "wrong-return": ["user", [["enter-call", "one"],["exit-call", "two"]]],
+    "unknown-start": [null, [["enter-irq", "one"]]]
+  }
+}

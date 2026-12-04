@@ -1,0 +1,66 @@
+{
+  "volumes": [
+    {
+      "id": "unit-a",
+      "LABEL": "EDGEROOT",
+      "UUID": "fs-a",
+      "PARTLABEL": "slot-a",
+      "PARTUUID": "part-a",
+      "visibility": {
+        "early": true,
+        "later": true,
+        "partial": true
+      }
+    },
+    {
+      "id": "unit-b",
+      "LABEL": "EDGEROOT",
+      "UUID": "fs-b",
+      "PARTLABEL": "slot-b",
+      "PARTUUID": "part-b",
+      "visibility": {
+        "early": false,
+        "later": true,
+        "partial": null
+      }
+    },
+    {
+      "id": "unit-c",
+      "LABEL": "RESCUE",
+      "UUID": "fs-c",
+      "PARTLABEL": "EDGEROOT",
+      "PARTUUID": "part-c",
+      "visibility": {
+        "early": true,
+        "later": true,
+        "partial": true
+      }
+    }
+  ],
+  "scenarios": {
+    "duplicate": {
+      "selector": "LABEL=EDGEROOT",
+      "scope": "later"
+    },
+    "early": {
+      "selector": "LABEL=EDGEROOT",
+      "scope": "early"
+    },
+    "incomplete": {
+      "selector": "LABEL=EDGEROOT",
+      "scope": "partial"
+    },
+    "different_namespace": {
+      "selector": "PARTLABEL=EDGEROOT",
+      "scope": "later"
+    },
+    "partition_identifier": {
+      "selector": "PARTUUID=part-b",
+      "scope": "later"
+    },
+    "no_match": {
+      "selector": "LABEL=ABSENT",
+      "scope": "later"
+    }
+  }
+}

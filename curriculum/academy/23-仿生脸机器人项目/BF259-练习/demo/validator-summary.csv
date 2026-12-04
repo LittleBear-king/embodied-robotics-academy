@@ -1,0 +1,7 @@
+fictional_probe,valid_categorical,explicit_uncertain,unanswered,invalid
+split_constructs,3,0,0,0
+unsure_retained,1,2,0,0
+missing_not_unsure,2,0,1,0
+wrong_axis_value,2,0,0,1
+invalid_person_claim,2,0,0,1
+all_unsure,0,3,0,0

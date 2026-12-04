@@ -1,0 +1,19 @@
+{
+ "base":[["dir","/opt",null],["dir","/opt/app",null],["file","/opt/app/old","old"],["file","/opt/app/keep","keep"],["dir","/opt/app/sub",null],["file","/opt/app/sub/deep","deep"],["file","/opt/app-old","neighbor"]],
+ "cases":[
+  ["single",[["hide","/opt/app/old",null]],{"/opt/app/old":"HIDE"}],
+  ["whole",[["hide","/opt/app",null]],{"/opt/app":"HIDE","/opt/app/old":"HIDE","/opt/app/keep":"HIDE","/opt/app/sub":"HIDE","/opt/app/sub/deep":"HIDE"}],
+  ["opaque",[["opaque","/opt/app",null],["file","/opt/app/new","new"]],{"/opt/app/old":"HIDE","/opt/app/keep":"HIDE","/opt/app/sub":"HIDE","/opt/app/sub/deep":"HIDE","/opt/app/new":"ADD"}],
+  ["local-replacement",[["file","/opt/app/old","fresh"],["hide","/opt/app/old",null]],{"/opt/app/old":"CHANGE"}],
+  ["same-value-new-origin",[["hide","/opt/app/keep",null],["file","/opt/app/keep","keep"]],{"/opt/app/keep":"SOURCE"}],
+  ["empty-opaque",[["opaque","/opt/app",null]],{"/opt/app/old":"HIDE","/opt/app/keep":"HIDE","/opt/app/sub":"HIDE","/opt/app/sub/deep":"HIDE"}],
+  ["no-match",[["hide","/opt/app/not-here",null]],{}],
+  ["plain-file-replaces-tree",[["file","/opt/app","flat"]],{"/opt/app":"TYPE","/opt/app/old":"HIDE","/opt/app/keep":"HIDE","/opt/app/sub":"HIDE","/opt/app/sub/deep":"HIDE"}],
+  ["bad-marker-parent",[["hide","/absent/old",null]],"MARKER_PARENT"],
+  ["bad-opaque-file",[["opaque","/opt/app/old",null]],"OPAQUE_TARGET"],
+  ["duplicate",[["hide","/opt/app/old",null],["hide","/opt/app/old",null]],"DUPLICATE"],
+  ["bad-path",[["hide","/opt/../old",null]],"PATH"],
+  ["bad-action",[["erase","/opt/app/old",null]],"ACTION"],
+  ["bad-new-parent",[["hide","/opt/app",null],["file","/opt/app/new","v"]],"PARENT"]
+ ]
+}

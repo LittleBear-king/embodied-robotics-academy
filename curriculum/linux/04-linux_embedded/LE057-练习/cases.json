@@ -1,0 +1,1 @@
+{"before":{"source":"src-a","configure":"title-a","compile":"tool-a","package":"policy-a","image":"layout-a","doc_source":"text-a","doc_build":"style-a","memo":"memo-a"},"patch":{"configure":"title-b"},"prior":["source","configure","compile","package","image"],"absent":["doc_build"]}

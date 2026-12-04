@@ -1,0 +1,30 @@
+{
+  "grid": {
+    "both_supported": 3,
+    "gain_not_above": 15,
+    "guard_exceeded": 6,
+    "unresolved": 12
+  },
+  "ratio_examples": [
+    [
+      "1/20",
+      "1/4",
+      "1/16"
+    ],
+    [
+      "1/20",
+      "1/16",
+      "1/4"
+    ]
+  ],
+  "reports": {
+    "both": "both_supported",
+    "gain_unknown": "unresolved",
+    "guard_bad": "guard_exceeded",
+    "guard_unknown": "unresolved",
+    "invalid": "invalid",
+    "tiny": "gain_not_above",
+    "touch_gain": "unresolved",
+    "touch_guard": "both_supported"
+  }
+}

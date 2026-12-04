@@ -1,0 +1,7 @@
+case,known_l,known_r,screen_l,screen_r,decoded_l,decoded_r,result
+front_original,5,0,0,5,5,0,pass
+front_reflected,5,0,5,0,5,0,pass
+rear_original,5,0,5,0,5,0,pass
+wrong_front_alias,5,0,0,5,0,5,fail
+symmetric_wrong_alias,5,0,0,5,0,5,fail
+unknown_view,5,0,,,,,unknown

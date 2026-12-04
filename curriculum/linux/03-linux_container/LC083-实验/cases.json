@@ -1,0 +1,16 @@
+{
+  "root_mode":"ro", "initial_epoch":1, "temp_limit":4,
+  "root":{"recipe":3},
+  "events":[
+    ["write",1,"root","recipe",1],
+    ["write",1,"temp","task",3],
+    ["write",1,"temp","extra",2],
+    ["read",1,"temp","task",0],
+    ["restart",1,"","",0],
+    ["read",1,"temp","task",0],
+    ["read",2,"temp","task",0],
+    ["read",2,"root","recipe",0],
+    ["write",2,"temp","task",4],
+    ["write",2,"root","recipe",1]
+  ]
+}

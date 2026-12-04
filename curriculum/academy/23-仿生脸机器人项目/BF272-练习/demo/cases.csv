@@ -1,0 +1,14 @@
+case,state,terminal_count,naive_count,naive_outcomes
+normal,completed,1,2,completed;completed
+enter_cancel,cancelled,1,2,cancelled;cancelled
+hold_cancel,cancelled,1,2,cancelled;timed_out
+exit_cancel,cancelled,1,2,cancelled;completed
+same_tick_cancel_first,cancelled,1,2,cancelled;completed
+same_tick_done_first,completed,1,2,completed;cancelled
+stale,completed,1,4,completed;completed;completed;completed
+wrong_timeout,completed,1,4,timed_out;timed_out;timed_out;completed
+enter_timeout,timed_out,1,2,timed_out;cancelled
+hold_timeout,timed_out,1,1,timed_out
+exit_timeout,timed_out,1,2,timed_out;completed
+open_prefix,open,0,0,
+replayed_phase,completed,1,2,completed;completed

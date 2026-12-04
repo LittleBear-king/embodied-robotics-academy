@@ -1,0 +1,32 @@
+{
+  "ack_only": {
+    "ending_at_4": "not_observed_at_target",
+    "ending_at_6": "not_observed_at_target",
+    "reply": "accepted",
+    "seen": 6
+  },
+  "delayed": {
+    "ending_at_4": "not_observed_at_target",
+    "ending_at_6": "target_observed",
+    "reply": "accepted",
+    "seen": 6
+  },
+  "drop_ack": {
+    "ending_at_4": "unknown",
+    "ending_at_6": "unknown",
+    "reply": "ack_missing",
+    "seen": 6
+  },
+  "moves": {
+    "ending_at_4": "target_observed",
+    "ending_at_6": "target_observed",
+    "reply": "accepted",
+    "seen": 6
+  },
+  "silence": {
+    "ending_at_4": "unknown",
+    "ending_at_6": "unknown",
+    "reply": "accepted",
+    "seen": 0
+  }
+}

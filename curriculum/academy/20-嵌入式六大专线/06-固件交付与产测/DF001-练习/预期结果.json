@@ -1,0 +1,8 @@
+{
+  "boot_missing_card": "unknown_station_identity",
+  "checked_same": "identity_match_function_untested",
+  "same_source_wrong_profile": "published_artifact_mismatch",
+  "staging_known_active_unknown": "active_image_unknown",
+  "write_said_ok_old_active": "active_image_mismatch",
+  "wrong_board": "hardware_mismatch"
+}

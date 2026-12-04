@@ -1,0 +1,211 @@
+{
+  "cases": {
+    "center_outside": {
+      "constraint": "out_of_box",
+      "decoded": [
+        "4",
+        "1"
+      ],
+      "epsilon": [
+        "0",
+        "0"
+      ],
+      "kl_to_unit_prior": "5.000000000",
+      "latent": [
+        "3",
+        "1"
+      ],
+      "mean": [
+        "3",
+        "1"
+      ],
+      "observation": [
+        "4",
+        "1"
+      ],
+      "sigma": [
+        "1",
+        "1"
+      ],
+      "sse": "0"
+    },
+    "inside_approx": {
+      "constraint": "pass",
+      "decoded": [
+        "3",
+        "1"
+      ],
+      "epsilon": [
+        "-1",
+        "0"
+      ],
+      "kl_to_unit_prior": "5.000000000",
+      "latent": [
+        "2",
+        "1"
+      ],
+      "mean": [
+        "3",
+        "1"
+      ],
+      "observation": [
+        "4",
+        "1"
+      ],
+      "sigma": [
+        "1",
+        "1"
+      ],
+      "sse": "1"
+    },
+    "inside_half": {
+      "constraint": "pass",
+      "decoded": [
+        "7/2",
+        "3/2"
+      ],
+      "epsilon": [
+        "-1",
+        "1/2"
+      ],
+      "kl_to_unit_prior": "5.000000000",
+      "latent": [
+        "2",
+        "3/2"
+      ],
+      "mean": [
+        "3",
+        "1"
+      ],
+      "observation": [
+        "4",
+        "1"
+      ],
+      "sigma": [
+        "1",
+        "1"
+      ],
+      "sse": "1/2"
+    },
+    "narrow_center": {
+      "constraint": "out_of_box",
+      "decoded": [
+        "4",
+        "1"
+      ],
+      "epsilon": [
+        "0",
+        "0"
+      ],
+      "kl_to_unit_prior": "5.636294361",
+      "latent": [
+        "3",
+        "1"
+      ],
+      "mean": [
+        "3",
+        "1"
+      ],
+      "observation": [
+        "4",
+        "1"
+      ],
+      "sigma": [
+        "1/2",
+        "1/2"
+      ],
+      "sse": "0"
+    },
+    "other_noise": {
+      "constraint": "out_of_box",
+      "decoded": [
+        "4",
+        "0"
+      ],
+      "epsilon": [
+        "1",
+        "-1"
+      ],
+      "kl_to_unit_prior": "5.000000000",
+      "latent": [
+        "4",
+        "0"
+      ],
+      "mean": [
+        "3",
+        "1"
+      ],
+      "observation": [
+        "4",
+        "1"
+      ],
+      "sigma": [
+        "1",
+        "1"
+      ],
+      "sse": "1"
+    },
+    "prior_center": {
+      "constraint": "pass",
+      "decoded": [
+        "0",
+        "0"
+      ],
+      "epsilon": [
+        "0",
+        "0"
+      ],
+      "kl_to_unit_prior": "0.000000000",
+      "latent": [
+        "0",
+        "0"
+      ],
+      "mean": [
+        "0",
+        "0"
+      ],
+      "observation": [
+        "0",
+        "0"
+      ],
+      "sigma": [
+        "1",
+        "1"
+      ],
+      "sse": "0"
+    },
+    "same_observation_hidden": {
+      "constraint": "unknown_mapping",
+      "decoded": [
+        "4",
+        "1"
+      ],
+      "epsilon": [
+        "0",
+        "0"
+      ],
+      "kl_to_unit_prior": "5.000000000",
+      "latent": [
+        "3",
+        "1"
+      ],
+      "mean": [
+        "3",
+        "1"
+      ],
+      "observation": [
+        "4",
+        "1"
+      ],
+      "sigma": [
+        "1",
+        "1"
+      ],
+      "sse": "0"
+    }
+  },
+  "epsilon": "fixed_probe_not_random_sample",
+  "lesson": "BF075",
+  "synthetic": true,
+  "trained": false
+}

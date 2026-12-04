@@ -1,0 +1,128 @@
+{
+  "address_bits": 20,
+  "regions": {
+    "sram": {
+      "start": "0x10000",
+      "size": {
+        "count": 8,
+        "unit": "KiB"
+      },
+      "phases": [
+        "early",
+        "later"
+      ]
+    },
+    "ddr": {
+      "start": "0x80000",
+      "size": {
+        "count": 512,
+        "unit": "KiB"
+      },
+      "phases": [
+        "later"
+      ]
+    }
+  },
+  "reserved": [
+    {
+      "region": "ddr",
+      "start": "0x82000",
+      "size": {
+        "count": 4,
+        "unit": "KiB"
+      }
+    }
+  ],
+  "loads": [
+    {
+      "name": "first",
+      "region": "sram",
+      "phase": "early",
+      "start": "0x10000",
+      "memory": {
+        "count": 2,
+        "unit": "KiB"
+      },
+      "file": {
+        "count": 1300,
+        "unit": "B"
+      },
+      "align": {
+        "count": 16,
+        "unit": "B"
+      }
+    },
+    {
+      "name": "payload",
+      "region": "ddr",
+      "phase": "later",
+      "start": "0x80000",
+      "memory": {
+        "count": 8,
+        "unit": "KiB"
+      },
+      "file": {
+        "count": 3,
+        "unit": "KiB"
+      },
+      "align": {
+        "count": 4,
+        "unit": "KiB"
+      }
+    },
+    {
+      "name": "companion",
+      "region": "ddr",
+      "phase": "later",
+      "start": "0x83000",
+      "memory": {
+        "count": 4,
+        "unit": "KiB"
+      },
+      "file": {
+        "count": 2048,
+        "unit": "B"
+      },
+      "align": {
+        "count": 4,
+        "unit": "KiB"
+      }
+    },
+    {
+      "name": "marker",
+      "region": "ddr",
+      "phase": "later",
+      "start": "0x82100",
+      "memory": {
+        "count": 0,
+        "unit": "KiB"
+      },
+      "file": {
+        "count": 0,
+        "unit": "B"
+      },
+      "align": {
+        "count": 1,
+        "unit": "B"
+      }
+    },
+    {
+      "name": "top",
+      "region": "ddr",
+      "phase": "later",
+      "start": "0xff000",
+      "memory": {
+        "count": 4,
+        "unit": "KiB"
+      },
+      "file": {
+        "count": 1,
+        "unit": "KiB"
+      },
+      "align": {
+        "count": 4,
+        "unit": "KiB"
+      }
+    }
+  ]
+}

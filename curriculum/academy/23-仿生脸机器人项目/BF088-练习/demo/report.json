@@ -1,0 +1,197 @@
+{
+  "cases": {
+    "bad_bytes": {
+      "blocked": [],
+      "code": 2,
+      "probes": 0,
+      "reads": 1,
+      "sends": 0,
+      "state": {
+        "state": "INVALID_RECORD"
+      }
+    },
+    "bad_json": {
+      "blocked": [],
+      "code": 2,
+      "probes": 0,
+      "reads": 1,
+      "sends": 0,
+      "state": {
+        "state": "INVALID_RECORD"
+      }
+    },
+    "boolean_value": {
+      "blocked": [],
+      "code": 2,
+      "probes": 0,
+      "reads": 1,
+      "sends": 0,
+      "state": {
+        "state": "INVALID_RECORD"
+      }
+    },
+    "default": {
+      "blocked": [],
+      "code": 0,
+      "probes": 0,
+      "reads": 1,
+      "sends": 0,
+      "state": {
+        "count": 3,
+        "span": 5,
+        "state": "PAPER_ONLY",
+        "values": [
+          0,
+          3,
+          1
+        ]
+      }
+    },
+    "duplicate_tick": {
+      "blocked": [],
+      "code": 2,
+      "probes": 0,
+      "reads": 1,
+      "sends": 0,
+      "state": {
+        "state": "INVALID_RECORD"
+      }
+    },
+    "explicit": {
+      "blocked": [],
+      "code": 0,
+      "probes": 0,
+      "reads": 1,
+      "sends": 0,
+      "state": {
+        "count": 3,
+        "span": 5,
+        "state": "PAPER_ONLY",
+        "values": [
+          0,
+          3,
+          1
+        ]
+      }
+    },
+    "extra_route_key": {
+      "blocked": [],
+      "code": 2,
+      "probes": 0,
+      "reads": 1,
+      "sends": 0,
+      "state": {
+        "state": "INVALID_RECORD"
+      }
+    },
+    "live_flag": {
+      "blocked": [],
+      "code": 2,
+      "probes": 0,
+      "reads": 0,
+      "sends": 0,
+      "state": {
+        "state": "REFUSED_ROUTE"
+      }
+    },
+    "mixed": {
+      "blocked": [],
+      "code": 2,
+      "probes": 0,
+      "reads": 0,
+      "sends": 0,
+      "state": {
+        "state": "REFUSED_ROUTE"
+      }
+    },
+    "path_override": {
+      "blocked": [],
+      "code": 2,
+      "probes": 0,
+      "reads": 0,
+      "sends": 0,
+      "state": {
+        "state": "REFUSED_ROUTE"
+      }
+    },
+    "read_error": {
+      "blocked": [],
+      "code": 2,
+      "probes": 0,
+      "reads": 1,
+      "sends": 0,
+      "state": {
+        "state": "READ_FAILED"
+      }
+    },
+    "wrong_schema": {
+      "blocked": [],
+      "code": 2,
+      "probes": 0,
+      "reads": 1,
+      "sends": 0,
+      "state": {
+        "state": "INVALID_RECORD"
+      }
+    },
+    "wrong_spelling": {
+      "blocked": [],
+      "code": 2,
+      "probes": 0,
+      "reads": 0,
+      "sends": 0,
+      "state": {
+        "state": "REFUSED_ROUTE"
+      }
+    }
+  },
+  "controlled_entry_opens": [
+    [
+      "fixture.json",
+      "rb"
+    ]
+  ],
+  "fixture_sha256": "6fc60df8e895981af8c56f784fffb918ad28686e5fe941e69e1898561f8e43a5",
+  "kind": "BF088-paper-v1",
+  "rejected_mutants": {
+    "probe": {
+      "blocked": [
+        "enumerate"
+      ],
+      "code": null,
+      "probes": 1,
+      "reads": 0,
+      "sends": 0,
+      "state": null
+    },
+    "swallowed_write": {
+      "blocked": [
+        "send"
+      ],
+      "code": 0,
+      "probes": 0,
+      "reads": 1,
+      "sends": 1,
+      "state": {
+        "count": 3,
+        "span": 5,
+        "state": "PAPER_ONLY",
+        "values": [
+          0,
+          3,
+          1
+        ]
+      }
+    },
+    "write": {
+      "blocked": [
+        "send"
+      ],
+      "code": null,
+      "probes": 0,
+      "reads": 0,
+      "sends": 1,
+      "state": null
+    }
+  }
+}

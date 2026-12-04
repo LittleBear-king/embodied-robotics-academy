@@ -1,0 +1,9 @@
+[
+ {"id":"old_valid","steps":["RS","RX","RY","RE","WB","WX","WY","WE"]},
+ {"id":"mixed_rejected","steps":["RS","RX","WB","WX","WY","WE","RY","RE"]},
+ {"id":"odd_start","steps":["WB","WX","RS","RX","RY","RE","WY","WE"]},
+ {"id":"new_valid","steps":["WB","WX","WY","WE","RS","RX","RY","RE"]},
+ {"id":"same_fields_but_interval_changed","steps":["RS","RX","RY","WB","WX","WY","WE","RE"]},
+ {"id":"successful_new_retry","steps":["RS","RX","WB","WX","WY","WE","RY","RE","RS","RX","RY","RE"]},
+ {"id":"guards","steps":["WE","WB","WB","WX","WE","WY","WE","RS","RX","RE","RY","RE"]}
+]

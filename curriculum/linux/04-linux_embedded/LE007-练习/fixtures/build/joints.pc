@@ -1,0 +1,5 @@
+Name: joints
+Description: Synthetic classroom metadata
+Version: 1.0
+Cflags: -I/lab/build/include
+X-Lab-Role: build

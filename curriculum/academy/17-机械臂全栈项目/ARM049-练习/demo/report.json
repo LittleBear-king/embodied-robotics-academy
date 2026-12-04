@@ -1,0 +1,385 @@
+{
+  "cards": {
+    "duplicate": {
+      "status": "duplicate"
+    },
+    "exact_linear": {
+      "fit_residuals": [
+        "0",
+        "0",
+        "0"
+      ],
+      "geometry_safe_range": "unclaimed",
+      "line": [
+        "0",
+        "1"
+      ],
+      "status": "synthetic_summary",
+      "validation": [
+        {
+          "param_box_radius": "1/5",
+          "prediction": "-1/2",
+          "residual": "0",
+          "x": "-1/2",
+          "zone": "inside_or_boundary"
+        },
+        {
+          "param_box_radius": "1/5",
+          "prediction": "1/2",
+          "residual": "0",
+          "x": "1/2",
+          "zone": "inside_or_boundary"
+        },
+        {
+          "param_box_radius": "1/2",
+          "prediction": "2",
+          "residual": "0",
+          "x": "2",
+          "zone": "outside"
+        }
+      ]
+    },
+    "hidden_curvature": {
+      "fit_residuals": [
+        "0",
+        "0",
+        "0"
+      ],
+      "geometry_safe_range": "unclaimed",
+      "line": [
+        "0",
+        "1"
+      ],
+      "status": "synthetic_summary",
+      "validation": [
+        {
+          "param_box_radius": "1/5",
+          "prediction": "-1/2",
+          "residual": "-3/8",
+          "x": "-1/2",
+          "zone": "inside_or_boundary"
+        },
+        {
+          "param_box_radius": "1/5",
+          "prediction": "1/2",
+          "residual": "3/8",
+          "x": "1/2",
+          "zone": "inside_or_boundary"
+        },
+        {
+          "param_box_radius": "1/2",
+          "prediction": "2",
+          "residual": "-6",
+          "x": "2",
+          "zone": "outside"
+        }
+      ]
+    },
+    "leakage": {
+      "status": "source_overlap"
+    },
+    "only_training_grid_validate": {
+      "fit_residuals": [
+        "0",
+        "0",
+        "0"
+      ],
+      "geometry_safe_range": "unclaimed",
+      "line": [
+        "0",
+        "1"
+      ],
+      "status": "synthetic_summary",
+      "validation": [
+        {
+          "param_box_radius": "3/10",
+          "prediction": "-1",
+          "residual": "0",
+          "x": "-1",
+          "zone": "inside_or_boundary"
+        },
+        {
+          "param_box_radius": "1/10",
+          "prediction": "0",
+          "residual": "0",
+          "x": "0",
+          "zone": "inside_or_boundary"
+        },
+        {
+          "param_box_radius": "3/10",
+          "prediction": "1",
+          "residual": "0",
+          "x": "1",
+          "zone": "inside_or_boundary"
+        }
+      ]
+    },
+    "reverse_curvature": {
+      "fit_residuals": [
+        "0",
+        "0",
+        "0"
+      ],
+      "geometry_safe_range": "unclaimed",
+      "line": [
+        "0",
+        "1"
+      ],
+      "status": "synthetic_summary",
+      "validation": [
+        {
+          "param_box_radius": "1/5",
+          "prediction": "-1/2",
+          "residual": "3/8",
+          "x": "-1/2",
+          "zone": "inside_or_boundary"
+        },
+        {
+          "param_box_radius": "1/5",
+          "prediction": "1/2",
+          "residual": "-3/8",
+          "x": "1/2",
+          "zone": "inside_or_boundary"
+        },
+        {
+          "param_box_radius": "1/2",
+          "prediction": "2",
+          "residual": "6",
+          "x": "2",
+          "zone": "outside"
+        }
+      ]
+    },
+    "shifted_training": {
+      "fit_residuals": [
+        "0",
+        "0",
+        "0"
+      ],
+      "geometry_safe_range": "unclaimed",
+      "line": [
+        "1",
+        "1"
+      ],
+      "status": "synthetic_summary",
+      "validation": [
+        {
+          "param_box_radius": "1/5",
+          "prediction": "1/2",
+          "residual": "1",
+          "x": "-1/2",
+          "zone": "inside_or_boundary"
+        },
+        {
+          "param_box_radius": "1/5",
+          "prediction": "3/2",
+          "residual": "1",
+          "x": "1/2",
+          "zone": "inside_or_boundary"
+        },
+        {
+          "param_box_radius": "1/2",
+          "prediction": "3",
+          "residual": "1",
+          "x": "2",
+          "zone": "outside"
+        }
+      ]
+    },
+    "unidentifiable": {
+      "status": "fit_unidentifiable"
+    }
+  },
+  "grid": {
+    "-2|-1": {
+      "param_box_radius": "3/10",
+      "prediction": "-1",
+      "residual": "0",
+      "x": "-1",
+      "zone": "inside_or_boundary"
+    },
+    "-2|-1/2": {
+      "param_box_radius": "1/5",
+      "prediction": "-1/2",
+      "residual": "3/4",
+      "x": "-1/2",
+      "zone": "inside_or_boundary"
+    },
+    "-2|-2": {
+      "param_box_radius": "1/2",
+      "prediction": "-2",
+      "residual": "-12",
+      "x": "-2",
+      "zone": "outside"
+    },
+    "-2|-3/2": {
+      "param_box_radius": "2/5",
+      "prediction": "-3/2",
+      "residual": "-15/4",
+      "x": "-3/2",
+      "zone": "outside"
+    },
+    "-2|0": {
+      "param_box_radius": "1/10",
+      "prediction": "0",
+      "residual": "0",
+      "x": "0",
+      "zone": "inside_or_boundary"
+    },
+    "-2|1": {
+      "param_box_radius": "3/10",
+      "prediction": "1",
+      "residual": "0",
+      "x": "1",
+      "zone": "inside_or_boundary"
+    },
+    "-2|1/2": {
+      "param_box_radius": "1/5",
+      "prediction": "1/2",
+      "residual": "-3/4",
+      "x": "1/2",
+      "zone": "inside_or_boundary"
+    },
+    "-2|2": {
+      "param_box_radius": "1/2",
+      "prediction": "2",
+      "residual": "12",
+      "x": "2",
+      "zone": "outside"
+    },
+    "-2|3/2": {
+      "param_box_radius": "2/5",
+      "prediction": "3/2",
+      "residual": "15/4",
+      "x": "3/2",
+      "zone": "outside"
+    },
+    "0|-1": {
+      "param_box_radius": "3/10",
+      "prediction": "-1",
+      "residual": "0",
+      "x": "-1",
+      "zone": "inside_or_boundary"
+    },
+    "0|-1/2": {
+      "param_box_radius": "1/5",
+      "prediction": "-1/2",
+      "residual": "0",
+      "x": "-1/2",
+      "zone": "inside_or_boundary"
+    },
+    "0|-2": {
+      "param_box_radius": "1/2",
+      "prediction": "-2",
+      "residual": "0",
+      "x": "-2",
+      "zone": "outside"
+    },
+    "0|-3/2": {
+      "param_box_radius": "2/5",
+      "prediction": "-3/2",
+      "residual": "0",
+      "x": "-3/2",
+      "zone": "outside"
+    },
+    "0|0": {
+      "param_box_radius": "1/10",
+      "prediction": "0",
+      "residual": "0",
+      "x": "0",
+      "zone": "inside_or_boundary"
+    },
+    "0|1": {
+      "param_box_radius": "3/10",
+      "prediction": "1",
+      "residual": "0",
+      "x": "1",
+      "zone": "inside_or_boundary"
+    },
+    "0|1/2": {
+      "param_box_radius": "1/5",
+      "prediction": "1/2",
+      "residual": "0",
+      "x": "1/2",
+      "zone": "inside_or_boundary"
+    },
+    "0|2": {
+      "param_box_radius": "1/2",
+      "prediction": "2",
+      "residual": "0",
+      "x": "2",
+      "zone": "outside"
+    },
+    "0|3/2": {
+      "param_box_radius": "2/5",
+      "prediction": "3/2",
+      "residual": "0",
+      "x": "3/2",
+      "zone": "outside"
+    },
+    "2|-1": {
+      "param_box_radius": "3/10",
+      "prediction": "-1",
+      "residual": "0",
+      "x": "-1",
+      "zone": "inside_or_boundary"
+    },
+    "2|-1/2": {
+      "param_box_radius": "1/5",
+      "prediction": "-1/2",
+      "residual": "-3/4",
+      "x": "-1/2",
+      "zone": "inside_or_boundary"
+    },
+    "2|-2": {
+      "param_box_radius": "1/2",
+      "prediction": "-2",
+      "residual": "12",
+      "x": "-2",
+      "zone": "outside"
+    },
+    "2|-3/2": {
+      "param_box_radius": "2/5",
+      "prediction": "-3/2",
+      "residual": "15/4",
+      "x": "-3/2",
+      "zone": "outside"
+    },
+    "2|0": {
+      "param_box_radius": "1/10",
+      "prediction": "0",
+      "residual": "0",
+      "x": "0",
+      "zone": "inside_or_boundary"
+    },
+    "2|1": {
+      "param_box_radius": "3/10",
+      "prediction": "1",
+      "residual": "0",
+      "x": "1",
+      "zone": "inside_or_boundary"
+    },
+    "2|1/2": {
+      "param_box_radius": "1/5",
+      "prediction": "1/2",
+      "residual": "3/4",
+      "x": "1/2",
+      "zone": "inside_or_boundary"
+    },
+    "2|2": {
+      "param_box_radius": "1/2",
+      "prediction": "2",
+      "residual": "-12",
+      "x": "2",
+      "zone": "outside"
+    },
+    "2|3/2": {
+      "param_box_radius": "2/5",
+      "prediction": "3/2",
+      "residual": "-15/4",
+      "x": "3/2",
+      "zone": "outside"
+    }
+  },
+  "scope": "synthetic-only"
+}

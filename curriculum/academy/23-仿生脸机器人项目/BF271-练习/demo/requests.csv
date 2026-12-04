@@ -1,0 +1,8 @@
+case,api,seq,aperture,rounding,fields
+neutral,mouth-v1,0,0,0,"aperture,api,rounding,seq"
+articulated,mouth-v1,1,2,3,"aperture,api,rounding,seq"
+wrong_version,other,2,1,1,"aperture,api,rounding,seq"
+driver_id_leak,mouth-v1,2,1,1,"aperture,api,rounding,seq,servo_id"
+invalid_relation,mouth-v1,2,4,4,"aperture,api,rounding,seq"
+replayed_goal,mouth-v1,1,1,1,"aperture,api,rounding,seq"
+return,mouth-v1,2,0,1,"aperture,api,rounding,seq"

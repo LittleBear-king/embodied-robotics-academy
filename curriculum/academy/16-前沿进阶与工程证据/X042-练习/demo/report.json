@@ -1,0 +1,118 @@
+{
+  "cells": {
+    "a0c0": "7",
+    "a0c1": "9/2",
+    "a1c0": "5",
+    "a1c1": "19/4"
+  },
+  "complete": {
+    "observed_c0": "-2",
+    "observed_pairs": 4,
+    "planned_c0_band": [
+      "-2",
+      "-2"
+    ],
+    "rows": {
+      "K": {
+        "appearance_c0": -4,
+        "appearance_c1": -1,
+        "interaction": 3,
+        "status": "eligible"
+      },
+      "L": {
+        "appearance_c0": -2,
+        "appearance_c1": 0,
+        "interaction": 2,
+        "status": "eligible"
+      },
+      "M": {
+        "appearance_c0": -1,
+        "appearance_c1": 1,
+        "interaction": 2,
+        "status": "eligible"
+      },
+      "N": {
+        "appearance_c0": -1,
+        "appearance_c1": 1,
+        "interaction": 2,
+        "status": "eligible"
+      }
+    }
+  },
+  "confounded_m": {
+    "observed_c0": "-7/3",
+    "observed_pairs": 3,
+    "planned_c0_band": [
+      "-13/4",
+      "-3/4"
+    ],
+    "rows": {
+      "K": {
+        "appearance_c0": -4,
+        "appearance_c1": -1,
+        "interaction": 3,
+        "status": "eligible"
+      },
+      "L": {
+        "appearance_c0": -2,
+        "appearance_c1": 0,
+        "interaction": 2,
+        "status": "eligible"
+      },
+      "M": {
+        "appearance_c0": null,
+        "appearance_c1": 1,
+        "interaction": null,
+        "status": "different_light"
+      },
+      "N": {
+        "appearance_c0": -1,
+        "appearance_c1": 1,
+        "interaction": 2,
+        "status": "eligible"
+      }
+    }
+  },
+  "missing_m": {
+    "observed_c0": "-7/3",
+    "observed_pairs": 3,
+    "planned_c0_band": [
+      "-13/4",
+      "-3/4"
+    ],
+    "rows": {
+      "K": {
+        "appearance_c0": -4,
+        "appearance_c1": -1,
+        "interaction": 3,
+        "status": "eligible"
+      },
+      "L": {
+        "appearance_c0": -2,
+        "appearance_c1": 0,
+        "interaction": 2,
+        "status": "eligible"
+      },
+      "M": {
+        "appearance_c0": null,
+        "appearance_c1": 1,
+        "interaction": null,
+        "status": "missing_score"
+      },
+      "N": {
+        "appearance_c0": -1,
+        "appearance_c1": 1,
+        "interaction": 2,
+        "status": "eligible"
+      }
+    }
+  },
+  "summary": {
+    "appearance_c0": "-2",
+    "appearance_c1": "1/4",
+    "both_vs_base": "-9/4",
+    "contact_a0": "-5/2",
+    "contact_a1": "-1/4",
+    "interaction": "9/4"
+  }
+}

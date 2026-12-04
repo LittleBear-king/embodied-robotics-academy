@@ -1,0 +1,2 @@
+LT first=1 after-A=1 residual=BC drained=EAGAIN refill=D close=EOF
+ET first=1 after-A=0 residual=BC drained=EAGAIN refill=D close=EOF

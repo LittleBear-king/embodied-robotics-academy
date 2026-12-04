@@ -1,0 +1,8 @@
+[
+ {"id":"wide","source":0,"start":1,"wait":4,"seal":2,"deadline":8,"route":"thread"},
+ {"id":"tight","source":0,"start":1,"wait":5,"seal":2,"deadline":7,"route":"thread"},
+ {"id":"atomic","source":0,"start":1,"wait":4,"seal":2,"deadline":8,"route":"bh"},
+ {"id":"zero_estimate","source":4,"start":5,"wait":0,"seal":2,"deadline":7,"route":"bh"},
+ {"id":"direct","source":4,"start":5,"wait":null,"seal":2,"deadline":7,"route":"bh"},
+ {"id":"unknown","source":0,"start":null,"wait":4,"seal":2,"deadline":8,"route":"thread"}
+]

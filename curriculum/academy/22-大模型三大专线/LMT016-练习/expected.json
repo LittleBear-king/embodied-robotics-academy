@@ -1,0 +1,491 @@
+{
+  "5": {
+    "threshold": 5,
+    "totals": [
+      18,
+      17
+    ],
+    "groups": {
+      "en": {
+        "before": 4,
+        "after": 4,
+        "share_before": "2/9",
+        "share_after": "4/17",
+        "retention": "1",
+        "share_before_wilson": [
+          0.090009,
+          0.452146
+        ],
+        "share_after_wilson": [
+          0.09555,
+          0.472618
+        ],
+        "retention_wilson": [
+          0.510109,
+          1
+        ]
+      },
+      "mixed": {
+        "before": 1,
+        "after": 1,
+        "share_before": "1/18",
+        "share_after": "1/17",
+        "retention": "1",
+        "share_before_wilson": [
+          0.009875,
+          0.257573
+        ],
+        "share_after_wilson": [
+          0.01046,
+          0.26982
+        ],
+        "retention_wilson": [
+          0.206549,
+          1
+        ]
+      },
+      "other": {
+        "before": 4,
+        "after": 3,
+        "share_before": "2/9",
+        "share_after": "3/17",
+        "retention": "3/4",
+        "share_before_wilson": [
+          0.090009,
+          0.452146
+        ],
+        "share_after_wilson": [
+          0.061911,
+          0.410295
+        ],
+        "retention_wilson": [
+          0.300642,
+          0.954413
+        ]
+      },
+      "unknown": {
+        "before": 1,
+        "after": 1,
+        "share_before": "1/18",
+        "share_after": "1/17",
+        "retention": "1",
+        "share_before_wilson": [
+          0.009875,
+          0.257573
+        ],
+        "share_after_wilson": [
+          0.01046,
+          0.26982
+        ],
+        "retention_wilson": [
+          0.206549,
+          1
+        ]
+      },
+      "zh": {
+        "before": 8,
+        "after": 8,
+        "share_before": "4/9",
+        "share_after": "8/17",
+        "retention": "1",
+        "share_before_wilson": [
+          0.245595,
+          0.662836
+        ],
+        "share_after_wilson": [
+          0.261651,
+          0.690368
+        ],
+        "retention_wilson": [
+          0.675592,
+          1
+        ]
+      }
+    },
+    "strata": {
+      "report/en": [
+        4,
+        4
+      ],
+      "report/zh": [
+        8,
+        8
+      ],
+      "short/mixed": [
+        1,
+        1
+      ],
+      "short/other": [
+        4,
+        3
+      ],
+      "short/unknown": [
+        1,
+        1
+      ]
+    }
+  },
+  "6": {
+    "threshold": 6,
+    "totals": [
+      18,
+      12
+    ],
+    "groups": {
+      "en": {
+        "before": 4,
+        "after": 3,
+        "share_before": "2/9",
+        "share_after": "1/4",
+        "retention": "3/4",
+        "share_before_wilson": [
+          0.090009,
+          0.452146
+        ],
+        "share_after_wilson": [
+          0.088942,
+          0.532305
+        ],
+        "retention_wilson": [
+          0.300642,
+          0.954413
+        ]
+      },
+      "mixed": {
+        "before": 1,
+        "after": 0,
+        "share_before": "1/18",
+        "share_after": "0",
+        "retention": "0",
+        "share_before_wilson": [
+          0.009875,
+          0.257573
+        ],
+        "share_after_wilson": [
+          0.0,
+          0.242494
+        ],
+        "retention_wilson": [
+          0,
+          0.793451
+        ]
+      },
+      "other": {
+        "before": 4,
+        "after": 1,
+        "share_before": "2/9",
+        "share_after": "1/12",
+        "retention": "1/4",
+        "share_before_wilson": [
+          0.090009,
+          0.452146
+        ],
+        "share_after_wilson": [
+          0.014865,
+          0.35388
+        ],
+        "retention_wilson": [
+          0.045587,
+          0.699358
+        ]
+      },
+      "unknown": {
+        "before": 1,
+        "after": 1,
+        "share_before": "1/18",
+        "share_after": "1/12",
+        "retention": "1",
+        "share_before_wilson": [
+          0.009875,
+          0.257573
+        ],
+        "share_after_wilson": [
+          0.014865,
+          0.35388
+        ],
+        "retention_wilson": [
+          0.206549,
+          1
+        ]
+      },
+      "zh": {
+        "before": 8,
+        "after": 7,
+        "share_before": "4/9",
+        "share_after": "7/12",
+        "retention": "7/8",
+        "share_before_wilson": [
+          0.245595,
+          0.662836
+        ],
+        "share_after_wilson": [
+          0.319511,
+          0.80674
+        ],
+        "retention_wilson": [
+          0.529112,
+          0.977583
+        ]
+      }
+    },
+    "strata": {
+      "report/en": [
+        4,
+        3
+      ],
+      "report/zh": [
+        8,
+        7
+      ],
+      "short/mixed": [
+        1,
+        0
+      ],
+      "short/other": [
+        4,
+        1
+      ],
+      "short/unknown": [
+        1,
+        1
+      ]
+    }
+  },
+  "7": {
+    "threshold": 7,
+    "totals": [
+      18,
+      8
+    ],
+    "groups": {
+      "en": {
+        "before": 4,
+        "after": 2,
+        "share_before": "2/9",
+        "share_after": "1/4",
+        "retention": "1/2",
+        "share_before_wilson": [
+          0.090009,
+          0.452146
+        ],
+        "share_after_wilson": [
+          0.071479,
+          0.590725
+        ],
+        "retention_wilson": [
+          0.150039,
+          0.849961
+        ]
+      },
+      "mixed": {
+        "before": 1,
+        "after": 0,
+        "share_before": "1/18",
+        "share_after": "0",
+        "retention": "0",
+        "share_before_wilson": [
+          0.009875,
+          0.257573
+        ],
+        "share_after_wilson": [
+          0,
+          0.324408
+        ],
+        "retention_wilson": [
+          0,
+          0.793451
+        ]
+      },
+      "other": {
+        "before": 4,
+        "after": 0,
+        "share_before": "2/9",
+        "share_after": "0",
+        "retention": "0",
+        "share_before_wilson": [
+          0.090009,
+          0.452146
+        ],
+        "share_after_wilson": [
+          0,
+          0.324408
+        ],
+        "retention_wilson": [
+          0,
+          0.489891
+        ]
+      },
+      "unknown": {
+        "before": 1,
+        "after": 1,
+        "share_before": "1/18",
+        "share_after": "1/8",
+        "retention": "1",
+        "share_before_wilson": [
+          0.009875,
+          0.257573
+        ],
+        "share_after_wilson": [
+          0.022417,
+          0.470888
+        ],
+        "retention_wilson": [
+          0.206549,
+          1
+        ]
+      },
+      "zh": {
+        "before": 8,
+        "after": 5,
+        "share_before": "4/9",
+        "share_after": "5/8",
+        "retention": "5/8",
+        "share_before_wilson": [
+          0.245595,
+          0.662836
+        ],
+        "share_after_wilson": [
+          0.305742,
+          0.863156
+        ],
+        "retention_wilson": [
+          0.305742,
+          0.863156
+        ]
+      }
+    },
+    "strata": {
+      "report/en": [
+        4,
+        2
+      ],
+      "report/zh": [
+        8,
+        5
+      ],
+      "short/mixed": [
+        1,
+        0
+      ],
+      "short/other": [
+        4,
+        0
+      ],
+      "short/unknown": [
+        1,
+        1
+      ]
+    }
+  },
+  "10": {
+    "threshold": 10,
+    "totals": [
+      18,
+      0
+    ],
+    "groups": {
+      "en": {
+        "before": 4,
+        "after": 0,
+        "share_before": "2/9",
+        "share_after": null,
+        "retention": "0",
+        "share_before_wilson": [
+          0.090009,
+          0.452146
+        ],
+        "share_after_wilson": null,
+        "retention_wilson": [
+          0,
+          0.489891
+        ]
+      },
+      "mixed": {
+        "before": 1,
+        "after": 0,
+        "share_before": "1/18",
+        "share_after": null,
+        "retention": "0",
+        "share_before_wilson": [
+          0.009875,
+          0.257573
+        ],
+        "share_after_wilson": null,
+        "retention_wilson": [
+          0,
+          0.793451
+        ]
+      },
+      "other": {
+        "before": 4,
+        "after": 0,
+        "share_before": "2/9",
+        "share_after": null,
+        "retention": "0",
+        "share_before_wilson": [
+          0.090009,
+          0.452146
+        ],
+        "share_after_wilson": null,
+        "retention_wilson": [
+          0,
+          0.489891
+        ]
+      },
+      "unknown": {
+        "before": 1,
+        "after": 0,
+        "share_before": "1/18",
+        "share_after": null,
+        "retention": "0",
+        "share_before_wilson": [
+          0.009875,
+          0.257573
+        ],
+        "share_after_wilson": null,
+        "retention_wilson": [
+          0,
+          0.793451
+        ]
+      },
+      "zh": {
+        "before": 8,
+        "after": 0,
+        "share_before": "4/9",
+        "share_after": null,
+        "retention": "0",
+        "share_before_wilson": [
+          0.245595,
+          0.662836
+        ],
+        "share_after_wilson": null,
+        "retention_wilson": [
+          0,
+          0.324408
+        ]
+      }
+    },
+    "strata": {
+      "report/en": [
+        4,
+        0
+      ],
+      "report/zh": [
+        8,
+        0
+      ],
+      "short/mixed": [
+        1,
+        0
+      ],
+      "short/other": [
+        4,
+        0
+      ],
+      "short/unknown": [
+        1,
+        0
+      ]
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "cases": {
+    "bad_raw": {
+      "encoder": {
+        "state": "RAW_CONTRACT_REJECT"
+      },
+      "geometry": {
+        "cross": 0,
+        "dot": 16,
+        "state": "PAPER_MECHANICAL_ZERO"
+      }
+    },
+    "exact_half_turn": {
+      "encoder": {
+        "state": "HALF_TURN_AMBIGUITY"
+      },
+      "geometry": {
+        "cross": 0,
+        "dot": 16,
+        "state": "PAPER_MECHANICAL_ZERO"
+      }
+    },
+    "geometry_without_encoder": {
+      "encoder": {
+        "state": "ENCODER_UNPROVEN"
+      },
+      "geometry": {
+        "cross": 0,
+        "dot": 16,
+        "state": "PAPER_MECHANICAL_ZERO"
+      }
+    },
+    "mirrored_key": {
+      "encoder": {
+        "state": "BLOCKED_BY_GEOMETRY"
+      },
+      "geometry": {
+        "state": "REFERENCE_REJECT"
+      }
+    },
+    "missing_key": {
+      "encoder": {
+        "state": "BLOCKED_BY_GEOMETRY"
+      },
+      "geometry": {
+        "state": "DATUM_OBSERVATION_UNKNOWN"
+      }
+    },
+    "no_path_bound": {
+      "encoder": {
+        "state": "BRANCH_UNPROVEN"
+      },
+      "geometry": {
+        "cross": 0,
+        "dot": 16,
+        "state": "PAPER_MECHANICAL_ZERO"
+      }
+    },
+    "normal_wrap": {
+      "encoder": {
+        "mechanical_signed_counts": 12,
+        "raw_query": 6,
+        "raw_zero": 4090,
+        "residue": 12,
+        "state": "PAPER_MAPPED"
+      },
+      "geometry": {
+        "cross": 0,
+        "dot": 16,
+        "state": "PAPER_MECHANICAL_ZERO"
+      }
+    },
+    "old_encoder": {
+      "encoder": {
+        "state": "ENCODER_IDENTITY_REJECT"
+      },
+      "geometry": {
+        "cross": 0,
+        "dot": 16,
+        "state": "PAPER_MECHANICAL_ZERO"
+      }
+    },
+    "old_geometry": {
+      "encoder": {
+        "state": "BLOCKED_BY_GEOMETRY"
+      },
+      "geometry": {
+        "state": "DATUM_IDENTITY_REJECT"
+      }
+    },
+    "opposite_axis": {
+      "encoder": {
+        "state": "BLOCKED_BY_GEOMETRY"
+      },
+      "geometry": {
+        "state": "REFERENCE_REJECT"
+      }
+    },
+    "outside_plane_same_projection": {
+      "encoder": {
+        "state": "BLOCKED_BY_GEOMETRY"
+      },
+      "geometry": {
+        "state": "OUTSIDE_WITNESS_PLANE"
+      }
+    },
+    "quarter_turn": {
+      "encoder": {
+        "state": "BLOCKED_BY_GEOMETRY"
+      },
+      "geometry": {
+        "cross": 16,
+        "dot": 0,
+        "state": "DIRECTION_REJECT"
+      }
+    },
+    "reverse_encoder_direction": {
+      "encoder": {
+        "mechanical_signed_counts": -12,
+        "raw_query": 6,
+        "raw_zero": 4090,
+        "residue": 12,
+        "state": "PAPER_MAPPED"
+      },
+      "geometry": {
+        "cross": 0,
+        "dot": 16,
+        "state": "PAPER_MECHANICAL_ZERO"
+      }
+    },
+    "sign_missing": {
+      "encoder": {
+        "state": "ENCODER_SIGN_UNPROVEN"
+      },
+      "geometry": {
+        "cross": 0,
+        "dot": 16,
+        "state": "PAPER_MECHANICAL_ZERO"
+      }
+    },
+    "tempting_raw_zero_wrong_geometry": {
+      "encoder": {
+        "state": "BLOCKED_BY_GEOMETRY"
+      },
+      "geometry": {
+        "cross": 0,
+        "dot": -16,
+        "state": "OPPOSITE_RAY"
+      }
+    },
+    "wrong_length": {
+      "encoder": {
+        "state": "BLOCKED_BY_GEOMETRY"
+      },
+      "geometry": {
+        "state": "WITNESS_LENGTH_REJECT"
+      }
+    }
+  },
+  "contract": "ARM012-paper-v1",
+  "hardware": "NOT_RUN"
+}

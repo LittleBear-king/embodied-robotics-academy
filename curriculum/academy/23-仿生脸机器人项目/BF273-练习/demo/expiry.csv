@@ -1,0 +1,9 @@
+case,index,effective_tick,observed_tick,holder,token
+overlap,4,3,3,speech,1
+overlap,7,5,5,expression,2
+handoff,6,5,7,speech,2
+gap,2,5,11,expression,1
+same_tick_reversed,2,2,2,expression,1
+wrong_release,3,3,3,speech,1
+duplicate_request,2,2,2,speech,1
+regression,3,7,7,speech,1

@@ -1,0 +1,6 @@
+name,schema,domain,reply_epoch,reply_tick,value,target_tick,close,status,output
+wrong_version,v0,paper-slot-v1,2,4,0,4,1,contract_mismatch,
+wrong_tick,mouth-intent-v1,paper-slot-v1,2,3,0,4,1,stale_identity,
+closure_breach,mouth-intent-v1,paper-slot-v1,2,4,1,4,1,value_rejected,
+dtype_breach,mouth-intent-v1,paper-slot-v1,2,5,True,5,0,value_rejected,
+range_breach,mouth-intent-v1,paper-slot-v1,2,5,4,5,0,value_rejected,

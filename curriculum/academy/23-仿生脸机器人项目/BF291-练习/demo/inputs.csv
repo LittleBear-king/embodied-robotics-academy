@@ -1,0 +1,7 @@
+case,pose,light,x,y
+front_bright,0,2,1,2
+front_dim,0,1,1,2
+turn_bright,1,2,1,2
+turn_dim,1,1,1,2
+mirror_probe,1,1,-1,3
+zero_probe,0,2,0,0

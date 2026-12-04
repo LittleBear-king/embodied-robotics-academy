@@ -1,0 +1,14 @@
+{
+ "schema":"rb4.v1","units":["rad","rad/s","rad"],
+ "cases":[
+  ["idle",[0.5,0],[0,0],[0.6,0.1],"ACCEPT"],
+  ["bad_state",[1.05,0],[0,0],[0.5,0.1],"REJECT_STATE"],
+  ["target_single",[0.5,0],[0,0],[0.5,-0.6],"REJECT_TARGET"],
+  ["target_pair",[0.5,0],[0,0],[1,0.3],"REJECT_TARGET"],
+  ["brake_upper",[0.95,0],[0.4,0],[0.6,0],"REJECT_STOP"],
+  ["brake_lower",[0.05,0],[-0.4,0],[0.6,0],"REJECT_STOP"],
+  ["brake_pair",[0.8,0.35],[0.3,0.3],[0.65,0.25],"REJECT_STOP"],
+  ["slow_approach",[0.95,0],[0.1,0],[0.6,0],"ACCEPT"],
+  ["retreat",[0.95,0],[-0.4,0],[0.6,0],"ACCEPT"]
+ ]
+}

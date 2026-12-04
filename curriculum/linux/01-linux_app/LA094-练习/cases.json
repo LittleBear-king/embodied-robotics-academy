@@ -1,0 +1,5 @@
+{
+ "capacity":2,
+ "events":[["add","a"],["add","b"],["add","c"],["take"],["take"]],
+ "modes":["reject-new","silent-replace"]
+}

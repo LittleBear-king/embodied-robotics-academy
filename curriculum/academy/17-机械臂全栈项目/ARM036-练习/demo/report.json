@@ -1,0 +1,1257 @@
+{
+  "cards": {
+    "all_high": {
+      "extrema": [
+        -6,
+        6
+      ],
+      "mean": "0",
+      "peak": 6,
+      "proxy_end": "135/4",
+      "proxy_max": "135/4",
+      "real_thermal": "unverified",
+      "rms_squared": "36",
+      "square_time": 144,
+      "status": "arithmetic_only"
+    },
+    "alternating": {
+      "extrema": [
+        -6,
+        6
+      ],
+      "mean": "0",
+      "peak": 6,
+      "proxy_end": "45/4",
+      "proxy_max": "45/2",
+      "real_thermal": "unverified",
+      "rms_squared": "18",
+      "square_time": 72,
+      "status": "arithmetic_only"
+    },
+    "cluster": {
+      "extrema": [
+        -6,
+        6
+      ],
+      "mean": "0",
+      "peak": 6,
+      "proxy_end": "27/4",
+      "proxy_max": "27",
+      "real_thermal": "unverified",
+      "rms_squared": "18",
+      "square_time": 72,
+      "status": "arithmetic_only"
+    },
+    "gap_end": {
+      "status": "gap"
+    },
+    "gap_middle": {
+      "status": "gap"
+    },
+    "invalid": {
+      "status": "invalid_interval"
+    },
+    "negative_only": {
+      "extrema": [
+        -3,
+        -3
+      ],
+      "mean": "-3",
+      "peak": 3,
+      "proxy_end": "135/16",
+      "proxy_max": "135/16",
+      "real_thermal": "unverified",
+      "rms_squared": "9",
+      "square_time": 36,
+      "status": "arithmetic_only"
+    },
+    "not_idle": {
+      "extrema": [
+        2,
+        6
+      ],
+      "mean": "4",
+      "peak": 6,
+      "proxy_end": "39/4",
+      "proxy_max": "27",
+      "real_thermal": "unverified",
+      "rms_squared": "20",
+      "square_time": 80,
+      "status": "arithmetic_only"
+    },
+    "outside": {
+      "status": "outside_window"
+    },
+    "overlap": {
+      "status": "overlap_or_order"
+    },
+    "steady_low": {
+      "extrema": [
+        3,
+        3
+      ],
+      "mean": "3",
+      "peak": 3,
+      "proxy_end": "135/16",
+      "proxy_max": "135/16",
+      "real_thermal": "unverified",
+      "rms_squared": "9",
+      "square_time": 36,
+      "status": "arithmetic_only"
+    },
+    "unknown": {
+      "status": "unknown_torque"
+    },
+    "zero": {
+      "extrema": [
+        0,
+        0
+      ],
+      "mean": "0",
+      "peak": 0,
+      "proxy_end": "0",
+      "proxy_max": "0",
+      "real_thermal": "unverified",
+      "rms_squared": "0",
+      "square_time": 0,
+      "status": "arithmetic_only"
+    }
+  },
+  "grid": {
+    "-3,-3,-3,-3": {
+      "extrema": [
+        -3,
+        -3
+      ],
+      "mean": "-3",
+      "peak": 3,
+      "proxy_end": "135/16",
+      "proxy_max": "135/16",
+      "real_thermal": "unverified",
+      "rms_squared": "9",
+      "square_time": 36,
+      "status": "arithmetic_only"
+    },
+    "-3,-3,-3,0": {
+      "extrema": [
+        -3,
+        0
+      ],
+      "mean": "-9/4",
+      "peak": 3,
+      "proxy_end": "63/16",
+      "proxy_max": "63/8",
+      "real_thermal": "unverified",
+      "rms_squared": "27/4",
+      "square_time": 27,
+      "status": "arithmetic_only"
+    },
+    "-3,-3,-3,2": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-7/4",
+      "peak": 3,
+      "proxy_end": "95/16",
+      "proxy_max": "63/8",
+      "real_thermal": "unverified",
+      "rms_squared": "31/4",
+      "square_time": 31,
+      "status": "arithmetic_only"
+    },
+    "-3,-3,0,-3": {
+      "extrema": [
+        -3,
+        0
+      ],
+      "mean": "-9/4",
+      "peak": 3,
+      "proxy_end": "99/16",
+      "proxy_max": "27/4",
+      "real_thermal": "unverified",
+      "rms_squared": "27/4",
+      "square_time": 27,
+      "status": "arithmetic_only"
+    },
+    "-3,-3,0,0": {
+      "extrema": [
+        -3,
+        0
+      ],
+      "mean": "-3/2",
+      "peak": 3,
+      "proxy_end": "27/16",
+      "proxy_max": "27/4",
+      "real_thermal": "unverified",
+      "rms_squared": "9/2",
+      "square_time": 18,
+      "status": "arithmetic_only"
+    },
+    "-3,-3,0,2": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1",
+      "peak": 3,
+      "proxy_end": "59/16",
+      "proxy_max": "27/4",
+      "real_thermal": "unverified",
+      "rms_squared": "11/2",
+      "square_time": 22,
+      "status": "arithmetic_only"
+    },
+    "-3,-3,2,-3": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-7/4",
+      "peak": 3,
+      "proxy_end": "115/16",
+      "proxy_max": "115/16",
+      "real_thermal": "unverified",
+      "rms_squared": "31/4",
+      "square_time": 31,
+      "status": "arithmetic_only"
+    },
+    "-3,-3,2,0": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1",
+      "peak": 3,
+      "proxy_end": "43/16",
+      "proxy_max": "27/4",
+      "real_thermal": "unverified",
+      "rms_squared": "11/2",
+      "square_time": 22,
+      "status": "arithmetic_only"
+    },
+    "-3,-3,2,2": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1/2",
+      "peak": 3,
+      "proxy_end": "75/16",
+      "proxy_max": "27/4",
+      "real_thermal": "unverified",
+      "rms_squared": "13/2",
+      "square_time": 26,
+      "status": "arithmetic_only"
+    },
+    "-3,0,-3,-3": {
+      "extrema": [
+        -3,
+        0
+      ],
+      "mean": "-9/4",
+      "peak": 3,
+      "proxy_end": "117/16",
+      "proxy_max": "117/16",
+      "real_thermal": "unverified",
+      "rms_squared": "27/4",
+      "square_time": 27,
+      "status": "arithmetic_only"
+    },
+    "-3,0,-3,0": {
+      "extrema": [
+        -3,
+        0
+      ],
+      "mean": "-3/2",
+      "peak": 3,
+      "proxy_end": "45/16",
+      "proxy_max": "45/8",
+      "real_thermal": "unverified",
+      "rms_squared": "9/2",
+      "square_time": 18,
+      "status": "arithmetic_only"
+    },
+    "-3,0,-3,2": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1",
+      "peak": 3,
+      "proxy_end": "77/16",
+      "proxy_max": "45/8",
+      "real_thermal": "unverified",
+      "rms_squared": "11/2",
+      "square_time": 22,
+      "status": "arithmetic_only"
+    },
+    "-3,0,0,-3": {
+      "extrema": [
+        -3,
+        0
+      ],
+      "mean": "-3/2",
+      "peak": 3,
+      "proxy_end": "81/16",
+      "proxy_max": "81/16",
+      "real_thermal": "unverified",
+      "rms_squared": "9/2",
+      "square_time": 18,
+      "status": "arithmetic_only"
+    },
+    "-3,0,0,0": {
+      "extrema": [
+        -3,
+        0
+      ],
+      "mean": "-3/4",
+      "peak": 3,
+      "proxy_end": "9/16",
+      "proxy_max": "9/2",
+      "real_thermal": "unverified",
+      "rms_squared": "9/4",
+      "square_time": 9,
+      "status": "arithmetic_only"
+    },
+    "-3,0,0,2": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1/4",
+      "peak": 3,
+      "proxy_end": "41/16",
+      "proxy_max": "9/2",
+      "real_thermal": "unverified",
+      "rms_squared": "13/4",
+      "square_time": 13,
+      "status": "arithmetic_only"
+    },
+    "-3,0,2,-3": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1",
+      "peak": 3,
+      "proxy_end": "97/16",
+      "proxy_max": "97/16",
+      "real_thermal": "unverified",
+      "rms_squared": "11/2",
+      "square_time": 22,
+      "status": "arithmetic_only"
+    },
+    "-3,0,2,0": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1/4",
+      "peak": 3,
+      "proxy_end": "25/16",
+      "proxy_max": "9/2",
+      "real_thermal": "unverified",
+      "rms_squared": "13/4",
+      "square_time": 13,
+      "status": "arithmetic_only"
+    },
+    "-3,0,2,2": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "1/4",
+      "peak": 3,
+      "proxy_end": "57/16",
+      "proxy_max": "9/2",
+      "real_thermal": "unverified",
+      "rms_squared": "17/4",
+      "square_time": 17,
+      "status": "arithmetic_only"
+    },
+    "-3,2,-3,-3": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-7/4",
+      "peak": 3,
+      "proxy_end": "125/16",
+      "proxy_max": "125/16",
+      "real_thermal": "unverified",
+      "rms_squared": "31/4",
+      "square_time": 31,
+      "status": "arithmetic_only"
+    },
+    "-3,2,-3,0": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1",
+      "peak": 3,
+      "proxy_end": "53/16",
+      "proxy_max": "53/8",
+      "real_thermal": "unverified",
+      "rms_squared": "11/2",
+      "square_time": 22,
+      "status": "arithmetic_only"
+    },
+    "-3,2,-3,2": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1/2",
+      "peak": 3,
+      "proxy_end": "85/16",
+      "proxy_max": "53/8",
+      "real_thermal": "unverified",
+      "rms_squared": "13/2",
+      "square_time": 26,
+      "status": "arithmetic_only"
+    },
+    "-3,2,0,-3": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1",
+      "peak": 3,
+      "proxy_end": "89/16",
+      "proxy_max": "89/16",
+      "real_thermal": "unverified",
+      "rms_squared": "11/2",
+      "square_time": 22,
+      "status": "arithmetic_only"
+    },
+    "-3,2,0,0": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1/4",
+      "peak": 3,
+      "proxy_end": "17/16",
+      "proxy_max": "9/2",
+      "real_thermal": "unverified",
+      "rms_squared": "13/4",
+      "square_time": 13,
+      "status": "arithmetic_only"
+    },
+    "-3,2,0,2": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "1/4",
+      "peak": 3,
+      "proxy_end": "49/16",
+      "proxy_max": "9/2",
+      "real_thermal": "unverified",
+      "rms_squared": "17/4",
+      "square_time": 17,
+      "status": "arithmetic_only"
+    },
+    "-3,2,2,-3": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1/2",
+      "peak": 3,
+      "proxy_end": "105/16",
+      "proxy_max": "105/16",
+      "real_thermal": "unverified",
+      "rms_squared": "13/2",
+      "square_time": 26,
+      "status": "arithmetic_only"
+    },
+    "-3,2,2,0": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "1/4",
+      "peak": 3,
+      "proxy_end": "33/16",
+      "proxy_max": "9/2",
+      "real_thermal": "unverified",
+      "rms_squared": "17/4",
+      "square_time": 17,
+      "status": "arithmetic_only"
+    },
+    "-3,2,2,2": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "3/4",
+      "peak": 3,
+      "proxy_end": "65/16",
+      "proxy_max": "9/2",
+      "real_thermal": "unverified",
+      "rms_squared": "21/4",
+      "square_time": 21,
+      "status": "arithmetic_only"
+    },
+    "0,-3,-3,-3": {
+      "extrema": [
+        -3,
+        0
+      ],
+      "mean": "-9/4",
+      "peak": 3,
+      "proxy_end": "63/8",
+      "proxy_max": "63/8",
+      "real_thermal": "unverified",
+      "rms_squared": "27/4",
+      "square_time": 27,
+      "status": "arithmetic_only"
+    },
+    "0,-3,-3,0": {
+      "extrema": [
+        -3,
+        0
+      ],
+      "mean": "-3/2",
+      "peak": 3,
+      "proxy_end": "27/8",
+      "proxy_max": "27/4",
+      "real_thermal": "unverified",
+      "rms_squared": "9/2",
+      "square_time": 18,
+      "status": "arithmetic_only"
+    },
+    "0,-3,-3,2": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1",
+      "peak": 3,
+      "proxy_end": "43/8",
+      "proxy_max": "27/4",
+      "real_thermal": "unverified",
+      "rms_squared": "11/2",
+      "square_time": 22,
+      "status": "arithmetic_only"
+    },
+    "0,-3,0,-3": {
+      "extrema": [
+        -3,
+        0
+      ],
+      "mean": "-3/2",
+      "peak": 3,
+      "proxy_end": "45/8",
+      "proxy_max": "45/8",
+      "real_thermal": "unverified",
+      "rms_squared": "9/2",
+      "square_time": 18,
+      "status": "arithmetic_only"
+    },
+    "0,-3,0,0": {
+      "extrema": [
+        -3,
+        0
+      ],
+      "mean": "-3/4",
+      "peak": 3,
+      "proxy_end": "9/8",
+      "proxy_max": "9/2",
+      "real_thermal": "unverified",
+      "rms_squared": "9/4",
+      "square_time": 9,
+      "status": "arithmetic_only"
+    },
+    "0,-3,0,2": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1/4",
+      "peak": 3,
+      "proxy_end": "25/8",
+      "proxy_max": "9/2",
+      "real_thermal": "unverified",
+      "rms_squared": "13/4",
+      "square_time": 13,
+      "status": "arithmetic_only"
+    },
+    "0,-3,2,-3": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1",
+      "peak": 3,
+      "proxy_end": "53/8",
+      "proxy_max": "53/8",
+      "real_thermal": "unverified",
+      "rms_squared": "11/2",
+      "square_time": 22,
+      "status": "arithmetic_only"
+    },
+    "0,-3,2,0": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1/4",
+      "peak": 3,
+      "proxy_end": "17/8",
+      "proxy_max": "9/2",
+      "real_thermal": "unverified",
+      "rms_squared": "13/4",
+      "square_time": 13,
+      "status": "arithmetic_only"
+    },
+    "0,-3,2,2": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "1/4",
+      "peak": 3,
+      "proxy_end": "33/8",
+      "proxy_max": "9/2",
+      "real_thermal": "unverified",
+      "rms_squared": "17/4",
+      "square_time": 17,
+      "status": "arithmetic_only"
+    },
+    "0,0,-3,-3": {
+      "extrema": [
+        -3,
+        0
+      ],
+      "mean": "-3/2",
+      "peak": 3,
+      "proxy_end": "27/4",
+      "proxy_max": "27/4",
+      "real_thermal": "unverified",
+      "rms_squared": "9/2",
+      "square_time": 18,
+      "status": "arithmetic_only"
+    },
+    "0,0,-3,0": {
+      "extrema": [
+        -3,
+        0
+      ],
+      "mean": "-3/4",
+      "peak": 3,
+      "proxy_end": "9/4",
+      "proxy_max": "9/2",
+      "real_thermal": "unverified",
+      "rms_squared": "9/4",
+      "square_time": 9,
+      "status": "arithmetic_only"
+    },
+    "0,0,-3,2": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1/4",
+      "peak": 3,
+      "proxy_end": "17/4",
+      "proxy_max": "9/2",
+      "real_thermal": "unverified",
+      "rms_squared": "13/4",
+      "square_time": 13,
+      "status": "arithmetic_only"
+    },
+    "0,0,0,-3": {
+      "extrema": [
+        -3,
+        0
+      ],
+      "mean": "-3/4",
+      "peak": 3,
+      "proxy_end": "9/2",
+      "proxy_max": "9/2",
+      "real_thermal": "unverified",
+      "rms_squared": "9/4",
+      "square_time": 9,
+      "status": "arithmetic_only"
+    },
+    "0,0,0,0": {
+      "extrema": [
+        0,
+        0
+      ],
+      "mean": "0",
+      "peak": 0,
+      "proxy_end": "0",
+      "proxy_max": "0",
+      "real_thermal": "unverified",
+      "rms_squared": "0",
+      "square_time": 0,
+      "status": "arithmetic_only"
+    },
+    "0,0,0,2": {
+      "extrema": [
+        0,
+        2
+      ],
+      "mean": "1/2",
+      "peak": 2,
+      "proxy_end": "2",
+      "proxy_max": "2",
+      "real_thermal": "unverified",
+      "rms_squared": "1",
+      "square_time": 4,
+      "status": "arithmetic_only"
+    },
+    "0,0,2,-3": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1/4",
+      "peak": 3,
+      "proxy_end": "11/2",
+      "proxy_max": "11/2",
+      "real_thermal": "unverified",
+      "rms_squared": "13/4",
+      "square_time": 13,
+      "status": "arithmetic_only"
+    },
+    "0,0,2,0": {
+      "extrema": [
+        0,
+        2
+      ],
+      "mean": "1/2",
+      "peak": 2,
+      "proxy_end": "1",
+      "proxy_max": "2",
+      "real_thermal": "unverified",
+      "rms_squared": "1",
+      "square_time": 4,
+      "status": "arithmetic_only"
+    },
+    "0,0,2,2": {
+      "extrema": [
+        0,
+        2
+      ],
+      "mean": "1",
+      "peak": 2,
+      "proxy_end": "3",
+      "proxy_max": "3",
+      "real_thermal": "unverified",
+      "rms_squared": "2",
+      "square_time": 8,
+      "status": "arithmetic_only"
+    },
+    "0,2,-3,-3": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1",
+      "peak": 3,
+      "proxy_end": "29/4",
+      "proxy_max": "29/4",
+      "real_thermal": "unverified",
+      "rms_squared": "11/2",
+      "square_time": 22,
+      "status": "arithmetic_only"
+    },
+    "0,2,-3,0": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1/4",
+      "peak": 3,
+      "proxy_end": "11/4",
+      "proxy_max": "11/2",
+      "real_thermal": "unverified",
+      "rms_squared": "13/4",
+      "square_time": 13,
+      "status": "arithmetic_only"
+    },
+    "0,2,-3,2": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "1/4",
+      "peak": 3,
+      "proxy_end": "19/4",
+      "proxy_max": "11/2",
+      "real_thermal": "unverified",
+      "rms_squared": "17/4",
+      "square_time": 17,
+      "status": "arithmetic_only"
+    },
+    "0,2,0,-3": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1/4",
+      "peak": 3,
+      "proxy_end": "5",
+      "proxy_max": "5",
+      "real_thermal": "unverified",
+      "rms_squared": "13/4",
+      "square_time": 13,
+      "status": "arithmetic_only"
+    },
+    "0,2,0,0": {
+      "extrema": [
+        0,
+        2
+      ],
+      "mean": "1/2",
+      "peak": 2,
+      "proxy_end": "1/2",
+      "proxy_max": "2",
+      "real_thermal": "unverified",
+      "rms_squared": "1",
+      "square_time": 4,
+      "status": "arithmetic_only"
+    },
+    "0,2,0,2": {
+      "extrema": [
+        0,
+        2
+      ],
+      "mean": "1",
+      "peak": 2,
+      "proxy_end": "5/2",
+      "proxy_max": "5/2",
+      "real_thermal": "unverified",
+      "rms_squared": "2",
+      "square_time": 8,
+      "status": "arithmetic_only"
+    },
+    "0,2,2,-3": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "1/4",
+      "peak": 3,
+      "proxy_end": "6",
+      "proxy_max": "6",
+      "real_thermal": "unverified",
+      "rms_squared": "17/4",
+      "square_time": 17,
+      "status": "arithmetic_only"
+    },
+    "0,2,2,0": {
+      "extrema": [
+        0,
+        2
+      ],
+      "mean": "1",
+      "peak": 2,
+      "proxy_end": "3/2",
+      "proxy_max": "3",
+      "real_thermal": "unverified",
+      "rms_squared": "2",
+      "square_time": 8,
+      "status": "arithmetic_only"
+    },
+    "0,2,2,2": {
+      "extrema": [
+        0,
+        2
+      ],
+      "mean": "3/2",
+      "peak": 2,
+      "proxy_end": "7/2",
+      "proxy_max": "7/2",
+      "real_thermal": "unverified",
+      "rms_squared": "3",
+      "square_time": 12,
+      "status": "arithmetic_only"
+    },
+    "2,-3,-3,-3": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-7/4",
+      "peak": 3,
+      "proxy_end": "65/8",
+      "proxy_max": "65/8",
+      "real_thermal": "unverified",
+      "rms_squared": "31/4",
+      "square_time": 31,
+      "status": "arithmetic_only"
+    },
+    "2,-3,-3,0": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1",
+      "peak": 3,
+      "proxy_end": "29/8",
+      "proxy_max": "29/4",
+      "real_thermal": "unverified",
+      "rms_squared": "11/2",
+      "square_time": 22,
+      "status": "arithmetic_only"
+    },
+    "2,-3,-3,2": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1/2",
+      "peak": 3,
+      "proxy_end": "45/8",
+      "proxy_max": "29/4",
+      "real_thermal": "unverified",
+      "rms_squared": "13/2",
+      "square_time": 26,
+      "status": "arithmetic_only"
+    },
+    "2,-3,0,-3": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1",
+      "peak": 3,
+      "proxy_end": "47/8",
+      "proxy_max": "47/8",
+      "real_thermal": "unverified",
+      "rms_squared": "11/2",
+      "square_time": 22,
+      "status": "arithmetic_only"
+    },
+    "2,-3,0,0": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1/4",
+      "peak": 3,
+      "proxy_end": "11/8",
+      "proxy_max": "11/2",
+      "real_thermal": "unverified",
+      "rms_squared": "13/4",
+      "square_time": 13,
+      "status": "arithmetic_only"
+    },
+    "2,-3,0,2": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "1/4",
+      "peak": 3,
+      "proxy_end": "27/8",
+      "proxy_max": "11/2",
+      "real_thermal": "unverified",
+      "rms_squared": "17/4",
+      "square_time": 17,
+      "status": "arithmetic_only"
+    },
+    "2,-3,2,-3": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1/2",
+      "peak": 3,
+      "proxy_end": "55/8",
+      "proxy_max": "55/8",
+      "real_thermal": "unverified",
+      "rms_squared": "13/2",
+      "square_time": 26,
+      "status": "arithmetic_only"
+    },
+    "2,-3,2,0": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "1/4",
+      "peak": 3,
+      "proxy_end": "19/8",
+      "proxy_max": "11/2",
+      "real_thermal": "unverified",
+      "rms_squared": "17/4",
+      "square_time": 17,
+      "status": "arithmetic_only"
+    },
+    "2,-3,2,2": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "3/4",
+      "peak": 3,
+      "proxy_end": "35/8",
+      "proxy_max": "11/2",
+      "real_thermal": "unverified",
+      "rms_squared": "21/4",
+      "square_time": 21,
+      "status": "arithmetic_only"
+    },
+    "2,0,-3,-3": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1",
+      "peak": 3,
+      "proxy_end": "7",
+      "proxy_max": "7",
+      "real_thermal": "unverified",
+      "rms_squared": "11/2",
+      "square_time": 22,
+      "status": "arithmetic_only"
+    },
+    "2,0,-3,0": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1/4",
+      "peak": 3,
+      "proxy_end": "5/2",
+      "proxy_max": "5",
+      "real_thermal": "unverified",
+      "rms_squared": "13/4",
+      "square_time": 13,
+      "status": "arithmetic_only"
+    },
+    "2,0,-3,2": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "1/4",
+      "peak": 3,
+      "proxy_end": "9/2",
+      "proxy_max": "5",
+      "real_thermal": "unverified",
+      "rms_squared": "17/4",
+      "square_time": 17,
+      "status": "arithmetic_only"
+    },
+    "2,0,0,-3": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1/4",
+      "peak": 3,
+      "proxy_end": "19/4",
+      "proxy_max": "19/4",
+      "real_thermal": "unverified",
+      "rms_squared": "13/4",
+      "square_time": 13,
+      "status": "arithmetic_only"
+    },
+    "2,0,0,0": {
+      "extrema": [
+        0,
+        2
+      ],
+      "mean": "1/2",
+      "peak": 2,
+      "proxy_end": "1/4",
+      "proxy_max": "2",
+      "real_thermal": "unverified",
+      "rms_squared": "1",
+      "square_time": 4,
+      "status": "arithmetic_only"
+    },
+    "2,0,0,2": {
+      "extrema": [
+        0,
+        2
+      ],
+      "mean": "1",
+      "peak": 2,
+      "proxy_end": "9/4",
+      "proxy_max": "9/4",
+      "real_thermal": "unverified",
+      "rms_squared": "2",
+      "square_time": 8,
+      "status": "arithmetic_only"
+    },
+    "2,0,2,-3": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "1/4",
+      "peak": 3,
+      "proxy_end": "23/4",
+      "proxy_max": "23/4",
+      "real_thermal": "unverified",
+      "rms_squared": "17/4",
+      "square_time": 17,
+      "status": "arithmetic_only"
+    },
+    "2,0,2,0": {
+      "extrema": [
+        0,
+        2
+      ],
+      "mean": "1",
+      "peak": 2,
+      "proxy_end": "5/4",
+      "proxy_max": "5/2",
+      "real_thermal": "unverified",
+      "rms_squared": "2",
+      "square_time": 8,
+      "status": "arithmetic_only"
+    },
+    "2,0,2,2": {
+      "extrema": [
+        0,
+        2
+      ],
+      "mean": "3/2",
+      "peak": 2,
+      "proxy_end": "13/4",
+      "proxy_max": "13/4",
+      "real_thermal": "unverified",
+      "rms_squared": "3",
+      "square_time": 12,
+      "status": "arithmetic_only"
+    },
+    "2,2,-3,-3": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "-1/2",
+      "peak": 3,
+      "proxy_end": "15/2",
+      "proxy_max": "15/2",
+      "real_thermal": "unverified",
+      "rms_squared": "13/2",
+      "square_time": 26,
+      "status": "arithmetic_only"
+    },
+    "2,2,-3,0": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "1/4",
+      "peak": 3,
+      "proxy_end": "3",
+      "proxy_max": "6",
+      "real_thermal": "unverified",
+      "rms_squared": "17/4",
+      "square_time": 17,
+      "status": "arithmetic_only"
+    },
+    "2,2,-3,2": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "3/4",
+      "peak": 3,
+      "proxy_end": "5",
+      "proxy_max": "6",
+      "real_thermal": "unverified",
+      "rms_squared": "21/4",
+      "square_time": 21,
+      "status": "arithmetic_only"
+    },
+    "2,2,0,-3": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "1/4",
+      "peak": 3,
+      "proxy_end": "21/4",
+      "proxy_max": "21/4",
+      "real_thermal": "unverified",
+      "rms_squared": "17/4",
+      "square_time": 17,
+      "status": "arithmetic_only"
+    },
+    "2,2,0,0": {
+      "extrema": [
+        0,
+        2
+      ],
+      "mean": "1",
+      "peak": 2,
+      "proxy_end": "3/4",
+      "proxy_max": "3",
+      "real_thermal": "unverified",
+      "rms_squared": "2",
+      "square_time": 8,
+      "status": "arithmetic_only"
+    },
+    "2,2,0,2": {
+      "extrema": [
+        0,
+        2
+      ],
+      "mean": "3/2",
+      "peak": 2,
+      "proxy_end": "11/4",
+      "proxy_max": "3",
+      "real_thermal": "unverified",
+      "rms_squared": "3",
+      "square_time": 12,
+      "status": "arithmetic_only"
+    },
+    "2,2,2,-3": {
+      "extrema": [
+        -3,
+        2
+      ],
+      "mean": "3/4",
+      "peak": 3,
+      "proxy_end": "25/4",
+      "proxy_max": "25/4",
+      "real_thermal": "unverified",
+      "rms_squared": "21/4",
+      "square_time": 21,
+      "status": "arithmetic_only"
+    },
+    "2,2,2,0": {
+      "extrema": [
+        0,
+        2
+      ],
+      "mean": "3/2",
+      "peak": 2,
+      "proxy_end": "7/4",
+      "proxy_max": "7/2",
+      "real_thermal": "unverified",
+      "rms_squared": "3",
+      "square_time": 12,
+      "status": "arithmetic_only"
+    },
+    "2,2,2,2": {
+      "extrema": [
+        2,
+        2
+      ],
+      "mean": "2",
+      "peak": 2,
+      "proxy_end": "15/4",
+      "proxy_max": "15/4",
+      "real_thermal": "unverified",
+      "rms_squared": "4",
+      "square_time": 16,
+      "status": "arithmetic_only"
+    }
+  },
+  "scope": "synthetic-only"
+}

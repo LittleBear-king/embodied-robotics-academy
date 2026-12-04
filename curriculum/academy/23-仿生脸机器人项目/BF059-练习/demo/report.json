@@ -1,0 +1,314 @@
+{
+  "exhaustive": {
+    "admitted": 64,
+    "naive_conflicts": 44,
+    "total": 256
+  },
+  "raw": {
+    "corner_debt": {
+      "affect_eye": 1,
+      "corner": -7,
+      "eye": 3,
+      "generation": "g1",
+      "mouth": 4,
+      "speech": "seal",
+      "speech_open": 0
+    },
+    "declared_zero": {
+      "affect_eye": 1,
+      "corner": 2,
+      "eye": 3,
+      "generation": "g1",
+      "mouth": 0,
+      "speech": "idle",
+      "speech_open": 0
+    },
+    "eye_lower": {
+      "affect_eye": -2,
+      "corner": 2,
+      "eye": 0,
+      "generation": "g1",
+      "mouth": 4,
+      "speech": "seal",
+      "speech_open": 0
+    },
+    "forbidden_idle_value": {
+      "affect_eye": 1,
+      "corner": 2,
+      "eye": 3,
+      "generation": "g1",
+      "mouth": 4,
+      "speech": "idle",
+      "speech_open": 7
+    },
+    "gap_coupling": {
+      "affect_eye": 1,
+      "corner": 4,
+      "eye": 3,
+      "generation": "g1",
+      "mouth": 7,
+      "speech": "idle",
+      "speech_open": 0
+    },
+    "internal_conflict": {
+      "affect_eye": 1,
+      "corner": 2,
+      "eye": 3,
+      "generation": "g1",
+      "mouth": 4,
+      "speech": "seal",
+      "speech_open": 4
+    },
+    "invalid_mode": {
+      "affect_eye": 1,
+      "corner": 2,
+      "eye": 3,
+      "generation": "g1",
+      "mouth": 4,
+      "speech": "open",
+      "speech_open": 0
+    },
+    "missing_eye": {
+      "affect_eye": 1,
+      "corner": 2,
+      "eye": null,
+      "generation": "g1",
+      "mouth": 4,
+      "speech": "seal",
+      "speech_open": 0
+    },
+    "no_blink_with_seal": {
+      "affect_eye": 1,
+      "corner": 2,
+      "eye": 0,
+      "generation": "g1",
+      "mouth": 4,
+      "speech": "seal",
+      "speech_open": 0
+    },
+    "old": {
+      "affect_eye": 1,
+      "corner": 2,
+      "eye": 3,
+      "generation": "g0",
+      "mouth": 4,
+      "speech": "seal",
+      "speech_open": 0
+    },
+    "open_upper": {
+      "affect_eye": 1,
+      "corner": 9,
+      "eye": 3,
+      "generation": "g1",
+      "mouth": 4,
+      "speech": "open",
+      "speech_open": 12
+    },
+    "open_with_blink": {
+      "affect_eye": 1,
+      "corner": 2,
+      "eye": 3,
+      "generation": "g1",
+      "mouth": 4,
+      "speech": "open",
+      "speech_open": 5
+    },
+    "seal_with_blink": {
+      "affect_eye": 1,
+      "corner": 2,
+      "eye": 3,
+      "generation": "g1",
+      "mouth": 4,
+      "speech": "seal",
+      "speech_open": 0
+    },
+    "silent_present": {
+      "affect_eye": 1,
+      "corner": 2,
+      "eye": 3,
+      "generation": "g1",
+      "mouth": 4,
+      "speech": "idle",
+      "speech_open": 0
+    },
+    "unknown_speech": {
+      "affect_eye": 1,
+      "corner": 2,
+      "eye": 3,
+      "generation": "g1",
+      "mouth": 4,
+      "speech": null,
+      "speech_open": 0
+    }
+  },
+  "results": {
+    "corner_debt": {
+      "aperture": 0,
+      "corner": -1,
+      "eye": 4,
+      "labels": [
+        "expression-gap-suppressed",
+        "corner-limited"
+      ],
+      "naive_conflict": true,
+      "owner": "speech-seal",
+      "seal": true
+    },
+    "declared_zero": {
+      "aperture": 0,
+      "corner": 2,
+      "eye": 4,
+      "labels": [],
+      "naive_conflict": false,
+      "owner": "expression",
+      "seal": false
+    },
+    "eye_lower": {
+      "aperture": 0,
+      "corner": 1,
+      "eye": 0,
+      "labels": [
+        "expression-gap-suppressed",
+        "corner-limited"
+      ],
+      "naive_conflict": true,
+      "owner": "speech-seal",
+      "seal": true
+    },
+    "forbidden_idle_value": {
+      "aperture": null,
+      "corner": null,
+      "eye": 4,
+      "labels": [
+        "contradictory-speech"
+      ],
+      "naive_conflict": false,
+      "owner": null,
+      "seal": null
+    },
+    "gap_coupling": {
+      "aperture": 7,
+      "corner": 1,
+      "eye": 4,
+      "labels": [
+        "corner-limited"
+      ],
+      "naive_conflict": false,
+      "owner": "expression",
+      "seal": false
+    },
+    "internal_conflict": {
+      "aperture": null,
+      "corner": null,
+      "eye": 4,
+      "labels": [
+        "contradictory-speech"
+      ],
+      "naive_conflict": true,
+      "owner": null,
+      "seal": null
+    },
+    "invalid_mode": {
+      "aperture": null,
+      "corner": null,
+      "eye": 4,
+      "labels": [
+        "contradictory-speech"
+      ],
+      "naive_conflict": false,
+      "owner": null,
+      "seal": null
+    },
+    "missing_eye": {
+      "aperture": 0,
+      "corner": 1,
+      "eye": null,
+      "labels": [
+        "expression-gap-suppressed",
+        "corner-limited"
+      ],
+      "naive_conflict": true,
+      "owner": "speech-seal",
+      "seal": true
+    },
+    "no_blink_with_seal": {
+      "aperture": 0,
+      "corner": 1,
+      "eye": 1,
+      "labels": [
+        "expression-gap-suppressed",
+        "corner-limited"
+      ],
+      "naive_conflict": true,
+      "owner": "speech-seal",
+      "seal": true
+    },
+    "old": {
+      "aperture": null,
+      "corner": null,
+      "eye": 4,
+      "labels": [
+        "generation"
+      ],
+      "naive_conflict": true,
+      "owner": null,
+      "seal": null
+    },
+    "open_upper": {
+      "aperture": 8,
+      "corner": 3,
+      "eye": 4,
+      "labels": [
+        "expression-gap-suppressed",
+        "speech-clipped",
+        "corner-limited"
+      ],
+      "naive_conflict": false,
+      "owner": "speech-open",
+      "seal": false
+    },
+    "open_with_blink": {
+      "aperture": 5,
+      "corner": 2,
+      "eye": 4,
+      "labels": [
+        "expression-gap-suppressed"
+      ],
+      "naive_conflict": false,
+      "owner": "speech-open",
+      "seal": false
+    },
+    "seal_with_blink": {
+      "aperture": 0,
+      "corner": 1,
+      "eye": 4,
+      "labels": [
+        "expression-gap-suppressed",
+        "corner-limited"
+      ],
+      "naive_conflict": true,
+      "owner": "speech-seal",
+      "seal": true
+    },
+    "silent_present": {
+      "aperture": 4,
+      "corner": 2,
+      "eye": 4,
+      "labels": [],
+      "naive_conflict": false,
+      "owner": "expression",
+      "seal": false
+    },
+    "unknown_speech": {
+      "aperture": null,
+      "corner": null,
+      "eye": 4,
+      "labels": [
+        "missing-speech"
+      ],
+      "naive_conflict": false,
+      "owner": null,
+      "seal": null
+    }
+  }
+}

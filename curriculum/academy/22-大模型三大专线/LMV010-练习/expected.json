@@ -1,0 +1,66 @@
+{
+  "planned": 7,
+  "counts": {
+    "pairable": 1,
+    "reject": 3,
+    "uncertain": 3
+  },
+  "cases": [
+    {
+      "id": "a",
+      "status": "pairable",
+      "hard": [],
+      "soft": []
+    },
+    {
+      "id": "b",
+      "status": "reject",
+      "hard": [
+        "different_identity"
+      ],
+      "soft": []
+    },
+    {
+      "id": "c",
+      "status": "reject",
+      "hard": [
+        "required_modality_missing"
+      ],
+      "soft": [
+        "no_common_clock"
+      ]
+    },
+    {
+      "id": "d",
+      "status": "uncertain",
+      "hard": [],
+      "soft": [
+        "no_common_clock"
+      ]
+    },
+    {
+      "id": "e",
+      "status": "uncertain",
+      "hard": [],
+      "soft": [
+        "timing_overlap_only"
+      ]
+    },
+    {
+      "id": "f",
+      "status": "uncertain",
+      "hard": [],
+      "soft": [
+        "unconfirmed_identity"
+      ]
+    },
+    {
+      "id": "g",
+      "status": "reject",
+      "hard": [
+        "timing_outside"
+      ],
+      "soft": []
+    }
+  ]
+}

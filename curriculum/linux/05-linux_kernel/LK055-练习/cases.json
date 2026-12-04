@@ -1,0 +1,11 @@
+{
+ "carry":{"policy":"first","steps":[["raise",1,"P","rx","A"],["raise",2,"P","rx","B"],
+      ["raise",2,"P","tick","C"],["window",3,"P",1,"exit"],["window",6,"P",2,"worker"]]},
+ "first":{"policy":"first","steps":[["raise",1,"P","rx","A"],["raise",1,"P","rx","B"],
+      ["raise",1,"P","tick","C"],["window",2,"P",1,"exit"],["window",4,"P",1,"worker"],["window",7,"P",1,"worker"]]},
+ "round":{"policy":"round","steps":[["raise",1,"P","rx","A"],["raise",1,"P","rx","B"],
+      ["raise",1,"P","tick","C"],["window",2,"P",1,"exit"],["window",4,"P",1,"worker"],["window",7,"P",1,"worker"]]},
+ "scope":{"policy":"round","steps":[["raise",1,"P","rx","A"],["raise",1,"Q","rx","B"],
+      ["window",2,"Q",1,"worker"],["window",4,"Q",2,"worker"],["window",6,"P",0,"exit"]]},
+ "wait_only":{"policy":"first","steps":[["raise",1,"P","tick","A"],["raise",2,"P","tick","B"]]}
+}

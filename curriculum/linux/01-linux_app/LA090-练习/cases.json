@@ -1,0 +1,11 @@
+{
+ "contract":{"round":21,"ids":["a","b","c"],"budget":5,"overhead":3,"tail_limit":5,"deadline":9},
+ "base":{
+   "round":21,"rights":["read"],"decision":"deny","audit":true,
+   "event":{"result":"restored"},"readiness":[2,4,5],"limits":[8,8,8],
+   "elapsed":[2,12],"cpu":[7,10],"overhead":[2,1,3],
+   "tail":[3,4,8],"rollback":[1,4,6,8],"compatible":true,
+   "ledger":[["a","done"],["b","done"],["c","handed"]]
+ },
+ "modes":{"accounted":{},"duplicate-success":{"ledger":[["a","done"],["a","done"],["c","handed"]]}}
+}

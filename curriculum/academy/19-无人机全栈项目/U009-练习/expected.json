@@ -1,0 +1,34 @@
+{
+  "commands": [
+    "python3 cover.py",
+    "python3 -m unittest -v test_cover"
+  ],
+  "cover_version": 1,
+  "declared_dependencies": {
+    "equipment": false,
+    "interpreter": "Python >= 3.8 (course requirement, not independently probed)",
+    "modules": [
+      "hashlib",
+      "json",
+      "pathlib"
+    ],
+    "network": false,
+    "packages": "standard library only"
+  },
+  "fixture_summary": {
+    "missing": 1,
+    "total": 4,
+    "zero": 1
+  },
+  "inputs": {
+    "deps.json": {
+      "bytes": 187,
+      "sha256": "619b4402a4630693daf4d125ea20be44a346b1d0f3a005337bbfdb133a6dce5d"
+    },
+    "input.json": {
+      "bytes": 54,
+      "sha256": "94c9a7de9527e3dd1218e8d6d26b633b7ea8b577bdab7646ff9afcbb95b622de"
+    }
+  },
+  "scope": "synthetic and offline only"
+}

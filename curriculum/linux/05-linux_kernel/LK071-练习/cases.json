@@ -1,0 +1,8 @@
+[
+ {"id":"unrelated_bus","device":["paper-a","panel","D2"],"driver":["paper-b","panel","M1"],"need":["clock","buffer"],"busy":[],"steps":["propose","clock","finish"]},
+ {"id":"ordinary_bind","device":["paper-a","panel","D2"],"driver":["paper-a","panel","M1"],"need":["clock","buffer"],"busy":[],"steps":["propose","clock","buffer","finish"]},
+ {"id":"match_not_success","device":["paper-a","panel","D2"],"driver":["paper-a","panel","M1"],"need":["clock","buffer"],"busy":["buffer"],"steps":["propose","clock","buffer","finish"]},
+ {"id":"rollback_then_success","device":["paper-a","panel","D2"],"driver":["paper-a","panel","M1"],"need":["clock","buffer"],"busy":[],"steps":["propose","clock","finish","propose","buffer","clock","finish"]},
+ {"id":"detach_before_withdraw","device":["paper-a","panel","D2"],"driver":["paper-a","panel","M1"],"need":["clock","buffer"],"busy":[],"steps":["propose","clock","buffer","finish","withdraw","detach","withdraw"]},
+ {"id":"not_same_match_key","device":["paper-a","panel","D2"],"driver":["paper-a","sensor","M1"],"need":["clock"],"busy":[],"steps":["propose","withdraw","propose"]}
+]

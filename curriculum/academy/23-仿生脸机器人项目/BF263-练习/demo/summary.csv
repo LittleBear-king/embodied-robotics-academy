@@ -1,0 +1,7 @@
+case,ticks,expected_starts,speech_early,lip_early,speech_missed,lip_missed,baseline_speech_early,baseline_lip_early,baseline_speech_missed,baseline_lip_missed
+pause_then_resume,7,1,0,0,0,0,1,1,1,1
+finish_without_pause,4,1,0,0,0,0,0,0,0,0
+never_yields,7,0,0,0,0,0,1,1,0,0
+stale_finish,8,1,0,0,0,0,1,1,1,1
+invalidated_prepare,7,1,0,0,0,0,0,0,0,0
+duplicate_terminal,6,1,0,0,0,0,0,0,0,0

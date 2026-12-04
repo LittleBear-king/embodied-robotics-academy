@@ -1,0 +1,18 @@
+{
+  "base":{
+    "before":{"task":"t1","bound":["paper",8],"evidence":["t1",["paper",8],"write","mark-8",true],"owner":["archive",3],"protected":[["backup",4],["shared",7]]},
+    "after":{"task":"t2","bound":["paper",8],"evidence":["t2",["paper",8],"read","mark-8",true],"owner":["archive",3],"protected":[["backup",4],["shared",7]],"path":["t2","panel","allowed"],"old_visible":false}
+  },
+  "cases":[
+    {"name":"replaced-and-retained","expect":[]},
+    {"name":"same-name-new-volume","after":{"bound":["paper",9],"evidence":["t2",["paper",9],"read","mark-8",true]},"expect":["volume","read"]},
+    {"name":"old-read","after":{"evidence":["t1",["paper",8],"read","mark-8",true]},"expect":["read"]},
+    {"name":"different-contents","after":{"evidence":["t2",["paper",8],"read","new-mark",true]},"expect":["read"]},
+    {"name":"no-durable-write-proof","before":{"evidence":["t1",["paper",8],"write","mark-8",false]},"expect":["write"]},
+    {"name":"owner-changed","after":{"owner":["archive",4]},"expect":["ownership"]},
+    {"name":"missing-shared-item","after":{"protected":[["backup",4]]},"expect":["retained"]},
+    {"name":"new-service-no-path","after":{"path":["t2","panel","unknown"]},"expect":["path"]},
+    {"name":"old-path-remains","after":{"old_visible":true},"expect":["old_unbound"]},
+    {"name":"not-replaced","after":{"task":"t1","evidence":["t1",["paper",8],"read","mark-8",true],"path":["t1","panel","allowed"]},"expect":["replaced"]}
+  ]
+}

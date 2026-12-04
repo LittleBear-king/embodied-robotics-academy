@@ -1,0 +1,38 @@
+{
+  "estimate_source": {
+    "average_mA": "823/640",
+    "average_mW": "2469/160",
+    "charge_mAh": "823/2304000",
+    "duration_ms": 1000,
+    "energy_J": "2469/160000",
+    "energy_mWh": "823/192000",
+    "peak_mA": "1383/80"
+  },
+  "load": {
+    "average_mA": "69/20",
+    "average_mW": "2277/200",
+    "charge_mAh": "23/24000",
+    "duration_ms": 1000,
+    "energy_J": "2277/200000",
+    "energy_mWh": "253/80000",
+    "peak_mA": 50
+  },
+  "retry_cycle": {
+    "average_mA": "17/3",
+    "average_mW": "187/10",
+    "charge_mAh": "119/72000",
+    "duration_ms": 1050,
+    "energy_J": "3927/200000",
+    "energy_mWh": "1309/240000",
+    "peak_mA": 50
+  },
+  "voltage_is_varying": {
+    "average_mA": "55",
+    "average_mW": "265",
+    "charge_mAh": "11/720",
+    "duration_ms": 1000,
+    "energy_J": "53/200",
+    "energy_mWh": "53/720",
+    "peak_mA": 100
+  }
+}

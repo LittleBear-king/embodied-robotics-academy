@@ -1,0 +1,118 @@
+{
+  "author_archive_read": false,
+  "human_evaluation": false,
+  "lesson": "BF076",
+  "local_testing": false,
+  "matrix": [
+    {
+      "author_or_origin": "author_test",
+      "endpoint": "author_platform",
+      "id": "author_alignment",
+      "locally_reproducible": "cite_only",
+      "missing": "local_clock_and_geometry"
+    },
+    {
+      "author_or_origin": "author_test",
+      "endpoint": "author_perception",
+      "id": "author_preference",
+      "locally_reproducible": "cite_only",
+      "missing": "local_protocol_no_rating"
+    },
+    {
+      "author_or_origin": "repository_listing",
+      "endpoint": "named_archive",
+      "id": "metadata_only",
+      "locally_reproducible": "inventory_only",
+      "missing": "byte_and_schema_inspection"
+    },
+    {
+      "author_or_origin": "synthetic_replay",
+      "endpoint": "paper_fixture",
+      "id": "alignment_replay",
+      "locally_reproducible": "method_only",
+      "missing": "physical_anchor_and_device"
+    },
+    {
+      "author_or_origin": "paper_assertion",
+      "endpoint": "unobserved_local",
+      "id": "same_slots",
+      "locally_reproducible": "not_tested",
+      "missing": "local_paired_trace"
+    },
+    {
+      "author_or_origin": "synthetic_replay",
+      "endpoint": "paper_send_log",
+      "id": "wrong_endpoint",
+      "locally_reproducible": "not_transferable",
+      "missing": "local_presented_event"
+    }
+  ],
+  "replay": {
+    "enqueue": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "enqueue_only": "unknown_presentation",
+    "geometry": "not_tested",
+    "late": [
+      102,
+      106,
+      110,
+      114
+    ],
+    "late_metric": {
+      "planned": 4,
+      "residual": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "scored": 4,
+      "sum_abs": 8
+    },
+    "missing": [
+      100,
+      null,
+      108,
+      112
+    ],
+    "missing_metric": {
+      "planned": 4,
+      "residual": [
+        0,
+        null,
+        0,
+        0
+      ],
+      "scored": 3,
+      "sum_abs": 0
+    },
+    "present_anchor": [
+      100,
+      104,
+      108,
+      112
+    ],
+    "timely": [
+      100,
+      104,
+      108,
+      112
+    ],
+    "timely_metric": {
+      "planned": 4,
+      "residual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "scored": 4,
+      "sum_abs": 0
+    }
+  },
+  "synthetic": true
+}

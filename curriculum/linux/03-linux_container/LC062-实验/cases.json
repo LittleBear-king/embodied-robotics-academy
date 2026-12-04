@@ -1,0 +1,18 @@
+{
+ "base":[["A","X",[10],"forward","allow"],["B","X",[10,20],"forward","allow"],
+ ["C","X",[20],"forward","allow"],["D","Y",[10],"forward","allow"],
+ ["E","X",[10],"blocked","unknown"],["F","X",[10],"unknown","allow"],
+ ["G","X",[10],"forward","deny"]],
+ "cases":[
+ {"name":"normal","expect":["accepted",["B"],["F"]]},
+ {"name":"vlan20","source":"B","vlan":20,"expect":["accepted",["C"],[]]},
+ {"name":"wrong-ingress-vlan","vlan":20,"expect":["denied",[],[]]},
+ {"name":"unknown-source","source":"Z","expect":["unknown",[],[]]},
+ {"name":"blocked-source","source":"E","expect":["denied",[],[]]},
+ {"name":"unknown-source-state","source":"F","expect":["unknown",[],[]]},
+ {"name":"egress-denial-is-not-ingress","source":"G","expect":["accepted",["A","B"],["F"]]},
+ {"name":"other-bridge-joins","change":{"D":[[1,"X"]]},"expect":["accepted",["B","D"],["F"]]},
+ {"name":"b-locked","change":{"B":[[4,"deny"]],"F":[[4,"deny"]]},"expect":["accepted",[],[]]},
+ {"name":"candidate-needs-both","change":{"B":[[4,"unknown"]],"F":[[3,"forward"]]},"expect":["accepted",["F"],["B"]]}
+ ]
+}

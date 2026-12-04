@@ -1,0 +1,14 @@
+{
+ "page_width":4,
+ "sizes":[["obj",1,10],["obj",2,10],["other",1,12],["empty",1,0]],
+ "cases":{
+   "mixed":{"capacity":4,"steps":[["prefetch","obj",1,0,true],["read","obj",1,2,5],["read","obj",1,2,5]]},
+   "pending":{"capacity":4,"steps":[["prefetch","obj",1,1,false],["read","obj",1,5,2],["read","obj",1,5,2]]},
+   "eof":{"capacity":3,"steps":[["read","obj",1,9,5],["read","obj",1,10,5],["read","obj",1,1,0],["read","empty",1,0,4]]},
+   "epoch":{"capacity":4,"steps":[["prefetch","obj",1,0,true],["read","obj",2,2,2],["read","obj",1,2,2]]},
+   "eviction":{"capacity":2,"steps":[["read","obj",1,0,1],["read","obj",1,4,1],
+                               ["prefetch","other",1,0,true],["read","obj",1,0,1]]},
+   "same_hit_bytes_A":{"capacity":4,"steps":[["prefetch","obj",1,0,true],["read","obj",1,0,4],["read","obj",1,4,4]]},
+   "same_hit_bytes_B":{"capacity":4,"steps":[["prefetch","obj",1,0,true],["prefetch","other",1,0,true],["read","obj",1,2,4],["read","other",1,2,4]]}
+ }
+}

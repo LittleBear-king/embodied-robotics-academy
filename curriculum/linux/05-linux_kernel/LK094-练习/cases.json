@@ -1,0 +1,12 @@
+{
+ "environment":["虚拟环境","统计纸甲","范围组乙"],
+ "contract":["同类负载",8,"钟甲"],
+ "baseline":{"environment":["虚拟环境","统计纸甲","范围组乙"],"contract":["同类负载",8,"钟甲"],
+  "key":["组乙",4,"甲窗"],"coverage":true,"stock_hint":31,
+  "start":{"key":["组乙",4,"甲窗"],"clock":"钟甲","time":[0,1],"total":[100,30]},
+  "end":{"key":["组乙",4,"甲窗"],"clock":"钟甲","time":[10,11],"total":[104,32]}},
+ "candidate":{"environment":["虚拟环境","统计纸甲","范围组乙"],"contract":["同类负载",8,"钟甲"],
+  "key":["组乙",5,"乙窗"],"coverage":true,"stock_hint":31,
+  "start":{"key":["组乙",5,"乙窗"],"clock":"钟甲","time":[0,1],"total":[120,34]},
+  "end":{"key":["组乙",5,"乙窗"],"clock":"钟甲","time":[11,12],"total":[126,36]}}
+}

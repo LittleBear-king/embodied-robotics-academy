@@ -1,0 +1,70 @@
+{
+  "manifest": {
+    "axes": {
+      "cheek": true,
+      "lip_side": true,
+      "neck_roll": false
+    },
+    "id": "synthetic-v7",
+    "neutral": {
+      "cheek": 0,
+      "lip_side": 0,
+      "neck_roll": 0
+    },
+    "tolerance": {
+      "cheek": 1,
+      "lip_side": 0,
+      "neck_roll": 1
+    },
+    "trace_sha256": "c8207f148cffcd101a9100c4f84d4c1bfba3612e07de69bee2156163434f39cb"
+  },
+  "review": {
+    "binding": "verified",
+    "return_checks": {
+      "cheek": "unknown",
+      "lip_side": "neutral",
+      "neck_roll": "not_in_scope"
+    }
+  },
+  "trace": {
+    "baseline_id": "synthetic-v7",
+    "events": [
+      {
+        "seen": {
+          "lip_side": 0
+        },
+        "t_ms": 0,
+        "target": {
+          "lip_side": 0
+        }
+      },
+      {
+        "seen": {
+          "lip_side": 2
+        },
+        "t_ms": 30,
+        "target": {
+          "lip_side": 3
+        }
+      },
+      {
+        "seen": {
+          "lip_side": 1
+        },
+        "t_ms": 60,
+        "target": {
+          "lip_side": 0
+        }
+      },
+      {
+        "seen": {
+          "lip_side": 0
+        },
+        "t_ms": 80,
+        "target": {
+          "lip_side": 0
+        }
+      }
+    ]
+  }
+}

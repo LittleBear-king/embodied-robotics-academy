@@ -1,0 +1,11 @@
+case,state,scale,relative_shift,effects
+base,paper-only,1,0,0
+head-shift,paper-only,1,3,0
+zoom-only,paper-only,2,0,0
+zoom-head,paper-only,2,3,0
+exposure-only,paper-only,1,0,0
+camera-offset,paper-only,1,0,0
+lost-scale,missing-scale,,,0
+clipped-contrast,contrast-unresolved,1,,0
+wrong-plane,inapplicable-plane,,,0
+missing-fixed-anchor,missing-fixed-anchor,1,,0

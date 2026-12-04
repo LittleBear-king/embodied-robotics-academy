@@ -1,0 +1,158 @@
+{
+  "contract": "BF094-paper-v1",
+  "fast_input": {
+    "background": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "combined": [
+      2,
+      5,
+      9,
+      6,
+      2,
+      2,
+      2,
+      2
+    ],
+    "distance": "paper-seat-A",
+    "end": 4,
+    "move": "same-shape-v1",
+    "onset": 1,
+    "pose": "same-facing-v1"
+  },
+  "on_cue": [
+    8,
+    1
+  ],
+  "quiet": [
+    4,
+    4
+  ],
+  "results": {
+    "drifting_floor": {
+      "state": "UNMATCHED_BACKGROUND"
+    },
+    "matched": {
+      "eligible": {
+        "on_cue": [
+          "fast"
+        ],
+        "quiet": [
+          "slow"
+        ],
+        "tight": []
+      },
+      "fast": {
+        "active": 3,
+        "active_mean": "14/3",
+        "cue_error": 0,
+        "peak": 7,
+        "total": 14,
+        "whole_mean": "7/4"
+      },
+      "slow": {
+        "active": 6,
+        "active_mean": "2",
+        "cue_error": 3,
+        "peak": 2,
+        "total": 12,
+        "whole_mean": "3/2"
+      },
+      "state": "PAPER_COMPARABLE"
+    },
+    "missing_floor": {
+      "state": "UNKNOWN_WINDOW"
+    },
+    "negative_residual": {
+      "state": "UNSUPPORTED_RESIDUAL"
+    },
+    "outside_window_event": {
+      "state": "UNSUPPORTED_RESIDUAL"
+    },
+    "quiet_tie": {
+      "eligible": {
+        "on_cue": [
+          "fast"
+        ],
+        "quiet": [
+          "slow",
+          "fast"
+        ],
+        "tight": [
+          "fast"
+        ]
+      },
+      "fast": {
+        "active": 3,
+        "active_mean": "3",
+        "cue_error": 0,
+        "peak": 4,
+        "total": 9,
+        "whole_mean": "9/8"
+      },
+      "slow": {
+        "active": 6,
+        "active_mean": "2",
+        "cue_error": 3,
+        "peak": 2,
+        "total": 12,
+        "whole_mean": "3/2"
+      },
+      "state": "PAPER_COMPARABLE"
+    },
+    "wrong_action": {
+      "axis": "move",
+      "state": "UNMATCHED_CONTEXT"
+    },
+    "wrong_distance": {
+      "axis": "distance",
+      "state": "UNMATCHED_CONTEXT"
+    },
+    "wrong_facing": {
+      "axis": "pose",
+      "state": "UNMATCHED_CONTEXT"
+    },
+    "wrong_window": {
+      "state": "UNKNOWN_WINDOW"
+    }
+  },
+  "slot_count": 8,
+  "slow_input": {
+    "background": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "combined": [
+      2,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      2
+    ],
+    "distance": "paper-seat-A",
+    "end": 7,
+    "move": "same-shape-v1",
+    "onset": 1,
+    "pose": "same-facing-v1"
+  },
+  "tight": [
+    4,
+    1
+  ]
+}

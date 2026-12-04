@@ -1,0 +1,10 @@
+[
+ {"name":"reattach","events":[["create",1,null],["attach",1,"a"],["write",1,["a","mark"]],["detach",1,"a"],["attach",1,"b"],["read",1,"b"]],"expect":[1,true,["b"],"mark",[[1,"b","mark"]]]},
+ {"name":"never-written","events":[["create",1,null],["attach",1,"a"],["read",1,"a"]],"expect":[1,true,["a"],null,[[1,"a",null]]]},
+ {"name":"shared-reference","events":[["create",1,null],["attach",1,"a"],["attach",1,"b"],["write",1,["a","mark"]],["detach",1,"a"],["retire",1,"owner-confirmed"],["read",1,"b"]],"expect":[1,true,["b"],"mark",[[1,"b","mark"]]],"tail":["busy","read"]},
+ {"name":"no-approval","events":[["create",1,null],["attach",1,"a"],["write",1,["a","mark"]],["detach",1,"a"],["retire",1,"unconfirmed"]],"expect":[1,true,[],"mark",[]],"tail":["no-approval"]},
+ {"name":"new-generation","events":[["create",1,null],["attach",1,"a"],["write",1,["a","mark"]],["detach",1,"a"],["retire",1,"owner-confirmed"],["create",2,null],["attach",2,"a"],["detach",1,"a"],["read",2,"a"]],"expect":[2,true,["a"],null,[[2,"a",null]]],"tail":["wrong-generation","read"]},
+ {"name":"old-retire","events":[["create",1,null],["retire",1,"owner-confirmed"],["create",2,null],["retire",1,"owner-confirmed"]],"expect":[2,true,[],null,[]],"tail":["wrong-generation"]},
+ {"name":"duplicate-reference","events":[["create",1,null],["attach",1,"a"],["attach",1,"a"],["detach",1,"a"],["retire",1,"owner-confirmed"]],"expect":[1,false,[],null,[]],"tail":["same-attachment","detached","tombstone"]},
+ {"name":"unbound-read","events":[["create",1,null],["attach",1,"a"],["write",1,["a","mark"]],["detach",1,"a"],["read",1,"a"]],"expect":[1,true,[],"mark",[]],"tail":["not-applicable"]}
+]

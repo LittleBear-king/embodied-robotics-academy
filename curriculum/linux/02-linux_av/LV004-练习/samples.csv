@@ -1,0 +1,13 @@
+layout,sample_offset[count],byte_offset[B],frame[count],time[us],role,value[count]
+interleaved,0,0,0,0,L,11
+interleaved,1,2,0,0,R,-31
+interleaved,2,4,1,125,L,13
+interleaved,3,6,1,125,R,-37
+interleaved,4,8,2,250,L,17
+interleaved,5,10,2,250,R,-43
+planar,0,0,0,0,L,11
+planar,1,2,1,125,L,13
+planar,2,4,2,250,L,17
+planar,3,6,0,0,R,-31
+planar,4,8,1,125,R,-37
+planar,5,10,2,250,R,-43

@@ -1,0 +1,237 @@
+{
+  "builds": [
+    "旧纸",
+    "新纸"
+  ],
+  "lanes": [
+    {
+      "name": "甲档正常",
+      "board": "甲档",
+      "scene": "普通",
+      "clock": "钟甲",
+      "window": 20,
+      "stop": "service",
+      "limit": 11
+    },
+    {
+      "name": "乙档正常",
+      "board": "乙档",
+      "scene": "普通",
+      "clock": "钟甲",
+      "window": 20,
+      "stop": "service",
+      "limit": 11
+    },
+    {
+      "name": "甲档拒绝控",
+      "board": "甲档",
+      "scene": "受审缺项",
+      "clock": "钟甲",
+      "window": 20,
+      "stop": "root",
+      "limit": 11
+    }
+  ],
+  "baseline": [
+    {
+      "lane": "甲档正常",
+      "board": "甲档",
+      "scene": "普通",
+      "clock": "钟甲",
+      "window": 20,
+      "build": "旧纸",
+      "coverage": true,
+      "events": [
+        [
+          "loader",
+          "yes",
+          1,
+          1
+        ],
+        [
+          "kernel",
+          "yes",
+          2,
+          3
+        ],
+        [
+          "root",
+          "yes",
+          5,
+          6
+        ],
+        [
+          "service",
+          "yes",
+          9,
+          10
+        ]
+      ]
+    },
+    {
+      "lane": "乙档正常",
+      "board": "乙档",
+      "scene": "普通",
+      "clock": "钟甲",
+      "window": 20,
+      "build": "旧纸",
+      "coverage": true,
+      "events": [
+        [
+          "loader",
+          "yes",
+          1,
+          1
+        ],
+        [
+          "kernel",
+          "yes",
+          2,
+          3
+        ],
+        [
+          "root",
+          "yes",
+          5,
+          6
+        ],
+        [
+          "service",
+          "yes",
+          9,
+          10
+        ]
+      ]
+    },
+    {
+      "lane": "甲档拒绝控",
+      "board": "甲档",
+      "scene": "受审缺项",
+      "clock": "钟甲",
+      "window": 20,
+      "build": "旧纸",
+      "coverage": true,
+      "events": [
+        [
+          "loader",
+          "yes",
+          1,
+          1
+        ],
+        [
+          "kernel",
+          "yes",
+          2,
+          3
+        ],
+        [
+          "root",
+          "reject",
+          6,
+          7
+        ]
+      ]
+    }
+  ],
+  "candidate": [
+    {
+      "lane": "甲档正常",
+      "board": "甲档",
+      "scene": "普通",
+      "clock": "钟甲",
+      "window": 20,
+      "build": "新纸",
+      "coverage": true,
+      "events": [
+        [
+          "loader",
+          "yes",
+          1,
+          1
+        ],
+        [
+          "kernel",
+          "yes",
+          2,
+          3
+        ],
+        [
+          "root",
+          "yes",
+          5,
+          6
+        ],
+        [
+          "service",
+          "yes",
+          12,
+          14
+        ]
+      ]
+    },
+    {
+      "lane": "乙档正常",
+      "board": "乙档",
+      "scene": "普通",
+      "clock": "钟甲",
+      "window": 20,
+      "build": "新纸",
+      "coverage": true,
+      "events": [
+        [
+          "loader",
+          "yes",
+          1,
+          1
+        ],
+        [
+          "kernel",
+          "yes",
+          2,
+          3
+        ],
+        [
+          "root",
+          "yes",
+          5,
+          6
+        ],
+        [
+          "service",
+          "yes",
+          10,
+          12
+        ]
+      ]
+    },
+    {
+      "lane": "甲档拒绝控",
+      "board": "甲档",
+      "scene": "受审缺项",
+      "clock": "钟甲",
+      "window": 20,
+      "build": "新纸",
+      "coverage": true,
+      "events": [
+        [
+          "loader",
+          "yes",
+          1,
+          1
+        ],
+        [
+          "kernel",
+          "yes",
+          2,
+          3
+        ],
+        [
+          "root",
+          "reject",
+          6,
+          7
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"interpreter":"Python >= 3.8 (course requirement, not independently probed)","packages":"standard library only","modules":["hashlib","json","pathlib"],"network":false,"equipment":false}

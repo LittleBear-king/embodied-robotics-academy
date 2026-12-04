@@ -1,0 +1,29 @@
+{
+  "fifo": {
+    "produced": 10,
+    "completed": 10,
+    "replaced": 0,
+    "expired": 0,
+    "peak_pending": 7,
+    "completion_age_median_nearest": 110,
+    "completion_age_max": 210
+  },
+  "latest": {
+    "produced": 10,
+    "completed": 4,
+    "replaced": 6,
+    "expired": 0,
+    "peak_pending": 1,
+    "completion_age_median_nearest": 30,
+    "completion_age_max": 30
+  },
+  "fifo_ttl20": {
+    "produced": 10,
+    "completed": 2,
+    "replaced": 0,
+    "expired": 8,
+    "peak_pending": 7,
+    "completion_age_median_nearest": 30,
+    "completion_age_max": 50
+  }
+}

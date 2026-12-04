@@ -1,0 +1,9 @@
+{
+  "kind": "fictional-dts-projection", "board": "PaperLeaf", "revision": "B",
+  "tree": "tree-4", "path": "/desk/bus/sensor@2a", "notes": {
+    "address": ["D:reg", "bus-local/7bit/0x2a"],
+    "interrupt": ["D:irq", "paper-int/7/falling"],
+    "power": ["D:supply", "sense-rail"],
+    "reset": ["D:reset", "assert-low"]
+  }
+}

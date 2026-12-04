@@ -1,0 +1,17 @@
+{
+ "one":{"line":"L","invocation":"I7","interval":[4,8],"plan":[["A",1],["B",2]],"scope_complete":true,"rows":[
+   ["L","I7","A",1,4,"trusted",true],["L","I7","B",2,8,"trusted",false]]},
+ "both":{"line":"L","invocation":"I7","interval":[4,8],"plan":[["A",1],["B",2]],"scope_complete":true,"rows":[
+   ["L","I7","A",1,5,"trusted",true],["L","I7","B",2,6,"trusted",true]]},
+ "complete_negative":{"line":"L","invocation":"I7","interval":[4,8],"plan":[["A",1],["B",2]],"scope_complete":true,"rows":[
+   ["L","I7","A",1,5,"trusted",false],["L","I7","B",2,5,"trusted",false]]},
+ "incomplete_negative":{"line":"L","invocation":"I7","interval":[4,8],"plan":[["A",1],["B",2]],"scope_complete":false,"rows":[
+   ["L","I7","A",1,5,"trusted",false],["L","I7","B",2,5,"trusted",false]]},
+ "stale_unknown":{"line":"L","invocation":"I7","interval":[4,8],"plan":[["A",1],["B",2]],"scope_complete":true,"rows":[
+   ["L","I7","A",1,6,"trusted",false],["L","I7","B",1,7,"trusted",true],
+   ["L","I8","B",2,6,"trusted",true],["L","I7","B",2,9,"trusted",true],
+   ["L","I7","B",2,7,"unknown",false],["L","I7","C",1,5,"trusted",true]]},
+ "duplicate":{"line":"L","invocation":"I7","interval":[4,8],"plan":[["A",1],["B",2]],"scope_complete":true,"rows":[
+   ["L","I7","A",1,4,"trusted",true],["L","I7","A",1,4,"trusted",true],
+   ["L","I7","B",2,8,"trusted",false]]}
+}

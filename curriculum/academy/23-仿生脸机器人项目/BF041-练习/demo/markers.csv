@@ -1,0 +1,11 @@
+case,scale_left,scale_right,fixed,head,dark,bright,scope
+base,-2,2,0,1,4,8,current
+head-shift,-2,2,0,4,4,8,current
+zoom-only,-4,4,0,2,4,8,current
+zoom-head,-4,4,0,8,4,8,current
+exposure-only,-2,2,0,1,8,12,current
+camera-offset,1,5,3,4,4,8,current
+lost-scale,,,0,4,4,8,current
+clipped-contrast,-2,2,0,4,12,12,current
+wrong-plane,-2,2,0,4,4,8,other-plane
+missing-fixed-anchor,-2,2,,4,4,8,no-anchor

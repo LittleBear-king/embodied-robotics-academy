@@ -1,0 +1,20 @@
+{
+  "empty_skip": {
+    "w": "2",
+    "velocity": "1",
+    "step": "7",
+    "seen": "2"
+  },
+  "empty_zero": {
+    "w": "193/100",
+    "velocity": "1/2",
+    "step": "8",
+    "seen": "2"
+  },
+  "mixed": {
+    "w": "559/300",
+    "velocity": "7/6",
+    "step": "8",
+    "seen": "4"
+  }
+}

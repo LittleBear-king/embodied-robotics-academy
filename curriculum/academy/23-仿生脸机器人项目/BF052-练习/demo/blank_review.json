@@ -1,0 +1,105 @@
+{
+  "forms": {
+    "form-A": [
+      {
+        "amplitude": null,
+        "items": [
+          "K7",
+          "N4"
+        ],
+        "naturalness": null,
+        "notes": null
+      },
+      {
+        "amplitude": null,
+        "items": [
+          "K7",
+          "P2"
+        ],
+        "naturalness": null,
+        "notes": null
+      },
+      {
+        "amplitude": null,
+        "items": [
+          "N4",
+          "R8"
+        ],
+        "naturalness": null,
+        "notes": null
+      },
+      {
+        "amplitude": null,
+        "items": [
+          "P2",
+          "R8"
+        ],
+        "naturalness": null,
+        "notes": null
+      },
+      {
+        "amplitude": null,
+        "items": [
+          "T5",
+          "R8"
+        ],
+        "naturalness": null,
+        "notes": null
+      }
+    ],
+    "form-B": [
+      {
+        "amplitude": null,
+        "items": [
+          "R8",
+          "T5"
+        ],
+        "naturalness": null,
+        "notes": null
+      },
+      {
+        "amplitude": null,
+        "items": [
+          "R8",
+          "P2"
+        ],
+        "naturalness": null,
+        "notes": null
+      },
+      {
+        "amplitude": null,
+        "items": [
+          "R8",
+          "N4"
+        ],
+        "naturalness": null,
+        "notes": null
+      },
+      {
+        "amplitude": null,
+        "items": [
+          "P2",
+          "K7"
+        ],
+        "naturalness": null,
+        "notes": null
+      },
+      {
+        "amplitude": null,
+        "items": [
+          "N4",
+          "K7"
+        ],
+        "naturalness": null,
+        "notes": null
+      }
+    ]
+  },
+  "recorded_reviews": 0,
+  "valid": [
+    "first",
+    "second",
+    "equal",
+    "unjudgeable"
+  ]
+}

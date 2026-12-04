@@ -1,0 +1,52 @@
+{
+  "point_camera": [
+    "camera",
+    [
+      -10,
+      50,
+      300
+    ]
+  ],
+  "origin_in_camera": [
+    "camera",
+    [
+      40,
+      -20,
+      100
+    ]
+  ],
+  "camera_center_world": [
+    "world",
+    [
+      20,
+      40,
+      -100
+    ]
+  ],
+  "camera_direction": [
+    "camera",
+    [
+      -2,
+      1,
+      3
+    ]
+  ],
+  "round_trip": [
+    "world",
+    [
+      70,
+      50,
+      200
+    ]
+  ],
+  "round_trip_error": [
+    0,
+    0,
+    0
+  ],
+  "wrong_inverse_error": [
+    -60,
+    -20,
+    0
+  ]
+}

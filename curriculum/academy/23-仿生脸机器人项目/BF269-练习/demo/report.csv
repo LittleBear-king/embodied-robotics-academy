@@ -1,0 +1,10 @@
+case,prediction_lead,output_minus_reference,prediction,timing,experience
+predict_and_sync,8,0,anticipatory,near_sync,not_collected
+predict_but_late,8,6,anticipatory,output_late,not_collected
+reactive_copy,,5,not_forecast,output_late,not_collected
+coincident_script,,0,not_forecast,near_sync,not_collected
+lead_output,8,-4,anticipatory,output_early,not_collected
+forecast_at_target,0,2,not_anticipatory,output_late,not_collected
+missing_output,8,,anticipatory,not_pairable,not_collected
+false_alarm,,,no_reference,not_pairable,not_collected
+bad_clock,,,unknown_clock,unknown_clock,not_collected

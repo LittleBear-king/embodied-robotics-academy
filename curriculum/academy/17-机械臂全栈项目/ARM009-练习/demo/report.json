@@ -1,0 +1,156 @@
+{
+  "cases": {
+    "empty": {
+      "center_nominal_mm": "330/19",
+      "individual_g_mm": {
+        "cable": [
+          1620,
+          2000,
+          2420
+        ],
+        "fixture": [
+          5320,
+          6000,
+          6720
+        ],
+        "workpiece": [
+          0,
+          0,
+          0
+        ],
+        "wrist": [
+          -1800,
+          -1400,
+          -1040
+        ]
+      },
+      "mass_g": [
+        356,
+        380,
+        404
+      ],
+      "signed_g_mm": [
+        5140,
+        6600,
+        8100
+      ],
+      "state": "PAPER_STATIC_VALID",
+      "static_moment_N_m": [
+        "257/5000",
+        "33/500",
+        "81/1000"
+      ]
+    },
+    "loaded": {
+      "center_nominal_mm": "138/5",
+      "individual_g_mm": {
+        "cable": [
+          1620,
+          2000,
+          2420
+        ],
+        "fixture": [
+          5320,
+          6000,
+          6720
+        ],
+        "workpiece": [
+          6670,
+          7200,
+          7750
+        ],
+        "wrist": [
+          -1800,
+          -1400,
+          -1040
+        ]
+      },
+      "mass_g": [
+        471,
+        500,
+        529
+      ],
+      "signed_g_mm": [
+        11810,
+        13800,
+        15850
+      ],
+      "state": "PAPER_STATIC_VALID",
+      "static_moment_N_m": [
+        "1181/10000",
+        "69/500",
+        "317/2000"
+      ]
+    },
+    "missing_wrist": {
+      "state": "INVENTORY_REJECT"
+    },
+    "moving_under_wrong_case": {
+      "part": "workpiece",
+      "state": "SCENARIO_REJECT"
+    },
+    "negative_mass": {
+      "part": "fixture",
+      "state": "INPUT_REJECT"
+    },
+    "nonmonotone_envelope": {
+      "part": "wrist",
+      "state": "INPUT_REJECT"
+    },
+    "sign_crossing": {
+      "center_nominal_mm": "118/5",
+      "individual_g_mm": {
+        "cable": [
+          -220,
+          0,
+          220
+        ],
+        "fixture": [
+          5320,
+          6000,
+          6720
+        ],
+        "workpiece": [
+          6670,
+          7200,
+          7750
+        ],
+        "wrist": [
+          -1800,
+          -1400,
+          -1040
+        ]
+      },
+      "mass_g": [
+        471,
+        500,
+        529
+      ],
+      "signed_g_mm": [
+        9970,
+        11800,
+        13650
+      ],
+      "state": "PAPER_STATIC_VALID",
+      "static_moment_N_m": [
+        "997/10000",
+        "59/500",
+        "273/2000"
+      ]
+    },
+    "unknown_workpiece": {
+      "part": "workpiece",
+      "state": "EVIDENCE_UNKNOWN"
+    },
+    "wrong_cable_extent": {
+      "part": "cable",
+      "state": "ROLE_REJECT"
+    },
+    "wrong_frame": {
+      "state": "BOUNDARY_REJECT"
+    }
+  },
+  "contract": "ARM009-paper-v1",
+  "g_paper_m_s2": 10,
+  "hardware": "NOT_RUN"
+}

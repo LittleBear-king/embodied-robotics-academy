@@ -1,0 +1,12 @@
+{
+  "fit": [
+    "1/500",
+    "3/100",
+    "1/20",
+    "1/100"
+  ],
+  "single_magnitude": null,
+  "heldout": "compatible",
+  "drifted": "contradicted",
+  "empty": "unknown"
+}

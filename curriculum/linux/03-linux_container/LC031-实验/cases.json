@@ -1,0 +1,19 @@
+{
+ "base":[["/opt","dir",null],["/opt/demo","dir",null],["/opt/demo/card","file","v1"],["/opt/demo-old","file","other"],["/etc","dir",null],["/etc/profile","file","p1"],["/run","dir",null],["/work","link","/opt/demo"]],
+ "cases":[
+  ["release",[["/opt/demo/card","file","v2"],["/etc/profile","file","p1"],["/run/state","file","ready"],["/work","link","/run"]],{"/opt/demo/card":"VALUE","/etc/profile":"PROVENANCE","/run/state":"ADD","/work":"VALUE"}],
+  ["replace-parent",[["/opt/demo","file","replacement"]],{"/opt/demo":"TYPE","/opt/demo/card":"REMOVE"}],
+  ["hide-old",[["/opt/demo","remove",null]],{"/opt/demo":"REMOVE","/opt/demo/card":"REMOVE"}],
+  ["same-dir",[["/opt/demo","dir",null]],{"/opt/demo":"PROVENANCE"}],
+  ["dangling-link",[["/work","link","/not-in-tree"]],{"/work":"VALUE"}],
+  ["no-link-follow",[["/work/x","file","x"]],"PARENT"],
+  ["missing-parent",[["/new/x","file","x"]],"PARENT"],
+  ["new-child-after-parent",[["/new","dir",null],["/new/x","file","x"]],{"/new":"ADD","/new/x":"ADD"}],
+  ["dotdot",[["/opt/../etc","file","x"]],"PATH"],
+  ["bad-duplicate",[["/run/x","file","a"],["/run/x","file","b"]],"DUPLICATE"],
+  ["remove-missing",[["/run/no","remove",null]],"MISSING"],
+  ["root-replace",[["/","file","no"]],"KIND"],
+  ["root-relative",[["opt","file","no"]],"PATH"],
+  ["order-failure",[["/new/x","file","x"],["/new","dir",null]],"PARENT"]
+ ]
+}

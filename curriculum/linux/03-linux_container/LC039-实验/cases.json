@@ -1,0 +1,15 @@
+{
+ "base":{"base":"b1","lock":"t1","source":"a1","recipe":"r1","note":"n1","mtime":1,"outside":"x"},
+ "cases":[
+  ["warm",{},[],{"miss":[],"causes":{},"visible":{}}],
+  ["timestamp-only",{"mtime":2},[],{"miss":[],"causes":{},"visible":{}}],
+  ["outside-context",{"outside":"y"},[],{"miss":[],"causes":{},"visible":{}}],
+  ["source",{"source":"a2"},[],{"miss":["compile","pack"],"causes":{"compile":["source"],"pack":["parent:compile"]},"visible":{"/paper/app":["a1","a2"]}}],
+  ["recipe-only",{"recipe":"r2"},[],{"miss":["compile","pack"],"causes":{"compile":["recipe"],"pack":["parent:compile"]},"visible":{}}],
+  ["note",{"note":"n2"},[],{"miss":["note","pack"],"causes":{"note":["note"],"pack":["parent:note"]},"visible":{"/paper/note":["n1","n2"]}}],
+  ["lock",{"lock":"t2"},[],{"miss":["tool","compile","pack"],"causes":{"tool":["lock"],"compile":["parent:tool"],"pack":["parent:compile"]},"visible":{"/paper/tool":["t1","t2"]}}],
+  ["base",{"base":"b2"},[],{"miss":["base","tool","compile","note","pack"],"causes":{"base":["base"],"tool":["parent:base"],"compile":["parent:tool"],"note":["parent:base"],"pack":["parent:compile","parent:note"]},"visible":{"/paper/base":["b1","b2"]}}],
+  ["evicted-compile",{},["compile"],{"miss":["compile"],"causes":{"compile":["absent"]},"visible":{}}],
+  ["mixed",{"source":"a2","note":"n2"},["tool"],{"miss":["tool","compile","note","pack"],"causes":{"tool":["absent"],"compile":["source"],"note":["note"],"pack":["parent:compile","parent:note"]},"visible":{"/paper/app":["a1","a2"],"/paper/note":["n1","n2"]}}]
+ ]
+}

@@ -1,0 +1,42 @@
+{
+  "capacity": [
+    ["parent-busy",[[10,9],[8,4]],["FINITE",8,"KNOWN",1,"FITS_MODEL"]],
+    ["parent-full",[[10,10],[8,4]],["FINITE",8,"KNOWN",0,"BLOCKED"]],
+    ["child-full",[[12,8],[5,5]],["FINITE",5,"KNOWN",0,"BLOCKED"]],
+    ["observed-over",[[10,11],[8,4]],["FINITE",8,"KNOWN",-1,"BLOCKED"]],
+    ["no-finite",[["max",null],["max",4]],["NO_FINITE",null,"KNOWN",null,"FITS_MODEL"]],
+    ["parent-limit-missing",[[null,9],[8,4]],["UNKNOWN",8,"UNKNOWN",4,"UNKNOWN"]],
+    ["parent-current-missing",[[10,null],[8,4]],["FINITE",8,"UNKNOWN",4,"UNKNOWN"]],
+    ["known-stop-in-incomplete-chain",[[null,9],[4,4]],["UNKNOWN",4,"UNKNOWN",0,"BLOCKED"]],
+    ["zero-bound",[[0,0]],["FINITE",0,"KNOWN",0,"BLOCKED"]]
+  ],
+  "identity":{"boot":"paper-2","group":"blue-1","generation":"epoch-1","scope":"v2-default-paper"},
+  "points":{
+    "a":{"t":0,"current":4,"peak":6,"tree_events":2,"local_events":1},
+    "b":{"t":1,"current":5,"peak":6,"tree_events":2,"local_events":1},
+    "c":{"t":2,"current":5,"peak":7,"tree_events":5,"local_events":2},
+    "d":{"t":3,"current":3,"peak":7,"tree_events":5,"local_events":2},
+    "reset":{"t":3,"tree_events":1},
+    "new":{"t":3,"tree_events":5,"generation":"epoch-2"},
+    "other":{"t":3,"tree_events":5,"group":"blue-2"},
+    "mode":{"t":3,"tree_events":5,"scope":"legacy-paper"},
+    "missing":{"t":3,"local_events":2}
+  },
+  "windows":[
+    ["ramp-net","a","b","current",["NET",1]],
+    ["busy-net","b","c","current",["NET",0]],
+    ["tail-net","c","d","current",["NET",-2]],
+    ["all-net","a","d","current",["NET",-1]],
+    ["busy-high-water","b","c","peak",["HIGH_WATER_CHANGE",1]],
+    ["tail-high-water","c","d","peak",["HIGH_WATER_CHANGE",0]],
+    ["busy-tree","b","c","tree_events",["EVENTS",3]],
+    ["busy-local","b","c","local_events",["EVENTS",1]],
+    ["tail-tree","c","d","tree_events",["EVENTS",0]],
+    ["regression","c","reset","tree_events",["REGRESSION",null]],
+    ["epoch","b","new","tree_events",["IDENTITY",null]],
+    ["group","b","other","tree_events",["IDENTITY",null]],
+    ["mode","b","mode","tree_events",["IDENTITY",null]],
+    ["missing","c","missing","tree_events",["FIELD",null]],
+    ["time","d","c","tree_events",["TIME",null]]
+  ]
+}

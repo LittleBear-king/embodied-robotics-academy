@@ -1,0 +1,118 @@
+{
+  "cases": {
+    "axis_incompatible": {
+      "branch_count": 2,
+      "state": "ORIENTATION_RESTRICTED"
+    },
+    "both_suspects": {
+      "branches": [
+        {
+          "elbow": [
+            "4",
+            "3"
+          ],
+          "possible_interference": true
+        },
+        {
+          "elbow": [
+            "4",
+            "-3"
+          ],
+          "possible_interference": true
+        }
+      ],
+      "state": "POSSIBLE_INTERFERENCE"
+    },
+    "inside_hole": {
+      "r2": "1",
+      "state": "RADIAL_UNREACHABLE"
+    },
+    "inside_ideal_irrational": {
+      "r2": "9",
+      "state": "EXACT_BRANCH_UNSUPPORTED"
+    },
+    "invalid_rectangle": {
+      "state": "OBSTACLE_CONTRACT_REJECT"
+    },
+    "no_obstacle_map": {
+      "state": "OBSTACLE_EVIDENCE_UNKNOWN"
+    },
+    "only_up": {
+      "branches": [
+        {
+          "elbow": [
+            "4",
+            "-3"
+          ],
+          "possible_interference": false
+        }
+      ],
+      "state": "PAPER_CLEAR_WITNESS"
+    },
+    "other_branch_clear": {
+      "branches": [
+        {
+          "elbow": [
+            "4",
+            "3"
+          ],
+          "possible_interference": true
+        },
+        {
+          "elbow": [
+            "4",
+            "-3"
+          ],
+          "possible_interference": false
+        }
+      ],
+      "state": "PAPER_CLEAR_WITNESS"
+    },
+    "outer_single_branch": {
+      "branches": [
+        {
+          "elbow": [
+            "5",
+            "0"
+          ],
+          "possible_interference": false
+        }
+      ],
+      "state": "PAPER_CLEAR_WITNESS"
+    },
+    "outside": {
+      "r2": "81",
+      "state": "RADIAL_UNREACHABLE"
+    },
+    "touch_is_suspect": {
+      "branches": [
+        {
+          "elbow": [
+            "4",
+            "3"
+          ],
+          "possible_interference": true
+        }
+      ],
+      "state": "POSSIBLE_INTERFERENCE"
+    },
+    "upper_box_only": {
+      "branches": [
+        {
+          "elbow": [
+            "4",
+            "3"
+          ],
+          "possible_interference": true
+        }
+      ],
+      "state": "POSSIBLE_INTERFERENCE"
+    },
+    "wrong_frame": {
+      "state": "CONTEXT_REJECT"
+    }
+  },
+  "contract": "ARM008-paper-v1",
+  "hardware": "NOT_RUN",
+  "path": "NOT_CHECKED"
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 90">
+  <title>BF098 self-made abstract cue plot</title>
+  <rect width="220" height="90" fill="#f2f2ed"/>
+  <path d="M20 15 V60 H185" fill="none" stroke="#303237"/>
+  <polyline points="20,60 70,28 120,52 170,60" fill="none" stroke="#315d90" stroke-width="3"/>
+</svg>

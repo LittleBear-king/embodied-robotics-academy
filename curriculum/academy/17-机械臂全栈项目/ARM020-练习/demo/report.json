@@ -1,0 +1,770 @@
+{
+  "cases": {
+    "clamp_conflict": {
+      "blocking": [
+        "clamp"
+      ],
+      "gate": "paper",
+      "real_release": "NOT_EVALUATED",
+      "result": "BLOCKED",
+      "status": {
+        "clamp": "CONFLICT",
+        "clearance": "CONFIRMED",
+        "cost": "CONFIRMED",
+        "datum": "CONFIRMED",
+        "harness": "CONFIRMED",
+        "strength": "DEFERRED_PHYSICAL"
+      }
+    },
+    "cost_missing": {
+      "blocking": [],
+      "gate": "paper",
+      "real_release": "NOT_EVALUATED",
+      "result": "PAPER_REVIEW_READY",
+      "status": {
+        "clamp": "CONFIRMED",
+        "clearance": "CONFIRMED",
+        "cost": "MISSING_OR_INAPPLICABLE",
+        "datum": "CONFIRMED",
+        "harness": "CONFIRMED",
+        "strength": "DEFERRED_PHYSICAL"
+      }
+    },
+    "datum_missing": {
+      "blocking": [
+        "datum"
+      ],
+      "gate": "paper",
+      "real_release": "NOT_EVALUATED",
+      "result": "BLOCKED",
+      "status": {
+        "clamp": "CONFIRMED",
+        "clearance": "CONFIRMED",
+        "cost": "CONFIRMED",
+        "datum": "MISSING_OR_INAPPLICABLE",
+        "harness": "CONFIRMED",
+        "strength": "DEFERRED_PHYSICAL"
+      }
+    },
+    "exact_duplicate": {
+      "blocking": [],
+      "gate": "paper",
+      "real_release": "NOT_EVALUATED",
+      "result": "PAPER_REVIEW_READY",
+      "status": {
+        "clamp": "CONFIRMED",
+        "clearance": "CONFIRMED",
+        "cost": "CONFIRMED",
+        "datum": "CONFIRMED",
+        "harness": "CONFIRMED",
+        "strength": "DEFERRED_PHYSICAL"
+      }
+    },
+    "harness_failed": {
+      "blocking": [
+        "harness"
+      ],
+      "gate": "paper",
+      "real_release": "NOT_EVALUATED",
+      "result": "BLOCKED",
+      "status": {
+        "clamp": "CONFIRMED",
+        "clearance": "CONFIRMED",
+        "cost": "CONFIRMED",
+        "datum": "CONFIRMED",
+        "harness": "COUNTEREXAMPLE",
+        "strength": "DEFERRED_PHYSICAL"
+      }
+    },
+    "no_strength_substitution": {
+      "blocking": [
+        "strength"
+      ],
+      "gate": "physical",
+      "real_release": "NOT_EVALUATED",
+      "result": "BLOCKED",
+      "status": {
+        "clamp": "CONFIRMED",
+        "clearance": "CONFIRMED",
+        "cost": "CONFIRMED",
+        "datum": "CONFIRMED",
+        "harness": "CONFIRMED",
+        "strength": "MISSING_OR_INAPPLICABLE"
+      }
+    },
+    "paper": {
+      "blocking": [],
+      "gate": "paper",
+      "real_release": "NOT_EVALUATED",
+      "result": "PAPER_REVIEW_READY",
+      "status": {
+        "clamp": "CONFIRMED",
+        "clearance": "CONFIRMED",
+        "cost": "CONFIRMED",
+        "datum": "CONFIRMED",
+        "harness": "CONFIRMED",
+        "strength": "DEFERRED_PHYSICAL"
+      }
+    },
+    "physical": {
+      "blocking": [
+        "strength"
+      ],
+      "gate": "physical",
+      "real_release": "NOT_EVALUATED",
+      "result": "BLOCKED",
+      "status": {
+        "clamp": "CONFIRMED",
+        "clearance": "CONFIRMED",
+        "cost": "CONFIRMED",
+        "datum": "CONFIRMED",
+        "harness": "CONFIRMED",
+        "strength": "MISSING_OR_INAPPLICABLE"
+      }
+    },
+    "stale_harness": {
+      "blocking": [
+        "harness"
+      ],
+      "gate": "paper",
+      "real_release": "NOT_EVALUATED",
+      "result": "BLOCKED",
+      "status": {
+        "clamp": "CONFIRMED",
+        "clearance": "CONFIRMED",
+        "cost": "CONFIRMED",
+        "datum": "CONFIRMED",
+        "harness": "MISSING_OR_INAPPLICABLE",
+        "strength": "DEFERRED_PHYSICAL"
+      }
+    },
+    "wrong_source": {
+      "blocking": [
+        "clamp"
+      ],
+      "gate": "paper",
+      "real_release": "NOT_EVALUATED",
+      "result": "BLOCKED",
+      "status": {
+        "clamp": "MISSING_OR_INAPPLICABLE",
+        "clearance": "CONFIRMED",
+        "cost": "CONFIRMED",
+        "datum": "CONFIRMED",
+        "harness": "CONFIRMED",
+        "strength": "DEFERRED_PHYSICAL"
+      }
+    }
+  },
+  "evidence": "SYNTHETIC_ONLY",
+  "grid": [
+    [
+      0,
+      false,
+      "BLOCKED",
+      [
+        "clamp",
+        "clearance",
+        "datum",
+        "harness",
+        "strength"
+      ]
+    ],
+    [
+      0,
+      true,
+      "BLOCKED",
+      [
+        "clamp",
+        "clearance",
+        "datum",
+        "harness"
+      ]
+    ],
+    [
+      1,
+      false,
+      "BLOCKED",
+      [
+        "clamp",
+        "clearance",
+        "harness",
+        "strength"
+      ]
+    ],
+    [
+      1,
+      true,
+      "BLOCKED",
+      [
+        "clamp",
+        "clearance",
+        "harness"
+      ]
+    ],
+    [
+      2,
+      false,
+      "BLOCKED",
+      [
+        "clearance",
+        "datum",
+        "harness",
+        "strength"
+      ]
+    ],
+    [
+      2,
+      true,
+      "BLOCKED",
+      [
+        "clearance",
+        "datum",
+        "harness"
+      ]
+    ],
+    [
+      3,
+      false,
+      "BLOCKED",
+      [
+        "clearance",
+        "harness",
+        "strength"
+      ]
+    ],
+    [
+      3,
+      true,
+      "BLOCKED",
+      [
+        "clearance",
+        "harness"
+      ]
+    ],
+    [
+      4,
+      false,
+      "BLOCKED",
+      [
+        "clamp",
+        "clearance",
+        "datum",
+        "strength"
+      ]
+    ],
+    [
+      4,
+      true,
+      "BLOCKED",
+      [
+        "clamp",
+        "clearance",
+        "datum"
+      ]
+    ],
+    [
+      5,
+      false,
+      "BLOCKED",
+      [
+        "clamp",
+        "clearance",
+        "strength"
+      ]
+    ],
+    [
+      5,
+      true,
+      "BLOCKED",
+      [
+        "clamp",
+        "clearance"
+      ]
+    ],
+    [
+      6,
+      false,
+      "BLOCKED",
+      [
+        "clearance",
+        "datum",
+        "strength"
+      ]
+    ],
+    [
+      6,
+      true,
+      "BLOCKED",
+      [
+        "clearance",
+        "datum"
+      ]
+    ],
+    [
+      7,
+      false,
+      "BLOCKED",
+      [
+        "clearance",
+        "strength"
+      ]
+    ],
+    [
+      7,
+      true,
+      "BLOCKED",
+      [
+        "clearance"
+      ]
+    ],
+    [
+      8,
+      false,
+      "BLOCKED",
+      [
+        "clamp",
+        "datum",
+        "harness",
+        "strength"
+      ]
+    ],
+    [
+      8,
+      true,
+      "BLOCKED",
+      [
+        "clamp",
+        "datum",
+        "harness"
+      ]
+    ],
+    [
+      9,
+      false,
+      "BLOCKED",
+      [
+        "clamp",
+        "harness",
+        "strength"
+      ]
+    ],
+    [
+      9,
+      true,
+      "BLOCKED",
+      [
+        "clamp",
+        "harness"
+      ]
+    ],
+    [
+      10,
+      false,
+      "BLOCKED",
+      [
+        "datum",
+        "harness",
+        "strength"
+      ]
+    ],
+    [
+      10,
+      true,
+      "BLOCKED",
+      [
+        "datum",
+        "harness"
+      ]
+    ],
+    [
+      11,
+      false,
+      "BLOCKED",
+      [
+        "harness",
+        "strength"
+      ]
+    ],
+    [
+      11,
+      true,
+      "BLOCKED",
+      [
+        "harness"
+      ]
+    ],
+    [
+      12,
+      false,
+      "BLOCKED",
+      [
+        "clamp",
+        "datum",
+        "strength"
+      ]
+    ],
+    [
+      12,
+      true,
+      "BLOCKED",
+      [
+        "clamp",
+        "datum"
+      ]
+    ],
+    [
+      13,
+      false,
+      "BLOCKED",
+      [
+        "clamp",
+        "strength"
+      ]
+    ],
+    [
+      13,
+      true,
+      "BLOCKED",
+      [
+        "clamp"
+      ]
+    ],
+    [
+      14,
+      false,
+      "BLOCKED",
+      [
+        "datum",
+        "strength"
+      ]
+    ],
+    [
+      14,
+      true,
+      "BLOCKED",
+      [
+        "datum"
+      ]
+    ],
+    [
+      15,
+      false,
+      "BLOCKED",
+      [
+        "strength"
+      ]
+    ],
+    [
+      15,
+      true,
+      "PAPER_REVIEW_READY",
+      []
+    ],
+    [
+      16,
+      false,
+      "BLOCKED",
+      [
+        "clamp",
+        "clearance",
+        "datum",
+        "harness",
+        "strength"
+      ]
+    ],
+    [
+      16,
+      true,
+      "BLOCKED",
+      [
+        "clamp",
+        "clearance",
+        "datum",
+        "harness"
+      ]
+    ],
+    [
+      17,
+      false,
+      "BLOCKED",
+      [
+        "clamp",
+        "clearance",
+        "harness",
+        "strength"
+      ]
+    ],
+    [
+      17,
+      true,
+      "BLOCKED",
+      [
+        "clamp",
+        "clearance",
+        "harness"
+      ]
+    ],
+    [
+      18,
+      false,
+      "BLOCKED",
+      [
+        "clearance",
+        "datum",
+        "harness",
+        "strength"
+      ]
+    ],
+    [
+      18,
+      true,
+      "BLOCKED",
+      [
+        "clearance",
+        "datum",
+        "harness"
+      ]
+    ],
+    [
+      19,
+      false,
+      "BLOCKED",
+      [
+        "clearance",
+        "harness",
+        "strength"
+      ]
+    ],
+    [
+      19,
+      true,
+      "BLOCKED",
+      [
+        "clearance",
+        "harness"
+      ]
+    ],
+    [
+      20,
+      false,
+      "BLOCKED",
+      [
+        "clamp",
+        "clearance",
+        "datum",
+        "strength"
+      ]
+    ],
+    [
+      20,
+      true,
+      "BLOCKED",
+      [
+        "clamp",
+        "clearance",
+        "datum"
+      ]
+    ],
+    [
+      21,
+      false,
+      "BLOCKED",
+      [
+        "clamp",
+        "clearance",
+        "strength"
+      ]
+    ],
+    [
+      21,
+      true,
+      "BLOCKED",
+      [
+        "clamp",
+        "clearance"
+      ]
+    ],
+    [
+      22,
+      false,
+      "BLOCKED",
+      [
+        "clearance",
+        "datum",
+        "strength"
+      ]
+    ],
+    [
+      22,
+      true,
+      "BLOCKED",
+      [
+        "clearance",
+        "datum"
+      ]
+    ],
+    [
+      23,
+      false,
+      "BLOCKED",
+      [
+        "clearance",
+        "strength"
+      ]
+    ],
+    [
+      23,
+      true,
+      "BLOCKED",
+      [
+        "clearance"
+      ]
+    ],
+    [
+      24,
+      false,
+      "BLOCKED",
+      [
+        "clamp",
+        "datum",
+        "harness",
+        "strength"
+      ]
+    ],
+    [
+      24,
+      true,
+      "BLOCKED",
+      [
+        "clamp",
+        "datum",
+        "harness"
+      ]
+    ],
+    [
+      25,
+      false,
+      "BLOCKED",
+      [
+        "clamp",
+        "harness",
+        "strength"
+      ]
+    ],
+    [
+      25,
+      true,
+      "BLOCKED",
+      [
+        "clamp",
+        "harness"
+      ]
+    ],
+    [
+      26,
+      false,
+      "BLOCKED",
+      [
+        "datum",
+        "harness",
+        "strength"
+      ]
+    ],
+    [
+      26,
+      true,
+      "BLOCKED",
+      [
+        "datum",
+        "harness"
+      ]
+    ],
+    [
+      27,
+      false,
+      "BLOCKED",
+      [
+        "harness",
+        "strength"
+      ]
+    ],
+    [
+      27,
+      true,
+      "BLOCKED",
+      [
+        "harness"
+      ]
+    ],
+    [
+      28,
+      false,
+      "BLOCKED",
+      [
+        "clamp",
+        "datum",
+        "strength"
+      ]
+    ],
+    [
+      28,
+      true,
+      "BLOCKED",
+      [
+        "clamp",
+        "datum"
+      ]
+    ],
+    [
+      29,
+      false,
+      "BLOCKED",
+      [
+        "clamp",
+        "strength"
+      ]
+    ],
+    [
+      29,
+      true,
+      "BLOCKED",
+      [
+        "clamp"
+      ]
+    ],
+    [
+      30,
+      false,
+      "BLOCKED",
+      [
+        "datum",
+        "strength"
+      ]
+    ],
+    [
+      30,
+      true,
+      "BLOCKED",
+      [
+        "datum"
+      ]
+    ],
+    [
+      31,
+      false,
+      "BLOCKED",
+      [
+        "strength"
+      ]
+    ],
+    [
+      31,
+      true,
+      "PAPER_REVIEW_READY",
+      []
+    ]
+  ],
+  "hardware": "NOT_RUN",
+  "prints": "NOT_RUN",
+  "purchases": "NOT_RUN"
+}

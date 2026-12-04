@@ -1,0 +1,42 @@
+{
+  "base": {
+    "client_first_event": 12,
+    "server_queue": 20,
+    "server_first_sample": 50,
+    "client_text_ready": 55,
+    "client_mock_frame": 64,
+    "result": "鸭!"
+  },
+  "queue": {
+    "client_first_event": 12,
+    "server_queue": 100,
+    "server_first_sample": 130,
+    "client_text_ready": 135,
+    "client_mock_frame": 144,
+    "result": "鸭"
+  },
+  "buffer": {
+    "client_first_event": 12,
+    "server_queue": 20,
+    "server_first_sample": 50,
+    "client_text_ready": 129,
+    "client_mock_frame": 144,
+    "result": "鸭"
+  },
+  "split": {
+    "client_first_event": 12,
+    "server_queue": 20,
+    "server_first_sample": 50,
+    "client_text_ready": 70,
+    "client_mock_frame": 80,
+    "result": "鸭"
+  },
+  "empty": {
+    "client_first_event": 12,
+    "server_queue": 20,
+    "server_first_sample": 50,
+    "client_text_ready": null,
+    "client_mock_frame": null,
+    "result": " "
+  }
+}

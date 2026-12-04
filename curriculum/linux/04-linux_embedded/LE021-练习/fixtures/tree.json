@@ -1,0 +1,73 @@
+{
+  "tree": "chalk-tree-v1",
+  "root": {
+    "name": "/",
+    "kind": "board-root",
+    "compatible": [
+      "lesson,carrier-a",
+      "lesson,soc-demo"
+    ],
+    "children": [
+      {
+        "name": "soc",
+        "kind": "soc-bus",
+        "compatible": [
+          "lesson,mmio-bus"
+        ],
+        "children": [
+          {
+            "name": "i2c@200",
+            "kind": "i2c-bus",
+            "compatible": [
+              "lesson,i2c-demo"
+            ],
+            "children": [
+              {
+                "name": "sensor@2a",
+                "kind": "peripheral",
+                "compatible": [
+                  "lesson,thermal-b2",
+                  "lesson,thermal-class"
+                ],
+                "children": [],
+                "status": "okay"
+              }
+            ],
+            "status": "okay"
+          },
+          {
+            "name": "i2c@300",
+            "kind": "i2c-bus",
+            "compatible": [
+              "lesson,i2c-demo"
+            ],
+            "children": [
+              {
+                "name": "sensor@2a",
+                "kind": "peripheral",
+                "compatible": [
+                  "lesson,thermal-b2",
+                  "lesson,thermal-class"
+                ],
+                "children": [],
+                "status": "disabled"
+              }
+            ],
+            "status": "okay"
+          },
+          {
+            "name": "timer@100",
+            "kind": "soc-device",
+            "compatible": [
+              "lesson,timer-demo"
+            ],
+            "children": [],
+            "status": "okay"
+          }
+        ],
+        "status": "okay"
+      }
+    ],
+    "status": "okay"
+  }
+}

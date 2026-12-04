@@ -1,0 +1,9 @@
+asset,grants,inventory_status
+voice,G-V,block_and_reconcile
+shape,G-S,not_in_lineage
+other_shape,G-B,not_in_lineage
+cut,G-V,block_and_reconcile
+combo,G-S;G-V,block_and_reconcile
+unknown,,needs_review
+broken,,needs_review
+loop,,needs_review

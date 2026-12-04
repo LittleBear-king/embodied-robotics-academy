@@ -1,0 +1,12 @@
+scenario,outcome,record,derived_command,nearest_squared_distance
+valid,derived-hint,r1,30,1/16
+different-row-order,derived-hint,r1,30,1/16
+outside-support,unknown-coverage,unknown,unknown,100
+equal-neighbors,ambiguous,unknown,unknown,1/16
+no-effective-pair,pair-incomplete,unknown,unknown,unknown
+mismatched-time,pair-incomplete,unknown,unknown,unknown
+substitute-human-metadata,wrong-reference-source,unknown,unknown,unknown
+wrong-query-source,wrong-query-source,unknown,unknown,unknown
+missing-bank,no-robot-reference,unknown,unknown,unknown
+wrong-scope,wrong-scope,unknown,unknown,unknown
+duplicate-id,duplicate-reference,unknown,unknown,unknown

@@ -1,0 +1,4 @@
+{
+  "policy":{"subject":"paper-r2","platform":"paper-a","scope":"shipped","root":"app","required":["app","fmt","base"],"forbidden":["dev"]},
+  "baseline":{"subject":"paper-r2","platform":"paper-a","scope":"shipped","coverage":"complete","components":[["app","2"],["fmt","1"],["base","3"]],"edges":[["app","fmt"],["fmt","base"]]}
+}

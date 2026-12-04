@@ -1,0 +1,18 @@
+{
+ "base":[["A","hall","same","B",8,"up"],["B","lab","same","A",8,"up"],["C","archive","same","D",9,"up"],["D","archive","small","C",9,"up"]],
+ "cases":[
+  {"name":"cross","expect":["eligible","B","cross"]},
+  {"name":"reverse","source":"B","expect":["eligible","A","cross"]},
+  {"name":"other-pair","source":"C","expect":["eligible","D","inside"]},
+  {"name":"moved","change":{"B":[[1,"hall"],[2,"rear"]]},"expect":["eligible","B","inside"]},
+  {"name":"down","change":{"B":[[5,"down"]]},"expect":["blocked","B","cross"]},
+  {"name":"unknown-and-down","change":{"A":[[5,"unknown"]],"B":[[5,"down"]]},"expect":["blocked","B","cross"]},
+  {"name":"missing-state","change":{"B":[[5,"unknown"]]},"expect":["unknown-link","B","cross"]},
+  {"name":"missing-peer","omit":["B"],"expect":["unknown-peer",null,null]},
+  {"name":"missing-source","source":"Z","expect":["unknown-source",null,null]},
+  {"name":"unilateral","change":{"B":[[3,"C"]]},"expect":["reject-pair",null,null]},
+  {"name":"stale-peer","change":{"B":[[4,7]]},"expect":["reject-pair",null,null]},
+  {"name":"self","change":{"A":[[3,"A"]]},"expect":["reject-pair",null,null]},
+  {"name":"duplicate","extra":[["A","archive","same","D",9,"up"]],"expect":["reject-duplicate",null,null]}
+ ]
+}

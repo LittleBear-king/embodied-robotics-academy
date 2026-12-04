@@ -1,0 +1,18 @@
+{
+ "base":[["advertised","platform",8,"paper-0",0],["accessible","host",8,"paper-0",1],
+         ["api","kvm",8,"paper-0",2],["vcpu","kvm",8,"paper-0",3],
+         ["run","kvm",8,"paper-0",5],["exit-io","kvm",8,"paper-0",9],
+         ["device-accepted","monitor",8,"paper-0",11],["guest-marker","guest",8,"paper-0",14]],
+ "cases":[
+  {"name":"complete","expect":["guest-marker",4]},
+  {"name":"only-advertised","omit":["accessible","api","vcpu","run","exit-io","device-accepted","guest-marker"],"expect":["advertised",null]},
+  {"name":"gap-after-access","omit":["api"],"expect":["accessible",null]},
+  {"name":"exit-not-device","omit":["device-accepted"],"expect":["exit-io",4]},
+  {"name":"backend-no-guest","omit":["guest-marker"],"expect":["device-accepted",4]},
+  {"name":"wrong-actor","edit":{"device-accepted":[[1,"kvm"]]},"expect":["exit-io",4]},
+  {"name":"old-run","edit":{"run":[[2,7]]},"expect":["vcpu",null]},
+  {"name":"other-vcpu-exit","edit":{"exit-io":[[3,"paper-1"]]},"expect":["run",null]},
+  {"name":"reverse-clock","edit":{"exit-io":[[4,4]]},"expect":["run",null]},
+  {"name":"duplicate","extra":[["run","kvm",8,"paper-0",6]],"expect":["ambiguous",null]}
+ ]
+}

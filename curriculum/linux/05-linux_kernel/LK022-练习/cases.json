@@ -1,0 +1,23 @@
+{
+  "model": "paper-v1",
+  "capacity": 2,
+  "tables": [
+    {"space": "A", "epoch": "old", "entries": {"p": "tile-red", "q": "tile-green", "r": "tile-blue", "x": "absent"}},
+    {"space": "A", "epoch": "new", "entries": {"p": "tile-yellow"}},
+    {"space": "B", "epoch": "old", "entries": {"p": "tile-pink"}},
+    {"space": "C", "epoch": "old", "entries": {}},
+    {"space": "C", "epoch": "old", "entries": {"p": "tile-brown"}}
+  ],
+  "samples": {
+    "cold_then_hit": {"model": "paper-v1", "requests": [[1,"A","old","p"],[2,"A","old","p"]]},
+    "recency": {"model": "paper-v1", "requests": [[1,"A","old","p"],[2,"A","old","q"],[3,"A","old","p"],[4,"A","old","r"],[5,"A","old","p"],[6,"A","old","q"]]},
+    "space_scope": {"model": "paper-v1", "requests": [[1,"A","old","p"],[2,"B","old","p"],[3,"A","old","p"]]},
+    "epoch_scope": {"model": "paper-v1", "requests": [[1,"A","old","p"],[2,"A","new","p"],[3,"A","old","p"]]},
+    "absent_pos": {"model": "paper-v1", "requests": [[1,"A","old","x"],[2,"A","old","x"]]},
+    "unseen_pos": {"model": "paper-v1", "requests": [[1,"A","old","u"]]},
+    "missing_table": {"model": "paper-v1", "requests": [[1,"B","new","p"]]},
+    "ambiguous_table": {"model": "paper-v1", "requests": [[1,"C","old","p"]]},
+    "bad_order": {"model": "paper-v1", "requests": [[1,"A","old","p"],[1,"A","old","p"]]},
+    "wrong_model": {"model": "paper-v2", "requests": [[1,"A","old","p"]]}
+  }
+}

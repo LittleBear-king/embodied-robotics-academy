@@ -1,0 +1,34 @@
+{
+  "cases": 7,
+  "fully_correct": 7,
+  "details": {
+    "a": {
+      "status_correct": true,
+      "height_correct": true
+    },
+    "b": {
+      "status_correct": true,
+      "height_correct": true
+    },
+    "c": {
+      "status_correct": true,
+      "height_correct": true
+    },
+    "d": {
+      "status_correct": true,
+      "height_correct": true
+    },
+    "e": {
+      "status_correct": true,
+      "height_correct": true
+    },
+    "f": {
+      "status_correct": true,
+      "height_correct": true
+    },
+    "g": {
+      "status_correct": true,
+      "height_correct": true
+    }
+  }
+}

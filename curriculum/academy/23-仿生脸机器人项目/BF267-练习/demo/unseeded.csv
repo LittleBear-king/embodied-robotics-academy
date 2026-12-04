@@ -1,0 +1,3 @@
+tick,role_target,generation,reason,loudest_target,level_tie
+0,,0,retain_turn,B,False
+1,,0,unknown_slot,A,False

@@ -1,0 +1,2 @@
+{"epoch":"r2","original":"op","cancel":"req","deadline":10,"cutoff":15,"rows":[
+["r2","req",7,"cancel-ok"],["r1","op",8,"data"],["r2","op",11,"stopped"]]}

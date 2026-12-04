@@ -1,0 +1,13 @@
+case,event,planned_start,observed_start,observed_end,planned_window,observed_window,timing_status
+listening,0,4,4,5,ack_a,ack_a,inside
+listening,1,10,10,11,ack_b,ack_b,inside
+random_phase_baseline,0,2,2,3,,,outside
+random_phase_baseline,1,8,8,9,,,outside
+end_boundary,0,6,6,7,,,outside
+end_boundary,1,12,12,13,,,outside
+spills,0,5,5,7,ack_a,,outside
+spills,1,11,11,13,ack_b,,outside
+lagged_receipt,0,4,6,7,ack_a,,outside
+lagged_receipt,1,10,12,13,ack_b,,outside
+missing_receipt,0,4,4,5,ack_a,ack_a,inside
+missing_receipt,1,10,,,ack_b,,unknown

@@ -1,0 +1,25 @@
+{
+  "fixed_pass": 16,
+  "maximum_counts": {
+    "-2": 1,
+    "0": 26,
+    "2": 37
+  },
+  "sample_scores": [
+    2,
+    0,
+    -2
+  ],
+  "scan_pass": 37,
+  "selection_max_mean_contrast": "3/16",
+  "shared": {
+    "scan_pass": 1,
+    "total": 4
+  },
+  "split": {
+    "pass": 592,
+    "selected": 2368,
+    "total": 4096
+  },
+  "worlds": 64
+}

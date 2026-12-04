@@ -1,0 +1,7 @@
+empty-open select=0 IN=0 HUP=0
+two-bytes select=1 IN=1 HUP=0
+one-byte select=1 IN=1 HUP=0
+buffered-close select=1 IN=1 HUP=1
+drained-close select=1 IN=0 HUP=1
+same-eof select=1 IN=0 HUP=1
+ignored=0 invalid=1

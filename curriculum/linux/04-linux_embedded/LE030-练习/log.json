@@ -1,0 +1,9 @@
+{
+  "kind": "fictional-observation-rows", "rows": [
+    ["PaperLeaf", "B", "tree-4", "round-1", "/desk/bus/sensor@2a", "registration", "L:01", "present"],
+    ["PaperLeaf", "B", "tree-4", "round-1", "/desk/bus/sensor@2a", "binding", "L:02", "attached"],
+    ["PaperLeaf", "B", "tree-4", "round-2", "/desk/bus/sensor@2a", "delivery", "L:03", "seen"],
+    ["PaperLeaf", "A", "tree-4", "round-1", "/desk/bus/sensor@2a", "delivery", "L:04", "seen"],
+    ["PaperLeaf", "B", "tree-3", "round-1", "/desk/bus/sensor@2a", "delivery", "L:05", "seen"]
+  ]
+}

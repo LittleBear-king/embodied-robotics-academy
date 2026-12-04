@@ -1,0 +1,34 @@
+{
+  "boot":"paper-boot",
+  "views":{
+    "outer":{"steady":{"monotonic":0,"boottime":0}},
+    "shift":{"steady":{"monotonic":100,"boottime":300},"other":{"monotonic":150,"boottime":300}},
+    "partial":{"steady":{"monotonic":20}}
+  },
+  "samples":{
+    "first":{"monotonic":40,"boottime":51,"realtime":900},
+    "last":{"monotonic":47,"boottime":66,"realtime":896}
+  },
+  "reads":{
+    "outer_first":["paper-boot","outer","monotonic","steady","first"],
+    "shift_first":["paper-boot","shift","monotonic","steady","first"],
+    "shift_boot":["paper-boot","shift","boottime","steady","first"],
+    "outer_wall":["paper-boot","outer","realtime","steady","first"],
+    "shift_wall":["paper-boot","shift","realtime","steady","first"],
+    "partial_clock":["paper-boot","partial","boottime","steady","first"],
+    "other_clock":["paper-boot","shift","cpu","steady","first"],
+    "missing_sample":["paper-boot","shift","monotonic","steady","missing"],
+    "foreign_boot":["other-boot","shift","monotonic","steady","first"]
+  },
+  "pairs":{
+    "outer_delta":[["paper-boot","outer","monotonic","steady","first"],["paper-boot","outer","monotonic","steady","last"]],
+    "shift_delta":[["paper-boot","shift","monotonic","steady","first"],["paper-boot","shift","monotonic","steady","last"]],
+    "boot_delta":[["paper-boot","shift","boottime","steady","first"],["paper-boot","shift","boottime","steady","last"]],
+    "mixed_views":[["paper-boot","outer","monotonic","steady","first"],["paper-boot","shift","monotonic","steady","last"]],
+    "mixed_clocks":[["paper-boot","shift","monotonic","steady","first"],["paper-boot","shift","boottime","steady","last"]],
+    "mixed_epochs":[["paper-boot","shift","monotonic","steady","first"],["paper-boot","shift","monotonic","other","last"]],
+    "wall_as_elapsed":[["paper-boot","shift","realtime","steady","first"],["paper-boot","shift","realtime","steady","last"]],
+    "reversed":[["paper-boot","shift","monotonic","steady","last"],["paper-boot","shift","monotonic","steady","first"]],
+    "incomplete":[["paper-boot","partial","boottime","steady","first"],["paper-boot","partial","boottime","steady","last"]]
+  }
+}

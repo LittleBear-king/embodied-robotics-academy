@@ -1,0 +1,1037 @@
+{
+  "cards": {
+    "different_span": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "different_tail": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "end_gap": {
+      "real_motion_authority": "none",
+      "record": "coverage_gap",
+      "return_review": "isolated_for_review"
+    },
+    "foreign_era": {
+      "real_motion_authority": "none",
+      "record": "foreign_evidence",
+      "return_review": "isolated_for_review"
+    },
+    "foreign_incident": {
+      "real_motion_authority": "none",
+      "record": "foreign_evidence",
+      "return_review": "isolated_for_review"
+    },
+    "hold": {
+      "real_motion_authority": "none",
+      "record": "paper_consequence_only",
+      "return_review": "isolated_for_review"
+    },
+    "inner_gap": {
+      "real_motion_authority": "none",
+      "record": "coverage_gap",
+      "return_review": "isolated_for_review"
+    },
+    "manual": {
+      "real_motion_authority": "none",
+      "record": "paper_consequence_only",
+      "return_review": "isolated_for_review"
+    },
+    "no_return": {
+      "real_motion_authority": "none",
+      "record": "paper_consequence_only",
+      "return_review": "no_return_review"
+    },
+    "old_request": {
+      "real_motion_authority": "none",
+      "record": "paper_consequence_only",
+      "return_review": "old_request_review"
+    },
+    "overlap": {
+      "real_motion_authority": "none",
+      "record": "interval_conflict",
+      "return_review": "isolated_for_review"
+    },
+    "unknown_span": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "isolated_for_review"
+    },
+    "unknown_tail": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "isolated_for_review"
+    },
+    "unload": {
+      "real_motion_authority": "none",
+      "record": "paper_consequence_only",
+      "return_review": "isolated_for_review"
+    }
+  },
+  "grid": {
+    "hold|retained|empty|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "hold|retained|empty|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "hold|retained|empty|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "hold|retained|empty|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "hold|retained|retained|False|False": {
+      "real_motion_authority": "none",
+      "record": "paper_consequence_only",
+      "return_review": "no_return_review"
+    },
+    "hold|retained|retained|False|True": {
+      "real_motion_authority": "none",
+      "record": "paper_consequence_only",
+      "return_review": "isolated_for_review"
+    },
+    "hold|retained|retained|True|False": {
+      "real_motion_authority": "none",
+      "record": "paper_consequence_only",
+      "return_review": "old_request_review"
+    },
+    "hold|retained|retained|True|True": {
+      "real_motion_authority": "none",
+      "record": "paper_consequence_only",
+      "return_review": "old_request_review"
+    },
+    "hold|retained|supported|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "hold|retained|supported|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "hold|retained|supported|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "hold|retained|supported|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "hold|retained|unknown|False|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "no_return_review"
+    },
+    "hold|retained|unknown|False|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "isolated_for_review"
+    },
+    "hold|retained|unknown|True|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "hold|retained|unknown|True|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "hold|supported|empty|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "hold|supported|empty|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "hold|supported|empty|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "hold|supported|empty|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "hold|supported|retained|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "hold|supported|retained|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "hold|supported|retained|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "hold|supported|retained|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "hold|supported|supported|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "hold|supported|supported|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "hold|supported|supported|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "hold|supported|supported|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "hold|supported|unknown|False|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "no_return_review"
+    },
+    "hold|supported|unknown|False|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "isolated_for_review"
+    },
+    "hold|supported|unknown|True|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "hold|supported|unknown|True|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "hold|transferred|empty|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "hold|transferred|empty|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "hold|transferred|empty|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "hold|transferred|empty|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "hold|transferred|retained|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "hold|transferred|retained|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "hold|transferred|retained|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "hold|transferred|retained|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "hold|transferred|supported|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "hold|transferred|supported|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "hold|transferred|supported|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "hold|transferred|supported|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "hold|transferred|unknown|False|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "no_return_review"
+    },
+    "hold|transferred|unknown|False|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "isolated_for_review"
+    },
+    "hold|transferred|unknown|True|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "hold|transferred|unknown|True|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "hold|unknown|empty|False|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "no_return_review"
+    },
+    "hold|unknown|empty|False|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "isolated_for_review"
+    },
+    "hold|unknown|empty|True|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "hold|unknown|empty|True|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "hold|unknown|retained|False|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "no_return_review"
+    },
+    "hold|unknown|retained|False|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "isolated_for_review"
+    },
+    "hold|unknown|retained|True|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "hold|unknown|retained|True|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "hold|unknown|supported|False|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "no_return_review"
+    },
+    "hold|unknown|supported|False|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "isolated_for_review"
+    },
+    "hold|unknown|supported|True|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "hold|unknown|supported|True|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "hold|unknown|unknown|False|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "no_return_review"
+    },
+    "hold|unknown|unknown|False|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "isolated_for_review"
+    },
+    "hold|unknown|unknown|True|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "hold|unknown|unknown|True|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "manual|retained|empty|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "manual|retained|empty|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "manual|retained|empty|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "manual|retained|empty|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "manual|retained|retained|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "manual|retained|retained|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "manual|retained|retained|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "manual|retained|retained|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "manual|retained|supported|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "manual|retained|supported|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "manual|retained|supported|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "manual|retained|supported|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "manual|retained|unknown|False|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "no_return_review"
+    },
+    "manual|retained|unknown|False|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "isolated_for_review"
+    },
+    "manual|retained|unknown|True|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "manual|retained|unknown|True|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "manual|supported|empty|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "manual|supported|empty|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "manual|supported|empty|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "manual|supported|empty|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "manual|supported|retained|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "manual|supported|retained|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "manual|supported|retained|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "manual|supported|retained|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "manual|supported|supported|False|False": {
+      "real_motion_authority": "none",
+      "record": "paper_consequence_only",
+      "return_review": "no_return_review"
+    },
+    "manual|supported|supported|False|True": {
+      "real_motion_authority": "none",
+      "record": "paper_consequence_only",
+      "return_review": "isolated_for_review"
+    },
+    "manual|supported|supported|True|False": {
+      "real_motion_authority": "none",
+      "record": "paper_consequence_only",
+      "return_review": "old_request_review"
+    },
+    "manual|supported|supported|True|True": {
+      "real_motion_authority": "none",
+      "record": "paper_consequence_only",
+      "return_review": "old_request_review"
+    },
+    "manual|supported|unknown|False|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "no_return_review"
+    },
+    "manual|supported|unknown|False|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "isolated_for_review"
+    },
+    "manual|supported|unknown|True|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "manual|supported|unknown|True|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "manual|transferred|empty|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "manual|transferred|empty|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "manual|transferred|empty|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "manual|transferred|empty|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "manual|transferred|retained|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "manual|transferred|retained|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "manual|transferred|retained|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "manual|transferred|retained|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "manual|transferred|supported|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "manual|transferred|supported|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "manual|transferred|supported|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "manual|transferred|supported|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "manual|transferred|unknown|False|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "no_return_review"
+    },
+    "manual|transferred|unknown|False|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "isolated_for_review"
+    },
+    "manual|transferred|unknown|True|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "manual|transferred|unknown|True|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "manual|unknown|empty|False|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "no_return_review"
+    },
+    "manual|unknown|empty|False|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "isolated_for_review"
+    },
+    "manual|unknown|empty|True|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "manual|unknown|empty|True|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "manual|unknown|retained|False|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "no_return_review"
+    },
+    "manual|unknown|retained|False|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "isolated_for_review"
+    },
+    "manual|unknown|retained|True|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "manual|unknown|retained|True|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "manual|unknown|supported|False|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "no_return_review"
+    },
+    "manual|unknown|supported|False|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "isolated_for_review"
+    },
+    "manual|unknown|supported|True|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "manual|unknown|supported|True|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "manual|unknown|unknown|False|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "no_return_review"
+    },
+    "manual|unknown|unknown|False|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "isolated_for_review"
+    },
+    "manual|unknown|unknown|True|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "manual|unknown|unknown|True|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "unload|retained|empty|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "unload|retained|empty|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "unload|retained|empty|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "unload|retained|empty|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "unload|retained|retained|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "unload|retained|retained|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "unload|retained|retained|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "unload|retained|retained|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "unload|retained|supported|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "unload|retained|supported|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "unload|retained|supported|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "unload|retained|supported|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "unload|retained|unknown|False|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "no_return_review"
+    },
+    "unload|retained|unknown|False|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "isolated_for_review"
+    },
+    "unload|retained|unknown|True|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "unload|retained|unknown|True|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "unload|supported|empty|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "unload|supported|empty|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "unload|supported|empty|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "unload|supported|empty|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "unload|supported|retained|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "unload|supported|retained|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "unload|supported|retained|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "unload|supported|retained|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "unload|supported|supported|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "unload|supported|supported|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "unload|supported|supported|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "unload|supported|supported|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "unload|supported|unknown|False|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "no_return_review"
+    },
+    "unload|supported|unknown|False|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "isolated_for_review"
+    },
+    "unload|supported|unknown|True|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "unload|supported|unknown|True|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "unload|transferred|empty|False|False": {
+      "real_motion_authority": "none",
+      "record": "paper_consequence_only",
+      "return_review": "no_return_review"
+    },
+    "unload|transferred|empty|False|True": {
+      "real_motion_authority": "none",
+      "record": "paper_consequence_only",
+      "return_review": "isolated_for_review"
+    },
+    "unload|transferred|empty|True|False": {
+      "real_motion_authority": "none",
+      "record": "paper_consequence_only",
+      "return_review": "old_request_review"
+    },
+    "unload|transferred|empty|True|True": {
+      "real_motion_authority": "none",
+      "record": "paper_consequence_only",
+      "return_review": "old_request_review"
+    },
+    "unload|transferred|retained|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "unload|transferred|retained|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "unload|transferred|retained|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "unload|transferred|retained|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "unload|transferred|supported|False|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "no_return_review"
+    },
+    "unload|transferred|supported|False|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "isolated_for_review"
+    },
+    "unload|transferred|supported|True|False": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "unload|transferred|supported|True|True": {
+      "real_motion_authority": "none",
+      "record": "different_outcome",
+      "return_review": "old_request_review"
+    },
+    "unload|transferred|unknown|False|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "no_return_review"
+    },
+    "unload|transferred|unknown|False|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "isolated_for_review"
+    },
+    "unload|transferred|unknown|True|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "unload|transferred|unknown|True|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "unload|unknown|empty|False|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "no_return_review"
+    },
+    "unload|unknown|empty|False|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "isolated_for_review"
+    },
+    "unload|unknown|empty|True|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "unload|unknown|empty|True|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "unload|unknown|retained|False|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "no_return_review"
+    },
+    "unload|unknown|retained|False|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "isolated_for_review"
+    },
+    "unload|unknown|retained|True|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "unload|unknown|retained|True|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "unload|unknown|supported|False|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "no_return_review"
+    },
+    "unload|unknown|supported|False|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "isolated_for_review"
+    },
+    "unload|unknown|supported|True|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "unload|unknown|supported|True|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "unload|unknown|unknown|False|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "no_return_review"
+    },
+    "unload|unknown|unknown|False|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "isolated_for_review"
+    },
+    "unload|unknown|unknown|True|False": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    },
+    "unload|unknown|unknown|True|True": {
+      "real_motion_authority": "none",
+      "record": "unknown_witness",
+      "return_review": "old_request_review"
+    }
+  },
+  "scope": "synthetic-records-only"
+}

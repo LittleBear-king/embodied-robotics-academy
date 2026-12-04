@@ -1,0 +1,8 @@
+id,origin,unit,reading,floor
+a,room,mm,600,100
+b,room,mm,550,100
+c,room,cm,70,10
+d,unknown,mm,600,100
+e,room,mm,650,
+f,room,mm,800,100
+g,room,mm,100,100

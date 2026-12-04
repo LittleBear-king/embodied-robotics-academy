@@ -1,0 +1,16 @@
+case,front_anchor_x,front_target_x,side_anchor_mm,side_target_mm,range_anchor_mm,range_target_mm,scope
+front-A,10,14,,,,,front-only
+front-B,10,14,,,,,front-only
+side-A,10,14,7,11,,,current
+side-B,10,14,7,15,,,current
+depth-A,10,14,,,60,56,current
+depth-B,10,14,,,60,52,current
+rigid-shift,10,14,17,21,50,46,current
+bad-pair,10,14,7,15,,,wrong-identity
+asynchronous,10,14,7,15,,,wrong-tick
+side-occluded,10,14,7,,,,current
+invalid-depth,10,14,,,60,0,current
+both-agree,10,14,7,15,60,52,current
+both-conflict,10,14,7,15,60,56,current
+wrong-scale,10,14,7,15,,,bad-scale
+measured-zero,10,14,7,7,60,60,current

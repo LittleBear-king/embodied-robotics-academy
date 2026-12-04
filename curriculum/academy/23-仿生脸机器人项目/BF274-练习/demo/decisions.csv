@@ -1,0 +1,15 @@
+case,channel,status,result,sources,raw_sum,blind_weighted,blind_top,blind_mean
+close_beats_open,mouth,decide,0,speech,,16/11,0,4
+equal_priority_conflict,mouth,conflict,,,,4,0,4
+rate_not_weight,mouth,decide,0,speech,,8/3,0,4
+unverified_close,mouth,unverified,,,,16/11,0,4
+ineligible_close,mouth,decide,8,style,,16/11,0,4
+no_mouth_request,mouth,no_decision,,,,,,
+equal_compatible_mouth,mouth,decide,0,speech;style,,0,0,0
+compatible_brows,brow,sum,5,focus;style,5,24/11,2,5/2
+opposing_brows,brow,sum,0,focus;style,0,14/11,2,0
+saturating_brows,brow,clamp,6,focus;style,9,53/11,5,9/2
+sum_before_clamp,brow,sum,6,cue;focus;style,6,29/6,6,2
+unknown_brow,brow,unverified,,,,24/11,2,5/2
+ineligible_brow,brow,sum,3,style,3,24/11,2,5/2
+no_brow_request,brow,no_decision,,,,,,

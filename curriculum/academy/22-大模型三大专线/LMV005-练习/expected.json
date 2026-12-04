@@ -1,0 +1,42 @@
+{
+  "slope": "501/500",
+  "offset_ms": "35",
+  "fit_range_ms": [
+    0,
+    2000
+  ],
+  "fit_rows": [
+    {
+      "event": "s0",
+      "residual_ms": "0",
+      "inside_fit_range": true
+    },
+    {
+      "event": "s1",
+      "residual_ms": "0",
+      "inside_fit_range": true
+    },
+    {
+      "event": "s2",
+      "residual_ms": "0",
+      "inside_fit_range": true
+    }
+  ],
+  "check_rows": [
+    {
+      "event": "clean",
+      "residual_ms": "0",
+      "inside_fit_range": true
+    },
+    {
+      "event": "noisy",
+      "residual_ms": "3",
+      "inside_fit_range": true
+    },
+    {
+      "event": "outside",
+      "residual_ms": "0",
+      "inside_fit_range": false
+    }
+  ]
+}

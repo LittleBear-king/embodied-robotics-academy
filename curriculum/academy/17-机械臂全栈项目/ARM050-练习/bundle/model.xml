@@ -1,0 +1,18 @@
+<mujoco model="paper_arm_handoff">
+  <compiler angle="radian" inertiafromgeom="false"/>
+  <worldbody>
+    <body name="fixture" pos="1 2 0">
+      <site name="base_marker" pos="0 0 0" size=".01"/>
+      <body name="arm">
+        <inertial pos=".5 0 0" mass="1" diaginertia=".1 .1 .1"/>
+        <joint name="shoulder" type="hinge" axis="0 0 1"/>
+        <body name="wrist" pos="1 0 0">
+          <inertial pos="1 0 0" mass="1" diaginertia=".1 .1 .1"/>
+          <joint name="wrist_yaw" type="hinge" axis="0 0 1"/>
+          <site name="tool_marker" pos="2 0 0" size=".01"/>
+          <site name="side_marker" pos="0 1 0" size=".01"/>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,15 @@
+case,status,paper_action_emitted,blind_first_axis_pass
+good,review_only,no,yes
+good_manual,review_only,no,yes
+isolation_missing,isolation_unverified,no,yes
+asset_mismatch,asset_mismatch,no,yes
+version_mismatch,version_mismatch,no,yes
+integrity_failure,integrity_unverified,no,yes
+unsigned_neutral,neutral_unverified,no,yes
+neutral_missing,neutral_unverified,no,yes
+neutral_wrong,neutral_mismatch,no,yes
+observation_missing,observation_unverified,no,yes
+observation_disagrees,observation_mismatch,no,yes
+observation_old,observation_unverified,no,yes
+manual_wrong_version,version_mismatch,no,yes
+automatic_attempt,request_blocked,no,yes

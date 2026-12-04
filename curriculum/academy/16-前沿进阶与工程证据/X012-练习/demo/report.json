@@ -1,0 +1,29 @@
+{
+  "bounded_J": [
+    "6",
+    "36"
+  ],
+  "clip_J": [
+    "27",
+    "83/4"
+  ],
+  "grid": {
+    "equal": 2,
+    "size": 27,
+    "summed_J": [
+      "540",
+      "558"
+    ]
+  },
+  "rows_average": "4",
+  "unknown_duration_s": "3",
+  "whole_J": [
+    "30",
+    "26"
+  ],
+  "whole_avg_W": [
+    "5",
+    "13/3"
+  ],
+  "wrong_arrival_zoh_J": "24"
+}

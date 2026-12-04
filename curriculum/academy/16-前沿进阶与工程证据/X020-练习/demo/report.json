@@ -1,0 +1,117 @@
+{
+  "cards": {
+    "gap": "U",
+    "late_success": "T",
+    "no_result_full": "T",
+    "not_started": "N",
+    "outside": "X",
+    "success": "S",
+    "uncertain_clock": "U",
+    "wrong": "E",
+    "wrong_identity": "U"
+  },
+  "coarse": {
+    "agreement": "7/8",
+    "kappa": "4/5",
+    "labels": [
+      "F",
+      "N",
+      "S",
+      "U"
+    ],
+    "matrix": [
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "reference_chance": "3/8"
+  },
+  "degenerate": {
+    "agreement": "1",
+    "kappa": null,
+    "labels": [
+      "S"
+    ],
+    "matrix": [
+      [
+        2
+      ]
+    ],
+    "reference_chance": "1"
+  },
+  "fine": {
+    "agreement": "3/4",
+    "kappa": "17/25",
+    "labels": [
+      "E",
+      "N",
+      "S",
+      "T",
+      "U"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "reference_chance": "7/32"
+  },
+  "two_item_matches": {
+    "0": 144,
+    "1": 96,
+    "2": 16
+  }
+}

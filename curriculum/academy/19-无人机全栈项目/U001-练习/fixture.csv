@@ -1,0 +1,7 @@
+sample,frame,z_down_mm,z_valid,sample_ms,receipt_ms,u_mm
+A,room-A,-760,1,1000,1020,20
+B,room-A,-600,1,2000,2010,25
+C,room-A,-675,1,3000,3070,30
+D,room-A,-760,1,4000,4081,20
+E,room-A,-760,0,5000,5010,20
+F,room-B,-760,1,6000,6010,20

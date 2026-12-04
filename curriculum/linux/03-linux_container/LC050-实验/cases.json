@@ -1,0 +1,17 @@
+{
+ "normal":[[1,8,"create-ok",0,null],[2,8,"start-ok",0,null],[3,8,"stop-request",0,null],[4,8,"stop-ok",0,null],[5,8,"undo-view",0,["view",8]],[6,8,"undo-ticket",0,["ticket",8]],[7,8,"delete-ok",0,null]],
+ "failed":[[1,8,"create-ok",0,null],[2,8,"start-fail",17,null],[3,8,"undo-view",0,["view",8]],[4,8,"undo-ticket",0,["ticket",8]],[5,8,"delete-ok",0,null]],
+ "cases":[
+  {"name":"normal", "base":"normal","count":7,"expected":["VERIFIED","closed","closed",[],2,0]},
+  {"name":"failed-but-closed", "base":"failed","count":5,"expected":["VERIFIED","closed","closed",[],2,17]},
+  {"name":"reverse-delivery", "base":"normal","count":7,"order":[7,6,5,4,3,2,1],"expected":["VERIFIED","closed","closed",[],2,0]},
+  {"name":"no-stop-confirmation", "base":"normal","count":7,"omit":[4],"expected":["UNKNOWN","gap","stopping",["ticket","view"],0,0]},
+  {"name":"no-delete-tail", "base":"failed","count":5,"omit":[5],"expected":["UNKNOWN","gap","ticket-cleared",[],2,17]},
+  {"name":"old-receipt", "base":"failed","count":5,"change":{"4":[[4,["ticket",7]]]},"expected":["REJECT","receipt","view-cleared",["ticket"],1,17]},
+  {"name":"mixed-generation", "base":"failed","count":5,"change":{"4":[[1,7]]},"expected":["REJECT","identity"]},
+  {"name":"conflicting-sequence", "base":"failed","count":5,"order":[1,2,3,4,4,5],"expected":["REJECT","duplicate"]},
+  {"name":"running-delete", "base":"normal","count":7,"change":{"3":[[2,"delete-ok"]]},"expected":["REJECT","transition","running",["ticket","view"],0,0]},
+  {"name":"false-ok", "base":"failed","count":5,"change":{"2":[[3,0]]},"expected":["REJECT","operation-code","created",["ticket","view"],0,null]},
+  {"name":"declared-open", "base":"normal","count":4,"omit":[5,6,7],"expected":["UNKNOWN","open","stopped",["ticket","view"],0,0]}
+ ]
+}

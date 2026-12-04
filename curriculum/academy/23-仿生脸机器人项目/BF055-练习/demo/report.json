@@ -1,0 +1,381 @@
+{
+  "cards": {
+    "lip-edge": [
+      [
+        1,
+        3
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        0,
+        1
+      ],
+      1
+    ],
+    "open": [
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        0,
+        1
+      ],
+      0
+    ],
+    "round": [
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      0
+    ],
+    "seal": [
+      [
+        0,
+        0
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        0,
+        1
+      ],
+      0
+    ],
+    "spread": [
+      [
+        1,
+        2
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        0,
+        1
+      ],
+      0
+    ]
+  },
+  "dictionary": {
+    "A1": "open",
+    "A2": "open",
+    "C1": "seal",
+    "C2": "seal",
+    "C3": "seal",
+    "R1": "round",
+    "R2": "round",
+    "T1": "lip-edge",
+    "T2": "lip-edge",
+    "W1": "spread",
+    "W2": "spread"
+  },
+  "protocol": "toy-symbols/v1",
+  "raw": {
+    "boundary": {
+      "geometry": [
+        1,
+        9,
+        1,
+        0
+      ],
+      "protocol": "toy-symbols/v1",
+      "symbol": "W2"
+    },
+    "close_a": {
+      "geometry": [
+        0,
+        5,
+        0,
+        0
+      ],
+      "protocol": "toy-symbols/v1",
+      "symbol": "C1"
+    },
+    "close_b": {
+      "geometry": [
+        0,
+        5,
+        0,
+        0
+      ],
+      "protocol": "toy-symbols/v1",
+      "symbol": "C2"
+    },
+    "close_c": {
+      "geometry": [
+        0,
+        5,
+        0,
+        0
+      ],
+      "protocol": "toy-symbols/v1",
+      "symbol": "C3"
+    },
+    "contact": {
+      "geometry": [
+        2,
+        5,
+        0,
+        1
+      ],
+      "protocol": "toy-symbols/v1",
+      "symbol": "T1"
+    },
+    "edge_false": {
+      "geometry": [
+        2,
+        5,
+        0,
+        0
+      ],
+      "protocol": "toy-symbols/v1",
+      "symbol": "T1"
+    },
+    "edge_missing": {
+      "geometry": [
+        2,
+        5,
+        0,
+        null
+      ],
+      "protocol": "toy-symbols/v1",
+      "symbol": "T1"
+    },
+    "not_front": {
+      "geometry": [
+        5,
+        5,
+        0,
+        0
+      ],
+      "protocol": "toy-symbols/v1",
+      "scope": "side",
+      "symbol": "A1"
+    },
+    "occluded_gap": {
+      "geometry": [
+        null,
+        5,
+        0,
+        0
+      ],
+      "protocol": "toy-symbols/v1",
+      "symbol": "C1"
+    },
+    "open": {
+      "geometry": [
+        5,
+        5,
+        0,
+        0
+      ],
+      "protocol": "toy-symbols/v1",
+      "symbol": "A1"
+    },
+    "pause": {
+      "geometry": [
+        0,
+        5,
+        0,
+        0
+      ],
+      "protocol": "toy-symbols/v1",
+      "symbol": "PAUSE"
+    },
+    "rounded": {
+      "geometry": [
+        2,
+        3,
+        2,
+        0
+      ],
+      "protocol": "toy-symbols/v1",
+      "symbol": "R1"
+    },
+    "rounded_without_roundness": {
+      "geometry": [
+        2,
+        3,
+        0,
+        0
+      ],
+      "protocol": "toy-symbols/v1",
+      "symbol": "R1"
+    },
+    "spread": {
+      "geometry": [
+        2,
+        8,
+        0,
+        0
+      ],
+      "protocol": "toy-symbols/v1",
+      "symbol": "W1"
+    },
+    "stale_protocol": {
+      "geometry": [
+        0,
+        5,
+        0,
+        0
+      ],
+      "protocol": "other/v1",
+      "symbol": "C1"
+    },
+    "unknown_symbol": {
+      "geometry": [
+        0,
+        5,
+        0,
+        0
+      ],
+      "protocol": "toy-symbols/v1",
+      "symbol": "U9"
+    }
+  },
+  "results": {
+    "boundary": {
+      "candidates": [
+        "W1",
+        "W2"
+      ],
+      "reason": null,
+      "status": "pass",
+      "target": "spread"
+    },
+    "close_a": {
+      "candidates": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "reason": null,
+      "status": "pass",
+      "target": "seal"
+    },
+    "close_b": {
+      "candidates": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "reason": null,
+      "status": "pass",
+      "target": "seal"
+    },
+    "close_c": {
+      "candidates": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "reason": null,
+      "status": "pass",
+      "target": "seal"
+    },
+    "contact": {
+      "candidates": [
+        "T1",
+        "T2"
+      ],
+      "reason": null,
+      "status": "pass",
+      "target": "lip-edge"
+    },
+    "edge_false": {
+      "candidates": [],
+      "reason": "geometry",
+      "status": "fail",
+      "target": "lip-edge"
+    },
+    "edge_missing": {
+      "candidates": null,
+      "reason": "evidence",
+      "status": "unknown",
+      "target": "lip-edge"
+    },
+    "not_front": {
+      "candidates": null,
+      "reason": "evidence",
+      "status": "unknown",
+      "target": "open"
+    },
+    "occluded_gap": {
+      "candidates": null,
+      "reason": "evidence",
+      "status": "unknown",
+      "target": "seal"
+    },
+    "open": {
+      "candidates": [
+        "A1",
+        "A2"
+      ],
+      "reason": null,
+      "status": "pass",
+      "target": "open"
+    },
+    "pause": {
+      "candidates": null,
+      "reason": "unmapped",
+      "status": "unknown",
+      "target": null
+    },
+    "rounded": {
+      "candidates": [
+        "R1",
+        "R2"
+      ],
+      "reason": null,
+      "status": "pass",
+      "target": "round"
+    },
+    "rounded_without_roundness": {
+      "candidates": [],
+      "reason": "geometry",
+      "status": "fail",
+      "target": "round"
+    },
+    "spread": {
+      "candidates": [
+        "W1",
+        "W2"
+      ],
+      "reason": null,
+      "status": "pass",
+      "target": "spread"
+    },
+    "stale_protocol": {
+      "candidates": null,
+      "reason": "protocol",
+      "status": "unknown",
+      "target": null
+    },
+    "unknown_symbol": {
+      "candidates": null,
+      "reason": "unmapped",
+      "status": "unknown",
+      "target": null
+    }
+  }
+}

@@ -1,0 +1,7 @@
+id,edge,audio,mouth
+C1,close,100,110
+C2,close,200,195
+C3,close,300,
+R1,release,120,123
+R2,release,220,220
+R3,release,320,316

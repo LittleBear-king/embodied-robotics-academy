@@ -1,0 +1,656 @@
+{
+  "cases": [
+    {
+      "case": "reference",
+      "effective": [
+        "aligned",
+        "continuous",
+        "coupled",
+        "moves"
+      ],
+      "epochs": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "matches": [
+        "reference"
+      ],
+      "observed": 4,
+      "raw": [
+        "aligned",
+        "continuous",
+        "coupled",
+        "moves"
+      ],
+      "result": "REFERENCE_MATCH",
+      "roles": [
+        "observation",
+        "observation",
+        "observation",
+        "observation"
+      ]
+    },
+    {
+      "case": "axis_mismatch",
+      "effective": [
+        "crossed",
+        "continuous",
+        "coupled",
+        "moves"
+      ],
+      "epochs": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "matches": [
+        "axis_mismatch"
+      ],
+      "observed": 4,
+      "raw": [
+        "crossed",
+        "continuous",
+        "coupled",
+        "moves"
+      ],
+      "result": "SIGNATURE_MATCH",
+      "roles": [
+        "observation",
+        "observation",
+        "observation",
+        "observation"
+      ]
+    },
+    {
+      "case": "loose_connection",
+      "effective": [
+        "aligned",
+        "intermittent",
+        "coupled",
+        "moves"
+      ],
+      "epochs": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "matches": [
+        "loose_connection"
+      ],
+      "observed": 4,
+      "raw": [
+        "aligned",
+        "intermittent",
+        "coupled",
+        "moves"
+      ],
+      "result": "SIGNATURE_MATCH",
+      "roles": [
+        "observation",
+        "observation",
+        "observation",
+        "observation"
+      ]
+    },
+    {
+      "case": "corner_detachment",
+      "effective": [
+        "aligned",
+        "continuous",
+        "decoupled",
+        "moves"
+      ],
+      "epochs": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "matches": [
+        "corner_detachment"
+      ],
+      "observed": 4,
+      "raw": [
+        "aligned",
+        "continuous",
+        "decoupled",
+        "moves"
+      ],
+      "result": "SIGNATURE_MATCH",
+      "roles": [
+        "observation",
+        "observation",
+        "observation",
+        "observation"
+      ]
+    },
+    {
+      "case": "neck_obstruction",
+      "effective": [
+        "aligned",
+        "continuous",
+        "coupled",
+        "still"
+      ],
+      "epochs": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "matches": [
+        "neck_obstruction"
+      ],
+      "observed": 4,
+      "raw": [
+        "aligned",
+        "continuous",
+        "coupled",
+        "still"
+      ],
+      "result": "SIGNATURE_MATCH",
+      "roles": [
+        "observation",
+        "observation",
+        "observation",
+        "observation"
+      ]
+    },
+    {
+      "case": "missing_route",
+      "effective": [
+        null,
+        "continuous",
+        "coupled",
+        "moves"
+      ],
+      "epochs": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "matches": [
+        "reference",
+        "axis_mismatch"
+      ],
+      "observed": 3,
+      "raw": [
+        null,
+        "continuous",
+        "coupled",
+        "moves"
+      ],
+      "result": "AMBIGUOUS",
+      "roles": [
+        "observation",
+        "observation",
+        "observation",
+        "observation"
+      ]
+    },
+    {
+      "case": "echo_route",
+      "effective": [
+        null,
+        "continuous",
+        "coupled",
+        "moves"
+      ],
+      "epochs": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "matches": [
+        "reference",
+        "axis_mismatch"
+      ],
+      "observed": 3,
+      "raw": [
+        "crossed",
+        "continuous",
+        "coupled",
+        "moves"
+      ],
+      "result": "AMBIGUOUS",
+      "roles": [
+        "receipt",
+        "observation",
+        "observation",
+        "observation"
+      ]
+    },
+    {
+      "case": "old_link",
+      "effective": [
+        "aligned",
+        null,
+        "coupled",
+        "moves"
+      ],
+      "epochs": [
+        7,
+        6,
+        7,
+        7
+      ],
+      "matches": [
+        "reference",
+        "loose_connection"
+      ],
+      "observed": 3,
+      "raw": [
+        "aligned",
+        "intermittent",
+        "coupled",
+        "moves"
+      ],
+      "result": "AMBIGUOUS",
+      "roles": [
+        "observation",
+        "observation",
+        "observation",
+        "observation"
+      ]
+    },
+    {
+      "case": "all_missing",
+      "effective": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "epochs": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "matches": [
+        "reference",
+        "axis_mismatch",
+        "loose_connection",
+        "corner_detachment",
+        "neck_obstruction"
+      ],
+      "observed": 0,
+      "raw": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "result": "AMBIGUOUS",
+      "roles": [
+        "observation",
+        "observation",
+        "observation",
+        "observation"
+      ]
+    },
+    {
+      "case": "combined",
+      "effective": [
+        "crossed",
+        "continuous",
+        "decoupled",
+        "moves"
+      ],
+      "epochs": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "matches": [],
+      "observed": 4,
+      "raw": [
+        "crossed",
+        "continuous",
+        "decoupled",
+        "moves"
+      ],
+      "result": "OUTSIDE_LIBRARY",
+      "roles": [
+        "observation",
+        "observation",
+        "observation",
+        "observation"
+      ]
+    },
+    {
+      "case": "unique_partial",
+      "effective": [
+        "crossed",
+        null,
+        "coupled",
+        "moves"
+      ],
+      "epochs": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "matches": [
+        "axis_mismatch"
+      ],
+      "observed": 3,
+      "raw": [
+        "crossed",
+        null,
+        "coupled",
+        "moves"
+      ],
+      "result": "PARTIAL_UNIQUE",
+      "roles": [
+        "observation",
+        "observation",
+        "observation",
+        "observation"
+      ]
+    },
+    {
+      "case": "wrong_value",
+      "effective": [
+        "aligned",
+        "undefined",
+        "coupled",
+        "moves"
+      ],
+      "epochs": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "matches": [],
+      "observed": 4,
+      "raw": [
+        "aligned",
+        "undefined",
+        "coupled",
+        "moves"
+      ],
+      "result": "OUTSIDE_LIBRARY",
+      "roles": [
+        "observation",
+        "observation",
+        "observation",
+        "observation"
+      ]
+    },
+    {
+      "case": "false_static_neck",
+      "effective": [
+        "aligned",
+        "continuous",
+        "coupled",
+        null
+      ],
+      "epochs": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "matches": [
+        "reference",
+        "neck_obstruction"
+      ],
+      "observed": 3,
+      "raw": [
+        "aligned",
+        "continuous",
+        "coupled",
+        "still"
+      ],
+      "result": "AMBIGUOUS",
+      "roles": [
+        "observation",
+        "observation",
+        "observation",
+        "receipt"
+      ]
+    }
+  ],
+  "channels": [
+    "route",
+    "link",
+    "skin",
+    "neck"
+  ],
+  "kind": "BF091-paper-v1",
+  "masks": [
+    {
+      "counts": {
+        "AMBIGUOUS": 5
+      },
+      "mask": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "counts": {
+        "AMBIGUOUS": 4,
+        "PARTIAL_UNIQUE": 1
+      },
+      "mask": [
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "counts": {
+        "AMBIGUOUS": 4,
+        "PARTIAL_UNIQUE": 1
+      },
+      "mask": [
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "counts": {
+        "AMBIGUOUS": 3,
+        "PARTIAL_UNIQUE": 2
+      },
+      "mask": [
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "counts": {
+        "AMBIGUOUS": 4,
+        "PARTIAL_UNIQUE": 1
+      },
+      "mask": [
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "counts": {
+        "AMBIGUOUS": 3,
+        "PARTIAL_UNIQUE": 2
+      },
+      "mask": [
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "counts": {
+        "AMBIGUOUS": 3,
+        "PARTIAL_UNIQUE": 2
+      },
+      "mask": [
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "counts": {
+        "AMBIGUOUS": 2,
+        "PARTIAL_UNIQUE": 3
+      },
+      "mask": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "counts": {
+        "AMBIGUOUS": 4,
+        "PARTIAL_UNIQUE": 1
+      },
+      "mask": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "counts": {
+        "AMBIGUOUS": 3,
+        "PARTIAL_UNIQUE": 2
+      },
+      "mask": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "counts": {
+        "AMBIGUOUS": 3,
+        "PARTIAL_UNIQUE": 2
+      },
+      "mask": [
+        true,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "counts": {
+        "AMBIGUOUS": 2,
+        "PARTIAL_UNIQUE": 3
+      },
+      "mask": [
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "counts": {
+        "AMBIGUOUS": 3,
+        "PARTIAL_UNIQUE": 2
+      },
+      "mask": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "counts": {
+        "AMBIGUOUS": 2,
+        "PARTIAL_UNIQUE": 3
+      },
+      "mask": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "counts": {
+        "AMBIGUOUS": 2,
+        "PARTIAL_UNIQUE": 3
+      },
+      "mask": [
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "counts": {
+        "REFERENCE_MATCH": 1,
+        "SIGNATURE_MATCH": 4
+      },
+      "mask": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "signatures": {
+    "axis_mismatch": [
+      "crossed",
+      "continuous",
+      "coupled",
+      "moves"
+    ],
+    "corner_detachment": [
+      "aligned",
+      "continuous",
+      "decoupled",
+      "moves"
+    ],
+    "loose_connection": [
+      "aligned",
+      "intermittent",
+      "coupled",
+      "moves"
+    ],
+    "neck_obstruction": [
+      "aligned",
+      "continuous",
+      "coupled",
+      "still"
+    ],
+    "reference": [
+      "aligned",
+      "continuous",
+      "coupled",
+      "moves"
+    ]
+  }
+}

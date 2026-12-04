@@ -1,0 +1,12 @@
+[
+ ["full", [["create","one","c",null],["complete","one","c",0],["start","one","s",null],["complete","one","s",0],["exit","one",null,7],["delete","one","d",null],["complete","one","d",0]], 
+ [[["ABSENT","SUBMITTED"],["CREATED","DONE"],["CREATED","SUBMITTED"],["RUNNING","DONE"],["STOPPED","EXIT"],["STOPPED","SUBMITTED"],["ABSENT","DONE"]],null,null,[["one","d",7]]]],
+ ["no-start-before-created", [["create","one","c",null],["start","one","s",null]],[[["ABSENT","SUBMITTED"],["ABSENT","ORDER"]],null,null,[]]],
+ ["wrong-ticket", [["create","one","c",null],["complete","one","bad",0],["complete","one","c",0]],[[["ABSENT","SUBMITTED"],["ABSENT","UNMATCHED"],["CREATED","DONE"]],"one",null,[]]],
+ ["fail-create", [["create","one","c",null],["complete","one","c",5]],[[["ABSENT","SUBMITTED"],["ABSENT","FAILED"]],null,null,[]]],
+ ["failed-start", [["create","one","c",null],["complete","one","c",0],["start","one","s",null],["complete","one","s",4]],[[["ABSENT","SUBMITTED"],["CREATED","DONE"],["CREATED","SUBMITTED"],["CREATED","FAILED"]],"one",null,[]]],
+ ["pending-delete", [["create","one","c",null],["complete","one","c",0],["start","one","s",null],["complete","one","s",0],["exit","one",null,0],["delete","one","d",null]],[[["ABSENT","SUBMITTED"],["CREATED","DONE"],["CREATED","SUBMITTED"],["RUNNING","DONE"],["STOPPED","EXIT"],["STOPPED","SUBMITTED"]],"one",0,[]]],
+ ["failed-delete", [["create","one","c",null],["complete","one","c",0],["start","one","s",null],["complete","one","s",0],["exit","one",null,7],["delete","one","d",null],["complete","one","d",9]],[[["ABSENT","SUBMITTED"],["CREATED","DONE"],["CREATED","SUBMITTED"],["RUNNING","DONE"],["STOPPED","EXIT"],["STOPPED","SUBMITTED"],["STOPPED","FAILED"]],"one",7,[]]],
+ ["old-completion", [["create","one","c",null],["complete","one","c",0],["start","one","s",null],["complete","one","s",0],["exit","one",null,7],["delete","one","d",null],["complete","one","d",0],["create","two","d",null],["complete","one","d",0],["complete","two","d",0]],[[["ABSENT","SUBMITTED"],["CREATED","DONE"],["CREATED","SUBMITTED"],["RUNNING","DONE"],["STOPPED","EXIT"],["STOPPED","SUBMITTED"],["ABSENT","DONE"],["ABSENT","SUBMITTED"],["ABSENT","UNMATCHED"],["CREATED","DONE"]],"two",null,[["one","d",7]]]],
+ ["value-type", [["create","one","c",null],["complete","one","c",true],["complete","one","c",0]],[[["ABSENT","SUBMITTED"],["ABSENT","INVALID"],["CREATED","DONE"]],"one",null,[]]]
+]

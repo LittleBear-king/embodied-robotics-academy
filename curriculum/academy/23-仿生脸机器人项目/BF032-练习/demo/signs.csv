@@ -1,0 +1,13 @@
+case,status,view_sign,negative_delta,positive_delta,effects
+normal,positive,1,-2,2,0
+mirrored,positive,-1,-2,2,0
+reverse-mount,negative,1,2,-2,0
+reverse-mirror,negative,-1,2,-2,0
+no-reference,unqualified-reference,,,,0
+wrong-reference,unqualified-reference,,,,0
+occluded,missing-observation,1,,,0
+no-center,missing-observation,1,,,0
+deadband,unresolved-zero,1,0,1,0
+same-side,same-side,1,1,2,0
+edge,positive,1,-1,1,0
+degenerate,degenerate-reference,,,,0

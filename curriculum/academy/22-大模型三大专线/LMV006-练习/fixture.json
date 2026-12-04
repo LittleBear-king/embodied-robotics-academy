@@ -1,0 +1,14 @@
+[
+ {"event":"paper-a","modalities":{
+  "vision":{"status":"observed","value":0,"source":"image/a","reason":null},
+  "audio":{"status":"not_applicable","value":null,"source":null,"reason":"silent task by design"},
+  "pose":{"status":"observed","value":0,"source":"pose/a","reason":null}}},
+ {"event":"paper-b","modalities":{
+  "vision":{"status":"missing","value":null,"source":null,"reason":"expected fixture row absent"},
+  "audio":{"status":"observed","value":0,"source":"audio/b","reason":null},
+  "pose":{"status":"observed","value":4,"source":"pose/b","reason":null}}},
+ {"event":"paper-c","modalities":{
+  "vision":{"status":"observed","value":3,"source":"image/c","reason":null},
+  "audio":{"status":"missing","value":null,"source":null,"reason":"expected but unavailable"},
+  "pose":{"status":"not_applicable","value":null,"source":null,"reason":"visual-only task"}}}
+]

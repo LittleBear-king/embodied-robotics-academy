@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="240" viewBox="0 0 730 240">
+<rect width="730" height="240" fill="white"/>
+<text x="20" y="50">f0</text>
+<path d="M67 46 H602" stroke="#aaa"/>
+<path d="M67 46 H83" stroke="#16639c" stroke-width="7"/>
+<circle cx="75" cy="46" r="4" fill="#276a34"/>
+<circle cx="367" cy="46" r="4" fill="#be451c"/>
+<circle cx="407" cy="46" r="4" fill="#6f548a"/>
+<text x="20" y="108">f1</text>
+<path d="M67 104 H602" stroke="#aaa"/>
+<path d="M227 104 H251" stroke="#16639c" stroke-width="7"/>
+<circle cx="239" cy="104" r="4" fill="#276a34"/>
+<circle cx="323" cy="104" r="4" fill="#be451c"/>
+<circle cx="427" cy="104" r="4" fill="#6f548a"/>
+<text x="20" y="166">f2</text>
+<path d="M67 162 H602" stroke="#aaa"/>
+<path d="M387 162 H395" stroke="#16639c" stroke-width="7"/>
+<circle cx="391" cy="162" r="4" fill="#276a34"/>
+<circle cx="579" cy="162" r="4" fill="#be451c"/>
+<circle cx="587" cy="162" r="4" fill="#6f548a"/>
+<text x="20" y="217">Blue: exposure; green: center; orange: encode done; purple: arrival. Shared ms.</text>
+</svg>

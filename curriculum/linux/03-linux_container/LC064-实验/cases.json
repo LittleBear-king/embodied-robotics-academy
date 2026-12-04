@@ -1,0 +1,21 @@
+{
+ "base":{
+   "mappings":[[8,"inner","stream",4100,"cards",700],[8,"foyer","stream",4100,"books",701],[8,"inner","message",4100,"notes",702]],
+   "policy":[[8,"staff","inner","stream",4100,"cards",700,"allow"],[8,"guest","inner","stream",4100,"cards",700,"deny"],
+             [8,"staff","foyer","stream",4100,"books",701,"allow"],[8,"staff","inner","message",4100,"notes",702,"allow"]],
+   "service":[[8,"cards","stream",700,"ready"],[8,"books","stream",701,"closed"],[8,"notes","message",702,"ready"]]
+ },
+ "cases":[
+  {"name":"baseline","query":[8,"staff","inner","stream",4100],"expect":["candidate",["cards","stream",700]]},
+  {"name":"guest","query":[8,"guest","inner","stream",4100],"expect":["denied",["cards","stream",700]]},
+  {"name":"other-entry","query":[8,"staff","foyer","stream",4100],"expect":["service-closed",["books","stream",701]]},
+  {"name":"other-transport","query":[8,"staff","inner","message",4100],"expect":["candidate",["notes","message",702]]},
+  {"name":"no-entry","query":[8,"staff","store","stream",4100],"expect":["mapping-missing",null]},
+  {"name":"no-policy","query":[8,"guest","foyer","stream",4100],"expect":["policy-unknown",["books","stream",701]]},
+  {"name":"old-readiness","query":[8,"staff","inner","stream",4100],"edit":{"service":[[0,0,7]]},"expect":["service-unknown",["cards","stream",700]]},
+  {"name":"mapping-shift","query":[8,"staff","inner","stream",4100],"edit":{"mappings":[[0,4,"new"]] },"expect":["policy-unknown",["new","stream",700]]},
+  {"name":"duplicate-entry","query":[8,"staff","inner","stream",4100],"add":{"mappings":[[8,"inner","stream",4100,"parallel",703]]},"expect":["mapping-conflict",null]},
+  {"name":"conflicting-policy","query":[8,"staff","inner","stream",4100],"add":{"policy":[[8,"staff","inner","stream",4100,"cards",700,"deny"]]},"expect":["policy-conflict",["cards","stream",700]]},
+  {"name":"conflicting-service","query":[8,"staff","inner","stream",4100],"add":{"service":[[8,"cards","stream",700,"closed"]]},"expect":["service-conflict",["cards","stream",700]]}
+ ]
+}

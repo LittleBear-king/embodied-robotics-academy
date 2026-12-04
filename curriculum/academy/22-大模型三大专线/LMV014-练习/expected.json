@@ -1,0 +1,77 @@
+{
+  "A": {
+    "front": {
+      "cell": [
+        3,
+        2
+      ],
+      "depth": 3,
+      "status": "visible"
+    },
+    "target": {
+      "cell": [
+        3,
+        2
+      ],
+      "depth": 6,
+      "status": "occluded"
+    },
+    "near_boundary": {
+      "cell": null,
+      "depth": 3,
+      "status": "outside"
+    },
+    "behind": {
+      "cell": null,
+      "depth": -1,
+      "status": "behind"
+    },
+    "tie": {
+      "cell": [
+        3,
+        2
+      ],
+      "depth": 3,
+      "status": "visible"
+    }
+  },
+  "B": {
+    "front": {
+      "cell": [
+        0,
+        2
+      ],
+      "depth": 3,
+      "status": "visible"
+    },
+    "target": {
+      "cell": [
+        1,
+        2
+      ],
+      "depth": 6,
+      "status": "visible"
+    },
+    "near_boundary": {
+      "cell": [
+        4,
+        2
+      ],
+      "depth": 3,
+      "status": "visible"
+    },
+    "behind": {
+      "cell": null,
+      "depth": -1,
+      "status": "behind"
+    },
+    "tie": {
+      "cell": [
+        0,
+        2
+      ],
+      "depth": 3,
+      "status": "visible"
+    }
+  }
+}

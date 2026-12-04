@@ -1,0 +1,67 @@
+{
+  "same_episode": [
+    [
+      "sim-01",
+      "alpha"
+    ]
+  ],
+  "interval_overlaps": [
+    {
+      "episode": [
+        "sim-01",
+        "alpha"
+      ],
+      "clips": [
+        "a0",
+        "a1"
+      ],
+      "shared_ticks": [
+        2,
+        3
+      ]
+    }
+  ],
+  "pose_matches": [
+    {
+      "pose": [
+        2,
+        3
+      ],
+      "hits": [
+        [
+          "a0",
+          "train",
+          1
+        ],
+        [
+          "b0",
+          "test",
+          0
+        ]
+      ]
+    },
+    {
+      "pose": [
+        4,
+        5
+      ],
+      "hits": [
+        [
+          "a0",
+          "train",
+          2
+        ],
+        [
+          "a1",
+          "test",
+          2
+        ],
+        [
+          "c0",
+          "train",
+          0
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+model,output,heldout_frames,heldout_mae,heldout_max_abs
+with-history,width,8,2,2
+with-history,opening,8,1,1
+current-only,width,8,51/31,113/31
+current-only,opening,8,63/31,133/31

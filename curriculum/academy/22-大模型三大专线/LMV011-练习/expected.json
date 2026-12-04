@@ -1,0 +1,26 @@
+{
+  "False/False": [
+    {
+      "order": "RGB",
+      "mirrored": false
+    }
+  ],
+  "False/True": [
+    {
+      "order": "RGB",
+      "mirrored": true
+    }
+  ],
+  "True/False": [
+    {
+      "order": "BGR",
+      "mirrored": false
+    }
+  ],
+  "True/True": [
+    {
+      "order": "BGR",
+      "mirrored": true
+    }
+  ]
+}

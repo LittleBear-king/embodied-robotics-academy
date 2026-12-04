@@ -1,0 +1,27 @@
+{
+  "by_kind_g": {
+    "purchased": [
+      90,
+      100
+    ],
+    "structure": [
+      130,
+      148
+    ],
+    "unknown": [
+      2,
+      8
+    ]
+  },
+  "bounded_subtotal_g": [
+    222,
+    256
+  ],
+  "total_g": [
+    222,
+    null
+  ],
+  "unresolved": [
+    "label"
+  ]
+}

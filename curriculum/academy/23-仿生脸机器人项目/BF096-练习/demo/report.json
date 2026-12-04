@@ -1,0 +1,295 @@
+{
+  "contract": "BF096-paper-v1",
+  "currency": "paper-credit",
+  "results": {
+    "bad_policy": {
+      "row": "a-kit",
+      "state": "BASIS_CONFLICT"
+    },
+    "bogus_qty": {
+      "row": "b-drive",
+      "state": "INVALID_QUANTITY_OR_RATE"
+    },
+    "duplicate": {
+      "state": "DUPLICATE_ID"
+    },
+    "invalid_target": {
+      "state": "INVALID_TARGET"
+    },
+    "missing_reserve": {
+      "state": "INCOMPLETE_SCOPE"
+    },
+    "target_1": {
+      "analytic_intersection": "60/11",
+      "historic": 100,
+      "minimum_build": [
+        "B"
+      ],
+      "state": "PAPER_COMPARABLE",
+      "target": 1,
+      "variants": {
+        "A": {
+          "allocated_average": "314",
+          "build": 314,
+          "fixed": 240,
+          "historical_plus_plan": 446,
+          "planned_outlay": 346,
+          "reserve": 32,
+          "unit": 74
+        },
+        "B": {
+          "allocated_average": "216",
+          "build": 216,
+          "fixed": 120,
+          "historical_plus_plan": 354,
+          "planned_outlay": 254,
+          "reserve": 38,
+          "unit": 96
+        }
+      }
+    },
+    "target_4": {
+      "analytic_intersection": "60/11",
+      "historic": 100,
+      "minimum_build": [
+        "B"
+      ],
+      "state": "PAPER_COMPARABLE",
+      "target": 4,
+      "variants": {
+        "A": {
+          "allocated_average": "134",
+          "build": 536,
+          "fixed": 240,
+          "historical_plus_plan": 668,
+          "planned_outlay": 568,
+          "reserve": 32,
+          "unit": 74
+        },
+        "B": {
+          "allocated_average": "126",
+          "build": 504,
+          "fixed": 120,
+          "historical_plus_plan": 642,
+          "planned_outlay": 542,
+          "reserve": 38,
+          "unit": 96
+        }
+      }
+    },
+    "target_5": {
+      "analytic_intersection": "60/11",
+      "historic": 100,
+      "minimum_build": [
+        "B"
+      ],
+      "state": "PAPER_COMPARABLE",
+      "target": 5,
+      "variants": {
+        "A": {
+          "allocated_average": "122",
+          "build": 610,
+          "fixed": 240,
+          "historical_plus_plan": 742,
+          "planned_outlay": 642,
+          "reserve": 32,
+          "unit": 74
+        },
+        "B": {
+          "allocated_average": "120",
+          "build": 600,
+          "fixed": 120,
+          "historical_plus_plan": 738,
+          "planned_outlay": 638,
+          "reserve": 38,
+          "unit": 96
+        }
+      }
+    },
+    "target_6": {
+      "analytic_intersection": "60/11",
+      "historic": 100,
+      "minimum_build": [
+        "A"
+      ],
+      "state": "PAPER_COMPARABLE",
+      "target": 6,
+      "variants": {
+        "A": {
+          "allocated_average": "114",
+          "build": 684,
+          "fixed": 240,
+          "historical_plus_plan": 816,
+          "planned_outlay": 716,
+          "reserve": 32,
+          "unit": 74
+        },
+        "B": {
+          "allocated_average": "116",
+          "build": 696,
+          "fixed": 120,
+          "historical_plus_plan": 834,
+          "planned_outlay": 734,
+          "reserve": 38,
+          "unit": 96
+        }
+      }
+    },
+    "target_8": {
+      "analytic_intersection": "60/11",
+      "historic": 100,
+      "minimum_build": [
+        "A"
+      ],
+      "state": "PAPER_COMPARABLE",
+      "target": 8,
+      "variants": {
+        "A": {
+          "allocated_average": "104",
+          "build": 832,
+          "fixed": 240,
+          "historical_plus_plan": 964,
+          "planned_outlay": 864,
+          "reserve": 32,
+          "unit": 74
+        },
+        "B": {
+          "allocated_average": "111",
+          "build": 888,
+          "fixed": 120,
+          "historical_plus_plan": 1026,
+          "planned_outlay": 926,
+          "reserve": 38,
+          "unit": 96
+        }
+      }
+    },
+    "wrong_history_scope": {
+      "row": "retired-tool",
+      "state": "BASIS_CONFLICT"
+    },
+    "wrong_reserve_basis": {
+      "row": "a-reserve",
+      "state": "BASIS_CONFLICT"
+    }
+  },
+  "rows": [
+    {
+      "basis": "iteration",
+      "id": "retired-mold",
+      "kind": "retired",
+      "policy": "exclude_future",
+      "qty": 1,
+      "rate": 60,
+      "scenario": "history"
+    },
+    {
+      "basis": "iteration",
+      "id": "retired-tool",
+      "kind": "retired",
+      "policy": "exclude_future",
+      "qty": 2,
+      "rate": 20,
+      "scenario": "history"
+    },
+    {
+      "basis": "batch",
+      "id": "a-kit",
+      "kind": "fixed",
+      "policy": "allocate_once",
+      "qty": 1,
+      "rate": 90,
+      "scenario": "A"
+    },
+    {
+      "basis": "batch",
+      "id": "a-mold",
+      "kind": "fixed",
+      "policy": "allocate_once",
+      "qty": 1,
+      "rate": 150,
+      "scenario": "A"
+    },
+    {
+      "basis": "unit",
+      "id": "a-drive",
+      "kind": "unit",
+      "policy": "multiply_target",
+      "qty": 2,
+      "rate": 16,
+      "scenario": "A"
+    },
+    {
+      "basis": "unit",
+      "id": "a-skin",
+      "kind": "unit",
+      "policy": "multiply_target",
+      "qty": 1,
+      "rate": 24,
+      "scenario": "A"
+    },
+    {
+      "basis": "unit",
+      "id": "a-work",
+      "kind": "unit",
+      "policy": "multiply_target",
+      "qty": 1,
+      "rate": 18,
+      "scenario": "A"
+    },
+    {
+      "basis": "inventory",
+      "id": "a-reserve",
+      "kind": "reserve",
+      "policy": "cash_only",
+      "qty": 2,
+      "rate": 16,
+      "scenario": "A"
+    },
+    {
+      "basis": "batch",
+      "id": "b-kit",
+      "kind": "fixed",
+      "policy": "allocate_once",
+      "qty": 1,
+      "rate": 120,
+      "scenario": "B"
+    },
+    {
+      "basis": "unit",
+      "id": "b-drive",
+      "kind": "unit",
+      "policy": "multiply_target",
+      "qty": 2,
+      "rate": 19,
+      "scenario": "B"
+    },
+    {
+      "basis": "unit",
+      "id": "b-skin",
+      "kind": "unit",
+      "policy": "multiply_target",
+      "qty": 1,
+      "rate": 32,
+      "scenario": "B"
+    },
+    {
+      "basis": "unit",
+      "id": "b-work",
+      "kind": "unit",
+      "policy": "multiply_target",
+      "qty": 1,
+      "rate": 26,
+      "scenario": "B"
+    },
+    {
+      "basis": "inventory",
+      "id": "b-reserve",
+      "kind": "reserve",
+      "policy": "cash_only",
+      "qty": 2,
+      "rate": 19,
+      "scenario": "B"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "budget": {
+    "12,0,1": {
+      "plans": [
+        [
+          1,
+          8,
+          12
+        ]
+      ],
+      "status": "paper_minimum",
+      "variance": "1/8"
+    },
+    "12,0,3": {
+      "plans": [
+        [
+          1,
+          8,
+          12
+        ]
+      ],
+      "status": "paper_minimum",
+      "variance": "9/8"
+    },
+    "12,2,1": {
+      "plans": [
+        [
+          2,
+          2,
+          12
+        ]
+      ],
+      "status": "paper_minimum",
+      "variance": "9/4"
+    },
+    "12,2,3": {
+      "plans": [
+        [
+          2,
+          2,
+          12
+        ]
+      ],
+      "status": "paper_minimum",
+      "variance": "17/4"
+    },
+    "24,0,1": {
+      "plans": [
+        [
+          1,
+          20,
+          24
+        ]
+      ],
+      "status": "paper_minimum",
+      "variance": "1/20"
+    },
+    "24,0,3": {
+      "plans": [
+        [
+          1,
+          20,
+          24
+        ]
+      ],
+      "status": "paper_minimum",
+      "variance": "9/20"
+    },
+    "24,2,1": {
+      "plans": [
+        [
+          4,
+          2,
+          24
+        ]
+      ],
+      "status": "paper_minimum",
+      "variance": "9/8"
+    },
+    "24,2,3": {
+      "plans": [
+        [
+          3,
+          4,
+          24
+        ]
+      ],
+      "status": "paper_minimum",
+      "variance": "25/12"
+    },
+    "4,0,1": {
+      "status": "infeasible"
+    },
+    "4,0,3": {
+      "status": "infeasible"
+    },
+    "4,2,1": {
+      "status": "infeasible"
+    },
+    "4,2,3": {
+      "status": "infeasible"
+    }
+  },
+  "errors": {
+    "2,3": {
+      "assignments": 256,
+      "mean": "0",
+      "support_points": 11,
+      "tail_at_least_two": "7/16",
+      "variance": "7/2"
+    },
+    "3,2": {
+      "assignments": 512,
+      "mean": "0",
+      "support_points": 25,
+      "tail_at_least_two": "33/128",
+      "variance": "17/6"
+    },
+    "6,1": {
+      "assignments": 4096,
+      "mean": "0",
+      "support_points": 29,
+      "tail_at_least_two": "217/1024",
+      "variance": "13/6"
+    }
+  },
+  "scope": "synthetic-independent-blocks",
+  "shared_block_errors": {
+    "all_repeats_reused": "13/2",
+    "as_if_independent_rows": "13/6",
+    "correct_variance": "7/2",
+    "j": 2,
+    "m": 3
+  }
+}

@@ -1,0 +1,11 @@
+[
+ {"name":"applied-before-crash","snapshots":[[8,"applied","blue"]],"expect":["close",[[0,"equal","close",1]],[]]},
+ {"name":"not-applied-then-blue","snapshots":[[8,"not-applied","green"],[8,"applied","blue"]],"expect":["close",[[0,"different","propose-same-key",2],[2,"equal","close",2]],[[0,["caption",8,"blue"],2]]]},
+ {"name":"no-evidence","snapshots":[[8,"unknown",null],[8,"unknown",null],[8,"unknown",null]],"expect":["exhausted-observations",[[0,"unknown","hold",1],[2,"unknown","hold",1],[5,"unknown","hold",1]],[]]},
+ {"name":"old-and-late","snapshots":[[7,"applied","blue"],[8,"applied",null],[8,"applied","blue"]],"expect":["close",[[0,"unknown","hold",1],[2,"unknown","hold",1],[5,"equal","close",1]],[]]},
+ {"name":"contradiction","snapshots":[[8,"applied","green"]],"expect":["conflict",[[0,"unknown","conflict",1]],[]]},
+ {"name":"precrash-budget","already":2,"snapshots":[[8,"not-applied","green"]],"expect":["exhausted-actions",[[0,"different","exhausted-actions",2]],[]]},
+ {"name":"budget-does-not-block-observation","already":2,"snapshots":[[8,"unknown",null],[8,"applied","blue"]],"expect":["close",[[0,"unknown","hold",2],[2,"equal","close",2]],[]]},
+ {"name":"new-intent","desired":9,"snapshots":[[8,"applied","blue"],[8,"not-applied","green"]],"expect":["superseded",[[0,"unknown","superseded",1]],[]]},
+ {"name":"prefix","snapshots":[[8,"not-applied","green"]],"expect":["open",[[0,"different","propose-same-key",2]],[[0,["caption",8,"blue"],2]]]}
+]

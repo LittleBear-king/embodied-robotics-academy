@@ -1,0 +1,13 @@
+case,package,proposed_previous,signoff,scope,axes,direction_evidence,signs
+ready,paper-2,paper-1,reviewed,rev-A,chalk-L;chalk-R,current;current,1;-1
+untested,paper-2,paper-1,reviewed,rev-A,chalk-L;chalk-R,current;untested,1;
+signed-untested,paper-2,paper-1,reviewed,rev-A,chalk-L;chalk-R,current;untested,1;-1
+old-witness,paper-2,paper-1,reviewed,rev-A,chalk-L;chalk-R,current;old,1;-1
+unsigned,paper-2,paper-1,pending,rev-A,chalk-L;chalk-R,current;current,1;-1
+empty-pointer,paper-2,,reviewed,rev-A,chalk-L;chalk-R,current;current,1;-1
+same-package,paper-2,paper-2,reviewed,rev-A,chalk-L;chalk-R,current;current,1;-1
+wrong-rollback,paper-2,paper-old,reviewed,rev-A,chalk-L;chalk-R,current;current,1;-1
+draft-rollback,paper-2,paper-draft,reviewed,rev-A,chalk-L;chalk-R,current;current,1;-1
+odd-scope,paper-2,paper-1,reviewed,rev-B,chalk-L;chalk-R,current;current,1;-1
+duplicate-axis,paper-2,paper-1,reviewed,rev-A,chalk-L;chalk-L,current;current,1;-1
+wrong-sign,paper-2,paper-1,reviewed,rev-A,chalk-L;chalk-R,current;current,1;0

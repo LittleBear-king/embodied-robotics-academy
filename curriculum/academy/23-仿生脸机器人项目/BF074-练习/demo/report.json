@@ -1,0 +1,241 @@
+{
+  "cases": {
+    "corner": {
+      "active": [
+        "upper_strong",
+        "upper_strong"
+      ],
+      "box": [
+        -2,
+        2,
+        -3,
+        3
+      ],
+      "clipped": [
+        "2",
+        "3"
+      ],
+      "clipped_sse": "26",
+      "gradient": [
+        "-5",
+        "-6"
+      ],
+      "residual": [
+        "-5",
+        "-1"
+      ],
+      "result": "solved",
+      "solution": [
+        "2",
+        "3"
+      ],
+      "sse": "26",
+      "target": [
+        10,
+        4
+      ]
+    },
+    "inside": {
+      "active": [
+        "free",
+        "free"
+      ],
+      "box": [
+        -2,
+        2,
+        -3,
+        3
+      ],
+      "clipped": [
+        "1",
+        "1"
+      ],
+      "clipped_sse": "0",
+      "gradient": [
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0"
+      ],
+      "result": "solved",
+      "solution": [
+        "1",
+        "1"
+      ],
+      "sse": "0",
+      "target": [
+        2,
+        1
+      ]
+    },
+    "invalid": {
+      "box": [
+        3,
+        2,
+        -3,
+        3
+      ],
+      "result": "invalid_box",
+      "solution": null,
+      "target": [
+        4,
+        1
+      ]
+    },
+    "locked": {
+      "active": [
+        "fixed",
+        "free"
+      ],
+      "box": [
+        0,
+        0,
+        -3,
+        3
+      ],
+      "clipped": [
+        "0",
+        "1"
+      ],
+      "clipped_sse": "9",
+      "gradient": [
+        "-3/2",
+        "0"
+      ],
+      "residual": [
+        "-3/2",
+        "3/2"
+      ],
+      "result": "solved",
+      "solution": [
+        "0",
+        "5/2"
+      ],
+      "sse": "9/2",
+      "target": [
+        4,
+        1
+      ]
+    },
+    "lower": {
+      "active": [
+        "lower_strong",
+        "free"
+      ],
+      "box": [
+        -2,
+        2,
+        -3,
+        3
+      ],
+      "clipped": [
+        "-2",
+        "-1"
+      ],
+      "clipped_sse": "1",
+      "gradient": [
+        "1/2",
+        "0"
+      ],
+      "residual": [
+        "1/2",
+        "-1/2"
+      ],
+      "result": "solved",
+      "solution": [
+        "-2",
+        "-3/2"
+      ],
+      "sse": "1/2",
+      "target": [
+        -4,
+        -1
+      ]
+    },
+    "strong_upper": {
+      "active": [
+        "upper_strong",
+        "free"
+      ],
+      "box": [
+        -2,
+        2,
+        -3,
+        3
+      ],
+      "clipped": [
+        "2",
+        "1"
+      ],
+      "clipped_sse": "1",
+      "gradient": [
+        "-1/2",
+        "0"
+      ],
+      "residual": [
+        "-1/2",
+        "1/2"
+      ],
+      "result": "solved",
+      "solution": [
+        "2",
+        "3/2"
+      ],
+      "sse": "1/2",
+      "target": [
+        4,
+        1
+      ]
+    },
+    "weak_upper": {
+      "active": [
+        "upper_weak",
+        "free"
+      ],
+      "box": [
+        -2,
+        2,
+        -3,
+        3
+      ],
+      "clipped": [
+        "2",
+        "1"
+      ],
+      "clipped_sse": "0",
+      "gradient": [
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0"
+      ],
+      "result": "solved",
+      "solution": [
+        "2",
+        "1"
+      ],
+      "sse": "0",
+      "target": [
+        3,
+        1
+      ]
+    }
+  },
+  "lesson": "BF074",
+  "matrix": [
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "residual": "prediction_minus_target",
+  "synthetic": true
+}

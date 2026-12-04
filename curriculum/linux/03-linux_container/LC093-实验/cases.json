@@ -1,0 +1,11 @@
+{
+ "identity":["paper-group","run-2","local","policy-7"],
+ "before":{"tick":10,"id":["paper-group","run-2","local","policy-7"],"usage":6,"limit":8,"count":{"high":1,"max":0,"oom":0,"killed":0}},
+ "cases":{
+  "snapshot_only":{"tick":20,"usage":9,"count":{"high":1,"max":0,"oom":0,"killed":0}},
+  "boundary_no_kill":{"tick":20,"usage":7,"count":{"high":3,"max":2,"oom":0,"killed":0}},
+  "kill_observed":{"tick":20,"usage":5,"count":{"high":3,"max":3,"oom":1,"killed":1}},
+  "wrong_scope":{"tick":20,"id":["paper-group","run-2","tree","policy-7"]},
+  "reset":{"tick":20,"count":{"high":0,"max":0,"oom":0,"killed":0}}
+ }
+}

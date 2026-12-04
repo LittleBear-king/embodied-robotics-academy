@@ -1,0 +1,14 @@
+{
+  "base":{"host":"builtin","fs":"builtin","firmware":"embedded","archive":false,"loader":false,"admit":true,"board":true,"medium":true,"target":true},
+  "cases":[
+    {"name":"direct","change":{}},
+    {"name":"early-driver","change":{"host":"early","archive":true,"loader":true}},
+    {"name":"driver-behind-root","change":{"host":"root","archive":true,"loader":true}},
+    {"name":"filesystem-behind-root","change":{"fs":"root"}},
+    {"name":"builtin-firmware-behind-root","change":{"firmware":"root"}},
+    {"name":"early-firmware-no-loader","change":{"archive":true,"firmware":"early"}},
+    {"name":"unknown-loader","change":{"host":"early","archive":true,"loader":null}},
+    {"name":"rejected-module","change":{"host":"early","archive":true,"loader":true,"admit":false}},
+    {"name":"unknown-not-needed","change":{"archive":null,"loader":null}}
+  ]
+}

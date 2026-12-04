@@ -1,0 +1,9 @@
+{
+  "contract":{"work":"paper-r1","epoch":"trial-a","clock":"paper-tick","scope":"whole-host-charge","support":"common-requirements","window":100,"demand":10,"min_good":8,"deadline":10},
+  "runs":{
+    "vm":{"work":"paper-r1","epoch":"trial-a","clock":"paper-tick","scope":"whole-host-charge","support":"common-requirements","window":100,"demand":10,"ready":12,"cpu":36,"memory":72,"disk":15,"jobs":[5,6,7,7,8,8,9,10,11,null]},
+    "container":{"work":"paper-r1","epoch":"trial-a","clock":"paper-tick","scope":"whole-host-charge","support":"common-requirements","window":100,"demand":10,"ready":4,"cpu":24,"memory":48,"disk":24,"jobs":[3,4,5,7,8,9,9,10,12,null]},
+    "fast_but_incomplete":{"work":"paper-r1","epoch":"trial-a","clock":"paper-tick","scope":"whole-host-charge","support":"common-requirements","window":100,"demand":10,"ready":2,"cpu":12,"memory":30,"disk":10,"jobs":[1,2,2,3,3,null,null,null,null,null]},
+    "wrong_scope":{"work":"paper-r1","epoch":"trial-a","clock":"paper-tick","scope":"application-only","support":"common-requirements","window":100,"demand":10,"ready":3,"cpu":10,"memory":22,"disk":9,"jobs":[3,4,5,7,8,9,9,10,12,null]}
+  }
+}

@@ -1,0 +1,1337 @@
+{
+  "raw": {
+    "attachment": [
+      {
+        "attach": "candidate",
+        "clocks": [
+          [
+            99,
+            101
+          ],
+          [
+            110,
+            114
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "end": [
+          7,
+          10,
+          11
+        ],
+        "eye": [
+          "open",
+          "closed",
+          "open"
+        ],
+        "eye_evidence": [
+          true,
+          true,
+          true
+        ],
+        "feature": "side-depth",
+        "fixed_setup": true,
+        "ids": [
+          "rise-A",
+          "rise-A"
+        ],
+        "mask": [
+          true,
+          true,
+          true
+        ],
+        "neutral": [
+          1,
+          4,
+          3
+        ],
+        "reference": true,
+        "returned": [
+          10,
+          4,
+          3
+        ],
+        "scope": [
+          "A",
+          "front",
+          "skin1",
+          "cal1"
+        ],
+        "test": [
+          "A"
+        ],
+        "train": [
+          "C"
+        ],
+        "windows": [
+          2,
+          5,
+          8,
+          11
+        ]
+      },
+      "3f58f08571949e2c9453bb318bf1cedd10c5d92a732f80507730728d9d270f2c"
+    ],
+    "eye_occluded": [
+      {
+        "attach": "confirmed",
+        "clocks": [
+          [
+            99,
+            101
+          ],
+          [
+            110,
+            114
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "end": [
+          7,
+          10,
+          11
+        ],
+        "eye": [
+          "open",
+          "closed",
+          "open"
+        ],
+        "eye_evidence": [
+          true,
+          false,
+          true
+        ],
+        "feature": "side-depth",
+        "fixed_setup": true,
+        "ids": [
+          "rise-A",
+          "rise-A"
+        ],
+        "mask": [
+          true,
+          true,
+          true
+        ],
+        "neutral": [
+          1,
+          4,
+          3
+        ],
+        "reference": true,
+        "returned": [
+          10,
+          4,
+          3
+        ],
+        "scope": [
+          "A",
+          "front",
+          "skin1",
+          "cal1"
+        ],
+        "test": [
+          "A"
+        ],
+        "train": [
+          "C"
+        ],
+        "windows": [
+          2,
+          5,
+          8,
+          11
+        ]
+      },
+      "8e9c6ca2309ba16fbe28f24b5b4a23bc8e07fb9a7264fb5b171b3098b35b1f47"
+    ],
+    "front_only": [
+      {
+        "attach": "confirmed",
+        "clocks": [
+          [
+            99,
+            101
+          ],
+          [
+            110,
+            114
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "end": [
+          7,
+          10,
+          11
+        ],
+        "eye": [
+          "open",
+          "closed",
+          "open"
+        ],
+        "eye_evidence": [
+          true,
+          true,
+          true
+        ],
+        "feature": "front",
+        "fixed_setup": true,
+        "ids": [
+          "rise-A",
+          "rise-A"
+        ],
+        "mask": [
+          true,
+          true,
+          true
+        ],
+        "neutral": [
+          1,
+          4,
+          3
+        ],
+        "reference": true,
+        "returned": [
+          10,
+          4,
+          3
+        ],
+        "scope": [
+          "A",
+          "front",
+          "skin1",
+          "cal1"
+        ],
+        "test": [
+          "A"
+        ],
+        "train": [
+          "C"
+        ],
+        "windows": [
+          2,
+          5,
+          8,
+          11
+        ]
+      },
+      "c1ecd1613bc769fcd068ea35c594f77de53432b507d15a5c758893822d510c97"
+    ],
+    "good": [
+      {
+        "attach": "confirmed",
+        "clocks": [
+          [
+            99,
+            101
+          ],
+          [
+            110,
+            114
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "end": [
+          7,
+          10,
+          11
+        ],
+        "eye": [
+          "open",
+          "closed",
+          "open"
+        ],
+        "eye_evidence": [
+          true,
+          true,
+          true
+        ],
+        "feature": "side-depth",
+        "fixed_setup": true,
+        "ids": [
+          "rise-A",
+          "rise-A"
+        ],
+        "mask": [
+          true,
+          true,
+          true
+        ],
+        "neutral": [
+          1,
+          4,
+          3
+        ],
+        "reference": true,
+        "returned": [
+          10,
+          4,
+          3
+        ],
+        "scope": [
+          "A",
+          "front",
+          "skin1",
+          "cal1"
+        ],
+        "test": [
+          "A"
+        ],
+        "train": [
+          "C"
+        ],
+        "windows": [
+          2,
+          5,
+          8,
+          11
+        ]
+      },
+      "283132bd2b91e8a32de8ea5f2f1a7bba544eb32b8ed450e6c9e573f3bf2b831c"
+    ],
+    "overlap": [
+      {
+        "attach": "confirmed",
+        "clocks": [
+          [
+            99,
+            101
+          ],
+          [
+            110,
+            114
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "end": [
+          7,
+          10,
+          11
+        ],
+        "eye": [
+          "open",
+          "closed",
+          "open"
+        ],
+        "eye_evidence": [
+          true,
+          true,
+          true
+        ],
+        "feature": "side-depth",
+        "fixed_setup": true,
+        "ids": [
+          "rise-A",
+          "rise-A"
+        ],
+        "mask": [
+          true,
+          true,
+          true
+        ],
+        "neutral": [
+          1,
+          4,
+          3
+        ],
+        "reference": true,
+        "returned": [
+          10,
+          4,
+          3
+        ],
+        "scope": [
+          "A",
+          "front",
+          "skin1",
+          "cal1"
+        ],
+        "test": [
+          "A"
+        ],
+        "train": [
+          "A",
+          "C"
+        ],
+        "windows": [
+          2,
+          5,
+          8,
+          11
+        ]
+      },
+      "0daa680bb81c90a117a3f1238303fc40fe57fc5c4f8de30656e26867c4ff9d24"
+    ],
+    "performance_fail": [
+      {
+        "attach": "confirmed",
+        "clocks": [
+          [
+            99,
+            101
+          ],
+          [
+            110,
+            114
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "end": [
+          7,
+          10,
+          14
+        ],
+        "eye": [
+          "open",
+          "closed",
+          "open"
+        ],
+        "eye_evidence": [
+          true,
+          true,
+          true
+        ],
+        "feature": "side-depth",
+        "fixed_setup": true,
+        "ids": [
+          "rise-A",
+          "rise-A"
+        ],
+        "mask": [
+          true,
+          true,
+          true
+        ],
+        "neutral": [
+          1,
+          4,
+          3
+        ],
+        "reference": true,
+        "returned": [
+          10,
+          4,
+          3
+        ],
+        "scope": [
+          "A",
+          "front",
+          "skin1",
+          "cal1"
+        ],
+        "test": [
+          "A"
+        ],
+        "train": [
+          "C"
+        ],
+        "windows": [
+          2,
+          5,
+          8,
+          11
+        ]
+      },
+      "a66d1179765cba5ed4fbf682efb17bd3fe02ddc89baff3cab35327eda8e8d7c9"
+    ],
+    "reference": [
+      {
+        "attach": "confirmed",
+        "clocks": [
+          [
+            99,
+            101
+          ],
+          [
+            110,
+            114
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "end": [
+          7,
+          10,
+          11
+        ],
+        "eye": [
+          "open",
+          "closed",
+          "open"
+        ],
+        "eye_evidence": [
+          true,
+          true,
+          true
+        ],
+        "feature": "side-depth",
+        "fixed_setup": true,
+        "ids": [
+          "rise-A",
+          "rise-A"
+        ],
+        "mask": [
+          true,
+          true,
+          true
+        ],
+        "neutral": [
+          1,
+          4,
+          3
+        ],
+        "reference": false,
+        "returned": [
+          10,
+          4,
+          3
+        ],
+        "scope": [
+          "A",
+          "front",
+          "skin1",
+          "cal1"
+        ],
+        "test": [
+          "A"
+        ],
+        "train": [
+          "C"
+        ],
+        "windows": [
+          2,
+          5,
+          8,
+          11
+        ]
+      },
+      "a8be34d65597841a62fcb0c282b54288012128bb4176aa70a867d6bf5462741e"
+    ],
+    "setup": [
+      {
+        "attach": "confirmed",
+        "clocks": [
+          [
+            99,
+            101
+          ],
+          [
+            110,
+            114
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "end": [
+          7,
+          10,
+          11
+        ],
+        "eye": [
+          "open",
+          "closed",
+          "open"
+        ],
+        "eye_evidence": [
+          true,
+          true,
+          true
+        ],
+        "feature": "side-depth",
+        "fixed_setup": false,
+        "ids": [
+          "rise-A",
+          "rise-A"
+        ],
+        "mask": [
+          true,
+          true,
+          true
+        ],
+        "neutral": [
+          1,
+          4,
+          3
+        ],
+        "reference": true,
+        "returned": [
+          10,
+          4,
+          3
+        ],
+        "scope": [
+          "A",
+          "front",
+          "skin1",
+          "cal1"
+        ],
+        "test": [
+          "A"
+        ],
+        "train": [
+          "C"
+        ],
+        "windows": [
+          2,
+          5,
+          8,
+          11
+        ]
+      },
+      "0018396e4d03acb988d9c7733239023bdcd327dd8d1ce7a5dcfb04c0abc7d85e"
+    ],
+    "splice": [
+      {
+        "attach": "confirmed",
+        "clocks": [
+          [
+            99,
+            101
+          ],
+          [
+            110,
+            114
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "end": [
+          7,
+          10,
+          11
+        ],
+        "end_scope": [
+          "B",
+          "front",
+          "skin1",
+          "cal1"
+        ],
+        "eye": [
+          "open",
+          "closed",
+          "open"
+        ],
+        "eye_evidence": [
+          true,
+          true,
+          true
+        ],
+        "feature": "side-depth",
+        "fixed_setup": true,
+        "ids": [
+          "rise-A",
+          "rise-A"
+        ],
+        "mask": [
+          true,
+          true,
+          true
+        ],
+        "neutral": [
+          1,
+          4,
+          3
+        ],
+        "reference": true,
+        "returned": [
+          10,
+          4,
+          3
+        ],
+        "scope": [
+          "A",
+          "front",
+          "skin1",
+          "cal1"
+        ],
+        "test": [
+          "A"
+        ],
+        "train": [
+          "C"
+        ],
+        "windows": [
+          2,
+          5,
+          8,
+          11
+        ]
+      },
+      "8c40f050fa224e973131e8877ca4909a1aa4c1c83601d25c78f4f3a2113c8d18"
+    ],
+    "tamper": [
+      {
+        "attach": "confirmed",
+        "clocks": [
+          [
+            99,
+            101
+          ],
+          [
+            110,
+            114
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "end": [
+          7,
+          10,
+          12
+        ],
+        "eye": [
+          "open",
+          "closed",
+          "open"
+        ],
+        "eye_evidence": [
+          true,
+          true,
+          true
+        ],
+        "feature": "side-depth",
+        "fixed_setup": true,
+        "ids": [
+          "rise-A",
+          "rise-A"
+        ],
+        "mask": [
+          true,
+          true,
+          true
+        ],
+        "neutral": [
+          1,
+          4,
+          3
+        ],
+        "reference": true,
+        "returned": [
+          10,
+          4,
+          3
+        ],
+        "scope": [
+          "A",
+          "front",
+          "skin1",
+          "cal1"
+        ],
+        "test": [
+          "A"
+        ],
+        "train": [
+          "C"
+        ],
+        "windows": [
+          2,
+          5,
+          8,
+          11
+        ]
+      },
+      "283132bd2b91e8a32de8ea5f2f1a7bba544eb32b8ed450e6c9e573f3bf2b831c"
+    ],
+    "timing": [
+      {
+        "attach": "confirmed",
+        "clocks": [
+          [
+            99,
+            101
+          ],
+          [
+            110,
+            114
+          ],
+          null
+        ],
+        "end": [
+          7,
+          10,
+          11
+        ],
+        "eye": [
+          "open",
+          "closed",
+          "open"
+        ],
+        "eye_evidence": [
+          true,
+          true,
+          true
+        ],
+        "feature": "side-depth",
+        "fixed_setup": true,
+        "ids": [
+          "rise-A",
+          "rise-A"
+        ],
+        "mask": [
+          true,
+          true,
+          true
+        ],
+        "neutral": [
+          1,
+          4,
+          3
+        ],
+        "reference": true,
+        "returned": [
+          10,
+          4,
+          3
+        ],
+        "scope": [
+          "A",
+          "front",
+          "skin1",
+          "cal1"
+        ],
+        "test": [
+          "A"
+        ],
+        "train": [
+          "C"
+        ],
+        "windows": [
+          2,
+          5,
+          8,
+          11
+        ]
+      },
+      "1cf130cfc4c092de32e76e40077cebca89c2b6d6cfc5c31ca314b37f35ed9a20"
+    ],
+    "timing_budget": [
+      {
+        "attach": "confirmed",
+        "clocks": [
+          [
+            99,
+            101
+          ],
+          [
+            120,
+            124
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "end": [
+          7,
+          10,
+          11
+        ],
+        "eye": [
+          "open",
+          "closed",
+          "open"
+        ],
+        "eye_evidence": [
+          true,
+          true,
+          true
+        ],
+        "feature": "side-depth",
+        "fixed_setup": true,
+        "ids": [
+          "rise-A",
+          "rise-A"
+        ],
+        "mask": [
+          true,
+          true,
+          true
+        ],
+        "neutral": [
+          1,
+          4,
+          3
+        ],
+        "reference": true,
+        "returned": [
+          10,
+          4,
+          3
+        ],
+        "scope": [
+          "A",
+          "front",
+          "skin1",
+          "cal1"
+        ],
+        "test": [
+          "A"
+        ],
+        "train": [
+          "C"
+        ],
+        "windows": [
+          2,
+          5,
+          8,
+          11
+        ]
+      },
+      "00e0a71ef4e51153b9d73d3bd9768dfc8a55445816d506b67792479ef9a91ddc"
+    ],
+    "unlisted_baseline": [
+      {
+        "attach": "confirmed",
+        "clocks": [
+          [
+            99,
+            101
+          ],
+          [
+            110,
+            114
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "end": [
+          7,
+          10,
+          11
+        ],
+        "eye": [
+          "open",
+          "closed",
+          "open"
+        ],
+        "eye_evidence": [
+          true,
+          true,
+          true
+        ],
+        "feature": "side-depth",
+        "fixed_setup": true,
+        "ids": [
+          "rise-A",
+          "rise-A"
+        ],
+        "mask": [
+          false,
+          true,
+          true
+        ],
+        "neutral": [
+          1,
+          4,
+          3
+        ],
+        "reference": true,
+        "returned": [
+          10,
+          4,
+          3
+        ],
+        "scope": [
+          "A",
+          "front",
+          "skin1",
+          "cal1"
+        ],
+        "test": [
+          "A"
+        ],
+        "train": [
+          "C"
+        ],
+        "windows": [
+          2,
+          5,
+          8,
+          11
+        ]
+      },
+      "06eeb0711354be7bfa70b10579fe1057638a2ad4830316fa2eff2027af1139c1"
+    ],
+    "wrong_end": [
+      {
+        "attach": "confirmed",
+        "clocks": [
+          [
+            99,
+            101
+          ],
+          [
+            110,
+            114
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "end": [
+          1,
+          10,
+          11
+        ],
+        "eye": [
+          "open",
+          "closed",
+          "open"
+        ],
+        "eye_evidence": [
+          true,
+          true,
+          true
+        ],
+        "feature": "side-depth",
+        "fixed_setup": true,
+        "ids": [
+          "rise-A",
+          "rise-A"
+        ],
+        "mask": [
+          true,
+          true,
+          true
+        ],
+        "neutral": [
+          1,
+          4,
+          3
+        ],
+        "reference": true,
+        "returned": [
+          10,
+          4,
+          3
+        ],
+        "scope": [
+          "A",
+          "front",
+          "skin1",
+          "cal1"
+        ],
+        "test": [
+          "A"
+        ],
+        "train": [
+          "C"
+        ],
+        "windows": [
+          2,
+          5,
+          8,
+          11
+        ]
+      },
+      "c525afa6df8b623f4b967c8eae3b7b7581fe7023ed1943c854275d2cf28abd82"
+    ],
+    "wrong_event": [
+      {
+        "attach": "confirmed",
+        "clocks": [
+          [
+            99,
+            101
+          ],
+          [
+            110,
+            114
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "end": [
+          7,
+          10,
+          11
+        ],
+        "eye": [
+          "open",
+          "closed",
+          "open"
+        ],
+        "eye_evidence": [
+          true,
+          true,
+          true
+        ],
+        "feature": "side-depth",
+        "fixed_setup": true,
+        "ids": [
+          "rise-A",
+          "rise-B"
+        ],
+        "mask": [
+          true,
+          true,
+          true
+        ],
+        "neutral": [
+          1,
+          4,
+          3
+        ],
+        "reference": true,
+        "returned": [
+          10,
+          4,
+          3
+        ],
+        "scope": [
+          "A",
+          "front",
+          "skin1",
+          "cal1"
+        ],
+        "test": [
+          "A"
+        ],
+        "train": [
+          "C"
+        ],
+        "windows": [
+          2,
+          5,
+          8,
+          11
+        ]
+      },
+      "50a42d663cd03bb8ca1135ccb80d5925ede2a95a1f6ca4127036a2f946fcc7d5"
+    ]
+  },
+  "report": {
+    "attachment": {
+      "metrics": null,
+      "naive": [
+        6,
+        8,
+        0
+      ],
+      "reasons": [
+        "attachment"
+      ],
+      "status": "withhold"
+    },
+    "eye_occluded": {
+      "metrics": null,
+      "naive": [
+        6,
+        8,
+        0
+      ],
+      "reasons": [
+        "eye"
+      ],
+      "status": "withhold"
+    },
+    "front_only": {
+      "metrics": null,
+      "naive": [
+        6,
+        8,
+        0
+      ],
+      "reasons": [
+        "depth"
+      ],
+      "status": "withhold"
+    },
+    "good": {
+      "metrics": {
+        "delay": [
+          12,
+          20
+        ],
+        "depth": 8,
+        "local": 6,
+        "return_residual": 0
+      },
+      "naive": [
+        6,
+        8,
+        0
+      ],
+      "reasons": [],
+      "status": "accept"
+    },
+    "overlap": {
+      "metrics": null,
+      "naive": [
+        6,
+        8,
+        0
+      ],
+      "reasons": [
+        "split"
+      ],
+      "status": "withhold"
+    },
+    "performance_fail": {
+      "metrics": {
+        "delay": [
+          12,
+          20
+        ],
+        "depth": 11,
+        "local": 6,
+        "return_residual": 0
+      },
+      "naive": [
+        6,
+        11,
+        0
+      ],
+      "reasons": [
+        "geometry-budget"
+      ],
+      "status": "fail"
+    },
+    "reference": {
+      "metrics": null,
+      "naive": [
+        6,
+        8,
+        0
+      ],
+      "reasons": [
+        "reference"
+      ],
+      "status": "withhold"
+    },
+    "setup": {
+      "metrics": null,
+      "naive": [
+        6,
+        8,
+        0
+      ],
+      "reasons": [
+        "setup"
+      ],
+      "status": "withhold"
+    },
+    "splice": {
+      "metrics": null,
+      "naive": [
+        6,
+        8,
+        0
+      ],
+      "reasons": [
+        "identity"
+      ],
+      "status": "withhold"
+    },
+    "tamper": {
+      "metrics": null,
+      "naive": [
+        6,
+        9,
+        0
+      ],
+      "reasons": [
+        "digest"
+      ],
+      "status": "withhold"
+    },
+    "timing": {
+      "metrics": null,
+      "naive": [
+        6,
+        8,
+        0
+      ],
+      "reasons": [
+        "time-evidence"
+      ],
+      "status": "withhold"
+    },
+    "timing_budget": {
+      "metrics": {
+        "delay": [
+          22,
+          30
+        ],
+        "depth": 8,
+        "local": 6,
+        "return_residual": 0
+      },
+      "naive": [
+        6,
+        8,
+        0
+      ],
+      "reasons": [
+        "timing-budget"
+      ],
+      "status": "fail"
+    },
+    "unlisted_baseline": {
+      "metrics": null,
+      "naive": [
+        6,
+        8,
+        0
+      ],
+      "reasons": [
+        "frames"
+      ],
+      "status": "withhold"
+    },
+    "wrong_end": {
+      "metrics": null,
+      "naive": [
+        6,
+        8,
+        0
+      ],
+      "reasons": [
+        "windows"
+      ],
+      "status": "withhold"
+    },
+    "wrong_event": {
+      "metrics": null,
+      "naive": [
+        6,
+        8,
+        0
+      ],
+      "reasons": [
+        "time-evidence"
+      ],
+      "status": "withhold"
+    }
+  }
+}

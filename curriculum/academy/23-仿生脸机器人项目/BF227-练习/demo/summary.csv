@@ -1,0 +1,10 @@
+case,noise_bound,quantum,combined_width,status,max_observed_gap,separation_margin,max_row_determinant
+primary,1/8,1/4,1/2,not-guaranteed,1/8,-3/8,5/16
+repeat,1/8,1/4,1/2,not-guaranteed,1/8,-3/8,5/16
+weak,1/8,1/4,1/2,not-guaranteed,1/8,-3/8,1/4
+second,1/8,1/4,1/2,separated,8,15/2,4
+second-noisy,5,1/4,41/4,not-guaranteed,8,-9/4,4
+second-coarse-readout,1/8,20,81/4,not-guaranteed,8,-49/4,4
+second-masked,1/8,1/4,1/2,not-guaranteed,0,-1/2,0
+all-missing,1/8,1/4,1/2,unknown,unknown,unknown,unknown
+on-envelope,1/8,1/4,1/2,not-guaranteed,1/2,0,1

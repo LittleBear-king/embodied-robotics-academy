@@ -1,0 +1,8 @@
+report_ms,shared_input_toy_deg,bare_J_toy_deg,skinned_J_toy_deg,J_delta_toy_deg,predicted_L_toy_mm,observed_L_toy_mm,L_residual_toy_mm
+0,0,0,0,0,0,0,0
+10,1,1,0,-1,0,0,0
+20,3,3,2,-1,4,1,-3
+30,5,4,3,-1,6,2,-4
+40,3,3,3,0,6,3,-3
+50,1,2,2,0,4,3,-1
+60,0,1,1,0,2,1,-1

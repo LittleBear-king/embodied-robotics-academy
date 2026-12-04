@@ -1,0 +1,362 @@
+{
+  "raw": {
+    "absent": {
+      "axis": "local",
+      "clock": "shared",
+      "entry_budget": 5,
+      "expected": "r1",
+      "first": 8,
+      "generation": "r1",
+      "measured_at": 98,
+      "mode": "observed",
+      "start": 100,
+      "value": null
+    },
+    "age_equal": {
+      "axis": "local",
+      "clock": "shared",
+      "entry_budget": 5,
+      "expected": "r1",
+      "first": 8,
+      "generation": "r1",
+      "measured_at": 97,
+      "mode": "observed",
+      "start": 100,
+      "value": 2
+    },
+    "already": {
+      "axis": "local",
+      "clock": "shared",
+      "entry_budget": 0,
+      "expected": "r1",
+      "first": 8,
+      "generation": "r1",
+      "measured_at": 98,
+      "mode": "observed",
+      "start": 100,
+      "value": 8
+    },
+    "ancient_receive": {
+      "axis": "local",
+      "clock": "shared",
+      "entry_budget": 5,
+      "expected": "r1",
+      "first": 8,
+      "generation": "r1",
+      "measured_at": 80,
+      "mode": "observed",
+      "received_at": 99,
+      "start": 100,
+      "value": 2
+    },
+    "bad_axis": {
+      "axis": "other",
+      "clock": "shared",
+      "entry_budget": 5,
+      "expected": "r1",
+      "first": 8,
+      "generation": "r1",
+      "measured_at": 98,
+      "mode": "observed",
+      "start": 100,
+      "value": 2
+    },
+    "budget_fail": {
+      "axis": "local",
+      "clock": "shared",
+      "entry_budget": 4,
+      "expected": "r1",
+      "first": 8,
+      "generation": "r1",
+      "measured_at": 98,
+      "mode": "observed",
+      "start": 100,
+      "value": 2
+    },
+    "clock_unknown": {
+      "axis": "local",
+      "clock": "other",
+      "entry_budget": 5,
+      "expected": "r1",
+      "first": 8,
+      "generation": "r1",
+      "measured_at": 98,
+      "mode": "observed",
+      "start": 100,
+      "value": 2
+    },
+    "command_only": {
+      "axis": "local",
+      "clock": "shared",
+      "entry_budget": 5,
+      "expected": "r1",
+      "first": 8,
+      "generation": "r1",
+      "measured_at": 98,
+      "mode": "command",
+      "start": 100,
+      "value": 2
+    },
+    "far": {
+      "axis": "local",
+      "clock": "shared",
+      "entry_budget": 5,
+      "expected": "r1",
+      "first": 8,
+      "generation": "r1",
+      "measured_at": 98,
+      "mode": "observed",
+      "start": 100,
+      "value": 2
+    },
+    "future": {
+      "axis": "local",
+      "clock": "shared",
+      "entry_budget": 5,
+      "expected": "r1",
+      "first": 8,
+      "generation": "r1",
+      "measured_at": 101,
+      "mode": "observed",
+      "start": 100,
+      "value": 2
+    },
+    "late_start": {
+      "axis": "local",
+      "clock": "shared",
+      "entry_budget": 5,
+      "expected": "r1",
+      "first": 8,
+      "generation": "r1",
+      "measured_at": 98,
+      "mode": "observed",
+      "start": 102,
+      "value": 2
+    },
+    "old_generation": {
+      "axis": "local",
+      "clock": "shared",
+      "entry_budget": 5,
+      "expected": "r1",
+      "first": 8,
+      "generation": "r0",
+      "measured_at": 98,
+      "mode": "observed",
+      "start": 100,
+      "value": 2
+    },
+    "reverse": {
+      "axis": "local",
+      "clock": "shared",
+      "entry_budget": 5,
+      "expected": "r1",
+      "first": 8,
+      "generation": "r1",
+      "measured_at": 98,
+      "mode": "observed",
+      "start": 100,
+      "value": 14
+    },
+    "short": {
+      "axis": "local",
+      "clock": "shared",
+      "entry_budget": 1,
+      "expected": "r1",
+      "first": 8,
+      "generation": "r1",
+      "measured_at": 98,
+      "mode": "observed",
+      "start": 100,
+      "value": 7
+    },
+    "stale": {
+      "axis": "local",
+      "clock": "shared",
+      "entry_budget": 5,
+      "expected": "r1",
+      "first": 8,
+      "generation": "r1",
+      "measured_at": 96,
+      "mode": "observed",
+      "start": 100,
+      "value": 2
+    },
+    "stale_but_equal": {
+      "axis": "local",
+      "clock": "shared",
+      "entry_budget": 5,
+      "expected": "r1",
+      "first": 8,
+      "generation": "r1",
+      "measured_at": 96,
+      "mode": "observed",
+      "start": 100,
+      "value": 8
+    }
+  },
+  "result": {
+    "absent": {
+      "age": null,
+      "entry": null,
+      "offset": null,
+      "reason": "observation",
+      "status": "unknown"
+    },
+    "age_equal": {
+      "age": 3,
+      "entry": {
+        "first_pose_index": 5,
+        "naive_jump": 6,
+        "peak": "9/5",
+        "values": [
+          "2",
+          "328/125",
+          "514/125",
+          "736/125",
+          "922/125",
+          "8"
+        ]
+      },
+      "offset": 5,
+      "reason": null,
+      "status": "ready"
+    },
+    "already": {
+      "age": 2,
+      "entry": {
+        "first_pose_index": 0,
+        "naive_jump": 0,
+        "peak": "0",
+        "values": [
+          "8"
+        ]
+      },
+      "offset": 0,
+      "reason": null,
+      "status": "ready"
+    },
+    "ancient_receive": {
+      "age": 20,
+      "entry": null,
+      "offset": null,
+      "reason": "age",
+      "status": "unknown"
+    },
+    "bad_axis": {
+      "age": null,
+      "entry": null,
+      "offset": null,
+      "reason": "identity",
+      "status": "unknown"
+    },
+    "budget_fail": {
+      "age": 2,
+      "entry": null,
+      "offset": null,
+      "reason": "entry-budget",
+      "status": "blocked"
+    },
+    "clock_unknown": {
+      "age": null,
+      "entry": null,
+      "offset": null,
+      "reason": "observation",
+      "status": "unknown"
+    },
+    "command_only": {
+      "age": null,
+      "entry": null,
+      "offset": null,
+      "reason": "observation",
+      "status": "unknown"
+    },
+    "far": {
+      "age": 2,
+      "entry": {
+        "first_pose_index": 5,
+        "naive_jump": 6,
+        "peak": "9/5",
+        "values": [
+          "2",
+          "328/125",
+          "514/125",
+          "736/125",
+          "922/125",
+          "8"
+        ]
+      },
+      "offset": 5,
+      "reason": null,
+      "status": "ready"
+    },
+    "future": {
+      "age": -1,
+      "entry": null,
+      "offset": null,
+      "reason": "age",
+      "status": "unknown"
+    },
+    "late_start": {
+      "age": 4,
+      "entry": null,
+      "offset": null,
+      "reason": "age",
+      "status": "unknown"
+    },
+    "old_generation": {
+      "age": null,
+      "entry": null,
+      "offset": null,
+      "reason": "identity",
+      "status": "unknown"
+    },
+    "reverse": {
+      "age": 2,
+      "entry": {
+        "first_pose_index": 5,
+        "naive_jump": -6,
+        "peak": "9/5",
+        "values": [
+          "14",
+          "1672/125",
+          "1486/125",
+          "1264/125",
+          "1078/125",
+          "8"
+        ]
+      },
+      "offset": 5,
+      "reason": null,
+      "status": "ready"
+    },
+    "short": {
+      "age": 2,
+      "entry": {
+        "first_pose_index": 1,
+        "naive_jump": 1,
+        "peak": "3/2",
+        "values": [
+          "7",
+          "8"
+        ]
+      },
+      "offset": 1,
+      "reason": null,
+      "status": "ready"
+    },
+    "stale": {
+      "age": 4,
+      "entry": null,
+      "offset": null,
+      "reason": "age",
+      "status": "unknown"
+    },
+    "stale_but_equal": {
+      "age": 4,
+      "entry": null,
+      "offset": null,
+      "reason": "age",
+      "status": "unknown"
+    }
+  }
+}

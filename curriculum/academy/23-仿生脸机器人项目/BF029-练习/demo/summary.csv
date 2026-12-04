@@ -1,0 +1,7 @@
+case,shell_observed,max_shell_rise_seen,shell_endpoint_rise,shell_25_30,internal_observed,internal_max_seen,effects
+shell-only,31,12,12,flat-shell-window,0,,0
+independent-low,31,12,12,flat-shell-window,31,38,0
+independent-high,31,12,12,flat-shell-window,31,49,0
+shell-gap,28,12,12,flat-shell-window,0,,0
+wrong-placement,20,12,,unknown,0,,0
+outside-session,30,12,,unknown,0,,0

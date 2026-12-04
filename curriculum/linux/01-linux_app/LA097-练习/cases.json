@@ -1,0 +1,5 @@
+{
+ "recipe":{"schema":"rb-v1","target":"paper64","epoch":40,"payload":{"unit":"paper-count","value":4}},
+ "runs":[{"workspace":"desk-a","clock":70},{"workspace":"desk-b","clock":95}],
+ "modes":["frozen-inputs","provenance-in-body"]
+}

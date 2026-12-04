@@ -1,0 +1,13 @@
+{
+ "type_only":[["register","toy"],["begin","c","missing"],["begin","c","toy"]],
+ "prepared_only":[["register","toy"],["begin","c","toy"],["set_mode","c","ro"],["prepare","c",true]],
+ "publication":[["register","toy"],["begin","c","toy"],["set_mode","c","rw"],["prepare","c",true],["attach","c","N0","logs"]],
+ "bad_source":[["register","toy"],["begin","c","toy"],["set_mode","c","ro"],["prepare","c",false],
+                ["attach","c","N0","logs"],["drop","c"],["unregister","toy"]],
+ "distinct_views":[["register","toy"],["begin","a","toy"],["set_mode","a","ro"],["prepare","a",true],["attach","a","N0","logs"],
+                   ["begin","b","toy"],["set_mode","b","rw"],["prepare","b",true],["attach","b","N1","logs"]],
+ "occupied":[["register","toy"],["begin","a","toy"],["set_mode","a","ro"],["prepare","a",true],["attach","a","N0","logs"],
+              ["begin","b","toy"],["set_mode","b","ro"],["prepare","b",true],["attach","b","N0","logs"],["detach","N0","logs"],["attach","b","N0","logs"]],
+ "reuse_name":[["register","toy"],["begin","c","toy"],["set_mode","c","ro"],["prepare","c",true],["attach","c","N0","logs"],
+               ["unregister","toy"],["detach","N0","logs"],["unregister","toy"],["register","toy"],["unregister","toy"]]
+}

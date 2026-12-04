@@ -1,0 +1,23 @@
+{
+  "revision": "demo-3",
+  "round": "trial-a",
+  "nodes": ["sampler", "branch", "source", "reset-hub", "rail", "gallery", "ring-a", "ring-b", "panel"],
+  "edges": [
+    ["sampler", "clock", "sample", "branch"],
+    ["branch", "clock", "input", "source"],
+    ["sampler", "reset", "logic", "reset-hub"],
+    ["sampler", "power", "core", "rail"],
+    ["reset-hub", "power", "domain", "rail"],
+    ["gallery", "power", "core", "missing-rail"],
+    ["panel", "clock", "input", "ring-a"],
+    ["ring-a", "power", "core", "ring-b"],
+    ["ring-b", "clock", "input", "ring-a"]
+  ],
+  "observations": [
+    ["demo-3", "trial-a", "sampler", "clock", "sample", "branch", "ready"],
+    ["demo-3", "trial-b", "branch", "clock", "input", "source", "ready"],
+    ["demo-3", "trial-a", "sampler", "reset", "logic", "reset-hub", "not-ready"],
+    ["demo-3", "trial-a", "sampler", "power", "core", "rail", "ready"],
+    ["demo-3", "trial-a", "reset-hub", "power", "domain", "rail", "ready"]
+  ]
+}

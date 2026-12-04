@@ -1,0 +1,13 @@
+case,gate,signoff,proposed_previous,eligible_pointer,eligible_signs,effects
+ready,paper-ready,reviewed,paper-1,paper-1,1;-1,0
+untested,direction-unverified,reviewed,paper-1,,,0
+signed-untested,direction-unverified,reviewed,paper-1,,,0
+old-witness,direction-unverified,reviewed,paper-1,,,0
+unsigned,review-pending,pending,paper-1,,,0
+empty-pointer,rollback-unqualified,reviewed,,,,0
+same-package,rollback-unqualified,reviewed,paper-2,,,0
+wrong-rollback,rollback-unqualified,reviewed,paper-old,,,0
+draft-rollback,rollback-unqualified,reviewed,paper-draft,,,0
+odd-scope,scope-or-roster,reviewed,paper-1,,,0
+duplicate-axis,scope-or-roster,reviewed,paper-1,,,0
+wrong-sign,direction-unverified,reviewed,paper-1,,,0

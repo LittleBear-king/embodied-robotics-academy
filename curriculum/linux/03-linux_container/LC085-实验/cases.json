@@ -1,0 +1,7 @@
+{
+  "policy":{"platform":"paper-arm","signer":"release-paper","issuer":"academy-paper","root":"trust-r2","allowed":["current","baseline"],"start":10,"end":20},
+  "receipts":{
+    "current":{"platform":"paper-arm","signer":"release-paper","issuer":"academy-paper","root":"trust-r2","subject":"current","tick":15,"verified":true},
+    "baseline":{"platform":"paper-arm","signer":"release-paper","issuer":"academy-paper","root":"trust-r2","subject":"baseline","tick":12,"verified":true}
+  }
+}

@@ -1,0 +1,9 @@
+{
+ "scope":{"task":"paper-A","round":4,"domain":[0,1,2,3]},
+ "base":[
+   {"tick":0,"task":"paper-A","round":4,"request":[1,2],"group":[1,2,3],"online":[0,1,2,3],"where":1},
+   {"tick":2,"task":"paper-A","round":4,"request":[1,2],"group":[1,2,3],"online":[1,2,3],"where":2},
+   {"tick":4,"task":"paper-A","round":4,"request":[1,2],"group":[1,2],"online":[1,2],"where":2}
+ ],
+ "modes":{"fits":{},"changed-group":{"group":[1]}}
+}

@@ -1,0 +1,17 @@
+case,schema,purpose,status,published_points
+v1,data-card-v1,offline-replay,replayed-offline,3
+v2,data-card-v2,offline-replay,replayed-offline,3
+class-review,data-card-v2,classroom-review,replayed-offline,3
+unknown-v3,data-card-v3,offline-replay,unknown-schema,0
+copy-session,data-card-v2,offline-replay,wrong-experiment,0
+changed-trace,data-card-v2,offline-replay,wrong-trace,0
+rebound-trace,data-card-v2,offline-replay,wrong-trace,0
+missing-camera,data-card-v2,offline-replay,camera-contract,0
+changed-focal,data-card-v2,offline-replay,camera-contract,0
+flip-v,data-card-v2,offline-replay,symbol-contract,0
+missing-scope,data-card-v2,offline-replay,scope-contract,0
+widen-scope,data-card-v2,offline-replay,scope-contract,0
+missing-limits,data-card-v2,offline-replay,missing-limits,0
+request-control,data-card-v2,real-device-control,request-outside-scope,0
+request-upload,data-card-v2,upload-media,request-outside-scope,0
+unknown-purpose,data-card-v2,other-purpose,request-outside-scope,0

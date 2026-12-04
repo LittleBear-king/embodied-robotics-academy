@@ -1,0 +1,10 @@
+{
+  "tree": "chalk-tree-v1",
+  "observations": [
+    {
+      "path": "/soc/i2c@200/sensor@2a",
+      "driver": "thermal-demo-driver",
+      "source": "binding-note"
+    }
+  ]
+}

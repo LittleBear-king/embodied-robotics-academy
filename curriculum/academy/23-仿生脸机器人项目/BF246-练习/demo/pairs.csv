@@ -1,0 +1,10 @@
+case,level,up_source,down_source,up_raw,down_raw,raw_gap,up_aligned,down_aligned,aligned_gap
+pure_delay,1,1,7,,30,,10,10,0
+pure_delay,2,2,6,0,40,-40,20,20,0
+pure_delay,3,3,5,10,30,-20,30,30,0
+branch_gap,1,1,7,,28,,12,8,4
+branch_gap,2,2,6,0,40,-40,22,18,4
+branch_gap,3,3,5,12,32,-20,32,28,4
+missing_down,1,1,7,,28,,12,8,4
+missing_down,2,2,6,0,40,-40,22,,
+missing_down,3,3,5,12,32,-20,32,28,4

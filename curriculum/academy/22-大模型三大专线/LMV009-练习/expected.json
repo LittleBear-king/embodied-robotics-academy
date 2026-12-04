@@ -1,0 +1,87 @@
+{
+  "published": 8,
+  "unique_updates": 5,
+  "repeated": 3,
+  "records": [
+    {
+      "key": [
+        "paper-a",
+        "r1",
+        1
+      ],
+      "host_ms": 100,
+      "kind": "first_seen",
+      "latest_seq": 1
+    },
+    {
+      "key": [
+        "paper-a",
+        "r1",
+        1
+      ],
+      "host_ms": 110,
+      "kind": "repeated_latest",
+      "latest_seq": 1
+    },
+    {
+      "key": [
+        "paper-a",
+        "r1",
+        2
+      ],
+      "host_ms": 120,
+      "kind": "first_seen",
+      "latest_seq": 2
+    },
+    {
+      "key": [
+        "paper-a",
+        "r1",
+        2
+      ],
+      "host_ms": 130,
+      "kind": "repeated_latest",
+      "latest_seq": 2
+    },
+    {
+      "key": [
+        "paper-a",
+        "r1",
+        3
+      ],
+      "host_ms": 140,
+      "kind": "first_seen",
+      "latest_seq": 3
+    },
+    {
+      "key": [
+        "paper-a",
+        "r1",
+        1
+      ],
+      "host_ms": 150,
+      "kind": "repeated_older",
+      "latest_seq": 3
+    },
+    {
+      "key": [
+        "paper-a",
+        "r2",
+        1
+      ],
+      "host_ms": 160,
+      "kind": "first_seen",
+      "latest_seq": 1
+    },
+    {
+      "key": [
+        "paper-b",
+        "r2",
+        1
+      ],
+      "host_ms": 170,
+      "kind": "first_seen",
+      "latest_seq": 1
+    }
+  ]
+}

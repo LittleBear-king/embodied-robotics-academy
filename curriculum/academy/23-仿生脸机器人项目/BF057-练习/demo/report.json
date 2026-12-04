@@ -1,0 +1,634 @@
+{
+  "raw": {
+    "asset_offset": {
+      "anchor": "mapped-capture",
+      "arrival": [
+        123,
+        170
+      ],
+      "audio_delay": [
+        4,
+        6
+      ],
+      "audio_event": "R1",
+      "frames": [
+        [
+          109,
+          "closed"
+        ],
+        [
+          113,
+          "closed"
+        ],
+        [
+          117,
+          "released"
+        ],
+        [
+          121,
+          "released"
+        ]
+      ],
+      "pulse": 109,
+      "video_delay": [
+        9,
+        11
+      ],
+      "video_event": "R1"
+    },
+    "bad_delay": {
+      "anchor": "mapped-capture",
+      "arrival": [
+        123,
+        170
+      ],
+      "audio_delay": [
+        6,
+        4
+      ],
+      "audio_event": "R1",
+      "frames": [
+        [
+          109,
+          "closed"
+        ],
+        [
+          113,
+          "closed"
+        ],
+        [
+          117,
+          "released"
+        ],
+        [
+          121,
+          "released"
+        ]
+      ],
+      "pulse": 106,
+      "video_delay": [
+        9,
+        11
+      ],
+      "video_event": "R1"
+    },
+    "base": {
+      "anchor": "mapped-capture",
+      "arrival": [
+        123,
+        170
+      ],
+      "audio_delay": [
+        4,
+        6
+      ],
+      "audio_event": "R1",
+      "frames": [
+        [
+          109,
+          "closed"
+        ],
+        [
+          113,
+          "closed"
+        ],
+        [
+          117,
+          "released"
+        ],
+        [
+          121,
+          "released"
+        ]
+      ],
+      "pulse": 106,
+      "video_delay": [
+        9,
+        11
+      ],
+      "video_event": "R1"
+    },
+    "masked_closed": {
+      "anchor": "mapped-capture",
+      "arrival": [
+        123,
+        170
+      ],
+      "audio_delay": [
+        4,
+        6
+      ],
+      "audio_event": "R1",
+      "frames": [
+        [
+          109,
+          "closed"
+        ],
+        [
+          113,
+          null
+        ],
+        [
+          117,
+          "released"
+        ]
+      ],
+      "pulse": 106,
+      "video_delay": [
+        9,
+        11
+      ],
+      "video_event": "R1"
+    },
+    "negative": {
+      "anchor": "mapped-capture",
+      "arrival": [
+        123,
+        170
+      ],
+      "audio_delay": [
+        4,
+        6
+      ],
+      "audio_event": "R1",
+      "frames": [
+        [
+          109,
+          "closed"
+        ],
+        [
+          113,
+          "closed"
+        ],
+        [
+          117,
+          "released"
+        ],
+        [
+          121,
+          "released"
+        ]
+      ],
+      "pulse": 106,
+      "video_delay": [
+        20,
+        22
+      ],
+      "video_event": "R1"
+    },
+    "never_released": {
+      "anchor": "mapped-capture",
+      "arrival": [
+        123,
+        170
+      ],
+      "audio_delay": [
+        4,
+        6
+      ],
+      "audio_event": "R1",
+      "frames": [
+        [
+          109,
+          "closed"
+        ],
+        [
+          113,
+          "closed"
+        ],
+        [
+          117,
+          null
+        ]
+      ],
+      "pulse": 106,
+      "video_delay": [
+        9,
+        11
+      ],
+      "video_event": "R1"
+    },
+    "positive": {
+      "anchor": "mapped-capture",
+      "arrival": [
+        123,
+        170
+      ],
+      "audio_delay": [
+        4,
+        6
+      ],
+      "audio_event": "R1",
+      "frames": [
+        [
+          109,
+          "closed"
+        ],
+        [
+          113,
+          "closed"
+        ],
+        [
+          117,
+          "released"
+        ],
+        [
+          121,
+          "released"
+        ]
+      ],
+      "pulse": 106,
+      "video_delay": [
+        0,
+        1
+      ],
+      "video_event": "R1"
+    },
+    "queue_only": {
+      "anchor": "mapped-capture",
+      "arrival": [
+        170,
+        250
+      ],
+      "audio_delay": [
+        4,
+        6
+      ],
+      "audio_event": "R1",
+      "frames": [
+        [
+          109,
+          "closed"
+        ],
+        [
+          113,
+          "closed"
+        ],
+        [
+          117,
+          "released"
+        ],
+        [
+          121,
+          "released"
+        ]
+      ],
+      "pulse": 106,
+      "video_delay": [
+        9,
+        11
+      ],
+      "video_event": "R1"
+    },
+    "unknown_audio_delay": {
+      "anchor": "mapped-capture",
+      "arrival": [
+        123,
+        170
+      ],
+      "audio_delay": null,
+      "audio_event": "R1",
+      "frames": [
+        [
+          109,
+          "closed"
+        ],
+        [
+          113,
+          "closed"
+        ],
+        [
+          117,
+          "released"
+        ],
+        [
+          121,
+          "released"
+        ]
+      ],
+      "pulse": 106,
+      "video_delay": [
+        9,
+        11
+      ],
+      "video_event": "R1"
+    },
+    "unknown_video_delay": {
+      "anchor": "mapped-capture",
+      "arrival": [
+        123,
+        170
+      ],
+      "audio_delay": [
+        4,
+        6
+      ],
+      "audio_event": "R1",
+      "frames": [
+        [
+          109,
+          "closed"
+        ],
+        [
+          113,
+          "closed"
+        ],
+        [
+          117,
+          "released"
+        ],
+        [
+          121,
+          "released"
+        ]
+      ],
+      "pulse": 106,
+      "video_delay": null,
+      "video_event": "R1"
+    },
+    "wrong_clock": {
+      "anchor": "arrival",
+      "arrival": [
+        123,
+        170
+      ],
+      "audio_delay": [
+        4,
+        6
+      ],
+      "audio_event": "R1",
+      "frames": [
+        [
+          109,
+          "closed"
+        ],
+        [
+          113,
+          "closed"
+        ],
+        [
+          117,
+          "released"
+        ],
+        [
+          121,
+          "released"
+        ]
+      ],
+      "pulse": 106,
+      "video_delay": [
+        9,
+        11
+      ],
+      "video_event": "R1"
+    },
+    "wrong_event": {
+      "anchor": "mapped-capture",
+      "arrival": [
+        123,
+        170
+      ],
+      "audio_delay": [
+        4,
+        6
+      ],
+      "audio_event": "R1",
+      "frames": [
+        [
+          109,
+          "closed"
+        ],
+        [
+          113,
+          "closed"
+        ],
+        [
+          117,
+          "released"
+        ],
+        [
+          121,
+          "released"
+        ]
+      ],
+      "pulse": 106,
+      "video_delay": [
+        9,
+        11
+      ],
+      "video_event": "R2"
+    }
+  },
+  "result": {
+    "asset_offset": {
+      "audio_record": [
+        109,
+        110
+      ],
+      "corrected": [
+        -4,
+        5
+      ],
+      "disposition": "includes-zero",
+      "reason": null,
+      "record_difference": [
+        3,
+        8
+      ],
+      "visual_record": [
+        113,
+        117
+      ]
+    },
+    "bad_delay": {
+      "audio_record": [
+        106,
+        107
+      ],
+      "corrected": null,
+      "disposition": "unknown",
+      "reason": "delay-invalid",
+      "record_difference": [
+        6,
+        11
+      ],
+      "visual_record": [
+        113,
+        117
+      ]
+    },
+    "base": {
+      "audio_record": [
+        106,
+        107
+      ],
+      "corrected": [
+        -1,
+        8
+      ],
+      "disposition": "includes-zero",
+      "reason": null,
+      "record_difference": [
+        6,
+        11
+      ],
+      "visual_record": [
+        113,
+        117
+      ]
+    },
+    "masked_closed": {
+      "audio_record": [
+        106,
+        107
+      ],
+      "corrected": [
+        -5,
+        8
+      ],
+      "disposition": "includes-zero",
+      "reason": null,
+      "record_difference": [
+        2,
+        11
+      ],
+      "visual_record": [
+        109,
+        117
+      ]
+    },
+    "negative": {
+      "audio_record": [
+        106,
+        107
+      ],
+      "corrected": [
+        -12,
+        -3
+      ],
+      "disposition": "earlier",
+      "reason": null,
+      "record_difference": [
+        6,
+        11
+      ],
+      "visual_record": [
+        113,
+        117
+      ]
+    },
+    "never_released": {
+      "audio_record": [
+        106,
+        107
+      ],
+      "corrected": null,
+      "disposition": "unknown",
+      "reason": "release",
+      "record_difference": null,
+      "visual_record": null
+    },
+    "positive": {
+      "audio_record": [
+        106,
+        107
+      ],
+      "corrected": [
+        9,
+        17
+      ],
+      "disposition": "later",
+      "reason": null,
+      "record_difference": [
+        6,
+        11
+      ],
+      "visual_record": [
+        113,
+        117
+      ]
+    },
+    "queue_only": {
+      "audio_record": [
+        106,
+        107
+      ],
+      "corrected": [
+        -1,
+        8
+      ],
+      "disposition": "includes-zero",
+      "reason": null,
+      "record_difference": [
+        6,
+        11
+      ],
+      "visual_record": [
+        113,
+        117
+      ]
+    },
+    "unknown_audio_delay": {
+      "audio_record": [
+        106,
+        107
+      ],
+      "corrected": null,
+      "disposition": "unknown",
+      "reason": "delay-unverified",
+      "record_difference": [
+        6,
+        11
+      ],
+      "visual_record": [
+        113,
+        117
+      ]
+    },
+    "unknown_video_delay": {
+      "audio_record": [
+        106,
+        107
+      ],
+      "corrected": null,
+      "disposition": "unknown",
+      "reason": "delay-unverified",
+      "record_difference": [
+        6,
+        11
+      ],
+      "visual_record": [
+        113,
+        117
+      ]
+    },
+    "wrong_clock": {
+      "audio_record": [
+        106,
+        107
+      ],
+      "corrected": null,
+      "disposition": "unknown",
+      "reason": "clock",
+      "record_difference": null,
+      "visual_record": [
+        113,
+        117
+      ]
+    },
+    "wrong_event": {
+      "audio_record": [
+        106,
+        107
+      ],
+      "corrected": null,
+      "disposition": "unknown",
+      "reason": "identity",
+      "record_difference": null,
+      "visual_record": [
+        113,
+        117
+      ]
+    }
+  }
+}

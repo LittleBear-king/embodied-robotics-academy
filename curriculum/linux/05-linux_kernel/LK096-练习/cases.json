@@ -1,0 +1,9 @@
+[
+  {"name":"owner-first","events":"IAPGDUQR","prefix":6},
+  {"name":"reader-first","events":"IAGPDQUR","prefix":6},
+  {"name":"premature-release","events":"IAPGDURQ","prefix":7},
+  {"name":"init-failure","events":"F","prefix":1},
+  {"name":"add-failure","events":"IXUR","prefix":2},
+  {"name":"withdraw-unready","events":"IADUR","prefix":2},
+  {"name":"missing-release","events":"IAPGDUQ","prefix":7}
+]

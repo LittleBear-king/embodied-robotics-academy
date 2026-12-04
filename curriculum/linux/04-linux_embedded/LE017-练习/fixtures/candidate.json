@@ -1,0 +1,13 @@
+{
+  "configuration": "calc-alpha-v1",
+  "target": {
+    "family": "CALC-EDGE",
+    "revision": "alpha",
+    "profile": "offline-lab"
+  },
+  "digests": {
+    "kernel": "ba23c0d54daf4dc31ee89a552101230fa12f44e29978d5e3967d927296e7feff",
+    "tree": "14bd8eeeccb0881f98235308c8cbcfc56bd1900503c6ad86f1e545eb43d725e2",
+    "ramdisk": "742ba4cc35dfe31bcaf80b7c7e02084ee7ccf997c0dc3f2b113b2770de77c321"
+  }
+}

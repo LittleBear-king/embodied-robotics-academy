@@ -1,0 +1,263 @@
+{
+  "bad_proxy": {
+    "conditional": "3/4",
+    "ids": [
+      "A",
+      "D",
+      "F",
+      "G"
+    ]
+  },
+  "delayed": {
+    "conditional": "1",
+    "ids": [
+      "A",
+      "D"
+    ],
+    "passed": 2,
+    "plan_band": [
+      "2/5",
+      "1"
+    ],
+    "rows": {
+      "A": {
+        "available": 4,
+        "event": 2,
+        "scored": 1,
+        "state": "usable"
+      },
+      "B": {
+        "available": 7,
+        "event": 3,
+        "scored": null,
+        "state": "late"
+      },
+      "C": {
+        "available": 8,
+        "event": 4,
+        "scored": null,
+        "state": "late"
+      },
+      "D": {
+        "available": 6,
+        "event": 5,
+        "scored": 1,
+        "state": "usable"
+      },
+      "E": {
+        "available": 7,
+        "event": 6,
+        "scored": null,
+        "state": "outside_event_window"
+      },
+      "F": {
+        "available": 5,
+        "event": null,
+        "scored": null,
+        "state": "unknown_event"
+      },
+      "G": {
+        "available": 3,
+        "event": 1,
+        "scored": null,
+        "state": "outside_event_window"
+      },
+      "H": {
+        "available": null,
+        "event": 4,
+        "scored": null,
+        "state": "unknown_availability"
+      }
+    }
+  },
+  "reference": {
+    "conditional": "2/3",
+    "ids": [
+      "A",
+      "B",
+      "D"
+    ],
+    "passed": 2,
+    "plan_band": [
+      "2/5",
+      "4/5"
+    ],
+    "rows": {
+      "A": {
+        "available": 3,
+        "event": 2,
+        "scored": 1,
+        "state": "usable"
+      },
+      "B": {
+        "available": 6,
+        "event": 3,
+        "scored": 0,
+        "state": "usable"
+      },
+      "C": {
+        "available": 7,
+        "event": 4,
+        "scored": null,
+        "state": "late"
+      },
+      "D": {
+        "available": 5,
+        "event": 5,
+        "scored": 1,
+        "state": "usable"
+      },
+      "E": {
+        "available": 6,
+        "event": 6,
+        "scored": null,
+        "state": "outside_event_window"
+      },
+      "F": {
+        "available": 4,
+        "event": null,
+        "scored": null,
+        "state": "unknown_event"
+      },
+      "G": {
+        "available": 2,
+        "event": 1,
+        "scored": null,
+        "state": "outside_event_window"
+      },
+      "H": {
+        "available": null,
+        "event": 4,
+        "scored": null,
+        "state": "unknown_availability"
+      }
+    }
+  },
+  "reordered": {
+    "conditional": "2/3",
+    "ids": [
+      "A",
+      "B",
+      "D"
+    ],
+    "passed": 2,
+    "plan_band": [
+      "2/5",
+      "4/5"
+    ],
+    "rows": {
+      "A": {
+        "available": 3,
+        "event": 2,
+        "scored": 1,
+        "state": "usable"
+      },
+      "B": {
+        "available": 6,
+        "event": 3,
+        "scored": 0,
+        "state": "usable"
+      },
+      "C": {
+        "available": 7,
+        "event": 4,
+        "scored": null,
+        "state": "late"
+      },
+      "D": {
+        "available": 5,
+        "event": 5,
+        "scored": 1,
+        "state": "usable"
+      },
+      "E": {
+        "available": 6,
+        "event": 6,
+        "scored": null,
+        "state": "outside_event_window"
+      },
+      "F": {
+        "available": 4,
+        "event": null,
+        "scored": null,
+        "state": "unknown_event"
+      },
+      "G": {
+        "available": 2,
+        "event": 1,
+        "scored": null,
+        "state": "outside_event_window"
+      },
+      "H": {
+        "available": null,
+        "event": 4,
+        "scored": null,
+        "state": "unknown_availability"
+      }
+    }
+  },
+  "retrospective": {
+    "conditional": "3/4",
+    "ids": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "passed": 3,
+    "plan_band": [
+      "3/5",
+      "4/5"
+    ],
+    "rows": {
+      "A": {
+        "available": 3,
+        "event": 2,
+        "scored": 1,
+        "state": "usable"
+      },
+      "B": {
+        "available": 6,
+        "event": 3,
+        "scored": 0,
+        "state": "usable"
+      },
+      "C": {
+        "available": 7,
+        "event": 4,
+        "scored": 1,
+        "state": "usable"
+      },
+      "D": {
+        "available": 5,
+        "event": 5,
+        "scored": 1,
+        "state": "usable"
+      },
+      "E": {
+        "available": 6,
+        "event": 6,
+        "scored": null,
+        "state": "outside_event_window"
+      },
+      "F": {
+        "available": 4,
+        "event": null,
+        "scored": null,
+        "state": "unknown_event"
+      },
+      "G": {
+        "available": 2,
+        "event": 1,
+        "scored": null,
+        "state": "outside_event_window"
+      },
+      "H": {
+        "available": null,
+        "event": 4,
+        "scored": null,
+        "state": "unknown_availability"
+      }
+    }
+  }
+}

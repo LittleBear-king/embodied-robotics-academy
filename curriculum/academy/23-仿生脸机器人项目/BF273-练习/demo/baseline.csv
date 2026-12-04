@@ -1,0 +1,15 @@
+case,index,token,value,lease_result,blind_result
+overlap,2,1,8,wrong_holder,adopt
+overlap,3,1,6,adopt,adopt
+overlap,5,1,7,wrong_holder,adopt
+overlap,6,2,9,adopt,adopt
+handoff,3,1,4,wrong_holder,adopt
+handoff,5,2,5,adopt,adopt
+gap,1,1,3,adopt,adopt
+gap,3,1,4,no_lease,adopt
+no_evidence,1,1,3,adopt,adopt
+same_tick_reversed,3,2,7,adopt,adopt
+wrong_release,2,1,2,adopt,adopt
+duplicate_request,2,1,4,no_lease,adopt
+regression,1,1,6,time_regressed,adopt
+regression,2,1,7,adopt,adopt

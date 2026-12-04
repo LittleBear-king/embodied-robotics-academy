@@ -1,0 +1,8 @@
+[
+ {"id":"drain","generation":2,"events":[["get",2,"A"],["close",2,null],["get",2,"B"],["settle",2,null],["use",2,"A"],["put",2,"A"],["settle",2,null]]},
+ {"id":"no_borrow","generation":2,"events":[["use",2,"A"],["put",2,"A"],["close",2,null],["settle",2,null]]},
+ {"id":"old_generation","generation":2,"events":[["get",2,"A"],["put",1,"A"],["use",2,"A"],["close",2,null],["put",2,"A"],["settle",1,null],["settle",2,null]]},
+ {"id":"duplicate_and_reuse","generation":2,"events":[["get",2,"A"],["get",2,"A"],["put",2,"A"],["put",2,"A"],["get",2,"A"],["get",2,"B"]]},
+ {"id":"two_holders","generation":2,"events":[["get",2,"A"],["get",2,"B"],["close",2,null],["put",2,"A"],["settle",2,null],["put",2,"B"]]},
+ {"id":"one_finalization","generation":2,"events":[["settle",2,null],["close",2,null],["close",2,null],["settle",2,null],["settle",2,null],["get",2,"A"],["use",2,"A"]]}
+]

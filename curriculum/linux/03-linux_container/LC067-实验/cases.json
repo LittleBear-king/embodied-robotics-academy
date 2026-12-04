@@ -1,0 +1,12 @@
+[
+ {"name":"write-only","wanted":"new","rows":[["write","new"],["cut",null]],"expect":["different","old"]},
+ {"name":"accepted-visible","wanted":"new","rows":[["write","new"],["accept",null],["publish",null],["cut",null]],"expect":["different","old"]},
+ {"name":"content-only","wanted":"new","rows":[["write","new"],["accept",null],["content","ok"],["publish",null],["cut",null]],"expect":["unproved","unproved"]},
+ {"name":"name-only","wanted":"new","rows":[["write","new"],["accept",null],["publish",null],["directory","ok"],["cut",null]],"expect":["unproved","unproved"]},
+ {"name":"both","wanted":"new","rows":[["write","new"],["accept",null],["content","ok"],["publish",null],["directory","ok"],["cut",null]],"expect":["fresh","new"]},
+ {"name":"name-sync-too-early","wanted":"new","rows":[["write","new"],["accept",null],["content","ok"],["directory","ok"],["publish",null],["cut",null]],"expect":["unproved","unproved"]},
+ {"name":"content-error","wanted":"new","rows":[["write","new"],["accept",null],["content","error"],["publish",null],["directory","ok"],["cut",null]],"expect":["unproved","unproved"]},
+ {"name":"directory-error","wanted":"new","rows":[["write","new"],["accept",null],["content","ok"],["publish",null],["directory","error"],["cut",null]],"expect":["unproved","unproved"]},
+ {"name":"needle-moves","wanted":"latest","rows":[["write","new"],["accept",null],["content","ok"],["publish",null],["directory","ok"],["write","latest"],["accept",null],["publish",null],["cut",null]],"expect":["different","new"]},
+ {"name":"no-cut","wanted":"new","rows":[["write","new"],["accept",null],["content","ok"],["publish",null],["directory","ok"]],"expect":["missing-cut",null]}
+]

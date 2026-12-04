@@ -1,0 +1,17 @@
+case,state,center_shift_squared,forward_dot_baseline,max_projected_component_shift,triggers,local_normal_facing
+baseline,keep-reference,0,1,0,none,facing
+small-shift,keep-reference,1/4,1,1/20,none,facing
+equality,keep-reference,1,1,1/10,none,facing
+translated,recapture-review,4,1,1/5,translation+image,facing
+tilted,recapture-review,0,3/5,109/45,aim+image,facing
+roll-only,recapture-review,0,1,2/5,image,facing
+normal-only,keep-reference,0,1,0,none,facing
+normal-unknown,keep-reference,0,1,0,none,unknown
+normal-away,keep-reference,0,1,0,none,not-facing
+bad-normal,invalid-normal,0,1,0,unknown,invalid
+occluded,unknown-reference,0,3/5,unknown,unknown,facing
+behind-camera,unknown-reference,400,1,unknown,unknown,not-facing
+flipped-axis,invalid-pose,unknown,unknown,unknown,unknown,unknown
+wrong-phase,incompatible,unknown,unknown,unknown,unknown,unknown
+wrong-frame,incompatible,unknown,unknown,unknown,unknown,unknown
+wrong-intrinsics,incompatible,unknown,unknown,unknown,unknown,unknown

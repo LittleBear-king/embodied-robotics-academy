@@ -1,0 +1,40 @@
+{
+  "honest": {
+    "original": 12,
+    "counted": 12,
+    "excluded": 0,
+    "counts": {
+      "success": 8,
+      "error": 1,
+      "abandon": 2,
+      "pending": 1
+    },
+    "observed_success_over_offered": "2/3",
+    "success_over_settled": "8/11",
+    "possible_final_success": [
+      "2/3",
+      "3/4"
+    ],
+    "successful_latency_p90": 40,
+    "server_completed_for_abandoned": 1
+  },
+  "deleted_slow": {
+    "original": 12,
+    "counted": 10,
+    "excluded": 2,
+    "counts": {
+      "success": 8,
+      "error": 1,
+      "abandon": 0,
+      "pending": 1
+    },
+    "observed_success_over_offered": "4/5",
+    "success_over_settled": "8/9",
+    "possible_final_success": [
+      "4/5",
+      "9/10"
+    ],
+    "successful_latency_p90": 40,
+    "server_completed_for_abandoned": 0
+  }
+}

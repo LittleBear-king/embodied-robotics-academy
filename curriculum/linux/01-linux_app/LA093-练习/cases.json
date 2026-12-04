@@ -1,0 +1,5 @@
+{
+ "contract":{"scope":"paper-line","round":7,"open":1,"deadline":9,"budget":5,"ids":["head","part","close"]},
+ "events":[["paper-line",7,"head",2,2],["paper-line",7,"part",6,2],["paper-line",7,"close",9,1]],
+ "modes":{"within":{},"same-clock-overbudget":{"part":3}}
+}

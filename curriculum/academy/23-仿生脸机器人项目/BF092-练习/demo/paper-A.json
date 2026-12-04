@@ -1,0 +1,287 @@
+[
+  {
+    "batch": "paper-A",
+    "case": "a1",
+    "event_interval": [
+      80,
+      120
+    ],
+    "exposure": 120,
+    "rows": [
+      {
+        "action": "paper-loop-v1",
+        "n": 0,
+        "peak": 10,
+        "reference": 0,
+        "residual": 0,
+        "rest": 5
+      },
+      {
+        "action": "paper-loop-v1",
+        "n": 40,
+        "peak": 9,
+        "reference": 0,
+        "residual": 1,
+        "rest": 5
+      },
+      {
+        "action": "paper-loop-v1",
+        "n": 80,
+        "peak": 8,
+        "reference": 0,
+        "residual": 1,
+        "rest": 5
+      },
+      {
+        "action": "paper-loop-v1",
+        "n": 120,
+        "peak": 7,
+        "reference": 0,
+        "residual": 2,
+        "rest": 5
+      }
+    ],
+    "status": "DEMO_EVENT",
+    "unit": "a1",
+    "values": {
+      "growth": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "loss": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "batch": "paper-A",
+    "case": "a2",
+    "event_interval": null,
+    "exposure": 120,
+    "rows": [
+      {
+        "action": "paper-loop-v1",
+        "n": 0,
+        "peak": 11,
+        "reference": 0,
+        "residual": 0,
+        "rest": 5
+      },
+      {
+        "action": "paper-loop-v1",
+        "n": 40,
+        "peak": 10,
+        "reference": 0,
+        "residual": 1,
+        "rest": 5
+      },
+      {
+        "action": "paper-loop-v1",
+        "n": 80,
+        "peak": 9,
+        "reference": 0,
+        "residual": 1,
+        "rest": 5
+      },
+      {
+        "action": "paper-loop-v1",
+        "n": 120,
+        "peak": 8,
+        "reference": 0,
+        "residual": 1,
+        "rest": 5
+      }
+    ],
+    "status": "NO_EVENT_THROUGH",
+    "unit": "a2",
+    "values": {
+      "growth": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "loss": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "batch": "paper-A",
+    "case": "short_rest",
+    "event_interval": null,
+    "exposure": 0,
+    "rows": [
+      {
+        "action": "paper-loop-v1",
+        "n": 0,
+        "peak": 10,
+        "reference": 0,
+        "residual": 0,
+        "rest": 5
+      },
+      {
+        "action": "paper-loop-v1",
+        "n": 40,
+        "peak": 9,
+        "reference": 0,
+        "residual": 1,
+        "rest": 3
+      }
+    ],
+    "status": "OBSERVATION_INVALID",
+    "unit": "a1",
+    "values": null
+  },
+  {
+    "batch": "paper-A",
+    "case": "other_action",
+    "event_interval": null,
+    "exposure": 0,
+    "rows": [
+      {
+        "action": "paper-loop-v1",
+        "n": 0,
+        "peak": 10,
+        "reference": 0,
+        "residual": 0,
+        "rest": 5
+      },
+      {
+        "action": "paper-fast",
+        "n": 40,
+        "peak": 9,
+        "reference": 0,
+        "residual": 1,
+        "rest": 5
+      }
+    ],
+    "status": "OBSERVATION_INVALID",
+    "unit": "a1",
+    "values": null
+  },
+  {
+    "batch": "paper-A",
+    "case": "reference_shift",
+    "event_interval": null,
+    "exposure": 0,
+    "rows": [
+      {
+        "action": "paper-loop-v1",
+        "n": 0,
+        "peak": 10,
+        "reference": 0,
+        "residual": 0,
+        "rest": 5
+      },
+      {
+        "action": "paper-loop-v1",
+        "n": 40,
+        "peak": 9,
+        "reference": 2,
+        "residual": 1,
+        "rest": 5
+      }
+    ],
+    "status": "OBSERVATION_INVALID",
+    "unit": "a1",
+    "values": null
+  },
+  {
+    "batch": "paper-A",
+    "case": "empty",
+    "event_interval": null,
+    "exposure": 0,
+    "rows": [
+      {
+        "action": "paper-loop-v1",
+        "n": 0,
+        "peak": 10,
+        "reference": 0,
+        "residual": 0,
+        "rest": 5
+      },
+      {
+        "action": "paper-loop-v1",
+        "n": 40,
+        "peak": null,
+        "reference": 0,
+        "residual": 1,
+        "rest": 5
+      }
+    ],
+    "status": "OBSERVATION_INVALID",
+    "unit": "a1",
+    "values": null
+  },
+  {
+    "batch": "paper-A",
+    "case": "missing_count",
+    "event_interval": null,
+    "exposure": null,
+    "rows": [
+      {
+        "action": "paper-loop-v1",
+        "n": 0,
+        "peak": 10,
+        "reference": 0,
+        "residual": 0,
+        "rest": 5
+      },
+      {
+        "action": "paper-loop-v1",
+        "n": 80,
+        "peak": 8,
+        "reference": 0,
+        "residual": 1,
+        "rest": 5
+      }
+    ],
+    "status": "COUNT_INVALID",
+    "unit": "a1",
+    "values": null
+  },
+  {
+    "batch": "paper-A",
+    "case": "duplicate_count",
+    "event_interval": null,
+    "exposure": null,
+    "rows": [
+      {
+        "action": "paper-loop-v1",
+        "n": 0,
+        "peak": 10,
+        "reference": 0,
+        "residual": 0,
+        "rest": 5
+      },
+      {
+        "action": "paper-loop-v1",
+        "n": 40,
+        "peak": 9,
+        "reference": 0,
+        "residual": 1,
+        "rest": 5
+      },
+      {
+        "action": "paper-loop-v1",
+        "n": 40,
+        "peak": 9,
+        "reference": 0,
+        "residual": 1,
+        "rest": 5
+      }
+    ],
+    "status": "COUNT_INVALID",
+    "unit": "a1",
+    "values": null
+  }
+]

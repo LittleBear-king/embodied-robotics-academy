@@ -1,0 +1,10 @@
+[
+ {"name":"both-then-equal","initial":["blue","green"],"rounds":[[["wish","amber"],["view","amber"]],[]],"expected":["equal",["retry","equal"],[],[2,"amber",2,"amber"]]},
+ {"name":"both-then-correct","initial":["blue","green"],"rounds":[[["view","blue"],["wish","amber"]],[]],"expected":["applied",["retry","applied"],[[2,"amber",2,2]],[2,"amber",3,"amber"]]},
+ {"name":"target-only","initial":["blue","green"],"rounds":[[["wish","amber"]],[]],"expected":["applied",["retry","applied"],[[2,"amber",2,1]],[2,"amber",2,"amber"]]},
+ {"name":"view-only","initial":["blue","green"],"rounds":[[["view","blue"]],[]],"expected":["equal",["retry","equal"],[],[1,"blue",2,"blue"]]},
+ {"name":"both-back","initial":["blue","green"],"rounds":[[["wish","amber"],["view","blue"],["wish","blue"],["view","green"]],[]],"expected":["applied",["retry","applied"],[[2,"blue",3,3]],[3,"blue",4,"blue"]]},
+ {"name":"stale-quiet","initial":["blue","blue"],"rounds":[[["wish","green"],["view","amber"]],[]],"expected":["applied",["retry","applied"],[[2,"green",2,2]],[2,"green",3,"green"]]},
+ {"name":"budget","initial":["blue","green"],"rounds":[[["wish","amber"]],[["view","amber"]],[["wish","amber"]],[]],"expected":["budget",["retry","retry","retry"],[],[3,"amber",2,"amber"]]},
+ {"name":"prefix-only","initial":["blue","green"],"rounds":[[["view","blue"]]],"expected":["incomplete",["retry"],[],[1,"blue",2,"blue"]]}
+]

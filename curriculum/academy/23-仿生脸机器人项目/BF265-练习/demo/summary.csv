@@ -1,0 +1,7 @@
+case,ticks,held,explicit_shift,unverified_baseline,observed
+brief_loss,4,2,0,0,2
+explicit_shift,4,0,1,1,2
+shift_visible,3,0,1,0,2
+persistent_loss,6,2,0,2,2
+stale_precise,5,2,0,1,2
+unseeded,3,0,0,2,1

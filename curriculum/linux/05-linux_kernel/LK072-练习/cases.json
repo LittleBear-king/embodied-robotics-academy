@@ -1,0 +1,9 @@
+[
+ {"id":"defer_then_bind","config_ok":true,"events":["probe","hint-aux","ready-main","hint-main","hint-main","run"]},
+ {"id":"ready_is_not_retry","config_ok":true,"events":["probe","ready-main","run"]},
+ {"id":"configuration_fails","config_ok":false,"events":["probe","ready-main","hint-main","run","probe"]},
+ {"id":"supplier_goes_away","config_ok":true,"events":["probe","ready-main","hint-main","gone-main","run","ready-main","hint-main","run"]},
+ {"id":"withdraw_before_run","config_ok":true,"events":["probe","ready-main","hint-main","withdraw","run","hint-main"]},
+ {"id":"already_ready","config_ok":true,"events":["ready-main","probe","hint-main"]},
+ {"id":"same_hint_no_provider","config_ok":true,"events":["probe","hint-main","run"]}
+]

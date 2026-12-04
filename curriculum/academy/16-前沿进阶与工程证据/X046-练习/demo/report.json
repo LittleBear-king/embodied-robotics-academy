@@ -1,0 +1,92 @@
+{
+  "base": {
+    "a": "1/2",
+    "at_three": "7/4",
+    "b": "1",
+    "delta_vs_baseline": "0",
+    "passed": false,
+    "role": "baseline",
+    "trace": [
+      "0",
+      "1",
+      "3/2",
+      "7/4",
+      "15/8"
+    ]
+  },
+  "extended": {
+    "a": "7/10",
+    "at_three": "219/100",
+    "b": "1",
+    "delta_vs_baseline": "11/25",
+    "passed": true,
+    "role": "retention_only",
+    "trace": [
+      "0",
+      "1",
+      "17/10",
+      "219/100",
+      "2533/1000"
+    ]
+  },
+  "input_changed": {
+    "a": "1/2",
+    "at_three": "77/40",
+    "b": "11/10",
+    "delta_vs_baseline": "7/40",
+    "passed": true,
+    "role": "input_changed",
+    "trace": [
+      "0",
+      "11/10",
+      "33/20",
+      "77/40",
+      "33/16"
+    ]
+  },
+  "lower": {
+    "a": "2/5",
+    "at_three": "39/25",
+    "b": "1",
+    "delta_vs_baseline": "-19/100",
+    "passed": false,
+    "role": "retention_only",
+    "trace": [
+      "0",
+      "1",
+      "7/5",
+      "39/25",
+      "203/125"
+    ]
+  },
+  "missing_at_three": {
+    "a": "1/2",
+    "at_three": null,
+    "b": "1",
+    "delta_vs_baseline": null,
+    "passed": null,
+    "role": "baseline",
+    "trace": [
+      "0",
+      "1",
+      "3/2",
+      null,
+      "15/8"
+    ]
+  },
+  "upper": {
+    "a": "3/5",
+    "at_three": "49/25",
+    "b": "1",
+    "delta_vs_baseline": "21/100",
+    "passed": true,
+    "role": "retention_only",
+    "trace": [
+      "0",
+      "1",
+      "8/5",
+      "49/25",
+      "272/125"
+    ]
+  }
+}

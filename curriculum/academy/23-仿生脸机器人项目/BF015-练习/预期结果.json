@@ -1,0 +1,27 @@
+{
+  "geometric_pull": {
+    "slack": "0",
+    "state": "geometric_pull",
+    "travel": "2"
+  },
+  "infeasible": {
+    "slack": null,
+    "state": "infeasible_rigid_assumption",
+    "travel": null
+  },
+  "paying_out": {
+    "slack": "5",
+    "state": "slack",
+    "travel": "0"
+  },
+  "taut_threshold": {
+    "slack": "0",
+    "state": "just_taut",
+    "travel": "0"
+  },
+  "unlinked": {
+    "slack": null,
+    "state": "spool_only",
+    "travel": null
+  }
+}

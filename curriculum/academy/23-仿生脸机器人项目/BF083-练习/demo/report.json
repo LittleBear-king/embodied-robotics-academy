@@ -1,0 +1,504 @@
+{
+  "cards": {
+    "catchup": {
+      "deadline_outcomes": [
+        "on_time",
+        "late",
+        "late",
+        "late",
+        "on_time",
+        "on_time"
+      ],
+      "gaps": [
+        16,
+        1,
+        1,
+        1,
+        1
+      ],
+      "metrics": {
+        "inner": {
+          "intervals": [
+            1,
+            1,
+            1
+          ],
+          "max": 1,
+          "mean": "1",
+          "n": 3,
+          "p50": 1,
+          "p90": 1
+        },
+        "whole": {
+          "intervals": [
+            16,
+            1,
+            1,
+            1,
+            1
+          ],
+          "max": 16,
+          "mean": "4",
+          "n": 5,
+          "p50": 1,
+          "p90": 16
+        }
+      },
+      "phase": [
+        0,
+        12,
+        9,
+        6,
+        3,
+        0
+      ],
+      "rows": [
+        {
+          "clock": "paper",
+          "finish": 1,
+          "planned": 0,
+          "slot": 0,
+          "start": 0
+        },
+        {
+          "clock": "paper",
+          "finish": 17,
+          "planned": 4,
+          "slot": 1,
+          "start": 16
+        },
+        {
+          "clock": "paper",
+          "finish": 18,
+          "planned": 8,
+          "slot": 2,
+          "start": 17
+        },
+        {
+          "clock": "paper",
+          "finish": 19,
+          "planned": 12,
+          "slot": 3,
+          "start": 18
+        },
+        {
+          "clock": "paper",
+          "finish": 20,
+          "planned": 16,
+          "slot": 4,
+          "start": 19
+        },
+        {
+          "clock": "paper",
+          "finish": 21,
+          "planned": 20,
+          "slot": 5,
+          "start": 20
+        }
+      ],
+      "span_rate": "1/4"
+    },
+    "missing": {
+      "deadline_outcomes": [
+        "on_time",
+        "on_time",
+        "unknown",
+        "on_time",
+        "on_time",
+        "on_time"
+      ],
+      "gaps": [
+        4,
+        null,
+        null,
+        4,
+        4
+      ],
+      "metrics": {
+        "inner": {
+          "intervals": [
+            4
+          ],
+          "max": 4,
+          "mean": "4",
+          "n": 1,
+          "p50": 4,
+          "p90": 4
+        },
+        "whole": {
+          "intervals": [
+            4,
+            4,
+            4
+          ],
+          "max": 4,
+          "mean": "4",
+          "n": 3,
+          "p50": 4,
+          "p90": 4
+        }
+      },
+      "phase": [
+        0,
+        0,
+        null,
+        0,
+        0,
+        0
+      ],
+      "rows": [
+        {
+          "clock": "paper",
+          "finish": 1,
+          "planned": 0,
+          "slot": 0,
+          "start": 0
+        },
+        {
+          "clock": "paper",
+          "finish": 5,
+          "planned": 4,
+          "slot": 1,
+          "start": 4
+        },
+        {
+          "clock": "paper",
+          "finish": null,
+          "planned": 8,
+          "slot": 2,
+          "start": null
+        },
+        {
+          "clock": "paper",
+          "finish": 13,
+          "planned": 12,
+          "slot": 3,
+          "start": 12
+        },
+        {
+          "clock": "paper",
+          "finish": 17,
+          "planned": 16,
+          "slot": 4,
+          "start": 16
+        },
+        {
+          "clock": "paper",
+          "finish": 21,
+          "planned": 20,
+          "slot": 5,
+          "start": 20
+        }
+      ],
+      "span_rate": null
+    },
+    "slow_finish": {
+      "deadline_outcomes": [
+        "on_time",
+        "on_time",
+        "late",
+        "on_time",
+        "on_time",
+        "on_time"
+      ],
+      "gaps": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "metrics": {
+        "inner": {
+          "intervals": [
+            4,
+            4,
+            4
+          ],
+          "max": 4,
+          "mean": "4",
+          "n": 3,
+          "p50": 4,
+          "p90": 4
+        },
+        "whole": {
+          "intervals": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "max": 4,
+          "mean": "4",
+          "n": 5,
+          "p50": 4,
+          "p90": 4
+        }
+      },
+      "phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rows": [
+        {
+          "clock": "paper",
+          "finish": 1,
+          "planned": 0,
+          "slot": 0,
+          "start": 0
+        },
+        {
+          "clock": "paper",
+          "finish": 5,
+          "planned": 4,
+          "slot": 1,
+          "start": 4
+        },
+        {
+          "clock": "paper",
+          "finish": 15,
+          "planned": 8,
+          "slot": 2,
+          "start": 8
+        },
+        {
+          "clock": "paper",
+          "finish": 13,
+          "planned": 12,
+          "slot": 3,
+          "start": 12
+        },
+        {
+          "clock": "paper",
+          "finish": 17,
+          "planned": 16,
+          "slot": 4,
+          "start": 16
+        },
+        {
+          "clock": "paper",
+          "finish": 21,
+          "planned": 20,
+          "slot": 5,
+          "start": 20
+        }
+      ],
+      "span_rate": "1/4"
+    },
+    "steady": {
+      "deadline_outcomes": [
+        "on_time",
+        "on_time",
+        "on_time",
+        "on_time",
+        "on_time",
+        "on_time"
+      ],
+      "gaps": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "metrics": {
+        "inner": {
+          "intervals": [
+            4,
+            4,
+            4
+          ],
+          "max": 4,
+          "mean": "4",
+          "n": 3,
+          "p50": 4,
+          "p90": 4
+        },
+        "whole": {
+          "intervals": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "max": 4,
+          "mean": "4",
+          "n": 5,
+          "p50": 4,
+          "p90": 4
+        }
+      },
+      "phase": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rows": [
+        {
+          "clock": "paper",
+          "finish": 1,
+          "planned": 0,
+          "slot": 0,
+          "start": 0
+        },
+        {
+          "clock": "paper",
+          "finish": 5,
+          "planned": 4,
+          "slot": 1,
+          "start": 4
+        },
+        {
+          "clock": "paper",
+          "finish": 9,
+          "planned": 8,
+          "slot": 2,
+          "start": 8
+        },
+        {
+          "clock": "paper",
+          "finish": 13,
+          "planned": 12,
+          "slot": 3,
+          "start": 12
+        },
+        {
+          "clock": "paper",
+          "finish": 17,
+          "planned": 16,
+          "slot": 4,
+          "start": 16
+        },
+        {
+          "clock": "paper",
+          "finish": 21,
+          "planned": 20,
+          "slot": 5,
+          "start": 20
+        }
+      ],
+      "span_rate": "1/4"
+    },
+    "wrong_clock": {
+      "deadline_outcomes": [
+        "on_time",
+        "on_time",
+        "unknown",
+        "on_time",
+        "on_time",
+        "on_time"
+      ],
+      "gaps": [
+        4,
+        null,
+        null,
+        4,
+        4
+      ],
+      "metrics": {
+        "inner": {
+          "intervals": [
+            4
+          ],
+          "max": 4,
+          "mean": "4",
+          "n": 1,
+          "p50": 4,
+          "p90": 4
+        },
+        "whole": {
+          "intervals": [
+            4,
+            4,
+            4
+          ],
+          "max": 4,
+          "mean": "4",
+          "n": 3,
+          "p50": 4,
+          "p90": 4
+        }
+      },
+      "phase": [
+        0,
+        0,
+        null,
+        0,
+        0,
+        0
+      ],
+      "rows": [
+        {
+          "clock": "paper",
+          "finish": 1,
+          "planned": 0,
+          "slot": 0,
+          "start": 0
+        },
+        {
+          "clock": "paper",
+          "finish": 5,
+          "planned": 4,
+          "slot": 1,
+          "start": 4
+        },
+        {
+          "clock": "other",
+          "finish": 9,
+          "planned": 8,
+          "slot": 2,
+          "start": 8
+        },
+        {
+          "clock": "paper",
+          "finish": 13,
+          "planned": 12,
+          "slot": 3,
+          "start": 12
+        },
+        {
+          "clock": "paper",
+          "finish": 17,
+          "planned": 16,
+          "slot": 4,
+          "start": 16
+        },
+        {
+          "clock": "paper",
+          "finish": 21,
+          "planned": 20,
+          "slot": 5,
+          "start": 20
+        }
+      ],
+      "span_rate": null
+    }
+  },
+  "deadline_from_release": 4,
+  "event": "start",
+  "lesson": "BF083",
+  "p90_rule": "nearest_rank",
+  "runtime_measured": false,
+  "synthetic": true,
+  "unit": "paper_tick",
+  "window_policy": "both_starts_half_open",
+  "windows": {
+    "inner": [
+      4,
+      20
+    ],
+    "whole": [
+      0,
+      21
+    ]
+  }
+}

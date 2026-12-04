@@ -1,0 +1,13 @@
+case,severity,detectability,source,blind_product,measure
+lost_limit,4,1,known,4,retain_independent_gate
+silent_motion,4,3,known,12,block_and_rework
+minor_ambiguous,2,2,known,4,feature_detection
+decorative_late,1,4,known,4,feature_detection
+mark_missing,2,,missing,,obtain_detection_evidence
+uncertain_effect,,1,known,,obtain_impact_evidence
+bad_detection_hint,4,1,stale,4,block_pending_evidence
+late_alarm,4,1,after_effect,4,block_pending_evidence
+ordinary_ready,2,1,known,2,track
+mid_low_visibility,3,3,known,9,block_and_rework
+mid_good,3,1,known,3,review_control
+minor_incomplete,1,1,missing,1,obtain_detection_evidence

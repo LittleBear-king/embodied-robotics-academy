@@ -1,0 +1,15 @@
+case,adapter,status,committed_count,observed_seq,observed_aperture,observed_rounding
+neutral,alpha,accepted_in_memory,1,0,0,0
+neutral,beta,accepted_in_memory,1,0,0,0
+articulated,alpha,accepted_in_memory,2,1,2,3
+articulated,beta,accepted_in_memory,2,1,2,3
+wrong_version,alpha,bad_contract,2,,,
+wrong_version,beta,bad_contract,2,,,
+driver_id_leak,alpha,bad_contract,2,,,
+driver_id_leak,beta,bad_contract,2,,,
+invalid_relation,alpha,outside_symbolic_limits,2,,,
+invalid_relation,beta,outside_symbolic_limits,2,,,
+replayed_goal,alpha,stale_or_replay,2,,,
+replayed_goal,beta,stale_or_replay,2,,,
+return,alpha,accepted_in_memory,3,2,0,1
+return,beta,accepted_in_memory,3,2,0,1

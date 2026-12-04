@@ -1,0 +1,11 @@
+{"key":["sample","artifact-B","config-B","data-4","round-2"],"rows":[
+["contract",["sample","artifact-B","config-B","data-4","round-2"],1,["artifact-B","config-B"]],
+["state",["sample","artifact-B","config-B","data-4","round-2"],2,["staged","observed"]],
+["resource",["sample","artifact-B","config-B","data-4","round-2"],3,[7,7]],
+["startup",["sample","artifact-B","config-B","data-4","round-2"],4,[1,3]],
+["recovery",["sample","artifact-B","config-B","data-4","round-2"],5,[4,5,6,7,8]],
+["capture",["sample","artifact-B","config-B","data-4","round-2"],6,[6,7,9]],
+["compare",["sample","artifact-B","config-B","data-4","round-2"],7,["cold","cold",10,12]],
+["impact",["sample","artifact-B","config-B","data-4","round-2"],8,[["worker"],["screen","worker"],["screen","worker"]]],
+["cleanup",["sample","artifact-B","config-B","data-4","round-2"],9,["absent","absent","keep","keep"]]
+]}

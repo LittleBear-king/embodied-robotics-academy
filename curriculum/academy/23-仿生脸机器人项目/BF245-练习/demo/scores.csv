@@ -1,0 +1,5 @@
+segment,common_frames,memoryless_mae,history_mae,gain_positive_better,comparison
+closure-like,8,2,0,2,benefits
+release-like,8,3,0,3,benefits
+steady-like,8,0,0,0,unchanged
+changed-regime,8,2,4,-2,worse

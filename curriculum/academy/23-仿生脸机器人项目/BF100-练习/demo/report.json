@@ -1,0 +1,110 @@
+{
+  "cases": {
+    "mechanical_infeasible": {
+      "defended": [],
+      "judgments": {
+        "gear": "BLOCKED_PEAK",
+        "linkage": "BLOCKED_PEAK"
+      },
+      "state": "NO_FEASIBLE"
+    },
+    "mechanical_missing": {
+      "defended": [],
+      "judgments": {
+        "gear": "EVIDENCE_UNKNOWN",
+        "linkage": "ELIGIBLE"
+      },
+      "state": "UNRESOLVED"
+    },
+    "mechanical_mixed_scope": {
+      "defended": [],
+      "judgments": {
+        "gear": "EVIDENCE_UNKNOWN",
+        "linkage": "ELIGIBLE"
+      },
+      "state": "UNRESOLVED"
+    },
+    "mechanical_nominal": {
+      "defended": [
+        "linkage"
+      ],
+      "judgments": {
+        "gear": "ELIGIBLE",
+        "linkage": "ELIGIBLE"
+      },
+      "state": "PAPER_DEFENDABLE"
+    },
+    "mechanical_tie": {
+      "defended": [
+        "gear",
+        "linkage"
+      ],
+      "judgments": {
+        "gear": "ELIGIBLE",
+        "linkage": "ELIGIBLE"
+      },
+      "state": "PAPER_DEFENDABLE"
+    },
+    "mechanical_tight": {
+      "defended": [
+        "gear"
+      ],
+      "judgments": {
+        "gear": "ELIGIBLE",
+        "linkage": "BLOCKED_PEAK"
+      },
+      "state": "PAPER_DEFENDABLE"
+    },
+    "metric_empty": {
+      "state": "INVALID_RECORD"
+    },
+    "metric_even": {
+      "eligible": true,
+      "legacy_observed_mean": "1",
+      "peak": 1,
+      "state": "COMPLETE"
+    },
+    "metric_missing": {
+      "eligible": false,
+      "legacy_observed_mean": "0",
+      "peak": null,
+      "state": "INCOMPLETE"
+    },
+    "metric_spike": {
+      "eligible": false,
+      "legacy_observed_mean": "1",
+      "peak": 4,
+      "state": "COMPLETE"
+    },
+    "model_history_improved": {
+      "defended": [
+        "history"
+      ],
+      "judgments": {
+        "history": "ELIGIBLE",
+        "static": "ELIGIBLE"
+      },
+      "state": "PAPER_DEFENDABLE"
+    },
+    "model_holdout_leak": {
+      "defended": [],
+      "judgments": {
+        "history": "EVIDENCE_UNKNOWN",
+        "static": "ELIGIBLE"
+      },
+      "state": "UNRESOLVED"
+    },
+    "model_nominal": {
+      "defended": [
+        "static"
+      ],
+      "judgments": {
+        "history": "BLOCKED_PEAK",
+        "static": "ELIGIBLE"
+      },
+      "state": "PAPER_DEFENDABLE"
+    }
+  },
+  "contract": "BF100-paper-v1",
+  "hardware": "NOT_RUN"
+}

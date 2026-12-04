@@ -1,0 +1,11 @@
+case,bucket,independent_baseline_cards,interpretation
+same_output_disagreement,S,2,no_population_claim
+same_output_disagreement,T,2,no_population_claim
+unstable_output,S,2,no_population_claim
+unstable_output,T,0,no_population_claim
+stable_output_flip,S,1,no_population_claim
+stable_output_flip,T,1,no_population_claim
+missing_receipt,S,1,no_population_claim
+missing_receipt,T,0,no_population_claim
+different_bundle,S,1,no_population_claim
+different_bundle,T,1,no_population_claim

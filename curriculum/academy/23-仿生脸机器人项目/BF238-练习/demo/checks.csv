@@ -1,0 +1,13 @@
+case,status,affected_key,usable_pairs
+complete,all-paired,none,3
+reordered,all-paired,none,3
+deleted-entry,missing-entry,p1:video,0
+deleted-payload,missing-payload,p1:video,0
+duplicate,duplicate-entry,p1:video,0
+foreign-take,wrong-identity,p1:video,0
+wrong-object,wrong-object,p1:video,0
+wrong-digest,content-mismatch,p1:video,0
+wrong-clock,unknown-clock,p1:video,0
+wrong-span,wrong-span,p1:video,0
+truncated-valid,wrong-media-duration,p1:video,0
+malformed-with-digest,media-format,p1:video,0

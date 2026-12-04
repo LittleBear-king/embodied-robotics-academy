@@ -1,0 +1,36 @@
+{
+  "cards": {
+    "at_boundary": "on_time_success",
+    "complete_no_result": "timeout",
+    "crossing_uncertainty": "interval_undecided",
+    "explicit_fail": "on_time_failure",
+    "gap": "coverage_undecided",
+    "late_success": "timeout",
+    "not_started": "not_started",
+    "quick": "on_time_success"
+  },
+  "counts": {
+    "coverage_undecided": 1,
+    "interval_undecided": 1,
+    "not_started": 1,
+    "on_time_failure": 1,
+    "on_time_success": 2,
+    "timeout": 2
+  },
+  "fixed_deadline_success_fraction_bounds": [
+    "2/7",
+    "4/7"
+  ],
+  "known": 5,
+  "known_only_success_fraction": "2/5",
+  "later_success": [
+    "late_success"
+  ],
+  "matrix": {
+    "interval_undecided": 6,
+    "on_time_failure": 6,
+    "on_time_success": 6,
+    "timeout": 2
+  },
+  "started": 7
+}

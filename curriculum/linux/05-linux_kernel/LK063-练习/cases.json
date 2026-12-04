@@ -1,0 +1,9 @@
+[
+ {"id":"no_boundary","order":["P","C","F","A"],"memory":["P","F","A"],"deps":[],"cuts":[],"observer":[],"pair":["P","F"]},
+ {"id":"compiler_only","order":["P","C","F","A"],"memory":["P","F","A"],"deps":[],"cuts":[2],"observer":[],"pair":["P","F"]},
+ {"id":"both_edges","order":["P","C","F","A"],"memory":["P","F","A"],"deps":[],"cuts":[2],"observer":[["P","A"],["A","F"]],"pair":["P","F"]},
+ {"id":"pure_step_not_protected","order":["P","C","F","A"],"memory":["P","F","A"],"deps":[],"cuts":[2],"observer":[],"pair":["C","F"]},
+ {"id":"wrong_boundary","order":["P","C","F","A"],"memory":["P","F","A"],"deps":[],"cuts":[3],"observer":[],"pair":["P","F"]},
+ {"id":"dependency_only","order":["P","C","F","A"],"memory":["P","F","A"],"deps":[["P","C"],["C","F"]],"cuts":[],"observer":[],"pair":["P","F"]},
+ {"id":"opposite_witness","order":["P","C","F","A"],"memory":["P","F","A"],"deps":[],"cuts":[2],"observer":[["F","P"]],"pair":["P","F"]}
+]

@@ -1,0 +1,9 @@
+case,status,frame_count
+greeting,draft_only,5
+portrait,draft_only,7
+greeting_shifted,draft_only,5
+portrait_shifted,draft_only,7
+no_context,needs_context,0
+unknown_context,unsupported_context,0
+conflicting_context,conflicting_context,0
+unsupported_command,unsupported_command,0

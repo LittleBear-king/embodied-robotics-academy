@@ -1,0 +1,11 @@
+[
+ ["create-only",[["create","A",null]],[[["CREATED",0]],"v1","v1",["private-root","stage-marker"],["shared-calibration"],[],[]]],
+ ["edit-after-create",[["create","A",null],["edit",null,"v2"],["start","A","allow"]],[[["CREATED",0],["CREATED",0],["RUNNING",0]],"v2","v1",["private-root","stage-marker"],["shared-calibration"],[["A","v1"]],[]]],
+ ["edit-before-create",[["edit",null,"v2"],["create","A",null],["start","A","allow"]],[[["ABSENT",0],["CREATED",0],["RUNNING",0]],"v2","v2",["private-root","stage-marker"],["shared-calibration"],[["A","v2"]],[]]],
+ ["start-blocked",[["create","A",null],["start","A","blocked"],["delete","A",null]],[[["CREATED",0],["CREATED",43],["CREATED",40]],"v1","v1",["private-root","stage-marker"],["shared-calibration"],[],[]]],
+ ["wrong-gen",[["create","A",null],["start","B","allow"]],[[["CREATED",0],["CREATED",41]],"v1","v1",["private-root","stage-marker"],["shared-calibration"],[],[]]],
+ ["repeat-and-clean",[["create","A",null],["start","A","allow"],["start","A","allow"],["delete","A",null],["exit","A",7],["delete","A",null],["delete","A",null]],[[["CREATED",0],["RUNNING",0],["RUNNING",40],["RUNNING",40],["STOPPED",null],["ABSENT",0],["ABSENT",41]],"v1",null,[],["shared-calibration"],[["A","v1"]],[["A",["private-root","stage-marker"]]]]],
+ ["pre-start-exit",[["create","A",null],["exit","A",0]],[[["CREATED",0],["CREATED",40]],"v1","v1",["private-root","stage-marker"],["shared-calibration"],[],[]]],
+ ["bad-draft",[["edit",null,"bad"],["create","A",null]],[ [["ABSENT",0],["ABSENT",42]],"bad",null,[],["shared-calibration"],[],[]]],
+ ["next-generation",[["create","A",null],["edit",null,"v2"],["start","A","allow"],["exit","A",0],["delete","A",null],["create","B",null],["start","B","allow"]],[[["CREATED",0],["CREATED",0],["RUNNING",0],["STOPPED",null],["ABSENT",0],["CREATED",0],["RUNNING",0]],"v2","v2",["private-root","stage-marker"],["shared-calibration"],[["A","v1"],["B","v2"]],[["A",["private-root","stage-marker"]]]]]
+]

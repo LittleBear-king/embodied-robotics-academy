@@ -1,0 +1,77 @@
+{
+  "table": {
+    "source": {
+      "w": {
+        "train": 1,
+        "holdout": 0
+      },
+      "x": {
+        "train": 2,
+        "holdout": 0
+      },
+      "y": {
+        "train": 0,
+        "holdout": 2
+      },
+      "z": {
+        "train": 0,
+        "holdout": 1
+      }
+    },
+    "cluster": {
+      "near1": {
+        "train": 1,
+        "holdout": 0
+      },
+      "near2": {
+        "train": 1,
+        "holdout": 1
+      },
+      "near3": {
+        "train": 0,
+        "holdout": 1
+      },
+      "near4": {
+        "train": 0,
+        "holdout": 1
+      },
+      "near5": {
+        "train": 1,
+        "holdout": 0
+      }
+    }
+  },
+  "conflicts": {
+    "source": [],
+    "cluster": [
+      "near2"
+    ]
+  },
+  "unknown": [],
+  "components": [
+    {
+      "docs": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "train": 2,
+      "holdout": 2
+    },
+    {
+      "docs": [
+        "e"
+      ],
+      "train": 0,
+      "holdout": 1
+    },
+    {
+      "docs": [
+        "f"
+      ],
+      "train": 1,
+      "holdout": 0
+    }
+  ]
+}

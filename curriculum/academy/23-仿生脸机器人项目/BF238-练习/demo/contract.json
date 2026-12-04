@@ -1,0 +1,18 @@
+{
+  "duration_ms": 200,
+  "kinds": [
+    "audio",
+    "video"
+  ],
+  "origin_offsets_ms": {
+    "audio-v1": 100,
+    "video-v1": 1000
+  },
+  "slots": [
+    "p0",
+    "p1",
+    "p2"
+  ],
+  "start_step_ms": 200,
+  "take": "synthetic-take-1"
+}

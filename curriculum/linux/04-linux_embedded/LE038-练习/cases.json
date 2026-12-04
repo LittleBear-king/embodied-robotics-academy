@@ -1,0 +1,14 @@
+{
+  "base":{"aligned":true,"v_seen":[95,105],"v_allowed":[90,110],"parent":[48,52],"divisor":2,"f_allowed":[23,27],
+          "enable":[2,3],"settle":[4,6],"clock":[7,8],"deadline":9},
+  "cases":[
+    {"name":"deadline-edge","changes":{}},
+    {"name":"deadline-crossing","changes":{"deadline":8}},
+    {"name":"late","changes":{"deadline":6}},
+    {"name":"rate-out","changes":{"parent":[60,64]}},
+    {"name":"voltage-crossing","changes":{"v_seen":[109,111]}},
+    {"name":"missing-clock","changes":{"clock":null}},
+    {"name":"not-bound","changes":{"aligned":false}},
+    {"name":"fraction-edge","changes":{"parent":[49,51],"f_allowed":[25,26]}}
+  ]
+}

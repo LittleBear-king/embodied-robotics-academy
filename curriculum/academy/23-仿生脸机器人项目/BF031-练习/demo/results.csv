@@ -1,0 +1,13 @@
+case,status,image_offset,witness_count,effects
+coherent,paper-zero-witness,0,600,0
+nominal-count-only,image-outside,4,512,0
+no-photo,missing,,,0
+wrong-mount,identity,,,0
+wrong-capture,identity,,,0
+mirrored-image,coordinate,,,0
+duplicate-mark,paper-zero-witness,0,600,0
+conflicted-mark,conflict,,,0
+different-mark,mark-mismatch,0,600,0
+reserved-count,count-domain,,,0
+outside-band,image-outside,-2,600,0
+edge,paper-zero-witness,1,600,0

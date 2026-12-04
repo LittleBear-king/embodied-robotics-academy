@@ -1,0 +1,46 @@
+{
+  "unique": 4,
+  "exact_retries": 1,
+  "records": [
+    {
+      "identity": [
+        "virtual-camera",
+        "boot-a",
+        8
+      ],
+      "source_version": "pixels-v1",
+      "raw_u": 20,
+      "decoded_px": "20"
+    },
+    {
+      "identity": [
+        "virtual-camera",
+        "boot-b",
+        8
+      ],
+      "source_version": "tenths-v2",
+      "raw_u": 20,
+      "decoded_px": "2"
+    },
+    {
+      "identity": [
+        "second-camera",
+        "boot-b",
+        8
+      ],
+      "source_version": "pixels-v1",
+      "raw_u": 20,
+      "decoded_px": "20"
+    },
+    {
+      "identity": [
+        "virtual-camera",
+        "boot-b",
+        9
+      ],
+      "source_version": "tenths-v2",
+      "raw_u": 30,
+      "decoded_px": "3"
+    }
+  ]
+}

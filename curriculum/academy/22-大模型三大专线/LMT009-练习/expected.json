@@ -1,0 +1,50 @@
+{
+  "小鸭": {
+    "1": {
+      "bytes": 6,
+      "tokens": 6,
+      "bits": 48,
+      "bits_per_token": "8",
+      "bits_per_byte": "8"
+    },
+    "3": {
+      "bytes": 6,
+      "tokens": 2,
+      "bits": 48,
+      "bits_per_token": "24",
+      "bits_per_byte": "8"
+    }
+  },
+  "A鸭🦆": {
+    "1": {
+      "bytes": 8,
+      "tokens": 8,
+      "bits": 64,
+      "bits_per_token": "8",
+      "bits_per_byte": "8"
+    },
+    "3": {
+      "bytes": 8,
+      "tokens": 3,
+      "bits": 64,
+      "bits_per_token": "64/3",
+      "bits_per_byte": "8"
+    }
+  },
+  "": {
+    "1": {
+      "bytes": 0,
+      "tokens": 0,
+      "bits": 0,
+      "bits_per_token": null,
+      "bits_per_byte": null
+    },
+    "3": {
+      "bytes": 0,
+      "tokens": 0,
+      "bits": 0,
+      "bits_per_token": null,
+      "bits_per_byte": null
+    }
+  }
+}

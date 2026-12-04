@@ -1,0 +1,12 @@
+{
+  "fictional_complete": {
+    "evidence": 6,
+    "state": "ready_for_offline_peer_review"
+  },
+  "unknown_pair": {
+    "flags": [
+      "bare_skin_pair"
+    ],
+    "state": "needs_followup"
+  }
+}

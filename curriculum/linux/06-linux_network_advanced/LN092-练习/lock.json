@@ -1,0 +1,13 @@
+{
+  "artifacts": {
+    "interface.json": {
+      "bytes": 203,
+      "sha256": "ef53fa6eb6963030088d692fe55792e345f9471fee1aa34e38c2971751764272"
+    },
+    "sample.json": {
+      "bytes": 169,
+      "sha256": "a5fbcb9f0b29b8eb827165b0b76cf20cd1006c6d293cbc12b1d585dce49991f1"
+    }
+  },
+  "lock_version": "ln092-lock/1"
+}

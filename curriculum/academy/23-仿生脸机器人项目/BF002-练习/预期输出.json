@@ -1,0 +1,49 @@
+{
+  "mechanical_swap_new_zero": {
+    "comparison": "matched_identity_not_established",
+    "current": "consistent_identity_only",
+    "different_fields": [
+      "mechanism",
+      "calibration"
+    ],
+    "historical": "consistent_identity_only"
+  },
+  "mechanical_swap_stale_zero": {
+    "comparison": "needs_lineage_evidence",
+    "current": "incompatible_calibration",
+    "different_fields": [
+      "mechanism"
+    ],
+    "historical": "consistent_identity_only"
+  },
+  "same_config_different_run": {
+    "comparison": "identities_match_no_quality_claim",
+    "current": "consistent_identity_only",
+    "different_fields": [],
+    "historical": "consistent_identity_only"
+  },
+  "same_run_disagrees": {
+    "comparison": "contradictory_run_card",
+    "current": "consistent_identity_only",
+    "different_fields": [
+      "software"
+    ],
+    "historical": "consistent_identity_only"
+  },
+  "unknown_skin": {
+    "comparison": "needs_lineage_evidence",
+    "current": "unknown_component",
+    "different_fields": [
+      "skin"
+    ],
+    "historical": "consistent_identity_only"
+  },
+  "untraceable_zero": {
+    "comparison": "needs_lineage_evidence",
+    "current": "unknown_calibration_source",
+    "different_fields": [
+      "calibration"
+    ],
+    "historical": "consistent_identity_only"
+  }
+}

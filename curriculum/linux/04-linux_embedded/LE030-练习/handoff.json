@@ -1,0 +1,6 @@
+{
+  "board":"PaperLeaf", "revision":"B", "tree":"tree-4", "sheet":"sheet-8",
+  "round":"round-1", "path":"/desk/bus/sensor@2a", "part":"U3",
+  "static-subjects":["address","interrupt","power","reset"],
+  "observations":{"registration":"present","binding":"attached","delivery":"seen"}
+}

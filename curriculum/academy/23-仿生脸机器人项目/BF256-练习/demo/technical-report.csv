@@ -1,0 +1,4 @@
+version,total_ticks,active_ticks,event_starts,protected_active,peak,violations,status
+still,16,0,0,0,0,,within_fixture
+sparse,16,5,2,0,2,,within_fixture
+busy,16,11,4,3,3,active;starts;protected;peak,over_budget

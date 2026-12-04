@@ -1,0 +1,452 @@
+{
+  "contract": {
+    "max_step": 1,
+    "position": [
+      -3,
+      3
+    ],
+    "reset": 0,
+    "unknown": "hold_ref_no_score"
+  },
+  "holdout": {
+    "paper-B": [
+      {
+        "actual_position": null,
+        "cues": [
+          1,
+          1,
+          1
+        ],
+        "eligible": true,
+        "learned": {
+          "after_position": 3,
+          "position_limited": true,
+          "rate_limited": true,
+          "raw": 4,
+          "reference": 1
+        },
+        "state": "reference_only",
+        "t": 0,
+        "target": 1,
+        "turn_only": {
+          "after_position": 2,
+          "position_limited": false,
+          "rate_limited": true,
+          "raw": 2,
+          "reference": 1
+        },
+        "zero": {
+          "after_position": 0,
+          "position_limited": false,
+          "rate_limited": false,
+          "raw": 0,
+          "reference": 0
+        }
+      },
+      {
+        "actual_position": null,
+        "cues": [
+          1,
+          1,
+          1
+        ],
+        "eligible": true,
+        "learned": {
+          "after_position": 3,
+          "position_limited": true,
+          "rate_limited": true,
+          "raw": 4,
+          "reference": 2
+        },
+        "state": "reference_only",
+        "t": 1,
+        "target": 2,
+        "turn_only": {
+          "after_position": 2,
+          "position_limited": false,
+          "rate_limited": false,
+          "raw": 2,
+          "reference": 2
+        },
+        "zero": {
+          "after_position": 0,
+          "position_limited": false,
+          "rate_limited": false,
+          "raw": 0,
+          "reference": 0
+        }
+      },
+      {
+        "actual_position": null,
+        "cues": [
+          1,
+          1,
+          1
+        ],
+        "eligible": true,
+        "learned": {
+          "after_position": 3,
+          "position_limited": true,
+          "rate_limited": false,
+          "raw": 4,
+          "reference": 3
+        },
+        "state": "reference_only",
+        "t": 2,
+        "target": 3,
+        "turn_only": {
+          "after_position": 2,
+          "position_limited": false,
+          "rate_limited": false,
+          "raw": 2,
+          "reference": 2
+        },
+        "zero": {
+          "after_position": 0,
+          "position_limited": false,
+          "rate_limited": false,
+          "raw": 0,
+          "reference": 0
+        }
+      },
+      {
+        "actual_position": null,
+        "cues": [
+          -1,
+          0,
+          -1
+        ],
+        "eligible": true,
+        "learned": {
+          "after_position": -3,
+          "position_limited": false,
+          "rate_limited": true,
+          "raw": -3,
+          "reference": 2
+        },
+        "state": "reference_only",
+        "t": 3,
+        "target": 2,
+        "turn_only": {
+          "after_position": -2,
+          "position_limited": false,
+          "rate_limited": true,
+          "raw": -2,
+          "reference": 1
+        },
+        "zero": {
+          "after_position": 0,
+          "position_limited": false,
+          "rate_limited": false,
+          "raw": 0,
+          "reference": 0
+        }
+      },
+      {
+        "actual_position": null,
+        "cues": [
+          -1,
+          0,
+          null
+        ],
+        "eligible": false,
+        "learned": {
+          "after_position": null,
+          "position_limited": false,
+          "rate_limited": false,
+          "raw": null,
+          "reference": 2
+        },
+        "state": "reference_only",
+        "t": 4,
+        "target": null,
+        "turn_only": {
+          "after_position": null,
+          "position_limited": false,
+          "rate_limited": false,
+          "raw": null,
+          "reference": 1
+        },
+        "zero": {
+          "after_position": null,
+          "position_limited": false,
+          "rate_limited": false,
+          "raw": null,
+          "reference": 0
+        }
+      },
+      {
+        "actual_position": null,
+        "cues": [
+          -1,
+          0,
+          -1
+        ],
+        "eligible": true,
+        "learned": {
+          "after_position": -3,
+          "position_limited": false,
+          "rate_limited": true,
+          "raw": -3,
+          "reference": 1
+        },
+        "state": "reference_only",
+        "t": 5,
+        "target": 1,
+        "turn_only": {
+          "after_position": -2,
+          "position_limited": false,
+          "rate_limited": true,
+          "raw": -2,
+          "reference": 0
+        },
+        "zero": {
+          "after_position": 0,
+          "position_limited": false,
+          "rate_limited": false,
+          "raw": 0,
+          "reference": 0
+        }
+      }
+    ],
+    "paper-C": [
+      {
+        "actual_position": null,
+        "cues": [
+          0,
+          1,
+          1
+        ],
+        "eligible": true,
+        "learned": {
+          "after_position": 2,
+          "position_limited": false,
+          "rate_limited": true,
+          "raw": 2,
+          "reference": 1
+        },
+        "state": "reference_only",
+        "t": 0,
+        "target": 1,
+        "turn_only": {
+          "after_position": 0,
+          "position_limited": false,
+          "rate_limited": false,
+          "raw": 0,
+          "reference": 0
+        },
+        "zero": {
+          "after_position": 0,
+          "position_limited": false,
+          "rate_limited": false,
+          "raw": 0,
+          "reference": 0
+        }
+      },
+      {
+        "actual_position": null,
+        "cues": [
+          0,
+          0,
+          1
+        ],
+        "eligible": true,
+        "learned": {
+          "after_position": 1,
+          "position_limited": false,
+          "rate_limited": false,
+          "raw": 1,
+          "reference": 1
+        },
+        "state": "reference_only",
+        "t": 1,
+        "target": 0,
+        "turn_only": {
+          "after_position": 0,
+          "position_limited": false,
+          "rate_limited": false,
+          "raw": 0,
+          "reference": 0
+        },
+        "zero": {
+          "after_position": 0,
+          "position_limited": false,
+          "rate_limited": false,
+          "raw": 0,
+          "reference": 0
+        }
+      },
+      {
+        "actual_position": null,
+        "cues": [
+          -1,
+          1,
+          -1
+        ],
+        "eligible": true,
+        "learned": {
+          "after_position": -2,
+          "position_limited": false,
+          "rate_limited": true,
+          "raw": -2,
+          "reference": 0
+        },
+        "state": "reference_only",
+        "t": 2,
+        "target": 0,
+        "turn_only": {
+          "after_position": -2,
+          "position_limited": false,
+          "rate_limited": true,
+          "raw": -2,
+          "reference": -1
+        },
+        "zero": {
+          "after_position": 0,
+          "position_limited": false,
+          "rate_limited": false,
+          "raw": 0,
+          "reference": 0
+        }
+      },
+      {
+        "actual_position": null,
+        "cues": [
+          -1,
+          0,
+          -1
+        ],
+        "eligible": true,
+        "learned": {
+          "after_position": -3,
+          "position_limited": false,
+          "rate_limited": true,
+          "raw": -3,
+          "reference": -1
+        },
+        "state": "reference_only",
+        "t": 3,
+        "target": -1,
+        "turn_only": {
+          "after_position": -2,
+          "position_limited": false,
+          "rate_limited": false,
+          "raw": -2,
+          "reference": -2
+        },
+        "zero": {
+          "after_position": 0,
+          "position_limited": false,
+          "rate_limited": false,
+          "raw": 0,
+          "reference": 0
+        }
+      },
+      {
+        "actual_position": null,
+        "cues": [
+          1,
+          0,
+          1
+        ],
+        "eligible": true,
+        "learned": {
+          "after_position": 3,
+          "position_limited": false,
+          "rate_limited": true,
+          "raw": 3,
+          "reference": 0
+        },
+        "state": "reference_only",
+        "t": 4,
+        "target": 0,
+        "turn_only": {
+          "after_position": 2,
+          "position_limited": false,
+          "rate_limited": true,
+          "raw": 2,
+          "reference": -1
+        },
+        "zero": {
+          "after_position": 0,
+          "position_limited": false,
+          "rate_limited": false,
+          "raw": 0,
+          "reference": 0
+        }
+      }
+    ]
+  },
+  "lesson": "BF077",
+  "observed_servo": false,
+  "scores": {
+    "paper-B": {
+      "abs_sum": {
+        "learned": 0,
+        "turn_only": 3,
+        "zero": 9
+      },
+      "mae": {
+        "learned": "0",
+        "turn_only": "3/5",
+        "zero": "9/5"
+      },
+      "planned": 6,
+      "scored": 5
+    },
+    "paper-C": {
+      "abs_sum": {
+        "learned": 1,
+        "turn_only": 4,
+        "zero": 2
+      },
+      "mae": {
+        "learned": "1/5",
+        "turn_only": "4/5",
+        "zero": "2/5"
+      },
+      "planned": 5,
+      "scored": 5
+    }
+  },
+  "synthetic": true,
+  "train": {
+    "paper-A": [
+      [
+        1,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        -1,
+        1,
+        -1,
+        -2
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "weights": [
+    2,
+    1,
+    1
+  ]
+}

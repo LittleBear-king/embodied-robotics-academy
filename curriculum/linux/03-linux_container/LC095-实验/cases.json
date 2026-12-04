@@ -1,0 +1,8 @@
+{"target":["atlas","uid-new","desired-4","authority-2"],"restart":4,"deadline":8,"end":18,"observations":[
+{"id":"a","at":6,"kind":"authority","key":["atlas","uid-new","desired-4","authority-2"],"ok":true},
+{"id":"b","at":7,"kind":"snapshot","key":["atlas","uid-new","desired-4","authority-2"],"ok":true},
+{"id":"c","at":8,"kind":"converged","key":["atlas","uid-new","desired-4","authority-2"],"ok":true},
+{"id":"d","at":9,"kind":"business","key":["atlas","uid-old","desired-4","authority-2"],"ok":true},
+{"id":"e","at":10,"kind":"business","key":["atlas","uid-new","desired-4","authority-2"],"ok":true},
+{"id":"f","at":11,"kind":"effects","key":["atlas","uid-new","desired-4","authority-2"],"ok":true}
+]}

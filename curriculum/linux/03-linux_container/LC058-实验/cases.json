@@ -1,0 +1,14 @@
+{
+"base":[[1,8,"wish","blue"],[2,8,"seen","green"],[3,8,"request",1],[4,8,"retryable",1],[5,8,"request",2],[6,8,"confirm",[2,"blue"]]],
+"cases":[
+ {"name":"full","end":6,"order":[1,2,3,4,5,6],"expect":["equal",6,["blue","blue",2,null]]},
+ {"name":"overlap-reordered","end":6,"order":[5,2,3,1,6,2,4,3],"cp":[3,["blue",null,1,1]],"expect":["equal",6,["blue","blue",2,null]]},
+ {"name":"outside-fence","end":5,"order":[1,2,3,4,5,6],"expect":["pending-receipt",5,["blue",null,2,2]]},
+ {"name":"gap","end":6,"order":[1,2,3,5,6],"expect":["gap",3,["blue",null,1,1]]},
+ {"name":"invalid-checkpoint","end":6,"order":[1,2,3,4,5,6],"cp":[3,["blue","blue",1,null]],"expect":["reject-checkpoint"]},
+ {"name":"checkpoint-unverifiable","end":6,"order":[1,2,4,5,6],"cp":[3,["blue",null,1,1]],"expect":["unverified-checkpoint"]},
+ {"name":"same-seq-different","end":6,"order":[1,2,3,4,5,6],"extra":[4,8,"confirm",[1,"blue"]],"expect":["reject-conflict"]},
+ {"name":"wrong-generation","end":6,"order":[1,2,3,4,5,6],"extra":[6,7,"confirm",[2,"blue"]],"expect":["reject-identity"]},
+ {"name":"old-receipt","end":6,"order":[1,2,3,4,5],"extra":[6,8,"confirm",[1,"blue"]],"expect":["reject-event"]},
+ {"name":"budget","end":6,"order":[1,2,3,4,5],"extra":[6,8,"retryable",2],"expect":["exhausted",6,["blue",null,2,null]]}
+]}

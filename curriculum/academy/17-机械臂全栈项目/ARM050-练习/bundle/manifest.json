@@ -1,0 +1,8 @@
+{
+  "files": {
+    "model.xml": "3da9d369cf5be50c6c4034f6b69dacc151b9c69ee227825037cbfed488093dcc",
+    "poses.json": "22dab04f6f858b65d12d685054c5ac5ecca403cf2c34b6f326e2cc93d35a517f"
+  },
+  "mujoco": "3.11.0",
+  "schema": "paper-arm-v1"
+}

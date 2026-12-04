@@ -1,0 +1,166 @@
+{
+  "author": {
+    "decision": "byte_match",
+    "report": {
+      "core": {
+        "missing": 1,
+        "observed": 4,
+        "passed": 3,
+        "planned": 5,
+        "rate": "3/4",
+        "verdict": {
+          "丁": true,
+          "丙": false,
+          "乙": true,
+          "戊": null,
+          "甲": true
+        }
+      },
+      "generator": "original",
+      "input": "2a48a518a6599254eba7afea407aa3d491a928265757edc0deafb58c58c12946",
+      "rule": "ge",
+      "source_verified": true
+    },
+    "same_bytes": true,
+    "same_core": true,
+    "same_input": true,
+    "same_rule": true
+  },
+  "deleted_missing": {
+    "decision": "input_changed",
+    "report": {
+      "core": {
+        "missing": 0,
+        "observed": 4,
+        "passed": 3,
+        "planned": 4,
+        "rate": "3/4",
+        "verdict": {
+          "丁": true,
+          "丙": false,
+          "乙": true,
+          "甲": true
+        }
+      },
+      "generator": "rebuilt",
+      "input": "68d99ea365cf5d68deafa087ffd11a2ceebabb166bee9aff3e301b3d2463116c",
+      "rule": "ge",
+      "source_verified": true
+    },
+    "same_bytes": false,
+    "same_core": false,
+    "same_input": false,
+    "same_rule": true
+  },
+  "no_source": {
+    "decision": "unverified_source",
+    "report": {
+      "core": {
+        "missing": 1,
+        "observed": 4,
+        "passed": 3,
+        "planned": 5,
+        "rate": "3/4",
+        "verdict": {
+          "丁": true,
+          "丙": false,
+          "乙": true,
+          "戊": null,
+          "甲": true
+        }
+      },
+      "generator": "rebuilt",
+      "input": "2a48a518a6599254eba7afea407aa3d491a928265757edc0deafb58c58c12946",
+      "rule": "ge",
+      "source_verified": false
+    },
+    "same_bytes": false,
+    "same_core": true,
+    "same_input": true,
+    "same_rule": true
+  },
+  "not_run": {
+    "decision": "not_run"
+  },
+  "presentation": {
+    "decision": "representation_only",
+    "report": {
+      "core": {
+        "missing": 1,
+        "observed": 4,
+        "passed": 3,
+        "planned": 5,
+        "rate": "3/4",
+        "verdict": {
+          "丁": true,
+          "丙": false,
+          "乙": true,
+          "戊": null,
+          "甲": true
+        }
+      },
+      "generator": "rebuilt",
+      "input": "2a48a518a6599254eba7afea407aa3d491a928265757edc0deafb58c58c12946",
+      "rule": "ge",
+      "source_verified": true
+    },
+    "same_bytes": false,
+    "same_core": true,
+    "same_input": true,
+    "same_rule": true
+  },
+  "strict": {
+    "decision": "rule_changed",
+    "report": {
+      "core": {
+        "missing": 1,
+        "observed": 4,
+        "passed": 2,
+        "planned": 5,
+        "rate": "1/2",
+        "verdict": {
+          "丁": true,
+          "丙": false,
+          "乙": false,
+          "戊": null,
+          "甲": true
+        }
+      },
+      "generator": "rebuilt",
+      "input": "2a48a518a6599254eba7afea407aa3d491a928265757edc0deafb58c58c12946",
+      "rule": "gt",
+      "source_verified": true
+    },
+    "same_bytes": false,
+    "same_core": false,
+    "same_input": true,
+    "same_rule": false
+  },
+  "substitution": {
+    "decision": "input_changed",
+    "report": {
+      "core": {
+        "missing": 1,
+        "observed": 4,
+        "passed": 3,
+        "planned": 5,
+        "rate": "3/4",
+        "verdict": {
+          "丁": true,
+          "丙": false,
+          "乙": true,
+          "戊": null,
+          "甲": true
+        }
+      },
+      "generator": "rebuilt",
+      "input": "60d50217bab908fdb975c2c9a1a74684673fa195e4e9c8b4681b16f929860a09",
+      "rule": "ge",
+      "source_verified": true
+    },
+    "same_bytes": false,
+    "same_core": true,
+    "same_input": false,
+    "same_rule": true
+  }
+}

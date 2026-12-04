@@ -1,0 +1,7 @@
+case,profile_json
+compact,"{""hold"": 1, ""id"": ""P1"", ""onset"": 2, ""peak"": 3, ""release"": 2}"
+lingering,"{""hold"": 4, ""id"": ""P2"", ""onset"": 2, ""peak"": 3, ""release"": 2}"
+foreign_driver_key,"{""driver"": ""forbidden"", ""hold"": 1, ""id"": ""P3"", ""onset"": 2, ""peak"": 3, ""release"": 2}"
+excess_peak,"{""hold"": 1, ""id"": ""P4"", ""onset"": 2, ""peak"": 9, ""release"": 2}"
+missing_stage,"{""id"": ""P5"", ""onset"": 2, ""peak"": 3, ""release"": 2}"
+invalid_stage,"{""hold"": -1, ""id"": ""P6"", ""onset"": 2, ""peak"": 3, ""release"": 2}"

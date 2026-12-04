@@ -1,0 +1,111 @@
+{
+  "counts": {
+    "incomparable_clock": 1,
+    "matched": 4,
+    "no_available_state": 2,
+    "unresolved_state": 1
+  },
+  "excluded_count": 1,
+  "input_count": 9,
+  "rows": [
+    {
+      "action": "hold",
+      "action_id": "ka0",
+      "episode": "alpha",
+      "frame": "a00",
+      "origin": "table-01",
+      "pose": "left",
+      "reason": "matched",
+      "split": "train",
+      "state_id": "sa0",
+      "status": "valid"
+    },
+    {
+      "action": null,
+      "action_id": null,
+      "episode": "alpha",
+      "frame": "a01",
+      "origin": "table-01",
+      "pose": null,
+      "reason": "unresolved_state",
+      "split": "train",
+      "state_id": null,
+      "status": "unknown"
+    },
+    {
+      "action": "release",
+      "action_id": "ka2",
+      "episode": "alpha",
+      "frame": "a02",
+      "origin": "table-01",
+      "pose": "right",
+      "reason": "matched",
+      "split": "train",
+      "state_id": "sa3",
+      "status": "valid"
+    },
+    {
+      "action": null,
+      "action_id": null,
+      "episode": "alpha",
+      "frame": "a03",
+      "origin": "table-01",
+      "pose": null,
+      "reason": "no_available_state",
+      "split": "train",
+      "state_id": null,
+      "status": "unknown"
+    },
+    {
+      "action": "hold",
+      "action_id": "kc0",
+      "episode": "alpha-crop",
+      "frame": "a00-view",
+      "origin": "table-01",
+      "pose": "left",
+      "reason": "matched",
+      "split": "train",
+      "state_id": "sc0",
+      "status": "valid"
+    },
+    {
+      "action": "hold",
+      "action_id": "kb0",
+      "episode": "beta",
+      "frame": "b00",
+      "origin": "table-02",
+      "pose": "right",
+      "reason": "matched",
+      "split": "test",
+      "state_id": "sb0",
+      "status": "valid"
+    },
+    {
+      "action": null,
+      "action_id": null,
+      "episode": "beta",
+      "frame": "b01",
+      "origin": "table-02",
+      "pose": null,
+      "reason": "no_available_state",
+      "split": "test",
+      "state_id": null,
+      "status": "unknown"
+    },
+    {
+      "action": null,
+      "action_id": null,
+      "episode": "beta",
+      "frame": "b02",
+      "origin": "table-02",
+      "pose": null,
+      "reason": "incomparable_clock",
+      "split": "test",
+      "state_id": null,
+      "status": "unknown"
+    }
+  ],
+  "rows_sha256": "9e61bb078ff07e0a40ec9fdb27c3bed85bd95709d9622795571e64da74c759a0",
+  "schema": 1,
+  "source_sha256": "2fd4c8d8a0ae50596504f2c358c476c52eb02a76fe3ee97728b8cc528f27a32a"
+}

@@ -1,0 +1,15 @@
+{
+ "offset":[["publish","log","ABCDE"],["open","P","log"],["open","P","log"],
+           ["dup","P",0],["read","P",0,2],["read","P",2,1],["read","P",1,1],
+           ["pread","P",0,0,1],["read","P",2,2]],
+ "reuse":[["publish","log","OLD"],["open","P","log"],["dup","P",0],
+          ["unlink","log"],["publish","log","NEW"],["close","P",0],["open","P","log"],
+          ["read","P",1,3],["read","P",0,3],["close","P",1]],
+ "fork":[["publish","log","abcd"],["open","P","log"],["fork","P","C"],
+          ["read","C",0,1],["read","P",0,1],["close","C",0],
+          ["open","C","log"],["read","C",0,1],["read","P",0,1]],
+ "eof":[["publish","log","xy"],["open","P","log"],["dup","P",0],
+         ["seek","P",1,10],["read","P",0,1],["seek","P",0,1],["read","P",1,10]],
+ "links":[["publish","log","Z"],["open","P","log"],["fork","P","C"],
+          ["unlink","log"],["close","P",0],["read","C",0,1],["close","C",0]]
+}

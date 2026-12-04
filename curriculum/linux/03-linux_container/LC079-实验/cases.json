@@ -1,0 +1,14 @@
+{
+  "sources": {
+    "catalog": [[0,"g0"],[4,"g1"],[9,"g2"],[14,"g3"]],
+    "objects": [[0,"g0"],[6,"g1"],[11,"g2"],[16,"g3"]]
+  },
+  "commits": [[0,"g0"],[7,"g1"],[12,"g2"],[17,"g3"]],
+  "captures": {
+    "mixed": {"catalog":10,"objects":10},
+    "precommit": {"catalog":12,"objects":12},
+    "committed": {"catalog":13,"objects":13},
+    "missing": {"catalog":13},
+    "unequal_same_generation": {"catalog":13,"objects":15}
+  }
+}

@@ -1,0 +1,650 @@
+{
+  "contract": "distinct_domain_release_receipts",
+  "events": {
+    "contended": [
+      [
+        "external",
+        9,
+        "neck",
+        "neck",
+        0
+      ],
+      [
+        "start",
+        1,
+        null,
+        null,
+        1
+      ],
+      [
+        "send",
+        1,
+        "face",
+        "face",
+        2
+      ],
+      [
+        "send",
+        1,
+        "neck",
+        "neck",
+        3
+      ],
+      [
+        "stop",
+        1,
+        null,
+        null,
+        4
+      ],
+      [
+        "ack",
+        1,
+        "face",
+        "face",
+        5
+      ],
+      [
+        "ack",
+        1,
+        "neck",
+        "neck",
+        6
+      ],
+      [
+        "external",
+        8,
+        "face",
+        "face",
+        7
+      ]
+    ],
+    "normal": [
+      [
+        "start",
+        1,
+        null,
+        null,
+        0
+      ],
+      [
+        "send",
+        1,
+        "face",
+        "face",
+        1
+      ],
+      [
+        "send",
+        1,
+        "neck",
+        "neck",
+        2
+      ],
+      [
+        "send",
+        1,
+        "neck",
+        "face",
+        3
+      ],
+      [
+        "stop",
+        1,
+        null,
+        null,
+        4
+      ],
+      [
+        "send",
+        1,
+        "face",
+        "face",
+        5
+      ],
+      [
+        "ack",
+        1,
+        "face",
+        "face",
+        6
+      ],
+      [
+        "start",
+        2,
+        null,
+        null,
+        7
+      ],
+      [
+        "ack",
+        0,
+        "neck",
+        "neck",
+        8
+      ],
+      [
+        "ack",
+        1,
+        "neck",
+        "neck",
+        9
+      ],
+      [
+        "start",
+        2,
+        null,
+        null,
+        10
+      ],
+      [
+        "send",
+        1,
+        "neck",
+        "neck",
+        11
+      ],
+      [
+        "send",
+        2,
+        "face",
+        "face",
+        12
+      ],
+      [
+        "stop",
+        1,
+        null,
+        null,
+        13
+      ],
+      [
+        "stop",
+        2,
+        null,
+        null,
+        14
+      ],
+      [
+        "ack",
+        2,
+        "neck",
+        "neck",
+        15
+      ],
+      [
+        "ack",
+        2,
+        "neck",
+        "neck",
+        16
+      ],
+      [
+        "send",
+        2,
+        "face",
+        "face",
+        17
+      ],
+      [
+        "ack",
+        2,
+        "face",
+        "face",
+        18
+      ]
+    ]
+  },
+  "lesson": "BF084",
+  "ros_executed": false,
+  "synthetic": true,
+  "trace": {
+    "contended": [
+      {
+        "active": null,
+        "case": 0,
+        "owners": {
+          "face": null,
+          "neck": [
+            "other",
+            9
+          ]
+        },
+        "pending": [],
+        "reference_route": null,
+        "status": "external_claimed"
+      },
+      {
+        "active": 1,
+        "case": 1,
+        "owners": {
+          "face": [
+            "preview",
+            1
+          ],
+          "neck": [
+            "other",
+            9
+          ]
+        },
+        "pending": [],
+        "reference_route": null,
+        "status": "active"
+      },
+      {
+        "active": 1,
+        "case": 2,
+        "owners": {
+          "face": [
+            "preview",
+            1
+          ],
+          "neck": [
+            "other",
+            9
+          ]
+        },
+        "pending": [],
+        "reference_route": "face",
+        "status": "preview_reference"
+      },
+      {
+        "active": 1,
+        "case": 3,
+        "owners": {
+          "face": [
+            "preview",
+            1
+          ],
+          "neck": [
+            "other",
+            9
+          ]
+        },
+        "pending": [],
+        "reference_route": null,
+        "status": "no_ownership"
+      },
+      {
+        "active": null,
+        "case": 4,
+        "owners": {
+          "face": [
+            "preview",
+            1
+          ],
+          "neck": [
+            "other",
+            9
+          ]
+        },
+        "pending": [
+          "face"
+        ],
+        "reference_route": null,
+        "status": "release_requested"
+      },
+      {
+        "active": null,
+        "case": 5,
+        "owners": {
+          "face": null,
+          "neck": [
+            "other",
+            9
+          ]
+        },
+        "pending": [],
+        "reference_route": null,
+        "status": "released"
+      },
+      {
+        "active": null,
+        "case": 6,
+        "owners": {
+          "face": null,
+          "neck": [
+            "other",
+            9
+          ]
+        },
+        "pending": [],
+        "reference_route": null,
+        "status": "not_pending_owner"
+      },
+      {
+        "active": null,
+        "case": 7,
+        "owners": {
+          "face": [
+            "other",
+            8
+          ],
+          "neck": [
+            "other",
+            9
+          ]
+        },
+        "pending": [],
+        "reference_route": null,
+        "status": "external_claimed"
+      }
+    ],
+    "normal": [
+      {
+        "active": 1,
+        "case": 0,
+        "owners": {
+          "face": [
+            "preview",
+            1
+          ],
+          "neck": [
+            "preview",
+            1
+          ]
+        },
+        "pending": [],
+        "reference_route": null,
+        "status": "active"
+      },
+      {
+        "active": 1,
+        "case": 1,
+        "owners": {
+          "face": [
+            "preview",
+            1
+          ],
+          "neck": [
+            "preview",
+            1
+          ]
+        },
+        "pending": [],
+        "reference_route": "face",
+        "status": "preview_reference"
+      },
+      {
+        "active": 1,
+        "case": 2,
+        "owners": {
+          "face": [
+            "preview",
+            1
+          ],
+          "neck": [
+            "preview",
+            1
+          ]
+        },
+        "pending": [],
+        "reference_route": "neck",
+        "status": "preview_reference"
+      },
+      {
+        "active": 1,
+        "case": 3,
+        "owners": {
+          "face": [
+            "preview",
+            1
+          ],
+          "neck": [
+            "preview",
+            1
+          ]
+        },
+        "pending": [],
+        "reference_route": null,
+        "status": "wrong_domain"
+      },
+      {
+        "active": null,
+        "case": 4,
+        "owners": {
+          "face": [
+            "preview",
+            1
+          ],
+          "neck": [
+            "preview",
+            1
+          ]
+        },
+        "pending": [
+          "face",
+          "neck"
+        ],
+        "reference_route": null,
+        "status": "release_requested"
+      },
+      {
+        "active": null,
+        "case": 5,
+        "owners": {
+          "face": [
+            "preview",
+            1
+          ],
+          "neck": [
+            "preview",
+            1
+          ]
+        },
+        "pending": [
+          "face",
+          "neck"
+        ],
+        "reference_route": null,
+        "status": "not_active_generation"
+      },
+      {
+        "active": null,
+        "case": 6,
+        "owners": {
+          "face": null,
+          "neck": [
+            "preview",
+            1
+          ]
+        },
+        "pending": [
+          "neck"
+        ],
+        "reference_route": null,
+        "status": "released"
+      },
+      {
+        "active": null,
+        "case": 7,
+        "owners": {
+          "face": null,
+          "neck": [
+            "preview",
+            1
+          ]
+        },
+        "pending": [
+          "neck"
+        ],
+        "reference_route": null,
+        "status": "cannot_restart"
+      },
+      {
+        "active": null,
+        "case": 8,
+        "owners": {
+          "face": null,
+          "neck": [
+            "preview",
+            1
+          ]
+        },
+        "pending": [
+          "neck"
+        ],
+        "reference_route": null,
+        "status": "not_pending_owner"
+      },
+      {
+        "active": null,
+        "case": 9,
+        "owners": {
+          "face": null,
+          "neck": null
+        },
+        "pending": [],
+        "reference_route": null,
+        "status": "released"
+      },
+      {
+        "active": 2,
+        "case": 10,
+        "owners": {
+          "face": [
+            "preview",
+            2
+          ],
+          "neck": [
+            "preview",
+            2
+          ]
+        },
+        "pending": [],
+        "reference_route": null,
+        "status": "active"
+      },
+      {
+        "active": 2,
+        "case": 11,
+        "owners": {
+          "face": [
+            "preview",
+            2
+          ],
+          "neck": [
+            "preview",
+            2
+          ]
+        },
+        "pending": [],
+        "reference_route": null,
+        "status": "not_active_generation"
+      },
+      {
+        "active": 2,
+        "case": 12,
+        "owners": {
+          "face": [
+            "preview",
+            2
+          ],
+          "neck": [
+            "preview",
+            2
+          ]
+        },
+        "pending": [],
+        "reference_route": "face",
+        "status": "preview_reference"
+      },
+      {
+        "active": 2,
+        "case": 13,
+        "owners": {
+          "face": [
+            "preview",
+            2
+          ],
+          "neck": [
+            "preview",
+            2
+          ]
+        },
+        "pending": [],
+        "reference_route": null,
+        "status": "not_active_generation"
+      },
+      {
+        "active": null,
+        "case": 14,
+        "owners": {
+          "face": [
+            "preview",
+            2
+          ],
+          "neck": [
+            "preview",
+            2
+          ]
+        },
+        "pending": [
+          "face",
+          "neck"
+        ],
+        "reference_route": null,
+        "status": "release_requested"
+      },
+      {
+        "active": null,
+        "case": 15,
+        "owners": {
+          "face": [
+            "preview",
+            2
+          ],
+          "neck": null
+        },
+        "pending": [
+          "face"
+        ],
+        "reference_route": null,
+        "status": "released"
+      },
+      {
+        "active": null,
+        "case": 16,
+        "owners": {
+          "face": [
+            "preview",
+            2
+          ],
+          "neck": null
+        },
+        "pending": [
+          "face"
+        ],
+        "reference_route": null,
+        "status": "not_pending_owner"
+      },
+      {
+        "active": null,
+        "case": 17,
+        "owners": {
+          "face": [
+            "preview",
+            2
+          ],
+          "neck": null
+        },
+        "pending": [
+          "face"
+        ],
+        "reference_route": null,
+        "status": "not_active_generation"
+      },
+      {
+        "active": null,
+        "case": 18,
+        "owners": {
+          "face": null,
+          "neck": null
+        },
+        "pending": [],
+        "reference_route": null,
+        "status": "released"
+      }
+    ]
+  }
+}

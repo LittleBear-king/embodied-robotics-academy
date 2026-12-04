@@ -1,0 +1,1810 @@
+{
+  "spec": {
+    "identity": [
+      "paper-layout",
+      "paper-window"
+    ],
+    "rows": {
+      "process": {
+        "subject": "actor-pair",
+        "baseline": {
+          "process": "pid-common",
+          "user": "user-common",
+          "mount": "mount-common",
+          "ipc": "ipc-common",
+          "network": "net-common",
+          "time": "clock-common"
+        },
+        "change": "process",
+        "alternative": "process-alternative",
+        "records": [
+          "same-local-number",
+          "actor-identity-must-be-paired"
+        ]
+      },
+      "user": {
+        "subject": "id-pair",
+        "baseline": {
+          "process": "pid-common",
+          "user": "user-common",
+          "mount": "mount-common",
+          "ipc": "ipc-common",
+          "network": "net-common",
+          "time": "clock-common"
+        },
+        "change": "user",
+        "alternative": "user-alternative",
+        "records": [
+          "same-label",
+          "different-paper-translation"
+        ]
+      },
+      "mount": {
+        "subject": "event-pair",
+        "baseline": {
+          "process": "pid-common",
+          "user": "user-common",
+          "mount": "mount-common",
+          "ipc": "ipc-common",
+          "network": "net-common",
+          "time": "clock-common"
+        },
+        "change": "mount",
+        "alternative": "mount-alternative",
+        "records": [
+          "same-display-path",
+          "different-paper-recipients"
+        ]
+      },
+      "ipc": {
+        "subject": "queue-pair",
+        "baseline": {
+          "process": "pid-common",
+          "user": "user-common",
+          "mount": "mount-common",
+          "ipc": "ipc-common",
+          "network": "net-common",
+          "time": "clock-common"
+        },
+        "change": "ipc",
+        "alternative": "ipc-alternative",
+        "records": [
+          "same-queue-label",
+          "distinct-paper-instances"
+        ]
+      },
+      "network": {
+        "subject": "endpoint-pair",
+        "baseline": {
+          "process": "pid-common",
+          "user": "user-common",
+          "mount": "mount-common",
+          "ipc": "ipc-common",
+          "network": "net-common",
+          "time": "clock-common"
+        },
+        "change": "network",
+        "alternative": "network-alternative",
+        "records": [
+          "paper-path",
+          "no-paper-path"
+        ]
+      },
+      "time": {
+        "subject": "clock-pair",
+        "baseline": {
+          "process": "pid-common",
+          "user": "user-common",
+          "mount": "mount-common",
+          "ipc": "ipc-common",
+          "network": "net-common",
+          "time": "clock-common"
+        },
+        "change": "time",
+        "alternative": "time-alternative",
+        "records": [
+          "same-clock-reading",
+          "same-elapsed-different-origin"
+        ]
+      }
+    }
+  },
+  "cases": {
+    "complete": {
+      "identity": [
+        "paper-layout",
+        "paper-window"
+      ],
+      "rows": [
+        {
+          "layer": "process",
+          "subject": "actor-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "process-alternative",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-local-number",
+            "actor-identity-must-be-paired"
+          ]
+        },
+        {
+          "layer": "user",
+          "subject": "id-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-alternative",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-label",
+            "different-paper-translation"
+          ]
+        },
+        {
+          "layer": "mount",
+          "subject": "event-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-alternative",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-display-path",
+            "different-paper-recipients"
+          ]
+        },
+        {
+          "layer": "ipc",
+          "subject": "queue-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-alternative",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-queue-label",
+            "distinct-paper-instances"
+          ]
+        },
+        {
+          "layer": "network",
+          "subject": "endpoint-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "network-alternative",
+            "time": "clock-common"
+          },
+          "records": [
+            "paper-path",
+            "no-paper-path"
+          ]
+        },
+        {
+          "layer": "time",
+          "subject": "clock-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "time-alternative"
+          },
+          "records": [
+            "same-clock-reading",
+            "same-elapsed-different-origin"
+          ]
+        }
+      ]
+    },
+    "wrong_window": {
+      "identity": [
+        "paper-layout",
+        "other-window"
+      ],
+      "rows": [
+        {
+          "layer": "process",
+          "subject": "actor-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "process-alternative",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-local-number",
+            "actor-identity-must-be-paired"
+          ]
+        },
+        {
+          "layer": "user",
+          "subject": "id-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-alternative",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-label",
+            "different-paper-translation"
+          ]
+        },
+        {
+          "layer": "mount",
+          "subject": "event-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-alternative",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-display-path",
+            "different-paper-recipients"
+          ]
+        },
+        {
+          "layer": "ipc",
+          "subject": "queue-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-alternative",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-queue-label",
+            "distinct-paper-instances"
+          ]
+        },
+        {
+          "layer": "network",
+          "subject": "endpoint-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "network-alternative",
+            "time": "clock-common"
+          },
+          "records": [
+            "paper-path",
+            "no-paper-path"
+          ]
+        },
+        {
+          "layer": "time",
+          "subject": "clock-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "time-alternative"
+          },
+          "records": [
+            "same-clock-reading",
+            "same-elapsed-different-origin"
+          ]
+        }
+      ]
+    },
+    "missing": {
+      "identity": [
+        "paper-layout",
+        "paper-window"
+      ],
+      "rows": [
+        {
+          "layer": "process",
+          "subject": "actor-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "process-alternative",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-local-number",
+            "actor-identity-must-be-paired"
+          ]
+        },
+        {
+          "layer": "user",
+          "subject": "id-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-alternative",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-label",
+            "different-paper-translation"
+          ]
+        },
+        {
+          "layer": "mount",
+          "subject": "event-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-alternative",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-display-path",
+            "different-paper-recipients"
+          ]
+        },
+        {
+          "layer": "ipc",
+          "subject": "queue-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-alternative",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-queue-label",
+            "distinct-paper-instances"
+          ]
+        },
+        {
+          "layer": "network",
+          "subject": "endpoint-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "network-alternative",
+            "time": "clock-common"
+          },
+          "records": [
+            "paper-path",
+            "no-paper-path"
+          ]
+        }
+      ]
+    },
+    "duplicate": {
+      "identity": [
+        "paper-layout",
+        "paper-window"
+      ],
+      "rows": [
+        {
+          "layer": "process",
+          "subject": "actor-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "process-alternative",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-local-number",
+            "actor-identity-must-be-paired"
+          ]
+        },
+        {
+          "layer": "user",
+          "subject": "id-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-alternative",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-label",
+            "different-paper-translation"
+          ]
+        },
+        {
+          "layer": "mount",
+          "subject": "event-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-alternative",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-display-path",
+            "different-paper-recipients"
+          ]
+        },
+        {
+          "layer": "ipc",
+          "subject": "queue-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-alternative",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-queue-label",
+            "distinct-paper-instances"
+          ]
+        },
+        {
+          "layer": "network",
+          "subject": "endpoint-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "network-alternative",
+            "time": "clock-common"
+          },
+          "records": [
+            "paper-path",
+            "no-paper-path"
+          ]
+        },
+        {
+          "layer": "time",
+          "subject": "clock-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "time-alternative"
+          },
+          "records": [
+            "same-clock-reading",
+            "same-elapsed-different-origin"
+          ]
+        },
+        {
+          "layer": "process",
+          "subject": "actor-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "process-alternative",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-local-number",
+            "actor-identity-must-be-paired"
+          ]
+        }
+      ]
+    },
+    "wrong_subject": {
+      "identity": [
+        "paper-layout",
+        "paper-window"
+      ],
+      "rows": [
+        {
+          "layer": "process",
+          "subject": "actor-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "process-alternative",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-local-number",
+            "actor-identity-must-be-paired"
+          ]
+        },
+        {
+          "layer": "user",
+          "subject": "id-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-alternative",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-label",
+            "different-paper-translation"
+          ]
+        },
+        {
+          "layer": "mount",
+          "subject": "event-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-alternative",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-display-path",
+            "different-paper-recipients"
+          ]
+        },
+        {
+          "layer": "ipc",
+          "subject": "other-queue-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-alternative",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-queue-label",
+            "distinct-paper-instances"
+          ]
+        },
+        {
+          "layer": "network",
+          "subject": "endpoint-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "network-alternative",
+            "time": "clock-common"
+          },
+          "records": [
+            "paper-path",
+            "no-paper-path"
+          ]
+        },
+        {
+          "layer": "time",
+          "subject": "clock-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "time-alternative"
+          },
+          "records": [
+            "same-clock-reading",
+            "same-elapsed-different-origin"
+          ]
+        }
+      ]
+    },
+    "wrong_baseline": {
+      "identity": [
+        "paper-layout",
+        "paper-window"
+      ],
+      "rows": [
+        {
+          "layer": "process",
+          "subject": "actor-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "process-alternative",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-local-number",
+            "actor-identity-must-be-paired"
+          ]
+        },
+        {
+          "layer": "user",
+          "subject": "id-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "other",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-alternative",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-label",
+            "different-paper-translation"
+          ]
+        },
+        {
+          "layer": "mount",
+          "subject": "event-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-alternative",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-display-path",
+            "different-paper-recipients"
+          ]
+        },
+        {
+          "layer": "ipc",
+          "subject": "queue-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-alternative",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-queue-label",
+            "distinct-paper-instances"
+          ]
+        },
+        {
+          "layer": "network",
+          "subject": "endpoint-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "network-alternative",
+            "time": "clock-common"
+          },
+          "records": [
+            "paper-path",
+            "no-paper-path"
+          ]
+        },
+        {
+          "layer": "time",
+          "subject": "clock-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "time-alternative"
+          },
+          "records": [
+            "same-clock-reading",
+            "same-elapsed-different-origin"
+          ]
+        }
+      ]
+    },
+    "two_changes": {
+      "identity": [
+        "paper-layout",
+        "paper-window"
+      ],
+      "rows": [
+        {
+          "layer": "process",
+          "subject": "actor-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "process-alternative",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-local-number",
+            "actor-identity-must-be-paired"
+          ]
+        },
+        {
+          "layer": "user",
+          "subject": "id-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-alternative",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-label",
+            "different-paper-translation"
+          ]
+        },
+        {
+          "layer": "mount",
+          "subject": "event-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-alternative",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-display-path",
+            "different-paper-recipients"
+          ]
+        },
+        {
+          "layer": "ipc",
+          "subject": "queue-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-alternative",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-queue-label",
+            "distinct-paper-instances"
+          ]
+        },
+        {
+          "layer": "network",
+          "subject": "endpoint-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "network-alternative",
+            "time": "also-changed"
+          },
+          "records": [
+            "paper-path",
+            "no-paper-path"
+          ]
+        },
+        {
+          "layer": "time",
+          "subject": "clock-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "time-alternative"
+          },
+          "records": [
+            "same-clock-reading",
+            "same-elapsed-different-origin"
+          ]
+        }
+      ]
+    },
+    "no_change": {
+      "identity": [
+        "paper-layout",
+        "paper-window"
+      ],
+      "rows": [
+        {
+          "layer": "process",
+          "subject": "actor-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "process-alternative",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-local-number",
+            "actor-identity-must-be-paired"
+          ]
+        },
+        {
+          "layer": "user",
+          "subject": "id-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-alternative",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-label",
+            "different-paper-translation"
+          ]
+        },
+        {
+          "layer": "mount",
+          "subject": "event-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-display-path",
+            "different-paper-recipients"
+          ]
+        },
+        {
+          "layer": "ipc",
+          "subject": "queue-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-alternative",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-queue-label",
+            "distinct-paper-instances"
+          ]
+        },
+        {
+          "layer": "network",
+          "subject": "endpoint-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "network-alternative",
+            "time": "clock-common"
+          },
+          "records": [
+            "paper-path",
+            "no-paper-path"
+          ]
+        },
+        {
+          "layer": "time",
+          "subject": "clock-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "time-alternative"
+          },
+          "records": [
+            "same-clock-reading",
+            "same-elapsed-different-origin"
+          ]
+        }
+      ]
+    },
+    "label_instead_of_evidence": {
+      "identity": [
+        "paper-layout",
+        "paper-window"
+      ],
+      "rows": [
+        {
+          "layer": "process",
+          "subject": "actor-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "process-alternative",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-local-number",
+            "same-local-number"
+          ]
+        },
+        {
+          "layer": "user",
+          "subject": "id-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-alternative",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-label",
+            "different-paper-translation"
+          ]
+        },
+        {
+          "layer": "mount",
+          "subject": "event-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-alternative",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-display-path",
+            "different-paper-recipients"
+          ]
+        },
+        {
+          "layer": "ipc",
+          "subject": "queue-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-alternative",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-queue-label",
+            "distinct-paper-instances"
+          ]
+        },
+        {
+          "layer": "network",
+          "subject": "endpoint-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "network-alternative",
+            "time": "clock-common"
+          },
+          "records": [
+            "paper-path",
+            "no-paper-path"
+          ]
+        },
+        {
+          "layer": "time",
+          "subject": "clock-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "time-alternative"
+          },
+          "records": [
+            "same-clock-reading",
+            "same-elapsed-different-origin"
+          ]
+        }
+      ]
+    },
+    "unexpected": {
+      "identity": [
+        "paper-layout",
+        "paper-window"
+      ],
+      "rows": [
+        {
+          "layer": "process",
+          "subject": "actor-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "process-alternative",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-local-number",
+            "actor-identity-must-be-paired"
+          ]
+        },
+        {
+          "layer": "user",
+          "subject": "id-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-alternative",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-label",
+            "different-paper-translation"
+          ]
+        },
+        {
+          "layer": "mount",
+          "subject": "event-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-alternative",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-display-path",
+            "different-paper-recipients"
+          ]
+        },
+        {
+          "layer": "ipc",
+          "subject": "queue-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-alternative",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-queue-label",
+            "distinct-paper-instances"
+          ]
+        },
+        {
+          "layer": "network",
+          "subject": "endpoint-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "network-alternative",
+            "time": "clock-common"
+          },
+          "records": [
+            "paper-path",
+            "no-paper-path"
+          ]
+        },
+        {
+          "layer": "time",
+          "subject": "clock-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "time-alternative"
+          },
+          "records": [
+            "same-clock-reading",
+            "same-elapsed-different-origin"
+          ]
+        },
+        {
+          "layer": "external",
+          "subject": "actor-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "process-alternative",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-local-number",
+            "actor-identity-must-be-paired"
+          ]
+        }
+      ]
+    },
+    "reordered": {
+      "identity": [
+        "paper-layout",
+        "paper-window"
+      ],
+      "rows": [
+        {
+          "layer": "time",
+          "subject": "clock-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "time-alternative"
+          },
+          "records": [
+            "same-clock-reading",
+            "same-elapsed-different-origin"
+          ]
+        },
+        {
+          "layer": "network",
+          "subject": "endpoint-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "network-alternative",
+            "time": "clock-common"
+          },
+          "records": [
+            "paper-path",
+            "no-paper-path"
+          ]
+        },
+        {
+          "layer": "ipc",
+          "subject": "queue-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-alternative",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-queue-label",
+            "distinct-paper-instances"
+          ]
+        },
+        {
+          "layer": "mount",
+          "subject": "event-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-alternative",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-display-path",
+            "different-paper-recipients"
+          ]
+        },
+        {
+          "layer": "user",
+          "subject": "id-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "pid-common",
+            "user": "user-alternative",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-label",
+            "different-paper-translation"
+          ]
+        },
+        {
+          "layer": "process",
+          "subject": "actor-pair",
+          "before": {
+            "process": "pid-common",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "after": {
+            "process": "process-alternative",
+            "user": "user-common",
+            "mount": "mount-common",
+            "ipc": "ipc-common",
+            "network": "net-common",
+            "time": "clock-common"
+          },
+          "records": [
+            "same-local-number",
+            "actor-identity-must-be-paired"
+          ]
+        }
+      ]
+    }
+  }
+}

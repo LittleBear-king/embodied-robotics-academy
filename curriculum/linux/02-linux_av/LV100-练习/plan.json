@@ -1,0 +1,33 @@
+{
+  "attempts": {
+    "historical": {
+      "bundle": "toy-old-failed",
+      "epoch": 7
+    },
+    "recovered": {
+      "bundle": "toy-restore-locked",
+      "epoch": 8
+    }
+  },
+  "clock": "virtual-q",
+  "comparison": "same-fixture-new-attempt",
+  "deadline": 14,
+  "endpoint": "receiver-adopted",
+  "expected": 6,
+  "media": "toy-burst-detail",
+  "schema": "lv100.bundle.v1",
+  "scope": {
+    "audio": "no-evidence",
+    "logic": "required",
+    "panel": "not-run",
+    "physical_sync": "not-run"
+  },
+  "source": [
+    0,
+    1,
+    2,
+    30,
+    31,
+    32
+  ]
+}

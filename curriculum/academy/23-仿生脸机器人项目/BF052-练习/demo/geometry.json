@@ -1,0 +1,113 @@
+{
+  "items": {
+    "K7": {
+      "cheek_left": [
+        -3,
+        3
+      ],
+      "cheek_right": [
+        3,
+        3
+      ],
+      "left": [
+        -4,
+        2
+      ],
+      "right": [
+        4,
+        2
+      ]
+    },
+    "N4": {
+      "cheek_left": [
+        -3,
+        3
+      ],
+      "cheek_right": [
+        3,
+        3
+      ],
+      "left": [
+        -6,
+        2
+      ],
+      "right": [
+        6,
+        2
+      ]
+    },
+    "P2": {
+      "cheek_left": [
+        -3,
+        4
+      ],
+      "cheek_right": [
+        3,
+        4
+      ],
+      "left": [
+        -4,
+        2
+      ],
+      "right": [
+        4,
+        2
+      ]
+    },
+    "R8": {
+      "cheek_left": [
+        -3,
+        4
+      ],
+      "cheek_right": [
+        3,
+        4
+      ],
+      "left": [
+        -6,
+        2
+      ],
+      "right": [
+        6,
+        2
+      ]
+    },
+    "T5": {
+      "cheek_left": [
+        -3,
+        3
+      ],
+      "cheek_right": [
+        3,
+        3
+      ],
+      "left": [
+        -4,
+        4
+      ],
+      "right": [
+        4,
+        4
+      ]
+    }
+  },
+  "reference": {
+    "cheek_left": [
+      -3,
+      3
+    ],
+    "cheek_right": [
+      3,
+      3
+    ],
+    "left": [
+      -4,
+      0
+    ],
+    "right": [
+      4,
+      0
+    ]
+  },
+  "source": "synthetic-coordinate-deck"
+}

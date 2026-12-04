@@ -1,0 +1,29 @@
+[
+  {
+    "role": "upper-mid",
+    "time": 0,
+    "xyz": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "role": "upper-mid",
+    "time": 20,
+    "xyz": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "role": "upper-mid",
+    "time": 40,
+    "xyz": [
+      2,
+      1,
+      2
+    ]
+  }
+]

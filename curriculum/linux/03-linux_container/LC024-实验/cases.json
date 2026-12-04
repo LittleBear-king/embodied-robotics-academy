@@ -1,0 +1,281 @@
+{
+  "charges": {
+    "below_notice": {
+      "request": 5,
+      "levels": {
+        "parent": {
+          "used": 40,
+          "hard": 70,
+          "notice": 55
+        },
+        "leaf": {
+          "used": 20,
+          "hard": 50,
+          "notice": 30
+        }
+      }
+    },
+    "notice_not_denial": {
+      "request": 15,
+      "levels": {
+        "parent": {
+          "used": 40,
+          "hard": 70,
+          "notice": 50
+        },
+        "leaf": {
+          "used": 20,
+          "hard": 50,
+          "notice": 30
+        }
+      }
+    },
+    "parent_blocks": {
+      "request": 15,
+      "levels": {
+        "parent": {
+          "used": 60,
+          "hard": 70,
+          "notice": 55
+        },
+        "leaf": {
+          "used": 20,
+          "hard": 50,
+          "notice": 30
+        }
+      }
+    },
+    "leaf_blocks": {
+      "request": 15,
+      "levels": {
+        "parent": {
+          "used": 40,
+          "hard": 90,
+          "notice": 70
+        },
+        "leaf": {
+          "used": 20,
+          "hard": 30,
+          "notice": 25
+        }
+      }
+    },
+    "both_block": {
+      "request": 15,
+      "levels": {
+        "parent": {
+          "used": 60,
+          "hard": 70,
+          "notice": 55
+        },
+        "leaf": {
+          "used": 20,
+          "hard": 30,
+          "notice": 25
+        }
+      }
+    },
+    "leaf_open_not_parent_open": {
+      "request": 15,
+      "levels": {
+        "parent": {
+          "used": 60,
+          "hard": 70,
+          "notice": 55
+        },
+        "leaf": {
+          "used": 20,
+          "hard": "open",
+          "notice": "open"
+        }
+      }
+    },
+    "hard_equal": {
+      "request": 10,
+      "levels": {
+        "parent": {
+          "used": 60,
+          "hard": 70,
+          "notice": "open"
+        },
+        "leaf": {
+          "used": 20,
+          "hard": 30,
+          "notice": 30
+        }
+      }
+    },
+    "missing_parent": {
+      "request": 15,
+      "levels": {
+        "leaf": {
+          "used": 20,
+          "hard": 50,
+          "notice": 30
+        }
+      }
+    }
+  },
+  "counters": {
+    "local": [
+      [
+        "r",
+        "branch",
+        "local",
+        "hit",
+        "e",
+        1,
+        2
+      ],
+      [
+        "r",
+        "branch",
+        "local",
+        "hit",
+        "e",
+        3,
+        5
+      ]
+    ],
+    "tree": [
+      [
+        "r",
+        "branch",
+        "tree",
+        "hit",
+        "e",
+        1,
+        8
+      ],
+      [
+        "r",
+        "branch",
+        "tree",
+        "hit",
+        "e",
+        3,
+        15
+      ]
+    ],
+    "wrong_scope": [
+      [
+        "r",
+        "branch",
+        "local",
+        "hit",
+        "e",
+        1,
+        2
+      ],
+      [
+        "r",
+        "branch",
+        "tree",
+        "hit",
+        "e",
+        3,
+        15
+      ]
+    ],
+    "wrong_kind": [
+      [
+        "r",
+        "branch",
+        "local",
+        "hit",
+        "e",
+        1,
+        2
+      ],
+      [
+        "r",
+        "branch",
+        "local",
+        "reclaim",
+        "e",
+        3,
+        5
+      ]
+    ],
+    "wrong_epoch": [
+      [
+        "r",
+        "branch",
+        "local",
+        "hit",
+        "e",
+        1,
+        2
+      ],
+      [
+        "r",
+        "branch",
+        "local",
+        "hit",
+        "new",
+        3,
+        5
+      ]
+    ],
+    "same_stage": [
+      [
+        "r",
+        "branch",
+        "local",
+        "hit",
+        "e",
+        1,
+        2
+      ],
+      [
+        "r",
+        "branch",
+        "local",
+        "hit",
+        "e",
+        1,
+        5
+      ]
+    ],
+    "backward": [
+      [
+        "r",
+        "branch",
+        "local",
+        "hit",
+        "e",
+        1,
+        8
+      ],
+      [
+        "r",
+        "branch",
+        "local",
+        "hit",
+        "e",
+        3,
+        5
+      ]
+    ],
+    "zero": [
+      [
+        "r",
+        "branch",
+        "local",
+        "hit",
+        "e",
+        1,
+        2
+      ],
+      [
+        "r",
+        "branch",
+        "local",
+        "hit",
+        "e",
+        3,
+        2
+      ]
+    ]
+  }
+}

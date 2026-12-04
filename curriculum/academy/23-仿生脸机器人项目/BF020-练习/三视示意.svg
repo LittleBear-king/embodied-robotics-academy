@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 310" role="img" aria-labelledby="title desc">
+  <title id="title">虚构机构 r2 三视示意</title>
+  <desc id="desc">正视、侧视、俯视均使用 F0 右手参考架。蓝线是假想杆，圆点 P 和 Q 为杆的端点。图不表示软皮、已验工作区或可制造尺寸。</desc>
+  <style>text{font:15px sans-serif;fill:#243145}.axis{stroke:#8292aa;stroke-width:2}.link{stroke:#1766ac;stroke-width:6;stroke-linecap:round}.panel{fill:#f4f7fb;stroke:#d0daea}.point{fill:#1c4d81}</style>
+  <rect width="840" height="310" fill="white"/>
+  <text x="24" y="28">教学虚构件 r2｜共同参考 F0｜比例仅用于对应方向</text>
+  <g transform="translate(24 52)">
+    <rect class="panel" width="248" height="202" rx="8"/>
+    <text x="16" y="26">正视：X 向右，Z 向上</text>
+    <path class="axis" d="M40 166H216 M40 166V53"/>
+    <path class="link" d="M94 130L148 94"/>
+    <circle class="point" cx="94" cy="130" r="7"/><circle class="point" cx="148" cy="94" r="7"/>
+    <text x="75" y="150">P</text><text x="158" y="84">Q</text>
+  </g>
+  <g transform="translate(296 52)">
+    <rect class="panel" width="248" height="202" rx="8"/>
+    <text x="16" y="26">侧视：Y 向右，Z 向上</text>
+    <path class="axis" d="M40 166H216 M40 166V53"/>
+    <path class="link" d="M76 130L112 94"/>
+    <circle class="point" cx="76" cy="130" r="7"/><circle class="point" cx="112" cy="94" r="7"/>
+    <text x="58" y="150">P</text><text x="121" y="84">Q</text>
+  </g>
+  <g transform="translate(568 52)">
+    <rect class="panel" width="248" height="202" rx="8"/>
+    <text x="16" y="26">俯视：X 向右，Y 向上</text>
+    <path class="axis" d="M40 166H216 M40 166V53"/>
+    <path class="link" d="M94 130L148 94"/>
+    <circle class="point" cx="94" cy="130" r="7"/><circle class="point" cx="148" cy="94" r="7"/>
+    <text x="75" y="154">P</text><text x="158" y="89">Q</text>
+  </g>
+  <text x="24" y="281">仅作正投影点位对照：不表示实物尺寸、软皮或可制造性。</text>
+</svg>

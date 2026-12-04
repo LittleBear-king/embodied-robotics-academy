@@ -1,0 +1,1 @@
+obj-$(CONFIG_PAPER_METER) += paper_meter.o

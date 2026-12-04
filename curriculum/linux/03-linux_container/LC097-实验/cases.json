@@ -1,0 +1,9 @@
+{"baseline":"A","candidate":"B","context":"dry-cold","budget":2,"plan":["plain","peak","tail","edge","bad","missing","shift"],"rows":[
+["plain","A","dry-cold","pass",10],["plain","B","dry-cold","pass",7],
+["peak","A","dry-cold","pass",10],["peak","B","dry-cold","pass",13],
+["tail","A","dry-cold","pass",20],["tail","B","dry-cold","pass",17],
+["edge","A","dry-cold","pass",10],["edge","B","dry-cold","pass",12],
+["bad","A","dry-cold","pass",6],["bad","B","dry-cold","fail",null],
+["missing","A","dry-cold","pass",3],
+["shift","A","dry-cold","pass",6],["shift","B","dry-warm","pass",5]
+]}

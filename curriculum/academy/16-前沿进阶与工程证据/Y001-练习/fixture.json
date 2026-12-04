@@ -1,0 +1,30 @@
+{
+  "schema":1,
+  "episodes":[
+    {"id":"alpha","origin":"table-01","clock":"mono-A","split":"train","purpose":"lesson"},
+    {"id":"alpha-crop","origin":"table-01","clock":"mono-A","split":"train","purpose":"lesson"},
+    {"id":"beta","origin":"table-02","clock":"mono-B","split":"test","purpose":"lesson"},
+    {"id":"gamma","origin":"table-03","clock":"mono-G","split":"none","purpose":"withheld"}
+  ],
+  "frames":[
+    ["alpha","a00","mono-A",10,12,13],
+    ["alpha","a01","mono-A",19,21,22],
+    ["alpha","a02","mono-A",30,32,40],
+    ["alpha","a03","mono-A",48,50,61],
+    ["alpha-crop","a00-view","mono-A",10,12,13],
+    ["beta","b00","mono-B",10,12,13],
+    ["beta","b01","mono-B",26,29,30],
+    ["beta","b02","camera-B",40,42,60],
+    ["gamma","g00","mono-G",10,12,18]
+  ],
+  "states":[
+    ["alpha","sa0",8,12,13,"left"],["alpha","sa1",18,20,20,"left"],
+    ["alpha","sa2",21,22,22,"right"],["alpha","sa3",25,38,39,"right"],
+    ["alpha-crop","sc0",8,12,13,"left"],
+    ["beta","sb0",6,12,13,"right"],["beta","sb1",25,33,40,"left"]
+  ],
+  "actions":[
+    ["alpha","ka0",15,"hold"],["alpha","ka1",22,"shift_right"],["alpha","ka2",40,"release"],
+    ["alpha-crop","kc0",15,"hold"],["beta","kb0",15,"hold"],["beta","kb1",32,"shift_left"]
+  ]
+}

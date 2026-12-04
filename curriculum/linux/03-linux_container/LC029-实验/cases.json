@@ -1,0 +1,12 @@
+[
+ {"label":"exit-first","start":["old-1"],"cap":1,"events":[["x","exit","old-1"],["a","enter","new-2"]],"before":[["x","a"]],"expect":[[1,1,1,1,0,0,0,1]]},
+ {"label":"enter-first","start":["old-1"],"cap":1,"events":[["x","exit","old-1"],["a","enter","new-2"]],"before":[["a","x"]],"expect":[[0,1,0,1,1,0,0,1]]},
+ {"label":"same-tick-no-order","start":["old-1"],"cap":1,"events":[["x","exit","old-1"],["a","enter","new-2"]],"before":[],"expect":[[0,1,0,1,1,0,0,1],[1,1,1,1,0,0,0,1]]},
+ {"label":"policy-vs-entry","start":["old-1"],"cap":2,"events":[["p","policy",1],["a","enter","new-2"]],"before":[],"expect":[[1,1,0,0,1,0,0,1],[2,2,1,0,0,0,0,1]]},
+ {"label":"tail-drains-overshoot","start":["a","b"],"cap":1,"events":[["x","exit","a"],["a","enter","c"]],"before":[["x","a"]],"expect":[[1,2,0,1,1,0,0,1]]},
+ {"label":"other-generation","start":["obj-2"],"cap":1,"events":[["x","exit","obj-1"],["a","enter","new-3"]],"before":[],"expect":[[1,1,0,0,1,0,1,1]]},
+ {"label":"duplicate-request","start":["obj-2"],"cap":1,"events":[["a","enter","obj-2"]],"before":[],"expect":[[1,1,0,0,0,1,0,1]]},
+ {"label":"bad-edge","start":["obj-2"],"cap":1,"events":[["x","exit","obj-2"],["a","enter","new-3"]],"before":[["x","a"],["a","x"]],"expect":[]},
+ {"label":"net-zero-with-work","start":["old-1"],"cap":2,"events":[["x","exit","old-1"],["a","enter","new-2"]],"before":[],"expect":[[1,1,1,1,0,0,0,2],[1,2,1,1,0,0,0,2]]},
+ {"label":"no-work","start":["old-1"],"cap":2,"events":[],"before":[],"expect":[[1,1,0,0,0,0,0,2]]}
+]

@@ -1,0 +1,12 @@
+case,group,condition,lane,axis,value,state,reason,locator
+H02,G1,audio-gap,baseline,sync,4,fail,outside-frozen-bound,case:H02:baseline:sync
+H03,G2,audio-gap,baseline,sync,-3,fail,outside-frozen-bound,case:H03:baseline:sync
+H04,G2,audio-gap,baseline,sync,,unknown,missing-witness,case:H04:baseline:sync
+H04,G2,audio-gap,candidate,sync,,unknown,missing-witness,case:H04:candidate:sync
+H05,G3,occlusion,baseline,shape,2,fail,outside-frozen-bound,case:H05:baseline:shape
+H05,G3,occlusion,candidate,shape,3,fail,outside-frozen-bound,case:H05:candidate:shape
+H06,G3,occlusion,baseline,shape,,unknown,missing-witness,case:H06:baseline:shape
+H06,G3,occlusion,candidate,shape,,unknown,missing-witness,case:H06:candidate:shape
+H07,G4,plain,candidate,sync,,unknown,missing-witness,case:H07:candidate:sync
+H08,G4,plain,baseline,style,2,fail,outside-frozen-bound,case:H08:baseline:style
+H08,G4,plain,candidate,style,2,fail,outside-frozen-bound,case:H08:candidate:style

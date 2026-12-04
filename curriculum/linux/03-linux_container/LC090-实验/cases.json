@@ -1,0 +1,16 @@
+{
+ "policy":"paper-policy-9",
+ "accepted_image":"paper-release-b",
+ "now":["paper-release-b","round-2","data-g7",8],
+ "required":{
+  "LC081":"composition_ok","LC082":"least_only","LC083":"fresh_temp_readonly_root",
+  "LC084":"explicit_and_default_denied","LC085":"signature_binding_ok",
+  "LC086":"inventory_closure_ok","LC087":"safe_projection",
+  "LC088":"bounded_resume","LC089":"read_write_business_preserved"
+ },
+ "faults":[
+  ["receipt_mix","LC085",["paper-release-a","round-2","data-g7",8]],
+  ["generation_mix","LC087",["paper-release-b","round-1","data-g7",8]],
+  ["watermark_mix","LC089",["paper-release-b","round-2","data-g7",7]]
+ ]
+}

@@ -1,0 +1,5 @@
+mode	clocks	ram	peripherals	wakes
+active	fast,slow	all,retained	link,sensor	
+shallow	slow	all,retained	link	tick,pin
+stop	slow	retained		tick,pin
+standby				pin

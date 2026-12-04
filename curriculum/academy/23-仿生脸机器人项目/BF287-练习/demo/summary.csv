@@ -1,0 +1,11 @@
+case,status,mix_energy,residual_energy,energy_ratio,cross_term
+quiet,ready,17,1,16,0
+fan_only,ready,21,5,16/5,0
+gear_small,ready,18,2,8,0
+gear_large,ready,26,10,8/5,0
+combined_small,ready,22,6,8/3,0
+combined_large,ready,30,14,8/7,0
+room_shift,ready,33,17,16/17,0
+wrong_room_anchor,room_mismatch,33,,,
+missing_ref,missing_ref,30,,,
+coherent_overlap,ready,26,2,8,8

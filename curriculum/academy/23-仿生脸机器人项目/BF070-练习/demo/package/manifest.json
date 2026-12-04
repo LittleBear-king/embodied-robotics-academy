@@ -1,0 +1,12 @@
+{
+  "dependencies": [
+    "python>=3.8",
+    "stdlib"
+  ],
+  "entry": "model.json",
+  "files": {
+    "model.json": "3dc0fe2000643c763c23ed6de68313f4bfcfbc494dcc2d01891b2f369511fbd3",
+    "witness.json": "819268dfce89951bde78ce84050fe461140a4d19a63b479bfcefb647fe535a1b"
+  },
+  "format": 1
+}

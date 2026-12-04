@@ -1,0 +1,17 @@
+case,outcome,exported_slots,observed_slots,drawn_edges
+complete,timeline,7,7,6
+paused-resumed,timeline,7,5,3
+aborted,timeline,7,3,2
+pause-then-abort,timeline,7,2,1
+missing-active-slot,timeline,7,6,4
+unclosed-pause,timeline,7,2,1
+observed-in-pause,pause-sample-conflict,0,0,0
+stale-after-resume,epoch-conflict,0,0,0
+observed-after-abort,abort-sample-conflict,0,0,0
+resume-after-abort,event-transition-conflict,0,0,0
+resume-without-pause,event-transition-conflict,0,0,0
+duplicate-event,event-order-conflict,0,0,0
+duplicate-sample,sample-key-conflict,0,0,0
+off-grid-sample,sample-key-conflict,0,0,0
+null-as-observation,invalid-sample-value,0,0,0
+unordered-samples,timeline,7,7,6

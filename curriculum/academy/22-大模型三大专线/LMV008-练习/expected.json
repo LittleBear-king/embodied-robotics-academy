@@ -1,0 +1,80 @@
+{
+  "clip-a": {
+    "sources": [
+      "paper-a"
+    ],
+    "affected_by_withdrawal": [
+      "paper-a"
+    ],
+    "missing_scope": [],
+    "eligible": false
+  },
+  "clip-c": {
+    "sources": [
+      "paper-c"
+    ],
+    "affected_by_withdrawal": [],
+    "missing_scope": [],
+    "eligible": true
+  },
+  "features-a": {
+    "sources": [
+      "paper-a"
+    ],
+    "affected_by_withdrawal": [
+      "paper-a"
+    ],
+    "missing_scope": [],
+    "eligible": false
+  },
+  "mix-ac": {
+    "sources": [
+      "paper-a",
+      "paper-c"
+    ],
+    "affected_by_withdrawal": [
+      "paper-a"
+    ],
+    "missing_scope": [],
+    "eligible": false
+  },
+  "mix-bc": {
+    "sources": [
+      "paper-b",
+      "paper-c"
+    ],
+    "affected_by_withdrawal": [],
+    "missing_scope": [
+      "paper-b"
+    ],
+    "eligible": false
+  },
+  "raw-a": {
+    "sources": [
+      "paper-a"
+    ],
+    "affected_by_withdrawal": [
+      "paper-a"
+    ],
+    "missing_scope": [],
+    "eligible": false
+  },
+  "raw-b": {
+    "sources": [
+      "paper-b"
+    ],
+    "affected_by_withdrawal": [],
+    "missing_scope": [
+      "paper-b"
+    ],
+    "eligible": false
+  },
+  "raw-c": {
+    "sources": [
+      "paper-c"
+    ],
+    "affected_by_withdrawal": [],
+    "missing_scope": [],
+    "eligible": true
+  }
+}

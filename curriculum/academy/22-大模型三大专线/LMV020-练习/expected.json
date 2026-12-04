@@ -1,0 +1,18 @@
+{
+  "version": "exercise-1",
+  "source": "tool-paper",
+  "target": "base-paper",
+  "covered_upper_mm": "3",
+  "total_upper_mm": null,
+  "missing": [
+    "undefined shift"
+  ],
+  "terms_mm": {
+    "base shift": "3/2",
+    "frame rotation": "1",
+    "point mark": "1/2",
+    "undefined shift": null
+  },
+  "limit_mm": "5",
+  "verdict": "unconfirmed"
+}

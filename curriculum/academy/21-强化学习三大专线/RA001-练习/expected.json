@@ -1,0 +1,61 @@
+{
+  "blind_equal_prior": {
+    "0": "2",
+    "1": "2",
+    "1/2": "2",
+    "1/4": "2",
+    "3/4": "2"
+  },
+  "continued_target": "5",
+  "long": [
+    {
+      "action": "prepare",
+      "after": [
+        1,
+        true
+      ],
+      "h": 2,
+      "ready": false,
+      "reason": "continue",
+      "reward": -1,
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "action": "finish",
+      "after": null,
+      "h": 1,
+      "ready": true,
+      "reason": "finish",
+      "reward": 6,
+      "terminated": true,
+      "truncated": false
+    }
+  ],
+  "optimal_mean": "7/2",
+  "short": [
+    {
+      "action": "finish",
+      "after": null,
+      "h": 1,
+      "ready": false,
+      "reason": "finish",
+      "reward": 2,
+      "terminated": true,
+      "truncated": false
+    }
+  ],
+  "truncated": {
+    "action": "prepare",
+    "after": [
+      1,
+      true
+    ],
+    "h": 2,
+    "ready": false,
+    "reason": "continue",
+    "reward": -1,
+    "terminated": false,
+    "truncated": true
+  }
+}

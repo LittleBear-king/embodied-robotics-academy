@@ -1,0 +1,243 @@
+{
+  "budgets": {
+    "compact": {
+      "chosen": "linear",
+      "fail": {
+        "linear": [],
+        "table": [
+          "memory"
+        ],
+        "temporal": [
+          "deadline",
+          "memory"
+        ]
+      },
+      "limits": [
+        10,
+        8,
+        1
+      ]
+    },
+    "relaxed": {
+      "chosen": "temporal",
+      "fail": {
+        "linear": [
+          "quality"
+        ],
+        "table": [
+          "quality"
+        ],
+        "temporal": []
+      },
+      "limits": [
+        13,
+        24,
+        0
+      ]
+    },
+    "tight": {
+      "chosen": "table",
+      "fail": {
+        "linear": [
+          "deadline"
+        ],
+        "table": [],
+        "temporal": [
+          "deadline",
+          "memory"
+        ]
+      },
+      "limits": [
+        8,
+        12,
+        1
+      ]
+    },
+    "too_fast": {
+      "chosen": null,
+      "fail": {
+        "linear": [
+          "deadline",
+          "quality"
+        ],
+        "table": [
+          "deadline",
+          "quality"
+        ],
+        "temporal": [
+          "deadline"
+        ]
+      },
+      "limits": [
+        5,
+        24,
+        0
+      ]
+    }
+  },
+  "burst_extra": 4,
+  "hardware_measured": false,
+  "holdout": {
+    "hold-A": [
+      {
+        "common": true,
+        "current": 0,
+        "prediction": {
+          "linear": 0,
+          "table": 0,
+          "temporal": 0
+        },
+        "previous": 0,
+        "slot": 0,
+        "target": 0
+      },
+      {
+        "common": true,
+        "current": 2,
+        "prediction": {
+          "linear": 2,
+          "table": 2,
+          "temporal": 3
+        },
+        "previous": 0,
+        "slot": 1,
+        "target": 3
+      },
+      {
+        "common": true,
+        "current": -2,
+        "prediction": {
+          "linear": 0,
+          "table": -2,
+          "temporal": 0
+        },
+        "previous": 2,
+        "slot": 2,
+        "target": 0
+      },
+      {
+        "common": true,
+        "current": 0,
+        "prediction": {
+          "linear": -2,
+          "table": 0,
+          "temporal": -1
+        },
+        "previous": -2,
+        "slot": 3,
+        "target": -1
+      }
+    ],
+    "hold-B": [
+      {
+        "common": true,
+        "current": 1,
+        "prediction": {
+          "linear": 1,
+          "table": 1,
+          "temporal": 1
+        },
+        "previous": 0,
+        "slot": 0,
+        "target": 1
+      },
+      {
+        "common": true,
+        "current": -1,
+        "prediction": {
+          "linear": 0,
+          "table": -1,
+          "temporal": 0
+        },
+        "previous": 1,
+        "slot": 1,
+        "target": 0
+      },
+      {
+        "common": true,
+        "current": 2,
+        "prediction": {
+          "linear": 1,
+          "table": 2,
+          "temporal": 3
+        },
+        "previous": -1,
+        "slot": 2,
+        "target": 3
+      },
+      {
+        "common": false,
+        "current": null,
+        "prediction": {
+          "linear": null,
+          "table": null,
+          "temporal": null
+        },
+        "previous": 2,
+        "slot": 3,
+        "target": null
+      },
+      {
+        "common": false,
+        "current": -2,
+        "prediction": {
+          "linear": null,
+          "table": -2,
+          "temporal": null
+        },
+        "previous": null,
+        "slot": 4,
+        "target": -2
+      }
+    ]
+  },
+  "lesson": "BF079",
+  "opportunities": 9,
+  "score": {
+    "linear": {
+      "artifact": {
+        "compute_ticks": 4,
+        "persistent": 2,
+        "scratch": 5,
+        "state": 1
+      },
+      "burst": 10,
+      "mae": "4/7",
+      "own_scored": 7,
+      "paired": 7,
+      "peak_memory": 8,
+      "warm": 6
+    },
+    "table": {
+      "artifact": {
+        "compute_ticks": 2,
+        "persistent": 5,
+        "scratch": 7,
+        "state": 0
+      },
+      "burst": 8,
+      "mae": "6/7",
+      "own_scored": 8,
+      "paired": 7,
+      "peak_memory": 12,
+      "warm": 4
+    },
+    "temporal": {
+      "artifact": {
+        "compute_ticks": 7,
+        "persistent": 8,
+        "scratch": 15,
+        "state": 1
+      },
+      "burst": 13,
+      "mae": "0",
+      "own_scored": 7,
+      "paired": 7,
+      "peak_memory": 24,
+      "warm": 9
+    }
+  },
+  "synthetic": true,
+  "time_endpoint": "paper_ingress_to_result",
+  "warm_fixed_overhead": 2
+}

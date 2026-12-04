@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="745" height="262" viewBox="0 0 745 262">
+<rect width="745" height="262" fill="white"/>
+<text x="22" y="22">Rigid only, raw</text>
+<line x1="120" y1="121" x2="192" y2="151" stroke="#aaa"/>
+<circle cx="120" cy="121" r="5" fill="none" stroke="#77838e"/>
+<circle cx="192" cy="151" r="3" fill="#b44a18"/>
+<line x1="120" y1="91" x2="168" y2="133" stroke="#aaa"/>
+<circle cx="120" cy="91" r="5" fill="none" stroke="#77838e"/>
+<circle cx="168" cy="133" r="3" fill="#b44a18"/>
+<line x1="144" y1="115" x2="201.6" y2="128.2" stroke="#aaa"/>
+<circle cx="144" cy="115" r="5" fill="none" stroke="#77838e"/>
+<circle cx="201.6" cy="128.2" r="3" fill="#b44a18"/>
+<line x1="66" y1="157" x2="188.4" y2="215.8" stroke="#aaa"/>
+<circle cx="66" cy="157" r="5" fill="none" stroke="#77838e"/>
+<circle cx="188.4" cy="215.8" r="3" fill="#1364a1"/>
+<line x1="174" y1="157" x2="253.2" y2="129.4" stroke="#aaa"/>
+<circle cx="174" cy="157" r="5" fill="none" stroke="#77838e"/>
+<circle cx="253.2" cy="129.4" r="3" fill="#1364a1"/>
+<text x="270" y="22">Rigid + local, raw</text>
+<line x1="368" y1="121" x2="440" y2="151" stroke="#aaa"/>
+<circle cx="368" cy="121" r="5" fill="none" stroke="#77838e"/>
+<circle cx="440" cy="151" r="3" fill="#b44a18"/>
+<line x1="368" y1="91" x2="416" y2="133" stroke="#aaa"/>
+<circle cx="368" cy="91" r="5" fill="none" stroke="#77838e"/>
+<circle cx="416" cy="133" r="3" fill="#b44a18"/>
+<line x1="392" y1="115" x2="449.6" y2="128.2" stroke="#aaa"/>
+<circle cx="392" cy="115" r="5" fill="none" stroke="#77838e"/>
+<circle cx="449.6" cy="128.2" r="3" fill="#b44a18"/>
+<line x1="314" y1="157" x2="458" y2="217" stroke="#aaa"/>
+<circle cx="314" cy="157" r="5" fill="none" stroke="#77838e"/>
+<circle cx="458" cy="217" r="3" fill="#1364a1"/>
+<line x1="422" y1="157" x2="492.8" y2="130.6" stroke="#aaa"/>
+<circle cx="422" cy="157" r="5" fill="none" stroke="#77838e"/>
+<circle cx="492.8" cy="130.6" r="3" fill="#1364a1"/>
+<text x="517" y="22">After rigid registration</text>
+<line x1="615" y1="121" x2="615" y2="121" stroke="#aaa"/>
+<circle cx="615" cy="121" r="5" fill="none" stroke="#77838e"/>
+<circle cx="615" cy="121" r="3" fill="#b44a18"/>
+<line x1="615" y1="91" x2="615" y2="91" stroke="#aaa"/>
+<circle cx="615" cy="91" r="5" fill="none" stroke="#77838e"/>
+<circle cx="615" cy="91" r="3" fill="#b44a18"/>
+<line x1="639" y1="115" x2="639" y2="115" stroke="#aaa"/>
+<circle cx="639" cy="115" r="5" fill="none" stroke="#77838e"/>
+<circle cx="639" cy="115" r="3" fill="#b44a18"/>
+<line x1="561" y1="157" x2="573" y2="175" stroke="#aaa"/>
+<circle cx="561" cy="157" r="5" fill="none" stroke="#77838e"/>
+<circle cx="573" cy="175" r="3" fill="#1364a1"/>
+<line x1="669" y1="157" x2="663" y2="151" stroke="#aaa"/>
+<circle cx="669" cy="157" r="5" fill="none" stroke="#77838e"/>
+<circle cx="663" cy="151" r="3" fill="#1364a1"/>
+<text x="22" y="245">Open: baseline. Filled: current. Orange: rigid references. Blue: corners.</text>
+</svg>

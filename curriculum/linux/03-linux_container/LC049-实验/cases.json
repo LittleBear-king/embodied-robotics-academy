@@ -1,0 +1,12 @@
+[
+  {"name":"clean", "generation":8, "expected":["closed",0,0,null,[],[],true,true,true,["r1","r2","c1","s1","s2","a1","a2","z1","z2"]]},
+  {"name":"create", "generation":8, "failures":{"r2":7,"c1":17}, "expected":["closed",30,0,["createRuntime","r2",7],[],[],false,false,false,["r1","r2","z1","z2"]]},
+  {"name":"container-create", "generation":8, "failures":{"c1":7}, "expected":["closed",30,0,["createContainer","c1",7],[],[],false,false,false,["r1","r2","c1","z1","z2"]]},
+  {"name":"start", "generation":8, "failures":{"s1":7,"s2":17}, "expected":["closed",30,0,["startContainer","s1",7],[],[],false,false,false,["r1","r2","c1","s1","z1","z2"]]},
+  {"name":"poststart", "generation":8, "failures":{"a1":7}, "expected":["closed",30,0,["poststart","a1",7],[],[],true,false,true,["r1","r2","c1","s1","s2","a1","z1","z2"]]},
+  {"name":"same-code-warning", "generation":8, "failures":{"z1":7,"z2":9}, "expected":["closed-warning",0,0,null,[["z1",7],["z2",9]],[],true,true,true,["r1","r2","c1","s1","s2","a1","a2","z1","z2"]]},
+  {"name":"two-codes", "generation":8, "failures":{"a2":7,"z1":9}, "expected":["closed-warning",30,0,["poststart","a2",7],[["z1",9]],[],true,false,true,["r1","r2","c1","s1","s2","a1","a2","z1","z2"]]},
+  {"name":"stop-unknown", "generation":8, "failures":{"a1":7,"z1":5}, "recovery":"stop_timeout", "expected":["pending-stop",30,40,["poststart","a1",7],[],["ticket","view"],true,false,false,["r1","r2","c1","s1","s2","a1"]]},
+  {"name":"core-blocked", "generation":8, "failures":{"s2":7,"z1":5}, "recovery":"blocked", "expected":["pending-core",30,40,["startContainer","s2",7],[],["ticket"],false,false,false,["r1","r2","c1","s1","s2"]]},
+  {"name":"stale-receipt", "generation":8, "failures":{"a2":7}, "recovery":"bad_receipt", "expected":["pending-core",30,40,["poststart","a2",7],[],["ticket","view"],true,false,true,["r1","r2","c1","s1","s2","a1","a2"]]}
+]

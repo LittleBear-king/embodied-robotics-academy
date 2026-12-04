@@ -1,0 +1,750 @@
+{
+  "bundles": {
+    "1.2.0": {
+      "contract": "paper-release-v1",
+      "data": {
+        "asset": {
+          "default": 0,
+          "required_present": true,
+          "route": "old_arch",
+          "version": "1.2.0"
+        },
+        "clock": "paper-tick",
+        "deadline": 4,
+        "edges": [
+          [
+            "intent",
+            "trajectory"
+          ],
+          [
+            "trajectory",
+            "paper-model"
+          ],
+          [
+            "observation",
+            "diagnosis"
+          ]
+        ],
+        "files": [
+          "fixture"
+        ],
+        "owners": {
+          "face": "face-preview",
+          "neck": "neck-preview"
+        },
+        "pause": {
+          "anchor_phase": 2,
+          "anchor_role": "independent",
+          "hold_phase": 2,
+          "mode": "observed"
+        },
+        "probes": 0,
+        "released": [
+          "face",
+          "neck"
+        ],
+        "samples": {
+          "role": "independent",
+          "times": [
+            0,
+            4,
+            8,
+            12
+          ],
+          "unit": "paper-cell",
+          "values": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "version": "1.2.0"
+        },
+        "session": {
+          "ack_seq": 6,
+          "cancel_seq": 5,
+          "commit": [
+            2,
+            7
+          ],
+          "current": 2,
+          "old": 1,
+          "submitted": [
+            1,
+            2
+          ]
+        },
+        "sinks": [
+          "text"
+        ]
+      },
+      "startup": [
+        "paper-replay",
+        "fixed-fixture",
+        "text-report"
+      ],
+      "unsupported": [
+        "auto-resume",
+        "device-enumeration",
+        "device-write",
+        "live"
+      ],
+      "version": "1.2.0"
+    },
+    "1.3.0-rc.1": {
+      "contract": "paper-release-v1",
+      "data": {
+        "asset": {
+          "default": 0,
+          "required_present": true,
+          "route": "arch",
+          "version": "1.3.0-rc.1"
+        },
+        "clock": "paper-tick",
+        "deadline": 4,
+        "edges": [
+          [
+            "intent",
+            "trajectory"
+          ],
+          [
+            "trajectory",
+            "paper-model"
+          ],
+          [
+            "observation",
+            "diagnosis"
+          ]
+        ],
+        "files": [
+          "fixture"
+        ],
+        "owners": {
+          "face": "face-preview",
+          "neck": "neck-preview"
+        },
+        "pause": {
+          "anchor_phase": 2,
+          "anchor_role": "independent",
+          "hold_phase": 2,
+          "mode": "observed"
+        },
+        "probes": 0,
+        "released": [
+          "face",
+          "neck"
+        ],
+        "samples": {
+          "role": "independent",
+          "times": [
+            0,
+            4,
+            8,
+            12
+          ],
+          "unit": "paper-cell",
+          "values": [
+            0,
+            2,
+            4,
+            6
+          ],
+          "version": "1.3.0-rc.1"
+        },
+        "session": {
+          "ack_seq": 6,
+          "cancel_seq": 5,
+          "commit": [
+            2,
+            7
+          ],
+          "current": 2,
+          "old": 1,
+          "submitted": [
+            1,
+            2
+          ]
+        },
+        "sinks": [
+          "text"
+        ]
+      },
+      "startup": [
+        "paper-replay",
+        "fixed-fixture",
+        "text-report"
+      ],
+      "unsupported": [
+        "auto-resume",
+        "device-enumeration",
+        "device-write",
+        "live"
+      ],
+      "version": "1.3.0-rc.1"
+    }
+  },
+  "contract": "paper-release-v1",
+  "inventory": {
+    "baseline": "027afa8362dc52bf98d25200b7200daa04f546f2bc97018d0cf7846246eaf29b",
+    "candidate": "a09bda3a8708bea8e7e956fcd4f14458a6ce2445e974310553f8eba6cd07496d"
+  },
+  "results": [
+    {
+      "candidate": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "PAPER_READY"
+      },
+      "current": "1.3.0-rc.1",
+      "name": "good",
+      "rollback": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "PAPER_READY"
+      },
+      "selection": "PAPER_CANDIDATE"
+    },
+    {
+      "candidate": {
+        "gates": {},
+        "state": "DIGEST_MISMATCH"
+      },
+      "current": "1.2.0",
+      "name": "tamper",
+      "rollback": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "PAPER_READY"
+      },
+      "selection": "STAY_BASELINE"
+    },
+    {
+      "candidate": {
+        "gates": {},
+        "state": "IDENTITY_MISMATCH"
+      },
+      "current": "1.2.0",
+      "name": "wrong_identity",
+      "rollback": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "PAPER_READY"
+      },
+      "selection": "STAY_BASELINE"
+    },
+    {
+      "candidate": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "PAPER_READY"
+      },
+      "current": null,
+      "name": "missing_rollback",
+      "rollback": {
+        "gates": {},
+        "state": "MISSING"
+      },
+      "selection": "NO_ELIGIBLE_VERSION"
+    },
+    {
+      "candidate": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "PAPER_READY"
+      },
+      "current": null,
+      "name": "wrong_rollback",
+      "rollback": {
+        "gates": {},
+        "state": "DIGEST_MISMATCH"
+      },
+      "selection": "NO_ELIGIBLE_VERSION"
+    },
+    {
+      "candidate": {
+        "gates": {},
+        "state": "MODE_NOT_SUPPORTED"
+      },
+      "current": "1.2.0",
+      "name": "unsupported",
+      "rollback": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "PAPER_READY"
+      },
+      "selection": "BLOCKED_MODE"
+    },
+    {
+      "candidate": {
+        "gates": {},
+        "state": "MANIFEST_REJECT"
+      },
+      "current": "1.2.0",
+      "name": "startup_extra",
+      "rollback": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "PAPER_READY"
+      },
+      "selection": "STAY_BASELINE"
+    },
+    {
+      "candidate": {
+        "gates": {},
+        "state": "MANIFEST_REJECT"
+      },
+      "current": "1.2.0",
+      "name": "unsupported_omitted",
+      "rollback": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "PAPER_READY"
+      },
+      "selection": "STAY_BASELINE"
+    },
+    {
+      "candidate": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "FAIL",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "UNKNOWN",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "GATE_REJECT"
+      },
+      "current": "1.2.0",
+      "name": "wrong_role",
+      "rollback": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "PAPER_READY"
+      },
+      "selection": "STAY_BASELINE"
+    },
+    {
+      "candidate": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "FAIL",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "GATE_REJECT"
+      },
+      "current": "1.2.0",
+      "name": "long_tail",
+      "rollback": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "PAPER_READY"
+      },
+      "selection": "STAY_BASELINE"
+    },
+    {
+      "candidate": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "FAIL",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "GATE_REJECT"
+      },
+      "current": "1.2.0",
+      "name": "stalled",
+      "rollback": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "PAPER_READY"
+      },
+      "selection": "STAY_BASELINE"
+    },
+    {
+      "candidate": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "UNKNOWN",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "UNKNOWN",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "GATE_REJECT"
+      },
+      "current": "1.2.0",
+      "name": "unseen",
+      "rollback": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "PAPER_READY"
+      },
+      "selection": "STAY_BASELINE"
+    },
+    {
+      "candidate": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "FAIL",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "GATE_REJECT"
+      },
+      "current": "1.2.0",
+      "name": "one_release",
+      "rollback": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "PAPER_READY"
+      },
+      "selection": "STAY_BASELINE"
+    },
+    {
+      "candidate": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "UNKNOWN",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "GATE_REJECT"
+      },
+      "current": "1.2.0",
+      "name": "missing_anchor",
+      "rollback": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "PAPER_READY"
+      },
+      "selection": "STAY_BASELINE"
+    },
+    {
+      "candidate": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "FAIL",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "GATE_REJECT"
+      },
+      "current": "1.2.0",
+      "name": "asset_alias",
+      "rollback": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "PAPER_READY"
+      },
+      "selection": "STAY_BASELINE"
+    },
+    {
+      "candidate": {
+        "gates": {
+          "BF081": "FAIL",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "GATE_REJECT"
+      },
+      "current": "1.2.0",
+      "name": "forbidden_edge",
+      "rollback": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "PAPER_READY"
+      },
+      "selection": "STAY_BASELINE"
+    },
+    {
+      "candidate": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "FAIL",
+          "BF089": "PASS"
+        },
+        "state": "GATE_REJECT"
+      },
+      "current": "1.2.0",
+      "name": "device_probe",
+      "rollback": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "PAPER_READY"
+      },
+      "selection": "STAY_BASELINE"
+    },
+    {
+      "candidate": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "FAIL"
+        },
+        "state": "GATE_REJECT"
+      },
+      "current": "1.2.0",
+      "name": "stale_commit",
+      "rollback": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "PAPER_READY"
+      },
+      "selection": "STAY_BASELINE"
+    },
+    {
+      "candidate": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "FAIL"
+        },
+        "state": "GATE_REJECT"
+      },
+      "current": "1.2.0",
+      "name": "premature_commit",
+      "rollback": {
+        "gates": {
+          "BF081": "PASS",
+          "BF082": "PASS",
+          "BF083": "PASS",
+          "BF084": "PASS",
+          "BF085": "PASS",
+          "BF086": "PASS",
+          "BF087": "PASS",
+          "BF088": "PASS",
+          "BF089": "PASS"
+        },
+        "state": "PAPER_READY"
+      },
+      "selection": "STAY_BASELINE"
+    }
+  ]
+}

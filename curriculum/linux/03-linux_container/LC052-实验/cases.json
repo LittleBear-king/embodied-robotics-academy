@@ -1,0 +1,9 @@
+[
+  {"name":"equal-from-start","generation":8,"wanted":"blue","initial":"blue","attempts":["reply","reply","reply"],"expected":["equal",0,0,"blue",[]]},
+  {"name":"lost-before","generation":8,"wanted":"blue","initial":"green","attempts":["drop-before","reply","deny"],"expected":["equal",2,1,"blue",[[0,"different","timeout",null],[2,"unknown","accepted","blue"]]]},
+  {"name":"lost-after","generation":8,"wanted":"blue","initial":"green","attempts":["drop-after","reply","deny"],"expected":["equal",2,1,"blue",[[0,"different","timeout",null],[2,"unknown","accepted","blue"]]]},
+  {"name":"ack-no-readback","generation":8,"wanted":"blue","initial":"green","attempts":["unverified-read","drop-after","reply"],"expected":["equal",3,1,"blue",[[0,"different","accepted",null],[2,"unknown","timeout",null],[5,"unknown","accepted","blue"]]]},
+  {"name":"all-before","generation":8,"wanted":"blue","initial":"green","attempts":["drop-before","drop-before","drop-before"],"expected":["budget-exhausted",3,0,null,[[0,"different","timeout",null],[2,"unknown","timeout",null],[5,"unknown","timeout",null]]]},
+  {"name":"all-after","generation":8,"wanted":"blue","initial":"green","attempts":["drop-after","drop-after","drop-after"],"expected":["budget-exhausted",3,1,null,[[0,"different","timeout",null],[2,"unknown","timeout",null],[5,"unknown","timeout",null]]]},
+  {"name":"terminal-denial","generation":8,"wanted":"blue","initial":"green","attempts":["drop-after","deny","reply"],"expected":["blocked",2,1,null,[[0,"different","timeout",null],[2,"unknown","denied",null]]]}
+]

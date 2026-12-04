@@ -1,0 +1,1 @@
+{"events":[["diag","package","diag1"],["panel","package","base1"],["panel","board","panel2"],["flag","display","flag2"]],"permit":[["panel","package","base1","board","panel2"]],"era":"run-2","image":"artifact-2","readback":{"era":"run-2","image":"artifact-2","full":true,"content":{"diag":"diag1","panel":"panel2","flag":"flag2"}}}

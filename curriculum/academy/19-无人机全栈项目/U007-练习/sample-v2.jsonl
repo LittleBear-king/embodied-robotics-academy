@@ -1,0 +1,3 @@
+{"type":"header","version":2,"scenario":"greenhouse-paper","length_unit":"mm","time_unit":"ms","temperature_unit":"degC"}
+{"type":"sample","event":"e0","session":"a","sample_ms":10,"receive_ms":1000,"x_mm":550,"y_mm":840,"z_mm":590,"temp_c":0,"quality":"observed"}
+{"type":"sample","event":"e1","session":"a","sample_ms":20,"receive_ms":1040,"x_mm":560,"y_mm":750,"z_mm":590,"temp_c":null,"quality":"missing"}

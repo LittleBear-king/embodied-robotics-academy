@@ -1,0 +1,88 @@
+{
+  "cases": {
+    "equivalent": {
+      "benefit": false,
+      "equivalence": true,
+      "exclude_strict_benefit": true,
+      "harm": false,
+      "positive": false,
+      "status": "ok"
+    },
+    "harm": {
+      "benefit": false,
+      "equivalence": false,
+      "exclude_strict_benefit": true,
+      "harm": true,
+      "positive": false,
+      "status": "ok"
+    },
+    "harm_touches": {
+      "benefit": false,
+      "equivalence": false,
+      "exclude_strict_benefit": true,
+      "harm": false,
+      "positive": false,
+      "status": "ok"
+    },
+    "inverted": {
+      "status": "invalid_interval"
+    },
+    "lower_touches": {
+      "benefit": false,
+      "equivalence": false,
+      "exclude_strict_benefit": false,
+      "harm": false,
+      "positive": true,
+      "status": "ok"
+    },
+    "meaningful": {
+      "benefit": true,
+      "equivalence": false,
+      "exclude_strict_benefit": false,
+      "harm": false,
+      "positive": true,
+      "status": "ok"
+    },
+    "tiny_clear": {
+      "benefit": false,
+      "equivalence": true,
+      "exclude_strict_benefit": true,
+      "harm": false,
+      "positive": true,
+      "status": "ok"
+    },
+    "upper_touches": {
+      "benefit": false,
+      "equivalence": false,
+      "exclude_strict_benefit": true,
+      "harm": false,
+      "positive": true,
+      "status": "ok"
+    },
+    "wide": {
+      "benefit": false,
+      "equivalence": false,
+      "exclude_strict_benefit": false,
+      "harm": false,
+      "positive": false,
+      "status": "ok"
+    }
+  },
+  "cost_sensitivity": [
+    "1/20",
+    "1/10",
+    "1/40",
+    "3/40"
+  ],
+  "grid_size": 66,
+  "grid_totals": {
+    "benefit": 3,
+    "equivalence": 15,
+    "exclude_strict_benefit": 45,
+    "harm": 3,
+    "positive": 21
+  },
+  "margin_benefit": "1/20",
+  "margin_harm_abs": "1/40",
+  "unit": "difference_in_success_fraction"
+}

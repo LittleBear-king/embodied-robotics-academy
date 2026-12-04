@@ -1,0 +1,15 @@
+from,to,data_or_role
+Action log,Self pairs,known command
+Own observations,Self pairs,matched frame
+Self pairs,Visual representation,reconstruct observation
+Self pairs,Action model,recorded command target
+Self pairs,Derived command hint,source of retrieved command
+External prior (read only),Synthetic visual target,borrowed prior
+Toy audio input,Synthetic visual target,context
+Synthetic visual target,Match,query feature
+Visual representation,Match,reference features
+Match,Derived command hint,paired record lookup
+Visual representation,Action model,visual features
+Derived command hint,Use audit,not a measured label
+Action model,Use audit,prediction
+Review only,Use audit,not a training target

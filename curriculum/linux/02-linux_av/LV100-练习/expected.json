@@ -1,0 +1,27 @@
+{
+  "allowed": [
+    "offline-logic"
+  ],
+  "classifications": {
+    "historical": {
+      "ambiguous": 1,
+      "discarded": 1,
+      "late": 2,
+      "missing": 1,
+      "timely": 1
+    },
+    "recovered": {
+      "ambiguous": 0,
+      "discarded": 0,
+      "late": 0,
+      "missing": 0,
+      "timely": 6
+    }
+  },
+  "decision": "OFFLINE-LOGIC-ONLY",
+  "unknown": [
+    "audio",
+    "panel",
+    "physical_sync"
+  ]
+}

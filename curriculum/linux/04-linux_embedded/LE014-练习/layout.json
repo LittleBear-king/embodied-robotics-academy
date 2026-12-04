@@ -1,0 +1,38 @@
+{
+  "bits": 24,
+  "usable": {
+    "start": "0x200000",
+    "end": "0x220000"
+  },
+  "reservations": [
+    {
+      "name": "firmware",
+      "start": "0x216000",
+      "bytes": 8192
+    }
+  ],
+  "kernel": {
+    "input": {
+      "start": "0x218000",
+      "bytes": 8192
+    },
+    "output": {
+      "start": "0x200000",
+      "bytes": 40960
+    }
+  },
+  "dtb": {
+    "start": "0x20a000",
+    "total_bytes": 1536,
+    "buffer_bytes": 2048
+  },
+  "initrd": {
+    "start": "0x210000",
+    "end": "0x216000",
+    "bytes": 24576
+  },
+  "scratch": {
+    "start": "0x21a000",
+    "bytes": 8192
+  }
+}

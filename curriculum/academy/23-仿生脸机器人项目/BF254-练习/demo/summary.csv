@@ -1,0 +1,7 @@
+case,status,role_mismatch,l_onset,r_onset,signed_total,absolute_total
+front_original,labeled,0,1,2,3,9
+front_reflected,labeled,0,1,2,3,9
+rear_original,labeled,0,1,2,3,9
+wrong_front_alias,labeled,4,2,1,-3,9
+symmetric_wrong_alias,labeled,0,1,1,0,0
+unknown_view,unknown_view,,,,,

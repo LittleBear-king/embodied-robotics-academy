@@ -1,0 +1,419 @@
+{
+  "raw": {
+    "asymmetric": {
+      "kind": "smile",
+      "reference": [
+        5,
+        7,
+        2,
+        3,
+        4
+      ],
+      "scope": "card-v1",
+      "values": [
+        7,
+        11,
+        2,
+        3,
+        4
+      ]
+    },
+    "drift_neutral": {
+      "kind": "neutral",
+      "reference": [
+        5,
+        7,
+        2,
+        3,
+        4
+      ],
+      "scope": "card-v1",
+      "values": [
+        5,
+        7,
+        3,
+        3,
+        4
+      ]
+    },
+    "foreign_reference": {
+      "baseline_scope": "old",
+      "kind": "smile",
+      "reference": [
+        5,
+        7,
+        2,
+        3,
+        4
+      ],
+      "scope": "card-v1",
+      "values": [
+        7,
+        9,
+        2,
+        3,
+        4
+      ]
+    },
+    "gape_without_jaw": {
+      "kind": "surprise",
+      "reference": [
+        5,
+        7,
+        2,
+        3,
+        4
+      ],
+      "scope": "card-v1",
+      "values": [
+        5,
+        7,
+        4,
+        6,
+        4
+      ]
+    },
+    "hold_from_request": {
+      "kind": "smile",
+      "observed": false,
+      "reference": [
+        5,
+        7,
+        2,
+        3,
+        4
+      ],
+      "scope": "card-v1",
+      "values": [
+        7,
+        9,
+        2,
+        3,
+        4
+      ]
+    },
+    "jaw_without_gap": {
+      "kind": "surprise",
+      "reference": [
+        5,
+        7,
+        2,
+        3,
+        4
+      ],
+      "scope": "card-v1",
+      "values": [
+        5,
+        7,
+        4,
+        3,
+        6
+      ]
+    },
+    "missing_corner": {
+      "kind": "smile",
+      "reference": [
+        5,
+        7,
+        2,
+        3,
+        4
+      ],
+      "scope": "card-v1",
+      "values": [
+        7,
+        null,
+        2,
+        3,
+        4
+      ]
+    },
+    "negative": {
+      "kind": "smile",
+      "reference": [
+        5,
+        7,
+        2,
+        3,
+        4
+      ],
+      "scope": "card-v1",
+      "values": [
+        3,
+        9,
+        2,
+        3,
+        4
+      ]
+    },
+    "neutral": {
+      "kind": "neutral",
+      "reference": [
+        5,
+        7,
+        2,
+        3,
+        4
+      ],
+      "scope": "card-v1",
+      "values": [
+        5,
+        7,
+        2,
+        3,
+        4
+      ]
+    },
+    "one_corner": {
+      "kind": "smile",
+      "reference": [
+        5,
+        7,
+        2,
+        3,
+        4
+      ],
+      "scope": "card-v1",
+      "values": [
+        7,
+        7,
+        2,
+        3,
+        4
+      ]
+    },
+    "orientation_unknown": {
+      "kind": "smile",
+      "orientation": false,
+      "reference": [
+        5,
+        7,
+        2,
+        3,
+        4
+      ],
+      "scope": "card-v1",
+      "values": [
+        7,
+        9,
+        2,
+        3,
+        4
+      ]
+    },
+    "smile": {
+      "kind": "smile",
+      "reference": [
+        5,
+        7,
+        2,
+        3,
+        4
+      ],
+      "scope": "card-v1",
+      "values": [
+        7,
+        9,
+        2,
+        3,
+        4
+      ]
+    },
+    "surprise": {
+      "kind": "surprise",
+      "reference": [
+        5,
+        7,
+        2,
+        3,
+        4
+      ],
+      "scope": "card-v1",
+      "values": [
+        5,
+        7,
+        4,
+        6,
+        6
+      ]
+    },
+    "upper_limits": {
+      "kind": "smile",
+      "reference": [
+        5,
+        7,
+        2,
+        3,
+        4
+      ],
+      "scope": "card-v1",
+      "values": [
+        9,
+        11,
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "result": {
+    "asymmetric": {
+      "delta": [
+        2,
+        4,
+        0,
+        0,
+        0
+      ],
+      "errors": [
+        "symmetry"
+      ],
+      "status": "fail"
+    },
+    "drift_neutral": {
+      "delta": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "errors": [
+        "brow"
+      ],
+      "status": "fail"
+    },
+    "foreign_reference": {
+      "delta": null,
+      "errors": [
+        "scope"
+      ],
+      "status": "unknown"
+    },
+    "gape_without_jaw": {
+      "delta": [
+        0,
+        0,
+        2,
+        3,
+        0
+      ],
+      "errors": [
+        "jaw_mark"
+      ],
+      "status": "fail"
+    },
+    "hold_from_request": {
+      "delta": null,
+      "errors": [
+        "request-only"
+      ],
+      "status": "unknown"
+    },
+    "jaw_without_gap": {
+      "delta": [
+        0,
+        0,
+        2,
+        0,
+        2
+      ],
+      "errors": [
+        "aperture"
+      ],
+      "status": "fail"
+    },
+    "missing_corner": {
+      "delta": [
+        2,
+        null,
+        0,
+        0,
+        0
+      ],
+      "errors": [
+        "missing:right_corner"
+      ],
+      "status": "unknown"
+    },
+    "negative": {
+      "delta": [
+        -2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "errors": [
+        "left_corner",
+        "symmetry"
+      ],
+      "status": "fail"
+    },
+    "neutral": {
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "errors": [],
+      "status": "pass"
+    },
+    "one_corner": {
+      "delta": [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "errors": [
+        "right_corner",
+        "symmetry"
+      ],
+      "status": "fail"
+    },
+    "orientation_unknown": {
+      "delta": null,
+      "errors": [
+        "orientation"
+      ],
+      "status": "unknown"
+    },
+    "smile": {
+      "delta": [
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "errors": [],
+      "status": "pass"
+    },
+    "surprise": {
+      "delta": [
+        0,
+        0,
+        2,
+        3,
+        2
+      ],
+      "errors": [],
+      "status": "pass"
+    },
+    "upper_limits": {
+      "delta": [
+        4,
+        4,
+        1,
+        1,
+        1
+      ],
+      "errors": [],
+      "status": "pass"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "cold_or_return": {"width":3,"events":[["touch","A"],["touch","B"],["touch","A"],["reclaim","A"],["sample",null],["touch","A"]]},
+  "resident_not_recent": {"width":2,"events":[["touch","A"],["touch","B"],["touch","C"],["sample",null]]},
+  "same_final_other_history": {"width":3,"events":[["touch","B"],["touch","A"]]},
+  "invalid_reclaim": {"width":2,"events":[["reclaim","A"],["touch","A"],["reclaim","A"],["reclaim","A"],["touch","A"]]},
+  "reuse_ages_out": {"width":2,"events":[["touch","A"],["reclaim","A"],["touch","B"],["touch","C"],["touch","A"]]},
+  "missing_later_touch": {"width":2,"events":[["touch","A"],["reclaim","A"],["sample",null]]}
+}

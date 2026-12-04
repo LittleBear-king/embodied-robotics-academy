@@ -1,0 +1,20 @@
+{
+  "key": ["paper-board","rev-c","firmware-3","round-1","attempt-1","paper-loader"],
+  "base": [
+    [10,"firmware-seen","firmware","seen","F01"],
+    [20,"selected","manager","seen","F02"],
+    [30,"loaded","manager","seen","F03"],
+    [40,"transfer","manager","seen","F04"],
+    [50,"loader-entry","loader","seen","L01"]
+  ],
+  "cases": {
+    "complete": {},
+    "missing-load": {"drop":"F03"},
+    "missing-entry": {"drop":"L01"},
+    "wrong-round": {"foreign":"L01"},
+    "explicit-fail": {"fail":"F03","drop_later":true},
+    "reordered": {"move":"F04","position":25},
+    "wrong-producer": {"producer":"L01","as":"manager"},
+    "duplicate": {"duplicate":"L01"}
+  }
+}

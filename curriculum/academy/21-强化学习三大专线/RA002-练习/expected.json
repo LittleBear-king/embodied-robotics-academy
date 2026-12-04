@@ -1,0 +1,114 @@
+{
+  "independent": [
+    "7/8",
+    "263/64"
+  ],
+  "paired": [
+    "7/8",
+    "127/64"
+  ],
+  "replay": {
+    "0": [
+      "quiet",
+      "advance",
+      3,
+      4
+    ],
+    "1": [
+      "quiet",
+      "hold",
+      3,
+      2
+    ],
+    "2": [
+      "quiet",
+      "advance",
+      7,
+      -2
+    ],
+    "3": [
+      "noisy",
+      "advance",
+      0,
+      4
+    ],
+    "4": [
+      "quiet",
+      "advance",
+      3,
+      4
+    ],
+    "5": [
+      "quiet",
+      "hold",
+      1,
+      2
+    ],
+    "6": [
+      "noisy",
+      "hold",
+      4,
+      0
+    ],
+    "7": [
+      "quiet",
+      "advance",
+      3,
+      4
+    ],
+    "8": [
+      "noisy",
+      "advance",
+      1,
+      4
+    ],
+    "9": [
+      "noisy",
+      "hold",
+      1,
+      2
+    ],
+    "10": [
+      "noisy",
+      "hold",
+      5,
+      0
+    ],
+    "11": [
+      "noisy",
+      "hold",
+      1,
+      2
+    ],
+    "12": [
+      "quiet",
+      "advance",
+      3,
+      4
+    ],
+    "13": [
+      "noisy",
+      "advance",
+      2,
+      -2
+    ],
+    "14": [
+      "noisy",
+      "hold",
+      2,
+      2
+    ],
+    "15": [
+      "quiet",
+      "advance",
+      2,
+      4
+    ]
+  },
+  "values": {
+    "always_advance": "11/8",
+    "always_hold": "5/4",
+    "context": "17/8",
+    "fair": "21/16"
+  }
+}

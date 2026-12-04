@@ -1,0 +1,11 @@
+{
+  "release": "9.0.0-paper",
+  "source": "tree-paper-42",
+  "sha256": {
+    "Kconfig.paper.txt": "97c1877db5bb3c169c981884db3c53a7a00fed290a915645dfbeec7c86c26ce1",
+    "kbuild.paper.txt": "1faff0615287d743d9f63c0abb3c89d1d7e2346cd7af935875b9c835498dbf08",
+    "request.txt": "417cf9fbe6b4b5cec92ed15f59095a17cf82bffad4f57e5c5d0db3c5d8d77f33",
+    "resolved.txt": "2b7ddb8c382e9ac42358042e8ca1eac2aa70a7bc642305654dbee36c64337093",
+    "artifact.txt": "16681a59adb3e4d0b7b29fb12df05b749095fb735da0d89e76a1422d4f613f36"
+  }
+}

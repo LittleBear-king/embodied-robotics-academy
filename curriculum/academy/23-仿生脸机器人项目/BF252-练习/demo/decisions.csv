@@ -1,0 +1,13 @@
+case,asset,day,purpose,boundary,grants,reason,status
+voice_ok,voice,4,review,local,G-V,,scope_ok
+shape_after_voice_revoke,shape,7,review,local,G-S,,scope_ok
+joined_before,combo,5,review,local,G-S;G-V,,scope_ok
+joined_revoked,combo,6,review,local,G-S;G-V,revoked,hold
+cut_revoked,cut,7,review,local,G-V,revoked,hold
+purpose_changed,voice,4,train,local,G-V,purpose_denied,hold
+audience_changed,shape,4,review,external,G-S,boundary_denied,hold
+expired_exact,other_shape,5,review,local,G-B,outside_term,hold
+before_start,other_shape,1,review,local,G-B,outside_term,hold
+unknown_origin,unknown,4,review,local,,unknown_lineage,hold
+broken_origin,broken,4,review,local,,unknown_lineage,hold
+cycle_origin,loop,4,review,local,,unknown_lineage,hold

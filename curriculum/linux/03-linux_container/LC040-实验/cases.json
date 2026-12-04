@@ -1,0 +1,272 @@
+{
+  "base": {
+    "plan": [
+      "A",
+      "B",
+      "C"
+    ],
+    "layers": [
+      {
+        "id": "A",
+        "parent": "root",
+        "ops": [
+          [
+            "put",
+            "/paper/card",
+            "blue"
+          ],
+          [
+            "put",
+            "/paper/guide",
+            "stay"
+          ]
+        ],
+        "sha": "db19ddb0995da843e8f4d00fd621a37214cf2a888277c7985f8fba0352876a71"
+      },
+      {
+        "id": "B",
+        "parent": "A",
+        "ops": [
+          [
+            "put",
+            "/paper/card",
+            "blue"
+          ],
+          [
+            "hide",
+            "/paper/guide",
+            null
+          ]
+        ],
+        "sha": "0286e4ba721b3a55a671bb8d5fd722cbb409909ae27c20b73a7b828bd13cd59e"
+      },
+      {
+        "id": "C",
+        "parent": "B",
+        "ops": [
+          [
+            "put",
+            "/paper/guide",
+            "stay"
+          ],
+          [
+            "put",
+            "/paper/state",
+            "ready"
+          ]
+        ],
+        "sha": "d87e14f3226441a6ec9c0b04278efceeecac57dd0acbe189c3aabb39b365113c"
+      }
+    ],
+    "expected": {
+      "/paper/card": [
+        "blue",
+        "B"
+      ],
+      "/paper/guide": [
+        "stay",
+        "C"
+      ],
+      "/paper/state": [
+        "ready",
+        "C"
+      ]
+    }
+  },
+  "cases": [
+    [
+      "baseline",
+      [],
+      null,
+      {
+        "stages": [
+          {
+            "layer": "A",
+            "diff": {
+              "/paper/card": [
+                null,
+                [
+                  "blue",
+                  "A"
+                ]
+              ],
+              "/paper/guide": [
+                null,
+                [
+                  "stay",
+                  "A"
+                ]
+              ]
+            }
+          },
+          {
+            "layer": "B",
+            "diff": {
+              "/paper/card": [
+                [
+                  "blue",
+                  "A"
+                ],
+                [
+                  "blue",
+                  "B"
+                ]
+              ],
+              "/paper/guide": [
+                [
+                  "stay",
+                  "A"
+                ],
+                null
+              ]
+            }
+          },
+          {
+            "layer": "C",
+            "diff": {
+              "/paper/guide": [
+                null,
+                [
+                  "stay",
+                  "C"
+                ]
+              ],
+              "/paper/state": [
+                null,
+                [
+                  "ready",
+                  "C"
+                ]
+              ]
+            }
+          }
+        ],
+        "final": {
+          "/paper/card": [
+            "blue",
+            "B"
+          ],
+          "/paper/guide": [
+            "stay",
+            "C"
+          ],
+          "/paper/state": [
+            "ready",
+            "C"
+          ]
+        }
+      }
+    ],
+    [
+      "plan-swap",
+      [
+        "plan"
+      ],
+      [
+        "A",
+        "C",
+        "B"
+      ],
+      "ORDER"
+    ],
+    [
+      "wrong-parent",
+      [
+        "layers",
+        2,
+        "parent"
+      ],
+      "A",
+      "PARENT"
+    ],
+    [
+      "same-size-edit",
+      [
+        "layers",
+        1,
+        "ops",
+        0,
+        2
+      ],
+      "pink",
+      "DIGEST"
+    ],
+    [
+      "missing-layer",
+      [
+        "layers"
+      ],
+      [
+        {
+          "id": "A",
+          "parent": "root",
+          "ops": [
+            [
+              "put",
+              "/paper/card",
+              "blue"
+            ],
+            [
+              "put",
+              "/paper/guide",
+              "stay"
+            ]
+          ],
+          "sha": "db19ddb0995da843e8f4d00fd621a37214cf2a888277c7985f8fba0352876a71"
+        },
+        {
+          "id": "B",
+          "parent": "A",
+          "ops": [
+            [
+              "put",
+              "/paper/card",
+              "blue"
+            ],
+            [
+              "hide",
+              "/paper/guide",
+              null
+            ]
+          ],
+          "sha": "0286e4ba721b3a55a671bb8d5fd722cbb409909ae27c20b73a7b828bd13cd59e"
+        }
+      ],
+      "ORDER"
+    ],
+    [
+      "expected-wrong-source",
+      [
+        "expected",
+        "/paper/guide",
+        1
+      ],
+      "A",
+      "FINAL"
+    ],
+    [
+      "unknown-op",
+      [
+        "layers",
+        1,
+        "ops",
+        0,
+        0
+      ],
+      "evil",
+      "ACTION_RESEALED"
+    ],
+    [
+      "outside",
+      [
+        "layers",
+        1,
+        "ops",
+        0,
+        1
+      ],
+      "/else/card",
+      "PATH_RESEALED"
+    ]
+  ]
+}

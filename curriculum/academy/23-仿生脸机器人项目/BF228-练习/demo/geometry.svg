@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="720" height="420" fill="#fff"/>
+<text x="210" y="25">Same displacement</text><text x="510" y="25">Same relative ratio</text>
+<text x="24" y="112">Face A</text>
+<rect x="215" y="72" width="120" height="80" fill="none" stroke="#999"/>
+<polygon points="215,112 275,108 335,112 275,116" fill="none" stroke="#858d99" stroke-width="2"/>
+<polygon points="203,112 275,104 341,112 275,124" fill="none" stroke="#145ca1" stroke-width="2"/>
+<text x="183" y="170" font-size="13">width 60; height 40</text>
+<rect x="495" y="72" width="120" height="80" fill="none" stroke="#999"/>
+<polygon points="495,112 555,108 615,112 555,116" fill="none" stroke="#858d99" stroke-width="2"/>
+<polygon points="483,112 555,104 621,112 555,124" fill="none" stroke="#145ca1" stroke-width="2"/>
+<text x="463" y="170" font-size="13">width 60; height 40</text>
+<text x="24" y="302">Face B</text>
+<rect x="175" y="278" width="200" height="48" fill="none" stroke="#999"/>
+<polygon points="175,296 275,296 375,292 275,312" fill="none" stroke="#858d99" stroke-width="2"/>
+<polygon points="163,296 275,292 381,292 275,320" fill="none" stroke="#145ca1" stroke-width="2"/>
+<text x="183" y="360" font-size="13">width 100; height 24</text>
+<rect x="455" y="278" width="200" height="48" fill="none" stroke="#999"/>
+<polygon points="455,296 555,296 655,292 555,312" fill="none" stroke="#858d99" stroke-width="2"/>
+<polygon points="435,296 555,293.6 665,292 555,316.8" fill="none" stroke="#145ca1" stroke-width="2"/>
+<text x="463" y="360" font-size="13">width 100; height 24</text>
+<text x="24" y="405">Common scale. Grey: rest. Blue: peak. Box: fixed reference.</text>
+</svg>

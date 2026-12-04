@@ -1,0 +1,11 @@
+{
+  "target":{"version":"A","path":"paper/preview","digest":"dA","anchor":"withdraw","kind":"rule","scope":"normal","claim":"cleared"},
+  "cases":[
+    {"name":"foreign-only","rows":[{"version":"B","polarity":"+"},{"kind":"observation","polarity":"-"}]},
+    {"name":"support","rows":[{"polarity":"+"},{"scope":"uncertain","polarity":"-"}]},
+    {"name":"refute","rows":[{"polarity":"-"}]},
+    {"name":"conflict","rows":[{"polarity":"+"},{"polarity":"-"},{"polarity":"+"}]},
+    {"name":"broken-chain","rows":[{"path":"paper/other","polarity":"+"},{"anchor":"names","polarity":"+"}]},
+    {"name":"bad-mark","rows":[{"polarity":"maybe"}]}
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "cold": {
+    "run": "c1",
+    "reset": "power-on",
+    "pin": {
+      "at": "sample-window",
+      "value": "1"
+    },
+    "retained": {
+      "source": "unverified",
+      "mode": null
+    },
+    "events": [
+      {
+        "seq": 1,
+        "run": "c1",
+        "stage": "reset-entry"
+      },
+      {
+        "seq": 2,
+        "run": "c1",
+        "stage": "rom-select",
+        "mode": "media-b"
+      },
+      {
+        "seq": 3,
+        "run": "c1",
+        "stage": "handoff"
+      },
+      {
+        "seq": 4,
+        "run": "c1",
+        "stage": "next-entry"
+      }
+    ]
+  },
+  "warm": {
+    "run": "w1",
+    "reset": "warm",
+    "pin": {
+      "at": "outside-window",
+      "value": "1"
+    },
+    "retained": {
+      "source": "validated-latch-note",
+      "mode": "media-a"
+    },
+    "events": [
+      {
+        "seq": 1,
+        "run": "w1",
+        "stage": "reset-entry"
+      },
+      {
+        "seq": 2,
+        "run": "w1",
+        "stage": "rom-select",
+        "mode": "media-a"
+      },
+      {
+        "seq": 3,
+        "run": "w1",
+        "stage": "handoff"
+      }
+    ]
+  },
+  "unknown": {
+    "run": "u1",
+    "reset": "unknown",
+    "pin": {
+      "at": "sample-window",
+      "value": "1"
+    },
+    "retained": {
+      "source": "validated-latch-note",
+      "mode": "media-a"
+    },
+    "events": [
+      {
+        "seq": 1,
+        "run": "u1",
+        "stage": "next-entry"
+      }
+    ]
+  },
+  "late": {
+    "run": "c2",
+    "reset": "power-on",
+    "pin": {
+      "at": "outside-window",
+      "value": "1"
+    },
+    "retained": {
+      "source": "unverified",
+      "mode": null
+    },
+    "events": [
+      {
+        "seq": 1,
+        "run": "c2",
+        "stage": "rom-select",
+        "mode": "media-b"
+      }
+    ]
+  },
+  "conflict": {
+    "run": "c3",
+    "reset": "power-on",
+    "pin": {
+      "at": "sample-window",
+      "value": "1"
+    },
+    "retained": {
+      "source": "unverified",
+      "mode": null
+    },
+    "events": [
+      {
+        "seq": 1,
+        "run": "c3",
+        "stage": "reset-entry"
+      },
+      {
+        "seq": 2,
+        "run": "c3",
+        "stage": "rom-select",
+        "mode": "media-a"
+      }
+    ]
+  }
+}

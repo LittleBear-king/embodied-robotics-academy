@@ -1,0 +1,6 @@
+{
+  "attempt":7,"prepared":true,"drained":true,
+  "callbacks":[true,true,true,true,true,true],
+  "wake":{"attempt":7,"boundary":7},
+  "restore_failure":null
+}

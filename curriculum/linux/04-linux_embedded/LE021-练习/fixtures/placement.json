@@ -1,0 +1,11 @@
+{
+  "tree": "chalk-tree-v1",
+  "nodes": {
+    "/soc": "chip-note",
+    "/soc/i2c@200": "chip-note",
+    "/soc/i2c@300": "chip-note",
+    "/soc/timer@100": "chip-note",
+    "/soc/i2c@200/sensor@2a": "board-note",
+    "/soc/i2c@300/sensor@2a": "board-note"
+  }
+}

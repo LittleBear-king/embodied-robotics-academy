@@ -1,0 +1,872 @@
+{
+  "kind": "BF087-paper-v1",
+  "results": [
+    {
+      "case": "moves",
+      "commands": [
+        0,
+        4,
+        8
+      ],
+      "delta": 8,
+      "demand": 8,
+      "missing": [],
+      "naive_green": true,
+      "now": 6,
+      "observations": [
+        {
+          "arrival": 2,
+          "epoch": 7,
+          "identity": 2,
+          "role": "observed",
+          "t": 2,
+          "x": 0
+        },
+        {
+          "arrival": 4,
+          "epoch": 7,
+          "identity": 4,
+          "role": "observed",
+          "t": 4,
+          "x": 4
+        },
+        {
+          "arrival": 6,
+          "epoch": 7,
+          "identity": 6,
+          "role": "observed",
+          "t": 6,
+          "x": 8
+        }
+      ],
+      "residual": 0,
+      "sample_count": 3,
+      "span": 8,
+      "status": "TRACKING",
+      "values": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "case": "flat_new",
+      "commands": [
+        0,
+        4,
+        8
+      ],
+      "delta": 0,
+      "demand": 8,
+      "missing": [],
+      "naive_green": true,
+      "now": 6,
+      "observations": [
+        {
+          "arrival": 2,
+          "epoch": 7,
+          "identity": 2,
+          "role": "observed",
+          "t": 2,
+          "x": 0
+        },
+        {
+          "arrival": 4,
+          "epoch": 7,
+          "identity": 4,
+          "role": "observed",
+          "t": 4,
+          "x": 0
+        },
+        {
+          "arrival": 6,
+          "epoch": 7,
+          "identity": 6,
+          "role": "observed",
+          "t": 6,
+          "x": 0
+        }
+      ],
+      "residual": 8,
+      "sample_count": 3,
+      "span": 0,
+      "status": "OBSERVED_STALL_SIGNATURE",
+      "values": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "flat_replayed",
+      "commands": [
+        0,
+        4,
+        8
+      ],
+      "delta": null,
+      "demand": 8,
+      "missing": [
+        4,
+        6
+      ],
+      "naive_green": true,
+      "now": 6,
+      "observations": [
+        {
+          "arrival": 2,
+          "epoch": 7,
+          "identity": 2,
+          "role": "observed",
+          "t": 2,
+          "x": 0
+        },
+        {
+          "arrival": 4,
+          "epoch": 7,
+          "identity": 2,
+          "role": "observed",
+          "t": 2,
+          "x": 0
+        },
+        {
+          "arrival": 6,
+          "epoch": 7,
+          "identity": 2,
+          "role": "observed",
+          "t": 2,
+          "x": 0
+        }
+      ],
+      "residual": null,
+      "sample_count": 1,
+      "span": null,
+      "status": "UNKNOWN_COVERAGE",
+      "values": null
+    },
+    {
+      "case": "hold",
+      "commands": [
+        0,
+        0,
+        0
+      ],
+      "delta": 0,
+      "demand": 0,
+      "missing": [],
+      "naive_green": true,
+      "now": 6,
+      "observations": [
+        {
+          "arrival": 2,
+          "epoch": 7,
+          "identity": 2,
+          "role": "observed",
+          "t": 2,
+          "x": 0
+        },
+        {
+          "arrival": 4,
+          "epoch": 7,
+          "identity": 4,
+          "role": "observed",
+          "t": 4,
+          "x": 0
+        },
+        {
+          "arrival": 6,
+          "epoch": 7,
+          "identity": 6,
+          "role": "observed",
+          "t": 6,
+          "x": 0
+        }
+      ],
+      "residual": 0,
+      "sample_count": 3,
+      "span": 0,
+      "status": "HOLD",
+      "values": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "hold_wrong",
+      "commands": [
+        3,
+        3,
+        3
+      ],
+      "delta": 0,
+      "demand": 0,
+      "missing": [],
+      "naive_green": true,
+      "now": 6,
+      "observations": [
+        {
+          "arrival": 2,
+          "epoch": 7,
+          "identity": 2,
+          "role": "observed",
+          "t": 2,
+          "x": 0
+        },
+        {
+          "arrival": 4,
+          "epoch": 7,
+          "identity": 4,
+          "role": "observed",
+          "t": 4,
+          "x": 0
+        },
+        {
+          "arrival": 6,
+          "epoch": 7,
+          "identity": 6,
+          "role": "observed",
+          "t": 6,
+          "x": 0
+        }
+      ],
+      "residual": 3,
+      "sample_count": 3,
+      "span": 0,
+      "status": "TRACKING_MISMATCH",
+      "values": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "before_due",
+      "commands": [
+        0,
+        4,
+        8
+      ],
+      "delta": null,
+      "demand": 8,
+      "missing": [
+        6
+      ],
+      "naive_green": true,
+      "now": 5,
+      "observations": [
+        {
+          "arrival": 2,
+          "epoch": 7,
+          "identity": 2,
+          "role": "observed",
+          "t": 2,
+          "x": 0
+        },
+        {
+          "arrival": 4,
+          "epoch": 7,
+          "identity": 4,
+          "role": "observed",
+          "t": 4,
+          "x": 0
+        },
+        {
+          "arrival": 6,
+          "epoch": 7,
+          "identity": 6,
+          "role": "observed",
+          "t": 6,
+          "x": 0
+        }
+      ],
+      "residual": null,
+      "sample_count": 2,
+      "span": null,
+      "status": "NOT_DUE",
+      "values": null
+    },
+    {
+      "case": "delayed",
+      "commands": [
+        0,
+        4,
+        8
+      ],
+      "delta": null,
+      "demand": 8,
+      "missing": [
+        6
+      ],
+      "naive_green": true,
+      "now": 6,
+      "observations": [
+        {
+          "arrival": 2,
+          "epoch": 7,
+          "identity": 2,
+          "role": "observed",
+          "t": 2,
+          "x": 0
+        },
+        {
+          "arrival": 4,
+          "epoch": 7,
+          "identity": 4,
+          "role": "observed",
+          "t": 4,
+          "x": 0
+        },
+        {
+          "arrival": 7,
+          "epoch": 7,
+          "identity": 6,
+          "role": "observed",
+          "t": 6,
+          "x": 0
+        }
+      ],
+      "residual": null,
+      "sample_count": 2,
+      "span": null,
+      "status": "UNKNOWN_COVERAGE",
+      "values": null
+    },
+    {
+      "case": "delayed_review",
+      "commands": [
+        0,
+        4,
+        8
+      ],
+      "delta": 0,
+      "demand": 8,
+      "missing": [],
+      "naive_green": true,
+      "now": 7,
+      "observations": [
+        {
+          "arrival": 2,
+          "epoch": 7,
+          "identity": 2,
+          "role": "observed",
+          "t": 2,
+          "x": 0
+        },
+        {
+          "arrival": 4,
+          "epoch": 7,
+          "identity": 4,
+          "role": "observed",
+          "t": 4,
+          "x": 0
+        },
+        {
+          "arrival": 7,
+          "epoch": 7,
+          "identity": 6,
+          "role": "observed",
+          "t": 6,
+          "x": 0
+        }
+      ],
+      "residual": 8,
+      "sample_count": 3,
+      "span": 0,
+      "status": "OBSERVED_STALL_SIGNATURE",
+      "values": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "wrong_epoch",
+      "commands": [
+        0,
+        4,
+        8
+      ],
+      "delta": null,
+      "demand": 8,
+      "missing": [
+        2,
+        4,
+        6
+      ],
+      "naive_green": true,
+      "now": 6,
+      "observations": [
+        {
+          "arrival": 2,
+          "epoch": 6,
+          "identity": 2,
+          "role": "observed",
+          "t": 2,
+          "x": 0
+        },
+        {
+          "arrival": 4,
+          "epoch": 6,
+          "identity": 4,
+          "role": "observed",
+          "t": 4,
+          "x": 0
+        },
+        {
+          "arrival": 6,
+          "epoch": 6,
+          "identity": 6,
+          "role": "observed",
+          "t": 6,
+          "x": 0
+        }
+      ],
+      "residual": null,
+      "sample_count": 0,
+      "span": null,
+      "status": "UNKNOWN_COVERAGE",
+      "values": null
+    },
+    {
+      "case": "receipt_echo",
+      "commands": [
+        0,
+        4,
+        8
+      ],
+      "delta": null,
+      "demand": 8,
+      "missing": [
+        2,
+        4,
+        6
+      ],
+      "naive_green": true,
+      "now": 6,
+      "observations": [
+        {
+          "arrival": 2,
+          "epoch": 7,
+          "identity": 2,
+          "role": "receipt",
+          "t": 2,
+          "x": 0
+        },
+        {
+          "arrival": 4,
+          "epoch": 7,
+          "identity": 4,
+          "role": "receipt",
+          "t": 4,
+          "x": 4
+        },
+        {
+          "arrival": 6,
+          "epoch": 7,
+          "identity": 6,
+          "role": "receipt",
+          "t": 6,
+          "x": 8
+        }
+      ],
+      "residual": null,
+      "sample_count": 0,
+      "span": null,
+      "status": "UNKNOWN_COVERAGE",
+      "values": null
+    },
+    {
+      "case": "jitter_boundary",
+      "commands": [
+        0,
+        4,
+        8
+      ],
+      "delta": 0,
+      "demand": 8,
+      "missing": [],
+      "naive_green": true,
+      "now": 6,
+      "observations": [
+        {
+          "arrival": 2,
+          "epoch": 7,
+          "identity": 2,
+          "role": "observed",
+          "t": 2,
+          "x": 0
+        },
+        {
+          "arrival": 4,
+          "epoch": 7,
+          "identity": 4,
+          "role": "observed",
+          "t": 4,
+          "x": 1
+        },
+        {
+          "arrival": 6,
+          "epoch": 7,
+          "identity": 6,
+          "role": "observed",
+          "t": 6,
+          "x": 0
+        }
+      ],
+      "residual": 8,
+      "sample_count": 3,
+      "span": 1,
+      "status": "OBSERVED_STALL_SIGNATURE",
+      "values": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "case": "returned",
+      "commands": [
+        0,
+        4,
+        8
+      ],
+      "delta": 0,
+      "demand": 8,
+      "missing": [],
+      "naive_green": true,
+      "now": 6,
+      "observations": [
+        {
+          "arrival": 2,
+          "epoch": 7,
+          "identity": 2,
+          "role": "observed",
+          "t": 2,
+          "x": 0
+        },
+        {
+          "arrival": 4,
+          "epoch": 7,
+          "identity": 4,
+          "role": "observed",
+          "t": 4,
+          "x": 5
+        },
+        {
+          "arrival": 6,
+          "epoch": 7,
+          "identity": 6,
+          "role": "observed",
+          "t": 6,
+          "x": 0
+        }
+      ],
+      "residual": 8,
+      "sample_count": 3,
+      "span": 5,
+      "status": "TRACKING_MISMATCH",
+      "values": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "case": "conflict",
+      "commands": [
+        0,
+        4,
+        8
+      ],
+      "delta": null,
+      "demand": 8,
+      "missing": [],
+      "naive_green": true,
+      "now": 6,
+      "observations": [
+        {
+          "arrival": 2,
+          "epoch": 7,
+          "identity": 2,
+          "role": "observed",
+          "t": 2,
+          "x": 0
+        },
+        {
+          "arrival": 4,
+          "epoch": 7,
+          "identity": 4,
+          "role": "observed",
+          "t": 4,
+          "x": 4
+        },
+        {
+          "arrival": 6,
+          "epoch": 7,
+          "identity": 6,
+          "role": "observed",
+          "t": 6,
+          "x": 8
+        },
+        {
+          "arrival": 6,
+          "epoch": 7,
+          "identity": 6,
+          "role": "observed",
+          "t": 6,
+          "x": 3
+        }
+      ],
+      "residual": null,
+      "sample_count": 3,
+      "span": null,
+      "status": "UNKNOWN_CONFLICT",
+      "values": null
+    },
+    {
+      "case": "another_id_same_slot",
+      "commands": [
+        0,
+        4,
+        8
+      ],
+      "delta": null,
+      "demand": 8,
+      "missing": [],
+      "naive_green": true,
+      "now": 6,
+      "observations": [
+        {
+          "arrival": 2,
+          "epoch": 7,
+          "identity": 2,
+          "role": "observed",
+          "t": 2,
+          "x": 0
+        },
+        {
+          "arrival": 4,
+          "epoch": 7,
+          "identity": 4,
+          "role": "observed",
+          "t": 4,
+          "x": 4
+        },
+        {
+          "arrival": 6,
+          "epoch": 7,
+          "identity": 6,
+          "role": "observed",
+          "t": 6,
+          "x": 8
+        },
+        {
+          "arrival": 6,
+          "epoch": 7,
+          "identity": 9,
+          "role": "observed",
+          "t": 6,
+          "x": 8
+        }
+      ],
+      "residual": null,
+      "sample_count": 4,
+      "span": null,
+      "status": "UNKNOWN_CONFLICT",
+      "values": null
+    },
+    {
+      "case": "within_tolerance",
+      "commands": [
+        0,
+        4,
+        8
+      ],
+      "delta": 6,
+      "demand": 8,
+      "missing": [],
+      "naive_green": true,
+      "now": 6,
+      "observations": [
+        {
+          "arrival": 2,
+          "epoch": 7,
+          "identity": 2,
+          "role": "observed",
+          "t": 2,
+          "x": 1
+        },
+        {
+          "arrival": 4,
+          "epoch": 7,
+          "identity": 4,
+          "role": "observed",
+          "t": 4,
+          "x": 3
+        },
+        {
+          "arrival": 6,
+          "epoch": 7,
+          "identity": 6,
+          "role": "observed",
+          "t": 6,
+          "x": 7
+        }
+      ],
+      "residual": 1,
+      "sample_count": 3,
+      "span": 6,
+      "status": "TRACKING",
+      "values": [
+        1,
+        3,
+        7
+      ]
+    },
+    {
+      "case": "under_excitation",
+      "commands": [
+        0,
+        1,
+        3
+      ],
+      "delta": 0,
+      "demand": 3,
+      "missing": [],
+      "naive_green": true,
+      "now": 6,
+      "observations": [
+        {
+          "arrival": 2,
+          "epoch": 7,
+          "identity": 2,
+          "role": "observed",
+          "t": 2,
+          "x": 0
+        },
+        {
+          "arrival": 4,
+          "epoch": 7,
+          "identity": 4,
+          "role": "observed",
+          "t": 4,
+          "x": 0
+        },
+        {
+          "arrival": 6,
+          "epoch": 7,
+          "identity": 6,
+          "role": "observed",
+          "t": 6,
+          "x": 0
+        }
+      ],
+      "residual": 3,
+      "sample_count": 3,
+      "span": 0,
+      "status": "TRACKING_MISMATCH",
+      "values": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "shifted_plateau",
+      "commands": [
+        0,
+        4,
+        8
+      ],
+      "delta": 0,
+      "demand": 8,
+      "missing": [],
+      "naive_green": true,
+      "now": 6,
+      "observations": [
+        {
+          "arrival": 2,
+          "epoch": 7,
+          "identity": 2,
+          "role": "observed",
+          "t": 2,
+          "x": 8
+        },
+        {
+          "arrival": 4,
+          "epoch": 7,
+          "identity": 4,
+          "role": "observed",
+          "t": 4,
+          "x": 8
+        },
+        {
+          "arrival": 6,
+          "epoch": 7,
+          "identity": 6,
+          "role": "observed",
+          "t": 6,
+          "x": 8
+        }
+      ],
+      "residual": 0,
+      "sample_count": 3,
+      "span": 0,
+      "status": "TRACKING_MISMATCH",
+      "values": [
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "case": "reverse_order",
+      "commands": [
+        0,
+        4,
+        8
+      ],
+      "delta": 8,
+      "demand": 8,
+      "missing": [],
+      "naive_green": true,
+      "now": 6,
+      "observations": [
+        {
+          "arrival": 6,
+          "epoch": 7,
+          "identity": 6,
+          "role": "observed",
+          "t": 6,
+          "x": 8
+        },
+        {
+          "arrival": 4,
+          "epoch": 7,
+          "identity": 4,
+          "role": "observed",
+          "t": 4,
+          "x": 4
+        },
+        {
+          "arrival": 2,
+          "epoch": 7,
+          "identity": 2,
+          "role": "observed",
+          "t": 2,
+          "x": 0
+        }
+      ],
+      "residual": 0,
+      "sample_count": 3,
+      "span": 8,
+      "status": "TRACKING",
+      "values": [
+        0,
+        4,
+        8
+      ]
+    }
+  ]
+}

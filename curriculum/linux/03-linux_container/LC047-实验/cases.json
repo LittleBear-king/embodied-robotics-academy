@@ -1,0 +1,10 @@
+[
+ ["complete",8,[["request","g1",12],["apply","g1","ok"],["observe","g1",12],["start","g1",null],["stop","g1",null],["cleanup","g1","private-cleared"]],[[["PLANNED","ACCEPT"],["APPLIED","ACK"],["VERIFIED","BOUND"],["RUNNING","ACCEPT"],["STOPPED","OBSERVED"],["CLEAN","RECEIPT"]],12,[12,8],["g1","private-lease"],"shared-parent-retained"]],
+ ["requested-not-applied",8,[["request","g1",12],["start","g1",null],["cleanup","g1","private-cleared"]],[[["PLANNED","ACCEPT"],["PLANNED","ORDER"],["PLANNED","ORDER"]],12,null,null,"shared-parent-retained"]],
+ ["missing-controller",8,[["request","g1",12],["apply","g1","unavailable"],["observe","g1",12]],[[["PLANNED","ACCEPT"],["PLANNED","UNAVAILABLE"],["PLANNED","ORDER"]],12,null,null,"shared-parent-retained"]],
+ ["apply-failure",8,[["request","g1",12],["apply","g1","error"]],[[["PLANNED","ACCEPT"],["PLANNED","APPLY_ERROR"]],12,null,null,"shared-parent-retained"]],
+ ["wrong-readback",8,[["request","g1",12],["apply","g1","ok"],["observe","g1",8],["start","g1",null]],[[["PLANNED","ACCEPT"],["APPLIED","ACK"],["APPLIED","MISMATCH"],["APPLIED","ORDER"]],12,null,null,"shared-parent-retained"]],
+ ["wrong-epoch",8,[["request","g1",12],["apply","g1","ok"],["observe","old",12],["observe","g1",12]],[[["PLANNED","ACCEPT"],["APPLIED","ACK"],["APPLIED","IDENTITY"],["VERIFIED","BOUND"]],12,[12,8],null,"shared-parent-retained"]],
+ ["clean-applied-not-started",8,[["request","g1",12],["apply","g1","ok"],["cleanup","g1",null],["cleanup","g1","private-cleared"],["cleanup","g1","private-cleared"]],[[["PLANNED","ACCEPT"],["APPLIED","ACK"],["APPLIED","EVIDENCE"],["CLEAN","RECEIPT"],["CLEAN","ORDER"]],12,null,["g1","private-lease"],"shared-parent-retained"]],
+ ["clean-not-running",8,[["request","g1",4],["apply","g1","ok"],["observe","g1",4],["start","g1",null],["cleanup","g1","private-cleared"]],[[["PLANNED","ACCEPT"],["APPLIED","ACK"],["VERIFIED","BOUND"],["RUNNING","ACCEPT"],["RUNNING","ORDER"]],4,[4,4],null,"shared-parent-retained"]]
+]

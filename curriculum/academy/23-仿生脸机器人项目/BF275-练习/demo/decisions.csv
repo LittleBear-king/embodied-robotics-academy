@@ -1,0 +1,15 @@
+case,target,arrival_cut,winner,blind
+late_high,10,20,low,high
+high_current,10,20,high,high
+not_seen,10,20,low,low
+at_start,10,20,high,high
+future,10,20,low,high
+old_epoch,10,20,low,high
+unknown_validity,10,20,low,high
+unknown_only,10,20,,high
+inverted,10,20,,high
+empty_interval,10,20,,high
+tie,10,20,a,a
+no_candidates,10,20,,
+paired_earlier,9,20,high,high
+same_arrival,10,20,low,high

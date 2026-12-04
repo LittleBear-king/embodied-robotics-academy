@@ -1,0 +1,48 @@
+{
+  "A": {
+    "9/10": {
+      "total_requests": 11,
+      "measurable_requests": 10,
+      "gap_count": 318,
+      "q_request_mean": "80",
+      "q_gap": 10
+    },
+    "19/20": {
+      "total_requests": 11,
+      "measurable_requests": 10,
+      "gap_count": 318,
+      "q_request_mean": "80",
+      "q_gap": 80
+    },
+    "99/100": {
+      "total_requests": 11,
+      "measurable_requests": 10,
+      "gap_count": 318,
+      "q_request_mean": "80",
+      "q_gap": 80
+    }
+  },
+  "B": {
+    "9/10": {
+      "total_requests": 11,
+      "measurable_requests": 10,
+      "gap_count": 318,
+      "q_request_mean": "40",
+      "q_gap": 40
+    },
+    "19/20": {
+      "total_requests": 11,
+      "measurable_requests": 10,
+      "gap_count": 318,
+      "q_request_mean": "40",
+      "q_gap": 40
+    },
+    "99/100": {
+      "total_requests": 11,
+      "measurable_requests": 10,
+      "gap_count": 318,
+      "q_request_mean": "40",
+      "q_gap": 40
+    }
+  }
+}

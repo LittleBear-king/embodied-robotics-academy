@@ -1,0 +1,10 @@
+case,script_context,source,interpretation_status,verified_emotion,bad_rule_ablation
+raised_surprise_scene,剧情安排是意外通知,fictional_prompt,unverified,,surprised
+raised_signal_scene,排练安排是示意开始,fictional_prompt,unverified,,surprised
+raised_no_context,,none,not_proposed,,surprised
+translated,剧情安排是意外通知,fictional_prompt,unverified,,
+one_side_only,排练安排是示意开始,fictional_prompt,unverified,,
+occlusion,剧情安排是意外通知,fictional_prompt,unverified,,
+no_marker,,none,not_proposed,,
+small_raise,,none,not_proposed,,
+lowered,,none,not_proposed,,

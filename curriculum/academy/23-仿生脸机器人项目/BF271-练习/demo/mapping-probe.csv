@@ -1,0 +1,2 @@
+probe,expected_aperture,expected_rounding,observed_aperture,observed_rounding
+swapped_beta,2,3,3,2

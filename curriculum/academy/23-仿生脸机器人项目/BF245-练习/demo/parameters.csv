@@ -1,0 +1,5 @@
+segment,intercept,shared_current,history_extra
+closure-like,4,1,2
+release-like,6,1,3
+steady-like,8,1,0
+changed-regime,7,1,2

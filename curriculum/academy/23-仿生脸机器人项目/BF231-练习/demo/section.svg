@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300">
+<rect width="760" height="300" fill="white"/>
+<text x="39" y="30">baseline</text>
+<line x1="76" y1="230" x2="172" y2="230" stroke="#777" stroke-width="3"/><circle cx="172" cy="230" r="3" fill="#777"/>
+<line x1="124" y1="230" x2="124" y2="182" stroke="#c65316" stroke-width="3"/><circle cx="124" cy="182" r="3" fill="#c65316"/>
+<line x1="124" y1="110" x2="124" y2="158" stroke="#155ca2" stroke-width="3"/><circle cx="124" cy="158" r="3" fill="#155ca2"/>
+<rect x="118" y="104" width="12" height="12" fill="#222"/>
+<text x="284" y="30">camera tilted</text>
+<line x1="321" y1="230" x2="417" y2="230" stroke="#777" stroke-width="3"/><circle cx="417" cy="230" r="3" fill="#777"/>
+<line x1="369" y1="230" x2="369" y2="182" stroke="#c65316" stroke-width="3"/><circle cx="369" cy="182" r="3" fill="#c65316"/>
+<line x1="369" y1="110" x2="407.4" y2="138.8" stroke="#155ca2" stroke-width="3"/><circle cx="407.4" cy="138.8" r="3" fill="#155ca2"/>
+<rect x="363" y="104" width="12" height="12" fill="#222"/>
+<text x="529" y="30">surface normal only</text>
+<line x1="566" y1="230" x2="662" y2="230" stroke="#777" stroke-width="3"/><circle cx="662" cy="230" r="3" fill="#777"/>
+<line x1="614" y1="230" x2="652.4" y2="201.2" stroke="#c65316" stroke-width="3"/><circle cx="652.4" cy="201.2" r="3" fill="#c65316"/>
+<line x1="614" y1="110" x2="614" y2="158" stroke="#155ca2" stroke-width="3"/><circle cx="614" cy="158" r="3" fill="#155ca2"/>
+<rect x="608" y="104" width="12" height="12" fill="#222"/>
+<text x="27" y="272">x-z section: orange surface normal; blue optical forward; black camera center.</text>
+</svg>

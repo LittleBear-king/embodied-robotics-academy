@@ -1,0 +1,153 @@
+{
+  "A": {
+    "accepted": true,
+    "changed_rows": [],
+    "checks": {
+      "assets": "match",
+      "metric": "match",
+      "pipeline": "match",
+      "rows": "match",
+      "stop": "match"
+    },
+    "claimed": "5/8",
+    "first": null,
+    "plan_band": [
+      "5/8",
+      "5/8"
+    ],
+    "unknown_rows": []
+  },
+  "B": {
+    "accepted": true,
+    "changed_rows": [],
+    "checks": {
+      "assets": "match",
+      "metric": "match",
+      "pipeline": "match",
+      "rows": "match",
+      "stop": "match"
+    },
+    "claimed": "5/8",
+    "first": null,
+    "plan_band": [
+      "5/8",
+      "5/8"
+    ],
+    "unknown_rows": []
+  },
+  "C": {
+    "accepted": false,
+    "changed_rows": [],
+    "checks": {
+      "assets": "different",
+      "metric": "match",
+      "pipeline": "match",
+      "rows": "match",
+      "stop": "match"
+    },
+    "claimed": "5/8",
+    "first": "assets",
+    "plan_band": [
+      "5/8",
+      "5/8"
+    ],
+    "unknown_rows": []
+  },
+  "D": {
+    "accepted": false,
+    "changed_rows": [],
+    "checks": {
+      "assets": "match",
+      "metric": "match",
+      "pipeline": "unknown",
+      "rows": "match",
+      "stop": "match"
+    },
+    "claimed": "5/8",
+    "first": "pipeline",
+    "plan_band": [
+      "5/8",
+      "5/8"
+    ],
+    "unknown_rows": []
+  },
+  "E": {
+    "accepted": false,
+    "changed_rows": [
+      "P2",
+      "P3"
+    ],
+    "checks": {
+      "assets": "match",
+      "metric": "match",
+      "pipeline": "match",
+      "rows": "different",
+      "stop": "match"
+    },
+    "claimed": "5/8",
+    "first": "rows",
+    "plan_band": [
+      "5/8",
+      "5/8"
+    ],
+    "unknown_rows": []
+  },
+  "F": {
+    "accepted": false,
+    "changed_rows": [],
+    "checks": {
+      "assets": "match",
+      "metric": "different",
+      "pipeline": "match",
+      "rows": "match",
+      "stop": "match"
+    },
+    "claimed": "2/3",
+    "first": "metric",
+    "plan_band": [
+      "5/8",
+      "5/8"
+    ],
+    "unknown_rows": []
+  },
+  "G": {
+    "accepted": false,
+    "changed_rows": [],
+    "checks": {
+      "assets": "match",
+      "metric": "unknown",
+      "pipeline": "match",
+      "rows": "unknown",
+      "stop": "match"
+    },
+    "claimed": null,
+    "first": "rows",
+    "plan_band": [
+      "5/8",
+      "7/8"
+    ],
+    "unknown_rows": [
+      "H2"
+    ]
+  },
+  "H": {
+    "accepted": false,
+    "changed_rows": [],
+    "checks": {
+      "assets": "match",
+      "metric": "different",
+      "pipeline": "match",
+      "rows": "unknown",
+      "stop": "different"
+    },
+    "claimed": "7/8",
+    "first": "stop",
+    "plan_band": [
+      "5/8",
+      "7/8"
+    ],
+    "unknown_rows": [
+      "H2"
+    ]
+  }
+}

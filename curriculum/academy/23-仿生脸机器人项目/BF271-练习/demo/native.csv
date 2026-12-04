@@ -1,0 +1,13 @@
+case,adapter,seq,synthetic_slot,synthetic_value
+neutral,alpha,0,slot-17,100
+neutral,alpha,0,slot-23,-10
+neutral,beta,0,fixture-q,50
+neutral,beta,0,fixture-k,240
+articulated,alpha,1,slot-17,104
+articulated,alpha,1,slot-23,-1
+articulated,beta,1,fixture-q,40
+articulated,beta,1,fixture-k,252
+return,alpha,2,slot-17,100
+return,alpha,2,slot-23,-7
+return,beta,2,fixture-q,50
+return,beta,2,fixture-k,244

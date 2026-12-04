@@ -1,0 +1,73 @@
+{
+  "discounted": {
+    "complete": [
+      "17/8",
+      "17/8"
+    ],
+    "internal_gap": [
+      "3/2",
+      "3"
+    ],
+    "prefix": [
+      "5/2",
+      "29/8"
+    ],
+    "verified_absorbing": [
+      "5/2",
+      "5/2"
+    ]
+  },
+  "discounted_contrast": [
+    "3/8",
+    "3/2"
+  ],
+  "paired_shared_unknown": {
+    "coupled": [
+      1,
+      1
+    ],
+    "naive": [
+      "-2",
+      "4"
+    ]
+  },
+  "plain": {
+    "complete": [
+      "5",
+      "5"
+    ],
+    "internal_gap": [
+      "3",
+      "6"
+    ],
+    "prefix": [
+      "3",
+      "9"
+    ],
+    "verified_absorbing": [
+      "3",
+      "3"
+    ]
+  },
+  "prefix_vs_complete": [
+    "-2",
+    "4"
+  ],
+  "signed_worlds": {
+    "count": 9,
+    "sum": 33,
+    "support": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "vs5": {
+      "above": 1,
+      "below": 6,
+      "equal": 2
+    }
+  }
+}

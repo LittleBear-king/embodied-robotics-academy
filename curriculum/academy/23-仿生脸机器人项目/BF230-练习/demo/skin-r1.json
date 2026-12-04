@@ -1,0 +1,24 @@
+{
+  "fingerprint": "325ead920ab01a197ca8b3ad60764ff60965b8be69ad169e889f686663b0405a",
+  "manifest": {
+    "asset": "toy-mask",
+    "frame": "head-front-synthetic-v1",
+    "mounts": {
+      "center-guide": [
+        0,
+        8
+      ],
+      "left-pin": [
+        -20,
+        3
+      ],
+      "right-pin": [
+        20,
+        3
+      ]
+    },
+    "revision": "r1",
+    "schema": "skin-demo-v1",
+    "unit": "synthetic-length"
+  }
+}

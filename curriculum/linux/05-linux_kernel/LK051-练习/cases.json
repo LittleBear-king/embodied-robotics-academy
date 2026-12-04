@@ -1,0 +1,10 @@
+{
+ "masked_progress":{"capacity":2,"steps":[[0,"mask",true],[1,"irq","e1","timer"],[2,"sync","i1","load","page"],
+        [2,"checkpoint"],[3,"mask",false],[5,"checkpoint"],[8,"worker"]]},
+ "same_sources":{"capacity":2,"steps":[[1,"irq","e1","serial"],[1,"irq","e2","serial"],[1,"irq","e3","serial"],
+        [2,"checkpoint"],[2,"worker"],[3,"checkpoint"],[5,"worker"]]},
+ "queued_vs_done":{"capacity":2,"steps":[[1,"irq","e1","sample"],[2,"checkpoint"]]},
+ "no_checkpoint":{"capacity":2,"steps":[[1,"mask",true],[2,"irq","e1","sample"],[3,"mask",false],[4,"worker"]]},
+ "sync_repeat_instruction":{"capacity":1,"steps":[[1,"sync","try1","pc7","synthetic_a"],
+        [3,"sync","try2","pc7","synthetic_b"],[3,"checkpoint"]]}
+}

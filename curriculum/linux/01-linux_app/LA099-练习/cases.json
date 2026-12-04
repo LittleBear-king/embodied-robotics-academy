@@ -1,0 +1,7 @@
+{
+ "contract":{"round":9,"artifact":"paper-r9","required":["identity","offline-replay"],"deferred":["target-run","recovery"]},
+ "evidence":[["proof-a",9,"paper-r9","identity"],["proof-b",9,"paper-r9","offline-replay"]],
+ "required":[["identity","proof-a"],["offline-replay","proof-b"]],
+ "open":[["target-run","paper-team-A","future-window","approved-target-evidence"],["recovery","paper-team-B","future-window","approved-recovery-evidence"]],
+ "modes":{"scoped-handoff":{},"swapped-evidence":{"required":[["identity","proof-b"],["offline-replay","proof-a"]]}}
+}

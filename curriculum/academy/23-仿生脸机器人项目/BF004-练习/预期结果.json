@@ -1,0 +1,89 @@
+{
+  "acceptance_only": {
+    "boundary": "axis",
+    "state": "unconfirmed",
+    "supported": [
+      "intent",
+      "admission",
+      "delivery"
+    ]
+  },
+  "ambiguous_duplicate": {
+    "boundary": "surface",
+    "state": "unconfirmed",
+    "supported": [
+      "intent",
+      "admission",
+      "delivery",
+      "axis"
+    ]
+  },
+  "denied": {
+    "boundary": "admission",
+    "state": "rejected",
+    "supported": [
+      "intent"
+    ]
+  },
+  "echo": {
+    "boundary": "surface",
+    "state": "unconfirmed",
+    "supported": [
+      "intent",
+      "admission",
+      "delivery",
+      "axis"
+    ]
+  },
+  "full": {
+    "boundary": null,
+    "state": "completed_in_fixture",
+    "supported": [
+      "intent",
+      "admission",
+      "delivery",
+      "axis",
+      "surface"
+    ]
+  },
+  "late": {
+    "boundary": "surface",
+    "state": "unconfirmed",
+    "supported": [
+      "intent",
+      "admission",
+      "delivery",
+      "axis"
+    ]
+  },
+  "same_time": {
+    "boundary": "surface",
+    "state": "unconfirmed",
+    "supported": [
+      "intent",
+      "admission",
+      "delivery",
+      "axis"
+    ]
+  },
+  "stale_generation": {
+    "boundary": "surface",
+    "state": "unconfirmed",
+    "supported": [
+      "intent",
+      "admission",
+      "delivery",
+      "axis"
+    ]
+  },
+  "surface_miss": {
+    "boundary": "surface",
+    "state": "contradicted",
+    "supported": [
+      "intent",
+      "admission",
+      "delivery",
+      "axis"
+    ]
+  }
+}

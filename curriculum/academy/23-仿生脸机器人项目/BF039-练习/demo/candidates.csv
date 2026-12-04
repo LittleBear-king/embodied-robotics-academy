@@ -1,0 +1,11 @@
+case,drive,axis,mount,skin,view,drive_attested,skin_attested
+no-change,drive-I,axis-X,mount-A,skin-A,view-A,1,1
+skin-swap,drive-I,axis-X,mount-A,skin-B,view-A,1,1
+skin-same-name-unattested,drive-I,axis-X,mount-A,skin-A,view-A,1,0
+drive-replaced,drive-II,axis-X,mount-A,skin-A,view-A,1,1
+mount-shift,drive-I,axis-X,mount-B,skin-A,view-A,1,1
+camera-shift,drive-I,axis-X,mount-A,skin-A,view-B,1,1
+identity-missing,,axis-X,mount-A,skin-B,view-A,0,1
+axis-swap,drive-I,axis-Y,mount-A,skin-A,view-A,1,1
+identity-unattested,drive-I,axis-X,mount-A,skin-A,view-A,0,1
+both-swap,drive-II,axis-X,mount-A,skin-B,view-A,1,1

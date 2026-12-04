@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="380" viewBox="0 0 680 380">
+<rect width="680" height="380" fill="white"/>
+<text x="25" y="29">view-shift</text>
+<circle cx="45" cy="130" r="4" fill="none" stroke="#485667"/>
+<line x1="45" y1="130" x2="53" y2="126" stroke="#0d578b"/>
+<circle cx="53" cy="126" r="2.5" fill="#0d578b"/>
+<circle cx="205" cy="130" r="4" fill="none" stroke="#485667"/>
+<line x1="205" y1="130" x2="213" y2="126" stroke="#0d578b"/>
+<circle cx="213" cy="126" r="2.5" fill="#0d578b"/>
+<circle cx="71" cy="80" r="4" fill="none" stroke="#485667"/>
+<line x1="71" y1="80" x2="79" y2="76" stroke="#ae4b15"/>
+<circle cx="79" cy="76" r="2.5" fill="#ae4b15"/>
+<circle cx="179" cy="80" r="4" fill="none" stroke="#485667"/>
+<line x1="179" y1="80" x2="187" y2="76" stroke="#ae4b15"/>
+<circle cx="187" cy="76" r="2.5" fill="#ae4b15"/>
+<circle cx="55" cy="70" r="4" fill="none" stroke="#485667"/>
+<line x1="55" y1="70" x2="63" y2="66" stroke="#ae4b15"/>
+<circle cx="63" cy="66" r="2.5" fill="#ae4b15"/>
+<circle cx="195" cy="70" r="4" fill="none" stroke="#485667"/>
+<line x1="195" y1="70" x2="203" y2="66" stroke="#ae4b15"/>
+<circle cx="203" cy="66" r="2.5" fill="#ae4b15"/>
+<text x="25" y="167" font-size="12">open: before; filled: after</text>
+<text x="250" y="29">surface-drift</text>
+<circle cx="270" cy="130" r="4" fill="none" stroke="#485667"/>
+<line x1="270" y1="130" x2="270" y2="130" stroke="#0d578b"/>
+<circle cx="270" cy="130" r="2.5" fill="#0d578b"/>
+<circle cx="430" cy="130" r="4" fill="none" stroke="#485667"/>
+<line x1="430" y1="130" x2="430" y2="130" stroke="#0d578b"/>
+<circle cx="430" cy="130" r="2.5" fill="#0d578b"/>
+<circle cx="296" cy="80" r="4" fill="none" stroke="#485667"/>
+<line x1="296" y1="80" x2="304" y2="80" stroke="#ae4b15"/>
+<circle cx="304" cy="80" r="2.5" fill="#ae4b15"/>
+<circle cx="404" cy="80" r="4" fill="none" stroke="#485667"/>
+<line x1="404" y1="80" x2="412" y2="80" stroke="#ae4b15"/>
+<circle cx="412" cy="80" r="2.5" fill="#ae4b15"/>
+<circle cx="280" cy="70" r="4" fill="none" stroke="#485667"/>
+<line x1="280" y1="70" x2="288" y2="70" stroke="#ae4b15"/>
+<circle cx="288" cy="70" r="2.5" fill="#ae4b15"/>
+<circle cx="420" cy="70" r="4" fill="none" stroke="#485667"/>
+<line x1="420" y1="70" x2="428" y2="70" stroke="#ae4b15"/>
+<circle cx="428" cy="70" r="2.5" fill="#ae4b15"/>
+<text x="250" y="167" font-size="12">open: before; filled: after</text>
+<text x="475" y="29">left-lift</text>
+<circle cx="495" cy="130" r="4" fill="none" stroke="#485667"/>
+<line x1="495" y1="130" x2="495" y2="130" stroke="#0d578b"/>
+<circle cx="495" cy="130" r="2.5" fill="#0d578b"/>
+<circle cx="655" cy="130" r="4" fill="none" stroke="#485667"/>
+<line x1="655" y1="130" x2="655" y2="130" stroke="#0d578b"/>
+<circle cx="655" cy="130" r="2.5" fill="#0d578b"/>
+<circle cx="521" cy="80" r="4" fill="none" stroke="#485667"/>
+<line x1="521" y1="80" x2="521" y2="80" stroke="#ae4b15"/>
+<circle cx="521" cy="80" r="2.5" fill="#ae4b15"/>
+<circle cx="629" cy="80" r="4" fill="none" stroke="#485667"/>
+<line x1="629" y1="80" x2="629" y2="80" stroke="#ae4b15"/>
+<circle cx="629" cy="80" r="2.5" fill="#ae4b15"/>
+<circle cx="505" cy="70" r="4" fill="none" stroke="#485667"/>
+<line x1="505" y1="70" x2="505" y2="62" stroke="#ae4b15"/>
+<circle cx="505" cy="62" r="2.5" fill="#ae4b15"/>
+<circle cx="645" cy="70" r="4" fill="none" stroke="#485667"/>
+<line x1="645" y1="70" x2="645" y2="70" stroke="#ae4b15"/>
+<circle cx="645" cy="70" r="2.5" fill="#ae4b15"/>
+<text x="475" y="167" font-size="12">open: before; filled: after</text>
+<text x="25" y="214">combined</text>
+<circle cx="45" cy="315" r="4" fill="none" stroke="#485667"/>
+<line x1="45" y1="315" x2="45" y2="315" stroke="#0d578b"/>
+<circle cx="45" cy="315" r="2.5" fill="#0d578b"/>
+<circle cx="205" cy="315" r="4" fill="none" stroke="#485667"/>
+<line x1="205" y1="315" x2="205" y2="315" stroke="#0d578b"/>
+<circle cx="205" cy="315" r="2.5" fill="#0d578b"/>
+<circle cx="71" cy="265" r="4" fill="none" stroke="#485667"/>
+<line x1="71" y1="265" x2="79" y2="265" stroke="#ae4b15"/>
+<circle cx="79" cy="265" r="2.5" fill="#ae4b15"/>
+<circle cx="179" cy="265" r="4" fill="none" stroke="#485667"/>
+<line x1="179" y1="265" x2="187" y2="265" stroke="#ae4b15"/>
+<circle cx="187" cy="265" r="2.5" fill="#ae4b15"/>
+<circle cx="55" cy="255" r="4" fill="none" stroke="#485667"/>
+<line x1="55" y1="255" x2="63" y2="247" stroke="#ae4b15"/>
+<circle cx="63" cy="247" r="2.5" fill="#ae4b15"/>
+<circle cx="195" cy="255" r="4" fill="none" stroke="#485667"/>
+<line x1="195" y1="255" x2="203" y2="255" stroke="#ae4b15"/>
+<circle cx="203" cy="255" r="2.5" fill="#ae4b15"/>
+<text x="25" y="352" font-size="12">open: before; filled: after</text>
+<text x="250" y="214">missing-edge</text>
+<circle cx="270" cy="315" r="4" fill="none" stroke="#485667"/>
+<line x1="270" y1="315" x2="270" y2="315" stroke="#0d578b"/>
+<circle cx="270" cy="315" r="2.5" fill="#0d578b"/>
+<circle cx="430" cy="315" r="4" fill="none" stroke="#485667"/>
+<line x1="430" y1="315" x2="430" y2="315" stroke="#0d578b"/>
+<circle cx="430" cy="315" r="2.5" fill="#0d578b"/>
+<circle cx="296" cy="265" r="4" fill="none" stroke="#485667"/>
+<line x1="296" y1="265" x2="296" y2="265" stroke="#ae4b15"/>
+<circle cx="296" cy="265" r="2.5" fill="#ae4b15"/>
+<circle cx="404" cy="265" r="4" fill="none" stroke="#485667"/>
+<line x1="404" y1="265" x2="404" y2="265" stroke="#ae4b15"/>
+<circle cx="404" cy="265" r="2.5" fill="#ae4b15"/>
+<circle cx="280" cy="255" r="4" fill="none" stroke="#485667"/>
+<text x="276" y="275" fill="#ad281a">?</text>
+<circle cx="420" cy="255" r="4" fill="none" stroke="#485667"/>
+<line x1="420" y1="255" x2="420" y2="255" stroke="#ae4b15"/>
+<circle cx="420" cy="255" r="2.5" fill="#ae4b15"/>
+<text x="250" y="352" font-size="12">open: before; filled: after</text>
+<text x="475" y="214">divergent-reference</text>
+<circle cx="495" cy="315" r="4" fill="none" stroke="#485667"/>
+<line x1="495" y1="315" x2="495" y2="315" stroke="#0d578b"/>
+<circle cx="495" cy="315" r="2.5" fill="#0d578b"/>
+<circle cx="655" cy="315" r="4" fill="none" stroke="#485667"/>
+<line x1="655" y1="315" x2="657" y2="315" stroke="#0d578b"/>
+<circle cx="657" cy="315" r="2.5" fill="#0d578b"/>
+<circle cx="521" cy="265" r="4" fill="none" stroke="#485667"/>
+<line x1="521" y1="265" x2="521" y2="265" stroke="#ae4b15"/>
+<circle cx="521" cy="265" r="2.5" fill="#ae4b15"/>
+<circle cx="629" cy="265" r="4" fill="none" stroke="#485667"/>
+<line x1="629" y1="265" x2="629" y2="265" stroke="#ae4b15"/>
+<circle cx="629" cy="265" r="2.5" fill="#ae4b15"/>
+<circle cx="505" cy="255" r="4" fill="none" stroke="#485667"/>
+<line x1="505" y1="255" x2="505" y2="255" stroke="#ae4b15"/>
+<circle cx="505" cy="255" r="2.5" fill="#ae4b15"/>
+<circle cx="645" cy="255" r="4" fill="none" stroke="#485667"/>
+<line x1="645" y1="255" x2="645" y2="255" stroke="#ae4b15"/>
+<circle cx="645" cy="255" r="2.5" fill="#ae4b15"/>
+<text x="475" y="352" font-size="12">open: before; filled: after</text>
+</svg>

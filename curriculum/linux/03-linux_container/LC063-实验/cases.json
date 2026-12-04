@@ -1,0 +1,23 @@
+{
+ "tables":{
+  "hall":[["192.0.2.9/32","local",""],["192.0.2.0/24","edge","broad"],
+          ["192.0.2.0/26","edge","near"],["0.0.0.0/0","edge","default"]],
+  "lab":[["192.0.2.70/32","local",""],["192.0.2.9/32","edge","other-side"],
+         ["198.51.100.0/24","edge","lab-only"]],
+  "empty":[]
+ },
+ "cases":[
+  {"name":"hall-local","scope":"hall","dst":"192.0.2.9","expect":["local","192.0.2.9/32",null]},
+  {"name":"lab-same-dst","scope":"lab","dst":"192.0.2.9","expect":["edge","192.0.2.9/32","other-side"]},
+  {"name":"hall-other-local","scope":"hall","dst":"192.0.2.70","expect":["edge","192.0.2.0/24","broad"]},
+  {"name":"lab-local","scope":"lab","dst":"192.0.2.70","expect":["local","192.0.2.70/32",null]},
+  {"name":"last-in-26","scope":"hall","dst":"192.0.2.63","expect":["edge","192.0.2.0/26","near"]},
+  {"name":"first-out-26","scope":"hall","dst":"192.0.2.64","expect":["edge","192.0.2.0/24","broad"]},
+  {"name":"default-is-scoped","scope":"hall","dst":"203.0.113.4","expect":["edge","0.0.0.0/0","default"]},
+  {"name":"no-fallback-across-scope","scope":"lab","dst":"203.0.113.4","expect":["no-route",null,null]},
+  {"name":"known-empty","scope":"empty","dst":"192.0.2.9","expect":["no-route",null,null]},
+  {"name":"unknown","scope":"missing","dst":"192.0.2.9","expect":["unknown-scope",null,null]},
+  {"name":"conflict","scope":"hall","dst":"192.0.2.10","add":{"hall":[["192.0.2.0/26","edge","second"]]},"expect":["ambiguous",null,null]},
+  {"name":"local-before-edge","scope":"hall","dst":"192.0.2.9","add":{"hall":[["192.0.2.9/32","edge","not-used"]]},"expect":["local","192.0.2.9/32",null]}
+ ]
+}

@@ -1,0 +1,1401 @@
+{
+  "raw": {
+    "bad_axis": {
+      "bar": [
+        4,
+        0
+      ],
+      "hinge_axis": [
+        1,
+        0,
+        0
+      ],
+      "joint_role": "passive",
+      "left_arm": 2,
+      "lower_left": [
+        0,
+        0
+      ],
+      "lower_right": [
+        4,
+        0
+      ],
+      "right_arm": 2,
+      "rows": [
+        {
+          "left": [
+            "1",
+            "0"
+          ],
+          "pose": 0,
+          "right": [
+            "1",
+            "0"
+          ],
+          "right_pose": 0
+        },
+        {
+          "left": [
+            "4/5",
+            "3/5"
+          ],
+          "pose": 1,
+          "right": [
+            "4/5",
+            "3/5"
+          ],
+          "right_pose": 1
+        },
+        {
+          "left": [
+            "3/5",
+            "4/5"
+          ],
+          "pose": 2,
+          "right": [
+            "3/5",
+            "4/5"
+          ],
+          "right_pose": 2
+        },
+        {
+          "left": [
+            "0",
+            "1"
+          ],
+          "pose": 3,
+          "right": [
+            "0",
+            "1"
+          ],
+          "right_pose": 3
+        },
+        {
+          "left": [
+            "4/5",
+            "-3/5"
+          ],
+          "pose": 4,
+          "right": [
+            "4/5",
+            "-3/5"
+          ],
+          "right_pose": 4
+        }
+      ],
+      "scope": "plane-r1"
+    },
+    "bad_unit_vector": {
+      "bar": [
+        4,
+        0
+      ],
+      "hinge_axis": [
+        0,
+        0,
+        1
+      ],
+      "joint_role": "passive",
+      "left_arm": 2,
+      "lower_left": [
+        0,
+        0
+      ],
+      "lower_right": [
+        4,
+        0
+      ],
+      "right_arm": 2,
+      "rows": [
+        {
+          "left": [
+            "1",
+            "0"
+          ],
+          "pose": 0,
+          "right": [
+            "1",
+            "0"
+          ],
+          "right_pose": 0
+        },
+        {
+          "left": [
+            "4/5",
+            "3/5"
+          ],
+          "pose": 1,
+          "right": [
+            "4/5",
+            "3/5"
+          ],
+          "right_pose": 1
+        },
+        {
+          "left": [
+            "3/5",
+            "4/5"
+          ],
+          "pose": 2,
+          "right": [
+            "3/5",
+            "4/5"
+          ],
+          "right_pose": 2
+        },
+        {
+          "left": [
+            "0",
+            "1"
+          ],
+          "pose": 3,
+          "right": [
+            "0",
+            "1"
+          ],
+          "right_pose": 3
+        },
+        {
+          "left": [
+            "4/5",
+            "-3/5"
+          ],
+          "pose": 4,
+          "right": [
+            "1",
+            "1"
+          ],
+          "right_pose": 4
+        }
+      ],
+      "scope": "plane-r1"
+    },
+    "closed": {
+      "bar": [
+        4,
+        0
+      ],
+      "hinge_axis": [
+        0,
+        0,
+        1
+      ],
+      "joint_role": "passive",
+      "left_arm": 2,
+      "lower_left": [
+        0,
+        0
+      ],
+      "lower_right": [
+        4,
+        0
+      ],
+      "right_arm": 2,
+      "rows": [
+        {
+          "left": [
+            "1",
+            "0"
+          ],
+          "pose": 0,
+          "right": [
+            "1",
+            "0"
+          ],
+          "right_pose": 0
+        },
+        {
+          "left": [
+            "4/5",
+            "3/5"
+          ],
+          "pose": 1,
+          "right": [
+            "4/5",
+            "3/5"
+          ],
+          "right_pose": 1
+        },
+        {
+          "left": [
+            "3/5",
+            "4/5"
+          ],
+          "pose": 2,
+          "right": [
+            "3/5",
+            "4/5"
+          ],
+          "right_pose": 2
+        },
+        {
+          "left": [
+            "0",
+            "1"
+          ],
+          "pose": 3,
+          "right": [
+            "0",
+            "1"
+          ],
+          "right_pose": 3
+        },
+        {
+          "left": [
+            "4/5",
+            "-3/5"
+          ],
+          "pose": 4,
+          "right": [
+            "4/5",
+            "-3/5"
+          ],
+          "right_pose": 4
+        }
+      ],
+      "scope": "plane-r1"
+    },
+    "commanded_passive": {
+      "bar": [
+        4,
+        0
+      ],
+      "hinge_axis": [
+        0,
+        0,
+        1
+      ],
+      "joint_role": "commanded",
+      "left_arm": 2,
+      "lower_left": [
+        0,
+        0
+      ],
+      "lower_right": [
+        4,
+        0
+      ],
+      "right_arm": 2,
+      "rows": [
+        {
+          "left": [
+            "1",
+            "0"
+          ],
+          "pose": 0,
+          "right": [
+            "1",
+            "0"
+          ],
+          "right_pose": 0
+        },
+        {
+          "left": [
+            "4/5",
+            "3/5"
+          ],
+          "pose": 1,
+          "right": [
+            "4/5",
+            "3/5"
+          ],
+          "right_pose": 1
+        },
+        {
+          "left": [
+            "3/5",
+            "4/5"
+          ],
+          "pose": 2,
+          "right": [
+            "3/5",
+            "4/5"
+          ],
+          "right_pose": 2
+        },
+        {
+          "left": [
+            "0",
+            "1"
+          ],
+          "pose": 3,
+          "right": [
+            "0",
+            "1"
+          ],
+          "right_pose": 3
+        },
+        {
+          "left": [
+            "4/5",
+            "-3/5"
+          ],
+          "pose": 4,
+          "right": [
+            "4/5",
+            "-3/5"
+          ],
+          "right_pose": 4
+        }
+      ],
+      "scope": "plane-r1"
+    },
+    "frozen": {
+      "bar": [
+        4,
+        0
+      ],
+      "hinge_axis": [
+        0,
+        0,
+        1
+      ],
+      "joint_role": "passive",
+      "left_arm": 2,
+      "lower_left": [
+        0,
+        0
+      ],
+      "lower_right": [
+        4,
+        0
+      ],
+      "right_arm": 2,
+      "rows": [
+        {
+          "left": [
+            "1",
+            "0"
+          ],
+          "pose": 0,
+          "right": [
+            "1",
+            "0"
+          ],
+          "right_pose": 0
+        },
+        {
+          "left": [
+            "4/5",
+            "3/5"
+          ],
+          "pose": 1,
+          "right": [
+            "1",
+            "0"
+          ],
+          "right_pose": 1
+        },
+        {
+          "left": [
+            "3/5",
+            "4/5"
+          ],
+          "pose": 2,
+          "right": [
+            "1",
+            "0"
+          ],
+          "right_pose": 2
+        },
+        {
+          "left": [
+            "0",
+            "1"
+          ],
+          "pose": 3,
+          "right": [
+            "1",
+            "0"
+          ],
+          "right_pose": 3
+        },
+        {
+          "left": [
+            "4/5",
+            "-3/5"
+          ],
+          "pose": 4,
+          "right": [
+            "1",
+            "0"
+          ],
+          "right_pose": 4
+        }
+      ],
+      "scope": "plane-r1"
+    },
+    "lag": {
+      "bar": [
+        4,
+        0
+      ],
+      "hinge_axis": [
+        0,
+        0,
+        1
+      ],
+      "joint_role": "passive",
+      "left_arm": 2,
+      "lower_left": [
+        0,
+        0
+      ],
+      "lower_right": [
+        4,
+        0
+      ],
+      "right_arm": 2,
+      "rows": [
+        {
+          "left": [
+            "1",
+            "0"
+          ],
+          "pose": 0,
+          "right": [
+            "1",
+            "0"
+          ],
+          "right_pose": 0
+        },
+        {
+          "left": [
+            "4/5",
+            "3/5"
+          ],
+          "pose": 1,
+          "right": [
+            "1",
+            "0"
+          ],
+          "right_pose": 1
+        },
+        {
+          "left": [
+            "3/5",
+            "4/5"
+          ],
+          "pose": 2,
+          "right": [
+            "4/5",
+            "3/5"
+          ],
+          "right_pose": 2
+        },
+        {
+          "left": [
+            "0",
+            "1"
+          ],
+          "pose": 3,
+          "right": [
+            "3/5",
+            "4/5"
+          ],
+          "right_pose": 3
+        },
+        {
+          "left": [
+            "4/5",
+            "-3/5"
+          ],
+          "pose": 4,
+          "right": [
+            "0",
+            "1"
+          ],
+          "right_pose": 4
+        }
+      ],
+      "scope": "plane-r1"
+    },
+    "missing_pose": {
+      "bar": [
+        4,
+        0
+      ],
+      "hinge_axis": [
+        0,
+        0,
+        1
+      ],
+      "joint_role": "passive",
+      "left_arm": 2,
+      "lower_left": [
+        0,
+        0
+      ],
+      "lower_right": [
+        4,
+        0
+      ],
+      "right_arm": 2,
+      "rows": [
+        {
+          "left": [
+            "1",
+            "0"
+          ],
+          "pose": 0,
+          "right": [
+            "1",
+            "0"
+          ],
+          "right_pose": 0
+        },
+        {
+          "left": [
+            "4/5",
+            "3/5"
+          ],
+          "pose": 1,
+          "right": [
+            "4/5",
+            "3/5"
+          ],
+          "right_pose": 1
+        },
+        {
+          "left": [
+            "3/5",
+            "4/5"
+          ],
+          "pose": 2,
+          "right": [
+            "3/5",
+            "4/5"
+          ],
+          "right_pose": 2
+        },
+        {
+          "left": [
+            "0",
+            "1"
+          ],
+          "pose": 3,
+          "right": null,
+          "right_pose": 3
+        },
+        {
+          "left": [
+            "4/5",
+            "-3/5"
+          ],
+          "pose": 4,
+          "right": [
+            "4/5",
+            "-3/5"
+          ],
+          "right_pose": 4
+        }
+      ],
+      "scope": "plane-r1"
+    },
+    "offset": {
+      "bar": [
+        4,
+        0
+      ],
+      "hinge_axis": [
+        0,
+        0,
+        1
+      ],
+      "joint_role": "passive",
+      "left_arm": 2,
+      "lower_left": [
+        0,
+        0
+      ],
+      "lower_right": [
+        5,
+        0
+      ],
+      "right_arm": 2,
+      "rows": [
+        {
+          "left": [
+            "1",
+            "0"
+          ],
+          "pose": 0,
+          "right": [
+            "1",
+            "0"
+          ],
+          "right_pose": 0
+        },
+        {
+          "left": [
+            "4/5",
+            "3/5"
+          ],
+          "pose": 1,
+          "right": [
+            "4/5",
+            "3/5"
+          ],
+          "right_pose": 1
+        },
+        {
+          "left": [
+            "3/5",
+            "4/5"
+          ],
+          "pose": 2,
+          "right": [
+            "3/5",
+            "4/5"
+          ],
+          "right_pose": 2
+        },
+        {
+          "left": [
+            "0",
+            "1"
+          ],
+          "pose": 3,
+          "right": [
+            "0",
+            "1"
+          ],
+          "right_pose": 3
+        },
+        {
+          "left": [
+            "4/5",
+            "-3/5"
+          ],
+          "pose": 4,
+          "right": [
+            "4/5",
+            "-3/5"
+          ],
+          "right_pose": 4
+        }
+      ],
+      "scope": "plane-r1"
+    },
+    "within_bound": {
+      "bar": [
+        4,
+        0
+      ],
+      "hinge_axis": [
+        0,
+        0,
+        1
+      ],
+      "joint_role": "passive",
+      "left_arm": 2,
+      "lower_left": [
+        0,
+        0
+      ],
+      "lower_right": [
+        "17/4",
+        0
+      ],
+      "right_arm": 2,
+      "rows": [
+        {
+          "left": [
+            "1",
+            "0"
+          ],
+          "pose": 0,
+          "right": [
+            "1",
+            "0"
+          ],
+          "right_pose": 0
+        },
+        {
+          "left": [
+            "4/5",
+            "3/5"
+          ],
+          "pose": 1,
+          "right": [
+            "4/5",
+            "3/5"
+          ],
+          "right_pose": 1
+        },
+        {
+          "left": [
+            "3/5",
+            "4/5"
+          ],
+          "pose": 2,
+          "right": [
+            "3/5",
+            "4/5"
+          ],
+          "right_pose": 2
+        },
+        {
+          "left": [
+            "0",
+            "1"
+          ],
+          "pose": 3,
+          "right": [
+            "0",
+            "1"
+          ],
+          "right_pose": 3
+        },
+        {
+          "left": [
+            "4/5",
+            "-3/5"
+          ],
+          "pose": 4,
+          "right": [
+            "4/5",
+            "-3/5"
+          ],
+          "right_pose": 4
+        }
+      ],
+      "scope": "plane-r1"
+    },
+    "wrong_epoch": {
+      "bar": [
+        4,
+        0
+      ],
+      "hinge_axis": [
+        0,
+        0,
+        1
+      ],
+      "joint_role": "passive",
+      "left_arm": 2,
+      "lower_left": [
+        0,
+        0
+      ],
+      "lower_right": [
+        4,
+        0
+      ],
+      "right_arm": 2,
+      "rows": [
+        {
+          "left": [
+            "1",
+            "0"
+          ],
+          "pose": 0,
+          "right": [
+            "1",
+            "0"
+          ],
+          "right_pose": 0
+        },
+        {
+          "left": [
+            "4/5",
+            "3/5"
+          ],
+          "pose": 1,
+          "right": [
+            "4/5",
+            "3/5"
+          ],
+          "right_pose": 1
+        },
+        {
+          "left": [
+            "3/5",
+            "4/5"
+          ],
+          "pose": 2,
+          "right": [
+            "4/5",
+            "3/5"
+          ],
+          "right_pose": 1
+        },
+        {
+          "left": [
+            "0",
+            "1"
+          ],
+          "pose": 3,
+          "right": [
+            "0",
+            "1"
+          ],
+          "right_pose": 3
+        },
+        {
+          "left": [
+            "4/5",
+            "-3/5"
+          ],
+          "pose": 4,
+          "right": [
+            "4/5",
+            "-3/5"
+          ],
+          "right_pose": 4
+        }
+      ],
+      "scope": "plane-r1"
+    },
+    "wrong_scope": {
+      "bar": [
+        4,
+        0
+      ],
+      "hinge_axis": [
+        0,
+        0,
+        1
+      ],
+      "joint_role": "passive",
+      "left_arm": 2,
+      "lower_left": [
+        0,
+        0
+      ],
+      "lower_right": [
+        4,
+        0
+      ],
+      "right_arm": 2,
+      "rows": [
+        {
+          "left": [
+            "1",
+            "0"
+          ],
+          "pose": 0,
+          "right": [
+            "1",
+            "0"
+          ],
+          "right_pose": 0
+        },
+        {
+          "left": [
+            "4/5",
+            "3/5"
+          ],
+          "pose": 1,
+          "right": [
+            "4/5",
+            "3/5"
+          ],
+          "right_pose": 1
+        },
+        {
+          "left": [
+            "3/5",
+            "4/5"
+          ],
+          "pose": 2,
+          "right": [
+            "3/5",
+            "4/5"
+          ],
+          "right_pose": 2
+        },
+        {
+          "left": [
+            "0",
+            "1"
+          ],
+          "pose": 3,
+          "right": [
+            "0",
+            "1"
+          ],
+          "right_pose": 3
+        },
+        {
+          "left": [
+            "4/5",
+            "-3/5"
+          ],
+          "pose": 4,
+          "right": [
+            "4/5",
+            "-3/5"
+          ],
+          "right_pose": 4
+        }
+      ],
+      "scope": "other"
+    }
+  },
+  "result": {
+    "bad_axis": [
+      {
+        "norm_squared": null,
+        "reason": "structure",
+        "residual": null,
+        "status": "unknown"
+      },
+      {
+        "norm_squared": null,
+        "reason": "structure",
+        "residual": null,
+        "status": "unknown"
+      },
+      {
+        "norm_squared": null,
+        "reason": "structure",
+        "residual": null,
+        "status": "unknown"
+      },
+      {
+        "norm_squared": null,
+        "reason": "structure",
+        "residual": null,
+        "status": "unknown"
+      },
+      {
+        "norm_squared": null,
+        "reason": "structure",
+        "residual": null,
+        "status": "unknown"
+      }
+    ],
+    "bad_unit_vector": [
+      {
+        "norm_squared": "0",
+        "reason": null,
+        "residual": [
+          "0",
+          "0"
+        ],
+        "status": "in-bound"
+      },
+      {
+        "norm_squared": "0",
+        "reason": null,
+        "residual": [
+          "0",
+          "0"
+        ],
+        "status": "in-bound"
+      },
+      {
+        "norm_squared": "0",
+        "reason": null,
+        "residual": [
+          "0",
+          "0"
+        ],
+        "status": "in-bound"
+      },
+      {
+        "norm_squared": "0",
+        "reason": null,
+        "residual": [
+          "0",
+          "0"
+        ],
+        "status": "in-bound"
+      },
+      {
+        "norm_squared": null,
+        "reason": "unit-direction",
+        "residual": null,
+        "status": "unknown"
+      }
+    ],
+    "closed": [
+      {
+        "norm_squared": "0",
+        "reason": null,
+        "residual": [
+          "0",
+          "0"
+        ],
+        "status": "in-bound"
+      },
+      {
+        "norm_squared": "0",
+        "reason": null,
+        "residual": [
+          "0",
+          "0"
+        ],
+        "status": "in-bound"
+      },
+      {
+        "norm_squared": "0",
+        "reason": null,
+        "residual": [
+          "0",
+          "0"
+        ],
+        "status": "in-bound"
+      },
+      {
+        "norm_squared": "0",
+        "reason": null,
+        "residual": [
+          "0",
+          "0"
+        ],
+        "status": "in-bound"
+      },
+      {
+        "norm_squared": "0",
+        "reason": null,
+        "residual": [
+          "0",
+          "0"
+        ],
+        "status": "in-bound"
+      }
+    ],
+    "commanded_passive": [
+      {
+        "norm_squared": null,
+        "reason": "structure",
+        "residual": null,
+        "status": "unknown"
+      },
+      {
+        "norm_squared": null,
+        "reason": "structure",
+        "residual": null,
+        "status": "unknown"
+      },
+      {
+        "norm_squared": null,
+        "reason": "structure",
+        "residual": null,
+        "status": "unknown"
+      },
+      {
+        "norm_squared": null,
+        "reason": "structure",
+        "residual": null,
+        "status": "unknown"
+      },
+      {
+        "norm_squared": null,
+        "reason": "structure",
+        "residual": null,
+        "status": "unknown"
+      }
+    ],
+    "frozen": [
+      {
+        "norm_squared": "0",
+        "reason": null,
+        "residual": [
+          "0",
+          "0"
+        ],
+        "status": "in-bound"
+      },
+      {
+        "norm_squared": "8/5",
+        "reason": null,
+        "residual": [
+          "-2/5",
+          "6/5"
+        ],
+        "status": "out-of-bound"
+      },
+      {
+        "norm_squared": "16/5",
+        "reason": null,
+        "residual": [
+          "-4/5",
+          "8/5"
+        ],
+        "status": "out-of-bound"
+      },
+      {
+        "norm_squared": "8",
+        "reason": null,
+        "residual": [
+          "-2",
+          "2"
+        ],
+        "status": "out-of-bound"
+      },
+      {
+        "norm_squared": "8/5",
+        "reason": null,
+        "residual": [
+          "-2/5",
+          "-6/5"
+        ],
+        "status": "out-of-bound"
+      }
+    ],
+    "lag": [
+      {
+        "norm_squared": "0",
+        "reason": null,
+        "residual": [
+          "0",
+          "0"
+        ],
+        "status": "in-bound"
+      },
+      {
+        "norm_squared": "8/5",
+        "reason": null,
+        "residual": [
+          "-2/5",
+          "6/5"
+        ],
+        "status": "out-of-bound"
+      },
+      {
+        "norm_squared": "8/25",
+        "reason": null,
+        "residual": [
+          "-2/5",
+          "2/5"
+        ],
+        "status": "out-of-bound"
+      },
+      {
+        "norm_squared": "8/5",
+        "reason": null,
+        "residual": [
+          "-6/5",
+          "2/5"
+        ],
+        "status": "out-of-bound"
+      },
+      {
+        "norm_squared": "64/5",
+        "reason": null,
+        "residual": [
+          "8/5",
+          "-16/5"
+        ],
+        "status": "out-of-bound"
+      }
+    ],
+    "missing_pose": [
+      {
+        "norm_squared": "0",
+        "reason": null,
+        "residual": [
+          "0",
+          "0"
+        ],
+        "status": "in-bound"
+      },
+      {
+        "norm_squared": "0",
+        "reason": null,
+        "residual": [
+          "0",
+          "0"
+        ],
+        "status": "in-bound"
+      },
+      {
+        "norm_squared": "0",
+        "reason": null,
+        "residual": [
+          "0",
+          "0"
+        ],
+        "status": "in-bound"
+      },
+      {
+        "norm_squared": null,
+        "reason": "pairing",
+        "residual": null,
+        "status": "unknown"
+      },
+      {
+        "norm_squared": "0",
+        "reason": null,
+        "residual": [
+          "0",
+          "0"
+        ],
+        "status": "in-bound"
+      }
+    ],
+    "offset": [
+      {
+        "norm_squared": "1",
+        "reason": null,
+        "residual": [
+          "-1",
+          "0"
+        ],
+        "status": "out-of-bound"
+      },
+      {
+        "norm_squared": "1",
+        "reason": null,
+        "residual": [
+          "-1",
+          "0"
+        ],
+        "status": "out-of-bound"
+      },
+      {
+        "norm_squared": "1",
+        "reason": null,
+        "residual": [
+          "-1",
+          "0"
+        ],
+        "status": "out-of-bound"
+      },
+      {
+        "norm_squared": "1",
+        "reason": null,
+        "residual": [
+          "-1",
+          "0"
+        ],
+        "status": "out-of-bound"
+      },
+      {
+        "norm_squared": "1",
+        "reason": null,
+        "residual": [
+          "-1",
+          "0"
+        ],
+        "status": "out-of-bound"
+      }
+    ],
+    "within_bound": [
+      {
+        "norm_squared": "1/16",
+        "reason": null,
+        "residual": [
+          "-1/4",
+          "0"
+        ],
+        "status": "in-bound"
+      },
+      {
+        "norm_squared": "1/16",
+        "reason": null,
+        "residual": [
+          "-1/4",
+          "0"
+        ],
+        "status": "in-bound"
+      },
+      {
+        "norm_squared": "1/16",
+        "reason": null,
+        "residual": [
+          "-1/4",
+          "0"
+        ],
+        "status": "in-bound"
+      },
+      {
+        "norm_squared": "1/16",
+        "reason": null,
+        "residual": [
+          "-1/4",
+          "0"
+        ],
+        "status": "in-bound"
+      },
+      {
+        "norm_squared": "1/16",
+        "reason": null,
+        "residual": [
+          "-1/4",
+          "0"
+        ],
+        "status": "in-bound"
+      }
+    ],
+    "wrong_epoch": [
+      {
+        "norm_squared": "0",
+        "reason": null,
+        "residual": [
+          "0",
+          "0"
+        ],
+        "status": "in-bound"
+      },
+      {
+        "norm_squared": "0",
+        "reason": null,
+        "residual": [
+          "0",
+          "0"
+        ],
+        "status": "in-bound"
+      },
+      {
+        "norm_squared": null,
+        "reason": "pairing",
+        "residual": null,
+        "status": "unknown"
+      },
+      {
+        "norm_squared": "0",
+        "reason": null,
+        "residual": [
+          "0",
+          "0"
+        ],
+        "status": "in-bound"
+      },
+      {
+        "norm_squared": "0",
+        "reason": null,
+        "residual": [
+          "0",
+          "0"
+        ],
+        "status": "in-bound"
+      }
+    ],
+    "wrong_scope": [
+      {
+        "norm_squared": null,
+        "reason": "structure",
+        "residual": null,
+        "status": "unknown"
+      },
+      {
+        "norm_squared": null,
+        "reason": "structure",
+        "residual": null,
+        "status": "unknown"
+      },
+      {
+        "norm_squared": null,
+        "reason": "structure",
+        "residual": null,
+        "status": "unknown"
+      },
+      {
+        "norm_squared": null,
+        "reason": "structure",
+        "residual": null,
+        "status": "unknown"
+      },
+      {
+        "norm_squared": null,
+        "reason": "structure",
+        "residual": null,
+        "status": "unknown"
+      }
+    ]
+  }
+}

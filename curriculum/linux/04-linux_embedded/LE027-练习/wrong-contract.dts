@@ -1,0 +1,7 @@
+/dts-v1/;
+/ {
+    meter {
+        compatible = "fiction,paper-meter";
+        fiction,samples = <5>;
+    };
+};

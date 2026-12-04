@@ -1,0 +1,54 @@
+[
+  {
+    "start": 1,
+    "end": 4,
+    "opening": 1,
+    "closing": 3,
+    "offered": 3,
+    "admitted": 2,
+    "rejected": 1,
+    "completed": 0,
+    "canceled": 0,
+    "arrival_per_tick": 1.0,
+    "completion_per_tick": 0.0
+  },
+  {
+    "start": 4,
+    "end": 7,
+    "opening": 3,
+    "closing": 2,
+    "offered": 1,
+    "admitted": 1,
+    "rejected": 0,
+    "completed": 2,
+    "canceled": 0,
+    "arrival_per_tick": 0.3333333333333333,
+    "completion_per_tick": 0.6666666666666666
+  },
+  {
+    "start": 7,
+    "end": 10,
+    "opening": 2,
+    "closing": 0,
+    "offered": 0,
+    "admitted": 0,
+    "rejected": 0,
+    "completed": 1,
+    "canceled": 1,
+    "arrival_per_tick": 0.0,
+    "completion_per_tick": 0.3333333333333333
+  },
+  {
+    "start": 10,
+    "end": 11,
+    "opening": 0,
+    "closing": 1,
+    "offered": 1,
+    "admitted": 1,
+    "rejected": 0,
+    "completed": 0,
+    "canceled": 0,
+    "arrival_per_tick": 1.0,
+    "completion_per_tick": 0.0
+  }
+]

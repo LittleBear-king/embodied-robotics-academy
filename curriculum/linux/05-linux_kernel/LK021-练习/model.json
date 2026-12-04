@@ -1,0 +1,25 @@
+{
+  "page_bytes": 16,
+  "limit": 64,
+  "snapshots": [
+    {"space": "paper-a", "epoch": "one", "pages": {"0": "yes", "1": "no", "3": "yes"}},
+    {"space": "paper-a", "epoch": "two", "pages": {"0": "no", "1": "yes"}},
+    {"space": "paper-b", "epoch": "one", "pages": {"0": "no", "2": "yes"}},
+    {"space": "paper-c", "epoch": "one", "pages": {}},
+    {"space": "paper-c", "epoch": "one", "pages": {"0": "yes"}}
+  ],
+  "samples": {
+    "one_page": ["paper-a", "one", 2, 3],
+    "ends_at_boundary": ["paper-a", "one", 14, 2],
+    "cross_boundary": ["paper-a", "one", 14, 3],
+    "unknown": ["paper-a", "one", 32, 1],
+    "different_space": ["paper-b", "one", 2, 3],
+    "different_epoch": ["paper-a", "two", 2, 3],
+    "missing_snapshot": ["paper-b", "two", 2, 3],
+    "conflicting_snapshot": ["paper-c", "one", 2, 3],
+    "empty": ["paper-a", "one", 16, 0],
+    "last_byte": ["paper-a", "one", 63, 1],
+    "overflow": ["paper-a", "one", 63, 2],
+    "negative": ["paper-a", "one", -1, 1]
+  }
+}

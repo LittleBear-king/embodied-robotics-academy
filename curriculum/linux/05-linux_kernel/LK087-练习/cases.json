@@ -1,0 +1,20 @@
+{
+ "environment":["纸面队列","架构纸","合同甲"],
+ "scope":["旧合约","新能力","反向声明"],
+ "old_build":"旧纸","new_build":"新纸",
+ "requests":{"最小":["普通",0],"边界外":["普通",25],"非整组":["普通",5],"新项":["延时",5]},
+ "old_contract":{"ids":["最小","边界外","非整组"],"optional":["注记"]},
+ "new_contract":{"ids":["新项"],"optional":["注记"]},
+ "baseline":{"environment":["纸面队列","架构纸","合同甲"],"scope":["旧合约","新能力","反向声明"],
+             "build":"旧纸","complete":true,"replies":{
+   "最小":{"result":"accepted","amount":0,"unit":"格","effect":"预约"},
+   "边界外":{"result":"invalid","amount":null,"unit":"格","effect":"未置"},
+   "非整组":{"result":"accepted","amount":8,"unit":"格","effect":"预约"},
+   "新项":{"result":"unsupported","amount":null,"unit":"格","effect":"未置"}}},
+ "candidate":{"environment":["纸面队列","架构纸","合同甲"],"scope":["旧合约","新能力","反向声明"],
+             "build":"新纸","complete":true,"replies":{
+   "最小":{"result":"accepted","amount":0,"unit":"格","effect":"预约","注记":"甲"},
+   "边界外":{"result":"invalid","amount":null,"unit":"格","effect":"未置"},
+   "非整组":{"result":"accepted","amount":8,"unit":"格","effect":"预约"},
+   "新项":{"result":"accepted","amount":8,"unit":"格","effect":"预约延时"}}}
+}

@@ -1,0 +1,17 @@
+case,state,cos,sin,registered_witness_error,left_relative_delta,right_relative_delta
+unchanged,paired,1,0,0;0,0;0,0;0
+translation,paired,1,0,0;0,0;0,0;0
+rotation,paired,3/5,4/5,0;0,0;0,0;0
+rigid-only,paired,3/5,4/5,0;0,0;0,0;0
+local-only,paired,1,0,0;0,2;-3,-1;1
+rigid-plus-local,paired,3/5,4/5,0;0,2;-3,-1;1
+left-missing,partial-mouth,3/5,4/5,0;0,unknown,-1;1
+nose-missing,missing-anchor,unknown,unknown,unknown,unknown,unknown
+witness-missing,missing-witness,unknown,unknown,unknown,unknown,unknown
+scaled,anchor-length,unknown,unknown,unknown,unknown,unknown
+mirror,witness-conflict,3/5,-4/5,-8;0,unknown,unknown
+nose-wrong-role,witness-conflict,-3/5,-4/5,-8;3,unknown,unknown
+drifting-witness,witness-conflict,3/5,4/5,3/5;-4/5,unknown,unknown
+wrong-reference,incompatible,unknown,unknown,unknown,unknown,unknown
+wrong-pair-phase,incompatible,unknown,unknown,unknown,unknown,unknown
+common-reference-drift,paired,1,0,0;0,-1;0,-1;0

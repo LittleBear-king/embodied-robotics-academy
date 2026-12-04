@@ -1,0 +1,3310 @@
+{
+  "cards": {
+    "broken_root": {
+      "status": "root_contract"
+    },
+    "duplicate": {
+      "status": "duplicate_part"
+    },
+    "duplicate_asset": {
+      "status": "duplicate_asset"
+    },
+    "extra_root": {
+      "status": "root_contract"
+    },
+    "extra_visual": {
+      "assets": {
+        "decal": [
+          "base",
+          "visual",
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            3,
+            1
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "fake_loop_edge": {
+      "status": "unknown_edge"
+    },
+    "loop": {
+      "status": "cycle_or_detached"
+    },
+    "missing_owner": {
+      "status": "asset_contract"
+    },
+    "normal": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            3,
+            1
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "orphan": {
+      "status": "missing_parent"
+    },
+    "reverse_input": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            3,
+            1
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    }
+  },
+  "grid": {
+    "-1,-1,-1": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            -1,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            -1,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            2,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            -1,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            -1,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "-1,-1,0": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            -1,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            -1,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            2,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            -1,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            -1,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "-1,-1,2": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            4
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            -1,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            -1,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            2,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            -1,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            -1,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "-1,0,-1": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            -1,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            3,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            -1,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "-1,0,0": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            -1,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            3,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            -1,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "-1,0,2": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            4
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            -1,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            3,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            -1,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "-1,2,-1": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            2,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            -1,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            5,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            -1,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "-1,2,0": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            2,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            -1,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            5,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            -1,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "-1,2,2": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            4
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            2,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            -1,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            5,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            -1,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "0,-1,-1": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            -1,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            2,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            -1,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "0,-1,0": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            -1,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            2,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            -1,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "0,-1,2": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            4
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            -1,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            2,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            -1,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "0,0,-1": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            3,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "0,0,0": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            3,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "0,0,2": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            4
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            3,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "0,2,-1": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            2,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            5,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "0,2,0": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            2,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            5,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "0,2,2": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            4
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            2,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            5,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "2,-1,-1": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            -1,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            2,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            2,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            -1,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "2,-1,0": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            -1,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            2,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            2,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            -1,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "2,-1,2": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            4
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            -1,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            2,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            2,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            -1,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "2,0,-1": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            2,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            3,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "2,0,0": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            2,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            3,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "2,0,2": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            4
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            2,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            3,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "2,2,-1": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            2,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            2,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            5,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "2,2,0": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            2,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            2,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            5,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    },
+    "2,2,2": {
+      "assets": {
+        "grip": [
+          "wrist",
+          "collision",
+          [
+            0,
+            0,
+            4
+          ]
+        ],
+        "paint": [
+          "arm",
+          "visual",
+          [
+            2,
+            2,
+            0
+          ]
+        ],
+        "witness": [
+          "wrist",
+          "frame",
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "dof": 2,
+      "links": {
+        "arm": [
+          "base",
+          [
+            2,
+            2,
+            0
+          ]
+        ],
+        "base": [
+          null,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "wrist": [
+          "arm",
+          [
+            0,
+            5,
+            0
+          ]
+        ]
+      },
+      "parts": {
+        "arm": [
+          "arm",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          "base",
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "bracket": [
+          "base",
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "cover": [
+          "arm",
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        "tip": [
+          "wrist",
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "wrist": [
+          "wrist",
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "status": "paper_tree"
+    }
+  },
+  "scope": "paper-only"
+}

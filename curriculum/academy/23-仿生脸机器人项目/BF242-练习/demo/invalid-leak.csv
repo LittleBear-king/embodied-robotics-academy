@@ -1,0 +1,3 @@
+output,offset_from_test_label,apparently_good,validity
+width,2,zero on same heldout clip,invalid-test-label-use
+opening,-1,zero on same heldout clip,invalid-test-label-use

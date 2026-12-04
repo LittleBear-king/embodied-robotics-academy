@@ -1,0 +1,66 @@
+{
+  "impact": {
+    "raw_A": [
+      "raw_A"
+    ],
+    "text_A": [
+      "raw_A",
+      "text_A"
+    ],
+    "index_AB": [
+      "raw_A",
+      "text_A",
+      "index_AB"
+    ],
+    "qa_AB": [
+      "raw_A",
+      "text_A",
+      "qa_AB"
+    ],
+    "manifest": [
+      "raw_A",
+      "text_A",
+      "qa_AB",
+      "manifest"
+    ],
+    "weights": [
+      "raw_A",
+      "text_A",
+      "qa_AB",
+      "manifest",
+      "weights"
+    ],
+    "export": [
+      "raw_A",
+      "text_A",
+      "qa_AB",
+      "manifest",
+      "weights",
+      "export"
+    ],
+    "report": [
+      "raw_A",
+      "text_A",
+      "qa_AB",
+      "manifest",
+      "weights",
+      "report"
+    ]
+  },
+  "unaffected": [
+    "eval_C",
+    "raw_B",
+    "raw_C",
+    "text_B"
+  ],
+  "dependency_order": [
+    "raw_A",
+    "text_A",
+    "index_AB",
+    "qa_AB",
+    "manifest",
+    "weights",
+    "export",
+    "report"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "limit": 128,
+  "spaces": {
+    "blue":{"parent":"middle","uid":[[0,20,4],[8,40,2]],"gid":[[0,50,2]]},
+    "green":{"parent":"middle","uid":[[0,40,2]],"gid":[[0,51,1]]},
+    "middle":{"parent":"outer","uid":[[20,80,4],[40,100,1]],"gid":[[50,110,2]]}
+  },
+  "queries": {
+    "blue_uid_zero":["blue","uid","outer",0,false],
+    "green_uid_zero":["green","uid","outer",0,false],
+    "blue_gid_zero":["blue","gid","outer",0,false],
+    "blue_last":["blue","uid","outer",3,false],
+    "blue_boundary":["blue","uid","outer",4,false],
+    "second_edge_gap":["blue","uid","outer",9,false],
+    "through_middle":["blue","uid","middle",9,false],
+    "readback_blue":["blue","uid","outer",100,true],
+    "readback_green":["green","uid","outer",100,true],
+    "readback_gap":["green","uid","outer",80,true],
+    "outside_range":["blue","uid","outer",127,false]
+  }
+}

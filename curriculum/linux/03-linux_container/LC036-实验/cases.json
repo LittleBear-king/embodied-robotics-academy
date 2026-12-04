@@ -1,0 +1,17 @@
+[
+ {"name":"roundup-and-persist","budget":[4,2],"events":[["read","card",null],["write","card",9],["write","guide",1]],
+  "expected":[["READ",0,0,0,0,"L",8],["STORED",3,1,3,1,"U",9],["STORED",4,2,4,2,"U",1]]},
+ {"name":"replacement-peak","budget":[3,2],"events":[["write","card",8],["write","card",8],["read","card",null]],
+  "expected":[["STORED",2,1,2,1,"U",8],["UNITS",2,1,4,2,"U",8],["READ",2,1,2,1,"U",8]]},
+ {"name":"slot-only","budget":[20,1],"events":[["write","card",0],["hide","guide",null],["read","guide",null]],
+  "expected":[["STORED",0,1,0,1,"U",0],["SLOTS",0,1,0,2,"L",4],["READ",0,1,0,1,"L",4]]},
+ {"name":"both","budget":[0,0],"events":[["write","card",1]],
+  "expected":[["UNITS+SLOTS",0,0,1,1,"L",8]]},
+ {"name":"hide-releases-model-data","budget":[2,2],"events":[["write","card",8],["hide","card",null],["write","guide",5],["discard","card",null]],
+  "expected":[["STORED",2,1,2,1,"U",8],["HIDDEN",0,1,2,2,"HIDE",null],["STORED",2,2,2,2,"U",5],["DISCARD",2,1,2,2,"L",8]]},
+ {"name":"same-visibility-different-book","budget":[2,1],"events":[["read","card",null],["write","card",8]],
+  "expected":[["READ",0,0,0,0,"L",8],["STORED",2,1,2,1,"U",8]]},
+ {"name":"unknown-key","budget":[7,7],"events":[["read","other",null]],"expected":"INPUT"},
+ {"name":"invalid-size","budget":[7,7],"events":[["write","card",-1]],"expected":"VALUE"},
+ {"name":"invalid-budget","budget":[true,7],"events":[],"expected":"BUDGET"}
+]

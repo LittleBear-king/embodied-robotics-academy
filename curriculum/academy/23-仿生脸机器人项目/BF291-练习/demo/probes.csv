@@ -1,0 +1,11 @@
+probe,status
+full,accepted
+reversed,accepted
+missing,coverage_missing
+duplicate,bad_identity
+wrong_version,version_mismatch
+wrong_pose,geometry_mismatch
+mirror,geometry_mismatch
+wrong_light,lighting_mismatch
+wrong_type,type_mismatch
+wrong_id,bad_identity

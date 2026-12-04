@@ -1,0 +1,7 @@
+{
+  "identity": ["host-paper","guest-paper","segment-1","paper-tick"],
+  "pair": [100,115,118,112],
+  "anchors": [[200,-1,14],[300,-1,14]],
+  "rate_uncertainty": [1,100],
+  "queries": {"same_epoch": [310,327], "near_bound": [300,314]}
+}

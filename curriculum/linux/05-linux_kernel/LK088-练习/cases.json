@@ -1,0 +1,17 @@
+{
+ "environment":["虚构服务","维护线甲","观察合同乙"],
+ "range":["例外排序","普通接纳","拒绝不预约"],
+ "matrix":{
+  "例外排序":{"role":"fix","before":"后置","after":"前置"},
+  "普通接纳":{"role":"protect","before":"确认","after":"确认"},
+  "拒绝不预约":{"role":"protect","before":"未置","after":"未置"}},
+ "baseline":{"environment":["虚构服务","维护线甲","观察合同乙"],"build":"旧纸",
+  "range":["例外排序","普通接纳","拒绝不预约"],"coverage":true,
+  "events":{"例外排序":"后置","普通接纳":"确认","拒绝不预约":"未置"}},
+ "candidate":{"environment":["虚构服务","维护线甲","观察合同乙"],"build":"新纸",
+  "range":["例外排序","普通接纳","拒绝不预约"],"coverage":true,
+  "events":{"例外排序":"前置","普通接纳":"确认","拒绝不预约":"未置"}},
+ "provenance":{"upstream":"虚构来源甲","target":"维护线甲","dependencies":{
+  "普通顺序规范":"verified","旧反馈约定":"verified"}},
+ "required_dependencies":["普通顺序规范","旧反馈约定"]
+}

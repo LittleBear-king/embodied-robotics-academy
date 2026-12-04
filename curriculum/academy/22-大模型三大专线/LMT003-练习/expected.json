@@ -1,0 +1,233 @@
+[
+  {
+    "index": 0,
+    "kind": "bos",
+    "role": "meta",
+    "turn": -1,
+    "value": "<B>",
+    "loss_from": null,
+    "transcript": false,
+    "assistant": false,
+    "final": false
+  },
+  {
+    "index": 1,
+    "kind": "header",
+    "role": "system",
+    "turn": 0,
+    "value": "<system>",
+    "loss_from": 0,
+    "transcript": true,
+    "assistant": false,
+    "final": false
+  },
+  {
+    "index": 2,
+    "kind": "body",
+    "role": "system",
+    "turn": 0,
+    "value": "简答",
+    "loss_from": 1,
+    "transcript": true,
+    "assistant": false,
+    "final": false
+  },
+  {
+    "index": 3,
+    "kind": "end",
+    "role": "system",
+    "turn": 0,
+    "value": "<END>",
+    "loss_from": 2,
+    "transcript": true,
+    "assistant": false,
+    "final": false
+  },
+  {
+    "index": 4,
+    "kind": "header",
+    "role": "user",
+    "turn": 1,
+    "value": "<user>",
+    "loss_from": 3,
+    "transcript": true,
+    "assistant": false,
+    "final": false
+  },
+  {
+    "index": 5,
+    "kind": "body",
+    "role": "user",
+    "turn": 1,
+    "value": "字符串",
+    "loss_from": 4,
+    "transcript": true,
+    "assistant": false,
+    "final": false
+  },
+  {
+    "index": 6,
+    "kind": "body",
+    "role": "user",
+    "turn": 1,
+    "value": "<assistant>",
+    "loss_from": 5,
+    "transcript": true,
+    "assistant": false,
+    "final": false
+  },
+  {
+    "index": 7,
+    "kind": "end",
+    "role": "user",
+    "turn": 1,
+    "value": "<END>",
+    "loss_from": 6,
+    "transcript": true,
+    "assistant": false,
+    "final": false
+  },
+  {
+    "index": 8,
+    "kind": "header",
+    "role": "assistant",
+    "turn": 2,
+    "value": "<assistant>",
+    "loss_from": 7,
+    "transcript": true,
+    "assistant": false,
+    "final": false
+  },
+  {
+    "index": 9,
+    "kind": "body",
+    "role": "assistant",
+    "turn": 2,
+    "value": "蓝",
+    "loss_from": 8,
+    "transcript": true,
+    "assistant": true,
+    "final": false
+  },
+  {
+    "index": 10,
+    "kind": "end",
+    "role": "assistant",
+    "turn": 2,
+    "value": "<END>",
+    "loss_from": 9,
+    "transcript": true,
+    "assistant": true,
+    "final": false
+  },
+  {
+    "index": 11,
+    "kind": "header",
+    "role": "tool",
+    "turn": 3,
+    "value": "<tool>",
+    "loss_from": 10,
+    "transcript": true,
+    "assistant": false,
+    "final": false
+  },
+  {
+    "index": 12,
+    "kind": "body",
+    "role": "tool",
+    "turn": 3,
+    "value": "修订",
+    "loss_from": 11,
+    "transcript": true,
+    "assistant": false,
+    "final": false
+  },
+  {
+    "index": 13,
+    "kind": "end",
+    "role": "tool",
+    "turn": 3,
+    "value": "<END>",
+    "loss_from": 12,
+    "transcript": true,
+    "assistant": false,
+    "final": false
+  },
+  {
+    "index": 14,
+    "kind": "header",
+    "role": "user",
+    "turn": 4,
+    "value": "<user>",
+    "loss_from": 13,
+    "transcript": true,
+    "assistant": false,
+    "final": false
+  },
+  {
+    "index": 15,
+    "kind": "body",
+    "role": "user",
+    "turn": 4,
+    "value": "再试",
+    "loss_from": 14,
+    "transcript": true,
+    "assistant": false,
+    "final": false
+  },
+  {
+    "index": 16,
+    "kind": "end",
+    "role": "user",
+    "turn": 4,
+    "value": "<END>",
+    "loss_from": 15,
+    "transcript": true,
+    "assistant": false,
+    "final": false
+  },
+  {
+    "index": 17,
+    "kind": "header",
+    "role": "assistant",
+    "turn": 5,
+    "value": "<assistant>",
+    "loss_from": 16,
+    "transcript": true,
+    "assistant": false,
+    "final": false
+  },
+  {
+    "index": 18,
+    "kind": "body",
+    "role": "assistant",
+    "turn": 5,
+    "value": "绿",
+    "loss_from": 17,
+    "transcript": true,
+    "assistant": true,
+    "final": true
+  },
+  {
+    "index": 19,
+    "kind": "body",
+    "role": "assistant",
+    "turn": 5,
+    "value": "灯",
+    "loss_from": 18,
+    "transcript": true,
+    "assistant": true,
+    "final": true
+  },
+  {
+    "index": 20,
+    "kind": "end",
+    "role": "assistant",
+    "turn": 5,
+    "value": "<END>",
+    "loss_from": 19,
+    "transcript": true,
+    "assistant": true,
+    "final": true
+  }
+]

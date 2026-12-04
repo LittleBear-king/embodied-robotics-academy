@@ -1,0 +1,4 @@
+axis,prompt,choices
+fit,在题给的定格任务中，这一轮是否在标记窗维持峰值轮廓？,fits;does_not_fit;uncertain
+natural,只看这条符号变化的起落衔接，若按印象判断，它自然吗？,natural;not_natural;uncertain
+recognize,不看定格场景说明时，能否辨认标记曾抬起而后返回？,recognized;not_recognized;uncertain

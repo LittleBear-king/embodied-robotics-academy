@@ -1,0 +1,9 @@
+case,command,scene,start
+greeting,微笑,greeting,0
+portrait,微笑,portrait,0
+greeting_shifted,微笑,greeting,5
+portrait_shifted,微笑,portrait,5
+no_context,微笑,,0
+unknown_context,微笑,unknown,0
+conflicting_context,微笑,greeting;portrait,0
+unsupported_command,抬眉,portrait,0

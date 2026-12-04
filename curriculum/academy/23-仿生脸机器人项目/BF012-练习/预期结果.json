@@ -1,0 +1,33 @@
+{
+  "flipped_install": [
+    "0",
+    "2"
+  ],
+  "joint_limit": {
+    "condition": "2",
+    "state": "out_of_bounds"
+  },
+  "near": {
+    "condition": "40401/100",
+    "state": "ill_conditioned"
+  },
+  "opposed_drive": [
+    "0",
+    "2"
+  ],
+  "same_drive": [
+    "2",
+    "0"
+  ],
+  "singular": {
+    "state": "singular"
+  },
+  "target_pitch": {
+    "condition": "2",
+    "drive": [
+      "2",
+      "2"
+    ],
+    "state": "paper_candidate"
+  }
+}

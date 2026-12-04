@@ -1,0 +1,11 @@
+{
+ "negative_then_publish":[["cache","A","x"],["lookup","A","x"],["lookup","A","x"],
+         ["create","A","x","new"],["cache","A","x"],["lookup","A","x"]],
+ "aliases":[["create","A","p","old"],["link","A","p","B","q"],["lookup","A","p"],
+         ["lookup","B","q"],["tag","B","q","calibrated"],["lookup","A","p"],
+         ["unlink","A","p"],["lookup","A","p"],["lookup","B","q"]],
+ "same_basename":[["create","A","x","red"],["create","B","x","blue"],["lookup","A","x"],["lookup","B","x"]],
+ "rebind":[["create","A","x","v1"],["link","A","x","B","old"],["lookup","A","x"],["unlink","A","x"],
+         ["create","A","x","v2"],["cache","A","x"],["lookup","A","x"],["lookup","B","old"]],
+ "evict":[["create","A","x","v"],["lookup","A","x"],["evict","A","x"],["cache","A","x"],["lookup","A","x"]]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "version": "bf210-v1",
+  "poses": {
+    "neutral": [3, 2],
+    "open": [7, 1],
+    "round": [4, 6],
+    "closed": [0, 2]
+  },
+  "phones": {
+    "open_a": "open",
+    "round_u": "round",
+    "seal_b": "closed",
+    "seal_m": "closed"
+  },
+  "fallback": {
+    "unknown_phone": "neutral",
+    "marked_silence": "neutral",
+    "boundary_conflict": null,
+    "no_event": null
+  }
+}

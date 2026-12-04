@@ -1,0 +1,43 @@
+{
+  "address_collision": {
+    "lip_left": "identity_collision",
+    "lip_right": "matched_for_observation_only",
+    "neck_yaw": "identity_collision"
+  },
+  "label_reuse": {
+    "lip_left": "identity_collision",
+    "lip_right": "identity_collision",
+    "neck_yaw": "matched_for_observation_only"
+  },
+  "missing": {
+    "lip_left": "matched_for_observation_only",
+    "lip_right": "missing_semantic",
+    "neck_yaw": "matched_for_observation_only"
+  },
+  "separate_bus_same_id": {
+    "lip_left": "matched_for_observation_only",
+    "lip_right": "matched_for_observation_only",
+    "neck_yaw": "matched_for_observation_only"
+  },
+  "stale_epoch": {
+    "lip_left": "matched_for_observation_only",
+    "lip_right": "epoch_unverified",
+    "neck_yaw": "matched_for_observation_only"
+  },
+  "unclear_permit": {
+    "lip_left": "matched_for_observation_only",
+    "lip_right": "permission_unverified",
+    "neck_yaw": "matched_for_observation_only"
+  },
+  "unexpected": {
+    "experimental": "unexpected_semantic",
+    "lip_left": "matched_for_observation_only",
+    "lip_right": "identity_collision",
+    "neck_yaw": "matched_for_observation_only"
+  },
+  "unknown_address": {
+    "lip_left": "matched_for_observation_only",
+    "lip_right": "incomplete_mapping",
+    "neck_yaw": "matched_for_observation_only"
+  }
+}

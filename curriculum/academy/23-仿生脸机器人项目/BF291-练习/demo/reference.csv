@@ -1,0 +1,7 @@
+case,version,u,v,intensity
+front_bright,paper-v1,1,2,12
+front_dim,paper-v1,1,2,6
+turn_bright,paper-v1,-2,1,12
+turn_dim,paper-v1,-2,1,6
+mirror_probe,paper-v1,-3,-1,11
+zero_probe,paper-v1,0,0,2

@@ -1,0 +1,17 @@
+case,status,raw_zero_delta,witnessed_zero_delta,centered_delta_u0,centered_delta_u1,centered_delta_u2,centered_delta_u3,centered_delta_u4,centered_slope_delta
+load-within-A,load,5,5,0,0,0,0,0,0
+load-within-B,load,5,5,0,0,0,0,0,0
+label-at-low,material-label,0,0,0,2,4,6,8,2
+label-at-high,material-label,0,0,0,2,4,6,8,2
+diagonal,confounded,5,5,0,2,4,6,8,2
+shift-reference,load,5,0,0,0,0,0,0,0
+unknown-reference,load,5,unknown,0,0,0,0,0,0
+wrong-point,point,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+wrong-unit,unit,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+wrong-phase,phase,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+wrong-time,times,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+wrong-grid,commands,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+missing-zero,missing,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+missing-middle,missing,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+nonlinear,load,5,5,0,0,0,0,4,unknown
+hidden-gain,load,5,5,0,1,2,3,4,1

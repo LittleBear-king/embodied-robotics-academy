@@ -1,0 +1,8 @@
+[
+ {"id":"lost","actors":["A","B"],"initial":0,"policy":"plain","turns":"ABAB"},
+ {"id":"serialized","actors":["A","B"],"initial":0,"policy":"plain","turns":"AABB"},
+ {"id":"indivisible","actors":["A","B"],"initial":0,"policy":"fetch","turns":"AB"},
+ {"id":"retry","actors":["A","B"],"initial":0,"policy":"cas","turns":"ABABBB"},
+ {"id":"prefix_only","actors":["A","B"],"initial":0,"policy":"cas","turns":"ABAB"},
+ {"id":"late_writer_restores","actors":["A","B","C"],"initial":0,"policy":"plain","turns":"ABBCCA"}
+]

@@ -1,0 +1,356 @@
+{
+  "raw": {
+    "ambiguous": {
+      "arrival": 160,
+      "cam": [
+        100,
+        103
+      ],
+      "cc": "s1",
+      "ckind": "exposure-bracket",
+      "eid": "rise/7",
+      "fb": [
+        99,
+        101
+      ],
+      "fc": "s1",
+      "fkind": "sample",
+      "seen": "rise/7",
+      "tx": [
+        -1,
+        1
+      ]
+    },
+    "bad-bracket": {
+      "arrival": 160,
+      "cam": [
+        114,
+        110
+      ],
+      "cc": "s1",
+      "ckind": "exposure-bracket",
+      "eid": "rise/7",
+      "fb": [
+        99,
+        101
+      ],
+      "fc": "s1",
+      "fkind": "sample",
+      "seen": "rise/7",
+      "tx": [
+        3,
+        5
+      ]
+    },
+    "clean": {
+      "arrival": 160,
+      "cam": [
+        110,
+        114
+      ],
+      "cc": "s1",
+      "ckind": "exposure-bracket",
+      "eid": "rise/7",
+      "fb": [
+        99,
+        101
+      ],
+      "fc": "s1",
+      "fkind": "sample",
+      "seen": "rise/7",
+      "tx": [
+        3,
+        5
+      ]
+    },
+    "missing-image": {
+      "arrival": 160,
+      "cam": null,
+      "cc": "s1",
+      "ckind": "exposure-bracket",
+      "eid": "rise/7",
+      "fb": [
+        99,
+        101
+      ],
+      "fc": "s1",
+      "fkind": "sample",
+      "seen": "rise/7",
+      "tx": [
+        3,
+        5
+      ]
+    },
+    "missing-map": {
+      "arrival": 160,
+      "cam": [
+        110,
+        114
+      ],
+      "cc": "s1",
+      "ckind": "exposure-bracket",
+      "eid": "rise/7",
+      "fb": [
+        99,
+        101
+      ],
+      "fc": "s1",
+      "fkind": "sample",
+      "seen": "rise/7",
+      "tx": null
+    },
+    "other-event": {
+      "arrival": 160,
+      "cam": [
+        110,
+        114
+      ],
+      "cc": "s1",
+      "ckind": "exposure-bracket",
+      "eid": "rise/7",
+      "fb": [
+        99,
+        101
+      ],
+      "fc": "s1",
+      "fkind": "sample",
+      "seen": "rise/8",
+      "tx": [
+        3,
+        5
+      ]
+    },
+    "queue": {
+      "arrival": 180,
+      "cam": [
+        110,
+        114
+      ],
+      "cc": "s1",
+      "ckind": "exposure-bracket",
+      "eid": "rise/7",
+      "fb": [
+        99,
+        101
+      ],
+      "fc": "s1",
+      "fkind": "sample",
+      "seen": "rise/7",
+      "tx": [
+        3,
+        5
+      ]
+    },
+    "restart": {
+      "arrival": 160,
+      "cam": [
+        110,
+        114
+      ],
+      "cc": "s2",
+      "ckind": "exposure-bracket",
+      "eid": "rise/7",
+      "fb": [
+        99,
+        101
+      ],
+      "fc": "s1",
+      "fkind": "sample",
+      "seen": "rise/7",
+      "tx": [
+        3,
+        5
+      ]
+    },
+    "reverse": {
+      "arrival": 160,
+      "cam": [
+        95,
+        96
+      ],
+      "cc": "s1",
+      "ckind": "exposure-bracket",
+      "eid": "rise/7",
+      "fb": [
+        99,
+        101
+      ],
+      "fc": "s1",
+      "fkind": "sample",
+      "seen": "rise/7",
+      "tx": [
+        0,
+        1
+      ]
+    },
+    "shifted-origin": {
+      "arrival": 160,
+      "cam": [
+        120,
+        124
+      ],
+      "cc": "s1",
+      "ckind": "exposure-bracket",
+      "eid": "rise/7",
+      "fb": [
+        99,
+        101
+      ],
+      "fc": "s1",
+      "fkind": "sample",
+      "seen": "rise/7",
+      "tx": [
+        -7,
+        -5
+      ]
+    },
+    "timestamp-only": {
+      "arrival": 160,
+      "cam": [
+        110,
+        114
+      ],
+      "cc": "s1",
+      "ckind": "dequeue",
+      "eid": "rise/7",
+      "fb": [
+        99,
+        101
+      ],
+      "fc": "s1",
+      "fkind": "sample",
+      "seen": "rise/7",
+      "tx": [
+        3,
+        5
+      ]
+    },
+    "wrong-stage": {
+      "arrival": 160,
+      "cam": [
+        110,
+        114
+      ],
+      "cc": "s1",
+      "ckind": "exposure-bracket",
+      "eid": "rise/7",
+      "fb": [
+        99,
+        101
+      ],
+      "fc": "s1",
+      "fkind": "received",
+      "seen": "rise/7",
+      "tx": [
+        3,
+        5
+      ]
+    },
+    "zero-edge": {
+      "arrival": 160,
+      "cam": [
+        102,
+        104
+      ],
+      "cc": "s1",
+      "ckind": "exposure-bracket",
+      "eid": "rise/7",
+      "fb": [
+        99,
+        101
+      ],
+      "fc": "s1",
+      "fkind": "sample",
+      "seen": "rise/7",
+      "tx": [
+        -1,
+        1
+      ]
+    }
+  },
+  "result": {
+    "ambiguous": {
+      "interval": [
+        -2,
+        5
+      ],
+      "reason": null,
+      "state": "includes-zero"
+    },
+    "bad-bracket": {
+      "interval": null,
+      "reason": "interval",
+      "state": "unknown"
+    },
+    "clean": {
+      "interval": [
+        12,
+        20
+      ],
+      "reason": null,
+      "state": "later"
+    },
+    "missing-image": {
+      "interval": null,
+      "reason": "missing",
+      "state": "unknown"
+    },
+    "missing-map": {
+      "interval": null,
+      "reason": "missing",
+      "state": "unknown"
+    },
+    "other-event": {
+      "interval": null,
+      "reason": "identity",
+      "state": "unknown"
+    },
+    "queue": {
+      "interval": [
+        12,
+        20
+      ],
+      "reason": null,
+      "state": "later"
+    },
+    "restart": {
+      "interval": null,
+      "reason": "epoch",
+      "state": "unknown"
+    },
+    "reverse": {
+      "interval": [
+        -6,
+        -2
+      ],
+      "reason": null,
+      "state": "earlier"
+    },
+    "shifted-origin": {
+      "interval": [
+        12,
+        20
+      ],
+      "reason": null,
+      "state": "later"
+    },
+    "timestamp-only": {
+      "interval": null,
+      "reason": "stage",
+      "state": "unknown"
+    },
+    "wrong-stage": {
+      "interval": null,
+      "reason": "stage",
+      "state": "unknown"
+    },
+    "zero-edge": {
+      "interval": [
+        0,
+        6
+      ],
+      "reason": null,
+      "state": "includes-zero"
+    }
+  }
+}

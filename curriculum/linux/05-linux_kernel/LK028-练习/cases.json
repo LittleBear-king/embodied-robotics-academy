@@ -1,0 +1,9 @@
+{
+  "overlap":{"request":["run","worker","q","ticks",100,160],"covered":true,"events":[["run","worker","q","ticks","direct",90,112],["run","worker","q","ticks","direct",109,125],["run","worker","q","ticks","direct",150,170]]},
+  "parallel":{"request":["run","worker","q","ticks",100,160],"covered":true,"events":[["run","worker","q","ticks","background",105,150],["run","other","q","ticks","direct",100,145],["alt","worker","q","ticks","direct",120,130],["run","worker","other","ticks","direct",100,155],["run","worker","q","other","direct",100,155],["run","worker","q","ticks","direct",151,155]]},
+  "missing_end":{"request":["run","worker","q","ticks",100,160],"covered":true,"events":[["run","worker","q","ticks","direct",110,120],["run","worker","q","ticks","direct",130,null]]},
+  "unknown_capture":{"request":["run","worker","q","ticks",100,160],"covered":false,"events":[]},
+  "clean_zero":{"request":["run","worker","q","ticks",100,160],"covered":true,"events":[]},
+  "missing_request_end":{"request":["run","worker","q","ticks",100,null],"covered":true,"events":[]},
+  "outside_and_reversed":{"request":["run","worker","q","ticks",100,160],"covered":true,"events":[["run","worker","q","ticks","direct",90,100],["run","worker","q","ticks","direct",160,161],["run","worker","q","ticks","direct",127,126]]}
+}

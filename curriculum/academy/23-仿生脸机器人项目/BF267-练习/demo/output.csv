@@ -1,0 +1,13 @@
+tick,role_target,generation,reason,loudest_target,level_tie
+0,A,1,valid_turn,A,False
+1,A,1,retain_turn,B,False
+2,A,1,retain_turn,C,False
+3,A,1,retain_turn,A,True
+4,B,2,valid_turn,A,False
+5,B,2,duplicate,C,False
+6,B,2,stale_or_conflict,A,False
+7,C,3,valid_turn,A,False
+8,C,3,retain_turn,A,True
+9,C,3,unknown_slot,B,False
+10,C,3,retain_turn,A,False
+11,A,4,valid_turn,C,False

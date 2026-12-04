@@ -1,0 +1,8 @@
+draft,tick,reason
+W02,3,phase_mismatch
+W02,3,unexpected_sound_state
+W02,3,unexpected_lip_state
+W03,7,phase_mismatch
+W03,7,unfinished_outputs_in_listen
+W04,10,generation_mismatch
+W05,8,lip_unknown

@@ -1,0 +1,38 @@
+{
+  "one_more_independent_measure": {
+    "actuated_but_not_separated_by_observation": 0,
+    "actuated_local_rank": 2,
+    "constraint_rank": 1,
+    "coordinate_count": 4,
+    "input_columns": 3,
+    "physical_local_dof": 3,
+    "visible_local_rank": 2
+  },
+  "three_columns_same_rank": {
+    "actuated_but_not_separated_by_observation": 1,
+    "actuated_local_rank": 2,
+    "constraint_rank": 1,
+    "coordinate_count": 4,
+    "input_columns": 3,
+    "physical_local_dof": 3,
+    "visible_local_rank": 1
+  },
+  "two_axes_one_view": {
+    "actuated_but_not_separated_by_observation": 1,
+    "actuated_local_rank": 2,
+    "constraint_rank": 1,
+    "coordinate_count": 4,
+    "input_columns": 2,
+    "physical_local_dof": 3,
+    "visible_local_rank": 1
+  },
+  "two_drives_singular_toy": {
+    "actuated_but_not_separated_by_observation": 0,
+    "actuated_local_rank": 1,
+    "constraint_rank": 1,
+    "coordinate_count": 4,
+    "input_columns": 2,
+    "physical_local_dof": 3,
+    "visible_local_rank": 1
+  }
+}

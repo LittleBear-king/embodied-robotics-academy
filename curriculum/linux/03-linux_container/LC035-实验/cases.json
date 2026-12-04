@@ -1,0 +1,13 @@
+[
+ ["baseline",{"alpha":true,"beta":true,"ro":false},[["alpha","read","/studio/card",null],["beta","read","/studio/card",null],["ro","read","/studio/card",null]],[["OBSERVED","base-card","L"],["OBSERVED","base-card","L"],["OBSERVED","base-card","L"]]],
+ ["private-write",{"alpha":true,"beta":true,"ro":false},[["alpha","write","/studio/card","A"],["beta","read","/studio/card",null],["ro","read","/studio/card",null],["alpha","read","/studio/card",null]],[["STORED_UPPER","A","U:alpha"],["OBSERVED","base-card","L"],["OBSERVED","base-card","L"],["OBSERVED","A","U:alpha"]]],
+ ["deny-without-upper",{"ro":false},[["ro","write","/studio/card","A"],["ro","hide","/studio/card",null],["ro","read","/studio/card",null]],[["DENIED_VIEW","base-card","L"],["DENIED_VIEW","base-card","L"],["OBSERVED","base-card","L"]]],
+ ["same-value-source",{"alpha":true},[["alpha","write","/studio/guide","base-guide"]],[["STORED_UPPER","base-guide","U:alpha"]]],
+ ["hide-only-one",{"alpha":true,"beta":true},[["alpha","hide","/studio/card",null],["beta","read","/studio/card",null],["alpha","read","/studio/card",null],["alpha","read","/studio/guide",null]],[["HIDDEN",null,"HIDE"],["OBSERVED","base-card","L"],["OBSERVED",null,"HIDE"],["OBSERVED","base-guide","L"]]],
+ ["empty-is-present",{"alpha":true},[["alpha","write","/studio/card",""]],[["STORED_UPPER","","U:alpha"]]],
+ ["both-owners",{"alpha":true,"beta":true},[["alpha","write","/studio/card","A"],["beta","write","/studio/card","B"],["alpha","read","/studio/card",null],["beta","read","/studio/card",null]],[["STORED_UPPER","A","U:alpha"],["STORED_UPPER","B","U:beta"],["OBSERVED","A","U:alpha"],["OBSERVED","B","U:beta"]]],
+ ["bad-view",{"ro":false},[["none","read","/studio/card",null]],"VIEW"],
+ ["bad-dir",{"ro":false},[["ro","read","/studio",null]],"INPUT"],
+ ["not-host",{"ro":false},[["ro","read","/elsewhere",null]],"INPUT"],
+ ["bad-value",{"ro":false},[["ro","write","/studio/card",null]],"VALUE"]
+]

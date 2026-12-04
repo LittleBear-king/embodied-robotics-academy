@@ -1,0 +1,8 @@
+case,frames,candidate_frames,baseline_frames
+nominal,3,2,1
+occlusion,6,3,3
+extreme_high_conf,5,2,3
+joint_outside,3,1,2
+low_min,3,1,2
+interrupted,6,1,5
+malformed,3,1,2

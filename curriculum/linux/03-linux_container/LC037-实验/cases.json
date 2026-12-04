@@ -1,0 +1,11 @@
+[
+ ["still-rooted",[["collect","mid"],["collect","a"]],[["PINNED","PINNED"],[["a","b","base","mid","scratch"],["a","b","base","mid"],[],0]]],
+ ["one-view-only",[["release","view-A"],["collect","a"],["collect","mid"],["ack","a"]],[["RELEASED","QUEUED","PINNED","CREDITED"],[["b","base","mid","scratch"],["b","base","mid"],[],2]]],
+ ["no-root-dependent",[["release","view-A"],["release","view-B"],["release","lease"],["collect","mid"],["collect","base"]],[["RELEASED","RELEASED","RELEASED","DEPENDENT","DEPENDENT"],[["a","b","base","mid","scratch"],[],[],0]]],
+ ["lease-until-release",[["release","view-A"],["release","view-B"],["collect","a"],["collect","b"],["collect","mid"]],[["RELEASED","RELEASED","QUEUED","QUEUED","PINNED"],[["base","mid","scratch"],["base","mid"],["a","b"],0]]],
+ ["correct-chain",[["release","view-A"],["release","view-B"],["release","lease"],["collect","a"],["collect","b"],["collect","mid"],["collect","base"],["ack","base"],["ack","a"],["ack","mid"],["ack","b"]],[["RELEASED","RELEASED","RELEASED","QUEUED","QUEUED","QUEUED","QUEUED","CREDITED","CREDITED","CREDITED","CREDITED"],[["scratch"],[],[],17]]],
+ ["no-double-credit",[["ack","scratch"],["collect","scratch"],["ack","scratch"],["ack","scratch"],["collect","scratch"]],[["NO_PENDING","QUEUED","CREDITED","NO_PENDING","ALREADY"],[["a","b","base","mid"],["a","b","base","mid"],[],1]]],
+ ["receipt-late",[["collect","scratch"],["release","view-A"]],[["QUEUED","RELEASED"],[["a","b","base","mid"],["b","base","mid"],["scratch"],0]]],
+ ["release-repeat",[["release","view-A"],["release","view-A"]],[["RELEASED","NO_ROOT"],[["a","b","base","mid","scratch"],["b","base","mid"],[],0]]],
+ ["unknown",[["collect","not-a-node"]],"INPUT"]
+]

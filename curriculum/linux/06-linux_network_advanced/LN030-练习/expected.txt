@@ -1,0 +1,28 @@
+SYNTHETIC ONLY: IRQ (2, 1) NET_RX invocations (3, 2) paper CPU work (3, 2)
+stage table order: ring drop, backlog drop, done, pending, unknown; loss interval
+ring_loss
+0 ring_drop 8 1
+1 ring_drop 8 1
+2 done 8 1
+3 done 8 1
+4 pending 8 1
+5 unknown 8 1
+result ((2, 0, 2, 1, 1), (2, 3))
+stack_loss
+0 backlog_drop 8 1
+1 backlog_drop 8 1
+2 done 8 1
+3 done 8 1
+4 pending 8 1
+5 unknown 8 1
+result ((0, 2, 2, 1, 1), (2, 3))
+clean
+0 done 8 1
+1 done 8 1
+2 done 8 1
+3 done 8 1
+4 pending 8 1
+5 unknown 8 1
+result ((0, 0, 4, 1, 1), (0, 1))
+omitted terminal row: COVERAGE
+10 fixed + 15625 independent label contrasts passed

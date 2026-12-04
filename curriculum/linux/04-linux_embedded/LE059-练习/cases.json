@@ -1,0 +1,1 @@
+{"a":{"scope":"product-A/v1","cost":[12,6,4],"gates":[true,true,true]},"b":{"scope":"product-A/v1","cost":[30,3,2],"gates":[true,true,true]},"range_a":[[11,13],[5,7],[3,5]],"range_b":[[28,32],[2,4],[1,3]]}

@@ -1,0 +1,56 @@
+{
+  "card": {
+    "direction": "new-minus-old",
+    "identity": "matched-token-v1",
+    "margin": "1/8",
+    "metric": "first-success",
+    "population": "paper-v1",
+    "scope": "base-v1|candidate-v1"
+  },
+  "grid": {
+    "above_in_every_completion": 31,
+    "none_strictly_above": 33,
+    "unresolved": 17
+  },
+  "scenarios": {
+    "duplicate": {
+      "status": "wrong_pair_inventory"
+    },
+    "favorable": {
+      "bounds": [
+        "1/2",
+        "3/4"
+      ],
+      "status": "above_in_every_completion",
+      "units": 4
+    },
+    "not_above": {
+      "bounds": [
+        "0",
+        "0"
+      ],
+      "status": "none_strictly_above",
+      "units": 4
+    },
+    "seen": {
+      "status": "exploration_overlap"
+    },
+    "too_late": {
+      "status": "late_freeze"
+    },
+    "unresolved": {
+      "bounds": [
+        "0",
+        "1/4"
+      ],
+      "status": "unresolved",
+      "units": 4
+    },
+    "wrong_metric": {
+      "status": "different_contract"
+    },
+    "wrong_scope": {
+      "status": "different_contract"
+    }
+  }
+}

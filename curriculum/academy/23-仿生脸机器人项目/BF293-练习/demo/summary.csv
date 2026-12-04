@@ -1,0 +1,9 @@
+policy,status,reachable,unreachable,unknown,coverage_low,coverage_high,scored,conditional_quality,blind_zero_fill
+sparse,valid,2,4,0,1/3,1/3,2,9,3
+wide,valid,5,1,0,5/6,5/6,5,7,35/6
+gap,valid,2,2,2,1/3,2/3,1,8,4/3
+none,valid,0,6,0,0,0,0,,0
+unknown,valid,0,0,6,0,1,0,,0
+boundary,valid,2,4,0,1/3,1/3,2,5,5/3
+invalid_score,invalid,,,,,,,,
+outside_has_score,invalid,,,,,,,,

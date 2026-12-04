@@ -1,0 +1,16 @@
+case,status,view_shift,body_shift,edge_relative_LR
+unchanged,none,"(0, 0)","(0, 0)","((0, 0), (0, 0))"
+view-shift,view-only,"(4, 2)","(0, 0)","((0, 0), (0, 0))"
+surface-drift,whole-drift,"(0, 0)","(4, 0)","((0, 0), (0, 0))"
+left-lift,local-edge,"(0, 0)","(0, 0)","((0, 4), (0, 0))"
+combined,mixed,"(0, 0)","(4, 0)","((0, 4), (0, 0))"
+view-plus-lift,local-edge,"(4, 2)","(0, 0)","((0, 4), (0, 0))"
+missing-edge,unknown,"(0, 0)",unknown,unknown
+missing-reference,unknown,unknown,unknown,unknown
+divergent-reference,reference-conflict,unknown,unknown,unknown
+point-swap,point-order-conflict,"(0, 0)",unknown,unknown
+edge-tangent,other-pattern,"(0, 0)","(0, 0)","((4, 0), (0, 0))"
+both-edges,other-pattern,"(0, 0)","(0, 0)","((0, 4), (0, 4))"
+inward-edge,other-pattern,"(0, 0)","(0, 0)","((0, -4), (0, 0))"
+small-shift,below-template,"(0, 0)","(1, 0)","((0, 0), (0, 0))"
+small-edge,below-template,"(0, 0)","(0, 0)","((0, 1), (0, 0))"

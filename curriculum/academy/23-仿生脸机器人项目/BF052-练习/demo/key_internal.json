@@ -1,0 +1,116 @@
+{
+  "evidence": {
+    "K7": {
+      "cheek": [
+        0,
+        0
+      ],
+      "corner_distance_squared": [
+        4,
+        4
+      ],
+      "out": [
+        0,
+        0
+      ],
+      "up": [
+        2,
+        2
+      ]
+    },
+    "N4": {
+      "cheek": [
+        0,
+        0
+      ],
+      "corner_distance_squared": [
+        8,
+        8
+      ],
+      "out": [
+        2,
+        2
+      ],
+      "up": [
+        2,
+        2
+      ]
+    },
+    "P2": {
+      "cheek": [
+        1,
+        1
+      ],
+      "corner_distance_squared": [
+        4,
+        4
+      ],
+      "out": [
+        0,
+        0
+      ],
+      "up": [
+        2,
+        2
+      ]
+    },
+    "R8": {
+      "cheek": [
+        1,
+        1
+      ],
+      "corner_distance_squared": [
+        8,
+        8
+      ],
+      "out": [
+        2,
+        2
+      ],
+      "up": [
+        2,
+        2
+      ]
+    },
+    "T5": {
+      "cheek": [
+        0,
+        0
+      ],
+      "corner_distance_squared": [
+        16,
+        16
+      ],
+      "out": [
+        0,
+        0
+      ],
+      "up": [
+        4,
+        4
+      ]
+    }
+  },
+  "pairs": [
+    [
+      "K7",
+      "N4"
+    ],
+    [
+      "K7",
+      "P2"
+    ],
+    [
+      "N4",
+      "R8"
+    ],
+    [
+      "P2",
+      "R8"
+    ],
+    [
+      "T5",
+      "R8"
+    ]
+  ]
+}

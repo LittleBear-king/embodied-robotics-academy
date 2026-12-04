@@ -1,0 +1,29 @@
+{
+  "views":{"left":"paper-a","left-observer":"paper-a","right":"paper-b"},
+  "objects":[
+    ["paper-a","sysv-msg","relay","a-m","alice",["reader"]],
+    ["paper-a","sysv-sem","relay","a-s","alice",[]],
+    ["paper-a","sysv-shm","relay","a-h","alice",[]],
+    ["paper-a","posix-mq","relay","a-q","alice",[]],
+    ["paper-b","sysv-msg","relay","b-m","bob",[]],
+    ["paper-b","posix-mq","ledger","b-q-1","bob",[]],
+    ["paper-b","posix-mq","ledger","b-q-2","bob",[]]
+  ],
+  "queries":{
+    "left_name":["left","paper-a","sysv-msg","relay","reader","lookup"],
+    "left_observer":["left-observer","paper-a","sysv-msg","relay","reader","lookup"],
+    "right_name":["right","paper-b","sysv-msg","relay","reader","lookup"],
+    "semaphore_name":["left","paper-a","sysv-sem","relay","reader","lookup"],
+    "segment_name":["left","paper-a","sysv-shm","relay","reader","lookup"],
+    "posix_queue":["left","paper-a","posix-mq","relay","reader","lookup"],
+    "found_denied":["left","paper-a","sysv-msg","relay","other","inspect"],
+    "reader_allowed":["left","paper-a","sysv-msg","relay","reader","inspect"],
+    "owner_allowed":["right","paper-b","sysv-msg","relay","bob","inspect"],
+    "wrong_scope":["left","paper-b","sysv-msg","relay","reader","lookup"],
+    "no_local_queue":["right","paper-b","posix-mq","relay","bob","lookup"],
+    "duplicate":["right","paper-b","posix-mq","ledger","bob","lookup"],
+    "socket_out":["left","paper-a","unix-socket","relay","alice","lookup"],
+    "posix_shm_out":["left","paper-a","posix-shm","relay","alice","lookup"],
+    "unknown_view":["other","paper-a","sysv-msg","relay","reader","lookup"]
+  }
+}

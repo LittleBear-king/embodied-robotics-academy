@@ -1,0 +1,8 @@
+PASS 1: compiler object is relocatable; no program interpreter
+PASS 2: native object, executable and bad-loader executable agree on machine
+PASS 3: independent readelf agrees on all three interpreter observations
+PASS 4: controlled native executable prints known version marker
+PASS 5: existing executable with missing interpreter gives ENOENT
+PASS 6: same content hash but removed execute permission gives EACCES
+PASS 7: non-ELF, short header and unsupported ELF class rejected
+NOT TESTED: target boot, target userland, ABI completeness, hardware

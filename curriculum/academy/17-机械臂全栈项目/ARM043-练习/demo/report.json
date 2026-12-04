@@ -1,0 +1,283 @@
+{
+  "cards": {
+    "explicit_auto": {
+      "body_ipos": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "inertia_principal_sorted": [
+        0.5,
+        6.5,
+        6.5
+      ],
+      "mass": 3.0,
+      "ngeom": 1
+    },
+    "explicit_false": {
+      "body_ipos": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "inertia_principal_sorted": [
+        0.5,
+        6.5,
+        6.5
+      ],
+      "mass": 3.0,
+      "ngeom": 1
+    },
+    "forced_inference": {
+      "body_ipos": [
+        1.5,
+        0.0,
+        0.0
+      ],
+      "inertia_principal_sorted": [
+        0.5,
+        2.5,
+        2.5
+      ],
+      "mass": 3.0,
+      "ngeom": 1
+    },
+    "proxy_infers_mass": {
+      "body_ipos": [
+        1.5,
+        0.0,
+        0.0
+      ],
+      "inertia_principal_sorted": [
+        0.5,
+        2.5,
+        2.5
+      ],
+      "mass": 3.0,
+      "ngeom": 1
+    },
+    "two_material_boxes": {
+      "body_ipos": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "inertia_principal_sorted": [
+        0.5,
+        6.5,
+        6.5
+      ],
+      "mass": 3.0,
+      "ngeom": 2
+    },
+    "visual_contaminates": {
+      "body_ipos": [
+        2.25,
+        0.0,
+        0.0
+      ],
+      "inertia_principal_sorted": [
+        0.6666666667,
+        25.4166666667,
+        25.4166666667
+      ],
+      "mass": 4.0,
+      "ngeom": 3
+    },
+    "visual_excluded": {
+      "body_ipos": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "inertia_principal_sorted": [
+        0.5,
+        6.5,
+        6.5
+      ],
+      "mass": 3.0,
+      "ngeom": 3
+    }
+  },
+  "engine": "3.11.0",
+  "grid": {
+    "2,1": {
+      "body_ipos": [
+        0.6666666667,
+        0.0,
+        0.0
+      ],
+      "inertia_principal_sorted": [
+        0.5,
+        3.1666666667,
+        3.1666666667
+      ],
+      "mass": 3.0,
+      "ngeom": 2
+    },
+    "2,2": {
+      "body_ipos": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "inertia_principal_sorted": [
+        0.6666666667,
+        4.6666666667,
+        4.6666666667
+      ],
+      "mass": 4.0,
+      "ngeom": 2
+    },
+    "2,4": {
+      "body_ipos": [
+        1.3333333333,
+        0.0,
+        0.0
+      ],
+      "inertia_principal_sorted": [
+        1.0,
+        6.3333333333,
+        6.3333333333
+      ],
+      "mass": 6.0,
+      "ngeom": 2
+    },
+    "3,1": {
+      "body_ipos": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "inertia_principal_sorted": [
+        0.5,
+        6.5,
+        6.5
+      ],
+      "mass": 3.0,
+      "ngeom": 2
+    },
+    "3,2": {
+      "body_ipos": [
+        1.5,
+        0.0,
+        0.0
+      ],
+      "inertia_principal_sorted": [
+        0.6666666667,
+        9.6666666667,
+        9.6666666667
+      ],
+      "mass": 4.0,
+      "ngeom": 2
+    },
+    "3,4": {
+      "body_ipos": [
+        2.0,
+        0.0,
+        0.0
+      ],
+      "inertia_principal_sorted": [
+        1.0,
+        13.0,
+        13.0
+      ],
+      "mass": 6.0,
+      "ngeom": 2
+    },
+    "5,1": {
+      "body_ipos": [
+        1.6666666667,
+        0.0,
+        0.0
+      ],
+      "inertia_principal_sorted": [
+        0.5,
+        17.1666666667,
+        17.1666666667
+      ],
+      "mass": 3.0,
+      "ngeom": 2
+    },
+    "5,2": {
+      "body_ipos": [
+        2.5,
+        0.0,
+        0.0
+      ],
+      "inertia_principal_sorted": [
+        0.6666666667,
+        25.6666666667,
+        25.6666666667
+      ],
+      "mass": 4.0,
+      "ngeom": 2
+    },
+    "5,4": {
+      "body_ipos": [
+        3.3333333333,
+        0.0,
+        0.0
+      ],
+      "inertia_principal_sorted": [
+        1.0,
+        34.3333333333,
+        34.3333333333
+      ],
+      "mass": 6.0,
+      "ngeom": 2
+    }
+  },
+  "probe": "analytic x-axis containment; not collision engine",
+  "scope": "synthetic-compilation-only",
+  "shape": {
+    "-0.5": [
+      true,
+      false
+    ],
+    "-1.0": [
+      false,
+      false
+    ],
+    "-1.5": [
+      false,
+      false
+    ],
+    "0.0": [
+      true,
+      true
+    ],
+    "0.5": [
+      true,
+      true
+    ],
+    "1.0": [
+      false,
+      true
+    ],
+    "1.5": [
+      false,
+      true
+    ],
+    "2.0": [
+      false,
+      true
+    ],
+    "2.5": [
+      true,
+      true
+    ],
+    "3.0": [
+      true,
+      true
+    ],
+    "3.5": [
+      true,
+      false
+    ],
+    "4.0": [
+      false,
+      false
+    ]
+  }
+}

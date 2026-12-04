@@ -1,0 +1,5 @@
+case,peak,peak_frames,span,corner_area_samples,start_corner,end_corner
+greeting,3,1,4,6,0,0
+portrait,3,3,6,12,0,0
+greeting_shifted,3,1,4,6,0,0
+portrait_shifted,3,3,6,12,0,0

@@ -1,0 +1,316 @@
+{
+  "equivalent": {
+    "first": "clip_raw",
+    "fit_ids": [
+      "train-a",
+      "train-b"
+    ],
+    "limits": [
+      2,
+      6
+    ],
+    "mean": "4",
+    "missing": 1,
+    "observed": 9,
+    "passed": 4,
+    "rate": "4/9",
+    "rows": [
+      {
+        "first_value": "2",
+        "passed": false,
+        "raw": -4,
+        "value": "-1"
+      },
+      {
+        "first_value": "2",
+        "passed": false,
+        "raw": 0,
+        "value": "-1"
+      },
+      {
+        "first_value": "2",
+        "passed": false,
+        "raw": 2,
+        "value": "-1"
+      },
+      {
+        "first_value": "3",
+        "passed": false,
+        "raw": 3,
+        "value": "-1/2"
+      },
+      {
+        "first_value": "4",
+        "passed": false,
+        "raw": 4,
+        "value": "0"
+      },
+      {
+        "first_value": "5",
+        "passed": true,
+        "raw": 5,
+        "value": "1/2"
+      },
+      {
+        "first_value": "6",
+        "passed": true,
+        "raw": 6,
+        "value": "1"
+      },
+      {
+        "first_value": "6",
+        "passed": true,
+        "raw": 8,
+        "value": "1"
+      },
+      {
+        "first_value": "6",
+        "passed": true,
+        "raw": 12,
+        "value": "1"
+      },
+      {
+        "first_value": null,
+        "passed": null,
+        "raw": null,
+        "value": null
+      }
+    ]
+  },
+  "mixed_fit": {
+    "first": "normalize",
+    "fit_ids": [
+      "train-a",
+      "train-b",
+      "held-a",
+      "held-b"
+    ],
+    "limits": [
+      -1,
+      1
+    ],
+    "mean": "7",
+    "missing": 1,
+    "observed": 9,
+    "passed": 2,
+    "rate": "2/9",
+    "rows": [
+      {
+        "first_value": "-11/2",
+        "passed": false,
+        "raw": -4,
+        "value": "-1"
+      },
+      {
+        "first_value": "-7/2",
+        "passed": false,
+        "raw": 0,
+        "value": "-1"
+      },
+      {
+        "first_value": "-5/2",
+        "passed": false,
+        "raw": 2,
+        "value": "-1"
+      },
+      {
+        "first_value": "-2",
+        "passed": false,
+        "raw": 3,
+        "value": "-1"
+      },
+      {
+        "first_value": "-3/2",
+        "passed": false,
+        "raw": 4,
+        "value": "-1"
+      },
+      {
+        "first_value": "-1",
+        "passed": false,
+        "raw": 5,
+        "value": "-1"
+      },
+      {
+        "first_value": "-1/2",
+        "passed": false,
+        "raw": 6,
+        "value": "-1/2"
+      },
+      {
+        "first_value": "1/2",
+        "passed": true,
+        "raw": 8,
+        "value": "1/2"
+      },
+      {
+        "first_value": "5/2",
+        "passed": true,
+        "raw": 12,
+        "value": "1"
+      },
+      {
+        "first_value": null,
+        "passed": null,
+        "raw": null,
+        "value": null
+      }
+    ]
+  },
+  "reference": {
+    "first": "normalize",
+    "fit_ids": [
+      "train-a",
+      "train-b"
+    ],
+    "limits": [
+      -1,
+      1
+    ],
+    "mean": "4",
+    "missing": 1,
+    "observed": 9,
+    "passed": 4,
+    "rate": "4/9",
+    "rows": [
+      {
+        "first_value": "-4",
+        "passed": false,
+        "raw": -4,
+        "value": "-1"
+      },
+      {
+        "first_value": "-2",
+        "passed": false,
+        "raw": 0,
+        "value": "-1"
+      },
+      {
+        "first_value": "-1",
+        "passed": false,
+        "raw": 2,
+        "value": "-1"
+      },
+      {
+        "first_value": "-1/2",
+        "passed": false,
+        "raw": 3,
+        "value": "-1/2"
+      },
+      {
+        "first_value": "0",
+        "passed": false,
+        "raw": 4,
+        "value": "0"
+      },
+      {
+        "first_value": "1/2",
+        "passed": true,
+        "raw": 5,
+        "value": "1/2"
+      },
+      {
+        "first_value": "1",
+        "passed": true,
+        "raw": 6,
+        "value": "1"
+      },
+      {
+        "first_value": "2",
+        "passed": true,
+        "raw": 8,
+        "value": "1"
+      },
+      {
+        "first_value": "4",
+        "passed": true,
+        "raw": 12,
+        "value": "1"
+      },
+      {
+        "first_value": null,
+        "passed": null,
+        "raw": null,
+        "value": null
+      }
+    ]
+  },
+  "wrong_swap": {
+    "first": "clip_raw",
+    "fit_ids": [
+      "train-a",
+      "train-b"
+    ],
+    "limits": [
+      -1,
+      1
+    ],
+    "mean": "4",
+    "missing": 1,
+    "observed": 9,
+    "passed": 0,
+    "rate": "0",
+    "rows": [
+      {
+        "first_value": "-1",
+        "passed": false,
+        "raw": -4,
+        "value": "-5/2"
+      },
+      {
+        "first_value": "0",
+        "passed": false,
+        "raw": 0,
+        "value": "-2"
+      },
+      {
+        "first_value": "1",
+        "passed": false,
+        "raw": 2,
+        "value": "-3/2"
+      },
+      {
+        "first_value": "1",
+        "passed": false,
+        "raw": 3,
+        "value": "-3/2"
+      },
+      {
+        "first_value": "1",
+        "passed": false,
+        "raw": 4,
+        "value": "-3/2"
+      },
+      {
+        "first_value": "1",
+        "passed": false,
+        "raw": 5,
+        "value": "-3/2"
+      },
+      {
+        "first_value": "1",
+        "passed": false,
+        "raw": 6,
+        "value": "-3/2"
+      },
+      {
+        "first_value": "1",
+        "passed": false,
+        "raw": 8,
+        "value": "-3/2"
+      },
+      {
+        "first_value": "1",
+        "passed": false,
+        "raw": 12,
+        "value": "-3/2"
+      },
+      {
+        "first_value": null,
+        "passed": null,
+        "raw": null,
+        "value": null
+      }
+    ]
+  }
+}

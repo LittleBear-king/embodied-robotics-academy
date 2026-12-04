@@ -1,0 +1,12 @@
+case,requested,effective,clip_delta,clipped,first_pair_end,tail,effective_error,requested_error,state,effects
+normal,3,3,0,no,3,3,0,0,arrived,0
+clip-high,8,5,-3,yes,3,5,0,-3,arrived,0
+clip-low,-7,-4,3,yes,4,-4,0,3,arrived,0
+edge,5,5,0,no,3,5,0,0,arrived,0
+not-reached,8,5,-3,yes,,4,-1,-4,not-settled,0
+gap,8,5,-3,yes,,5,0,-3,unknown,0
+echo,8,5,-3,yes,,,,,unknown,0
+old,8,5,-3,yes,,,,,unknown,0
+later,8,5,-3,yes,,5,0,-3,not-settled,0
+relapse,8,5,-3,yes,2,4,-1,-4,not-settled,0
+conflict,8,5,-3,yes,,,,,unknown,0

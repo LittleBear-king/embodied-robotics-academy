@@ -1,0 +1,11 @@
+{
+ "environment":["灰一","素二","甲机"],
+ "catalog":{"甲":4,"乙":7,"丙":1},
+ "approved":["乙"],
+ "selection":{"environment":["灰一","素二","甲机"],"sites":["乙"]},
+ "budget":{"sites":2,"lines":10},
+ "baseline":{"enabled":["甲"],"window":["负载卡",4],"seen":2,"complete":true},
+ "receipt":{"environment":["灰一","素二","甲机"],"enabled":["甲","乙"]},
+ "observation":{"window":["负载卡",4],"generated":6,"seen":6,"complete":true},
+ "restored":{"environment":["灰一","素二","甲机"],"enabled":["甲"]}
+}

@@ -1,0 +1,7 @@
+{
+ "contract":{"task":"paper-A","round":4,"start":0,"stop":10,"probe":3},
+ "modes":{
+  "prompt":[[2,"wake"],[3,"dispatch"],[6,"sleep"],[7,"wake"],[8,"dispatch"]],
+  "queued":[[2,"wake"],[5,"dispatch"],[6,"sleep"],[7,"wake"],[9,"dispatch"]]
+ }
+}

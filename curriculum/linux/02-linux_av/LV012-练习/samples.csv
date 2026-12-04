@@ -1,0 +1,6 @@
+case,requested_rate[frame/s],requested_period[frame],requested_capacity[frame],state_or_error,effective_rate[frame/s],period[frame],capacity[frame],frame_width[B],period[ms],capacity[ms]
+exact,48000,240,960,exact,48000,240,960,4,5,20
+impossible,44100,240,960,no-compatible-tuple,,,,,,
+allow_period,44100,240,960,adjusted,44100,441,1764,4,10,40
+allow_rate,47999,240,960,adjusted,48000,240,960,4,5,20
+no_channel_fallback,48000,240,960,no-compatible-tuple,,,,,,

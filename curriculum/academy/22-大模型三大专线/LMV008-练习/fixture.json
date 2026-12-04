@@ -1,0 +1,14 @@
+{
+  "permissions": {"paper-a":["study","evaluate"],"paper-b":["study"],"paper-c":["evaluate"]},
+  "withdrawn":["paper-a"],
+  "objects":{
+    "raw-a":{"parents":[],"source":"paper-a"},
+    "raw-b":{"parents":[],"source":"paper-b"},
+    "raw-c":{"parents":[],"source":"paper-c"},
+    "clip-a":{"parents":["raw-a"],"source":null},
+    "features-a":{"parents":["clip-a"],"source":null},
+    "mix-bc":{"parents":["raw-b","raw-c"],"source":null},
+    "mix-ac":{"parents":["features-a","raw-c"],"source":null},
+    "clip-c":{"parents":["raw-c"],"source":null}
+  }
+}

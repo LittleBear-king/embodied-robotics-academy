@@ -1,0 +1,21 @@
+{
+ "config":{"version":"paper-1","root":"paper-root","program":"paper-preview","readonly":true},
+ "cases":[
+  ["success",{},[["create","g1",null],["state","g1",null],["start","g1",null],["exit","g1",0],["delete","g1",null]],
+   [["CREATED",0,null,null,null],["CREATED",0,"CREATED",null,null],["RUNNING",0,null,null,null],["STOPPED",null,"RECORDED",0,null],["ABSENT",0,null,0,["g1","recycled-paper-token"]]]],
+  ["nonzero-workload",{},[["create","g1",null],["start","g1",null],["exit","g1",7],["delete","g1",null]],
+   [["CREATED",0,null,null,null],["RUNNING",0,null,null,null],["STOPPED",null,"RECORDED",7,null],["ABSENT",0,null,7,["g1","recycled-paper-token"]]]],
+  ["no-early-delete",{},[["create","g1",null],["delete","g1",null],["start","g1",null],["delete","g1",null]],
+   [["CREATED",0,null,null,null],["CREATED",40,null,null,null],["RUNNING",0,null,null,null],["RUNNING",40,null,null,null]]],
+  ["bad-config",{"readonly":"true"},[["create","g1",null]], [["ABSENT",42,null,null,null]]],
+  ["unknown-config-field",{"other":false},[["create","g1",null]], [["ABSENT",42,null,null,null]]],
+  ["unbound-observation",{},[["state","g1",null],["create","g1",null],["exit","g1",0],["start","g2",null]],
+   [["ABSENT",41,null,null,null],["CREATED",0,null,null,null],["CREATED",null,"REJECTED",null,null],["CREATED",41,null,null,null]]],
+  ["duplicate-create",{},[["create","g1",null],["create","g2",null]],
+   [["CREATED",0,null,null,null],["CREATED",40,null,null,null]]],
+  ["stale-generation",{},[["create","g1",null],["start","g1",null],["exit","g1",0],["delete","g1",null],["create","g1",null],["create","g2",null],["start","g2",null],["exit","g1",7]],
+   [["CREATED",0,null,null,null],["RUNNING",0,null,null,null],["STOPPED",null,"RECORDED",0,null],["ABSENT",0,null,0,["g1","recycled-paper-token"]],["ABSENT",41,null,0,["g1","recycled-paper-token"]],["CREATED",0,null,null,null],["RUNNING",0,null,null,null],["RUNNING",null,"STALE",null,null]]],
+  ["invalid-exit-type",{},[["create","g1",null],["start","g1",null],["exit","g1",true]],
+   [["CREATED",0,null,null,null],["RUNNING",0,null,null,null],["RUNNING",null,"REJECTED",null,null]]]
+ ]
+}

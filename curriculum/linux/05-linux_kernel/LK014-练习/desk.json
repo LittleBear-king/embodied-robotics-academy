@@ -1,0 +1,14 @@
+{
+ "key":["desk-board","r1","kernel-p","round-2"],
+ "route":"paper-port",
+ "rows":[
+   ["request","early","paper-port",10,"E01"],
+   ["register","early","paper-port",20,"E02"],
+   ["message","early","paper-port",30,"E03"],
+   ["receive","early","paper-port",40,"E03"],
+   ["register","normal","paper-port",50,"N01"],
+   ["retire","early","paper-port",60,"E04"],
+   ["message","normal","paper-port",70,"N02"],
+   ["receive","normal","paper-port",80,"N02"]
+ ]
+}

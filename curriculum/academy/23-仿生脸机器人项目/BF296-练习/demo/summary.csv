@@ -1,0 +1,9 @@
+case,varied,status,peak_stress,first_good_in_pair,confirmation,last_error,blind_mean
+noise_quick,noise,recovered,6,6,7,0,16/9
+noise_slow,noise,not_recovered,4,,,2,16/9
+occlusion,occlusion,recovered,5,6,7,1,14/9
+same_average_fast,noise,recovered,7,5,6,2,16/9
+same_average_slow,noise,not_recovered,5,,,2,16/9
+missing_recovery,noise,unknown_tail,6,,,0,
+mixed_bad,noise,mixed,,,,,
+bad_schedule,occlusion,wrong_schedule,,,,,

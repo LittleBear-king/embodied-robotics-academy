@@ -1,0 +1,539 @@
+{
+  "cards": {
+    "border": {
+      "arrival": 140,
+      "exposure": [
+        96,
+        100
+      ],
+      "state": "unresolved"
+    },
+    "bottom": {
+      "arrival": 140,
+      "exposure": [
+        110,
+        114
+      ],
+      "state": "new"
+    },
+    "clock_missing": {
+      "arrival": 140,
+      "state": "clock_unbound"
+    },
+    "clock_reset": {
+      "arrival": 140,
+      "state": "clock_unbound"
+    },
+    "early_arrival": {
+      "arrival": 105,
+      "exposure": [
+        110,
+        114
+      ],
+      "state": "arrival_contradiction"
+    },
+    "future_arrival": {
+      "arrival": 170,
+      "exposure": [
+        110,
+        114
+      ],
+      "state": "new"
+    },
+    "mid": {
+      "arrival": 140,
+      "exposure": [
+        98,
+        102
+      ],
+      "state": "unresolved"
+    },
+    "new_start": {
+      "arrival": 140,
+      "exposure": [
+        104,
+        108
+      ],
+      "state": "new"
+    },
+    "out_of_frame": {
+      "arrival": 140,
+      "state": "row_unbound"
+    },
+    "row_missing": {
+      "arrival": 140,
+      "state": "row_unbound"
+    },
+    "stale_joint_clock": {
+      "arrival": 140,
+      "state": "clock_unbound"
+    },
+    "support_conflict": {
+      "arrival": 140,
+      "exposure": [
+        86,
+        90
+      ],
+      "state": "unresolved"
+    },
+    "support_missing": {
+      "arrival": 140,
+      "exposure": [
+        86,
+        90
+      ],
+      "state": "unresolved"
+    },
+    "top": {
+      "arrival": 140,
+      "exposure": [
+        86,
+        90
+      ],
+      "state": "old"
+    },
+    "top_reverse": {
+      "arrival": 140,
+      "exposure": [
+        110,
+        114
+      ],
+      "state": "new"
+    }
+  },
+  "grid": {
+    "0,down,0": {
+      "arrival": 140,
+      "exposure": [
+        87,
+        89
+      ],
+      "state": "old"
+    },
+    "0,down,1": {
+      "arrival": 140,
+      "exposure": [
+        86,
+        90
+      ],
+      "state": "old"
+    },
+    "0,down,3": {
+      "arrival": 140,
+      "exposure": [
+        84,
+        92
+      ],
+      "state": "old"
+    },
+    "0,up,0": {
+      "arrival": 140,
+      "exposure": [
+        111,
+        113
+      ],
+      "state": "new"
+    },
+    "0,up,1": {
+      "arrival": 140,
+      "exposure": [
+        110,
+        114
+      ],
+      "state": "new"
+    },
+    "0,up,3": {
+      "arrival": 140,
+      "exposure": [
+        108,
+        116
+      ],
+      "state": "new"
+    },
+    "1,down,0": {
+      "arrival": 140,
+      "exposure": [
+        90,
+        92
+      ],
+      "state": "old"
+    },
+    "1,down,1": {
+      "arrival": 140,
+      "exposure": [
+        89,
+        93
+      ],
+      "state": "old"
+    },
+    "1,down,3": {
+      "arrival": 140,
+      "exposure": [
+        87,
+        95
+      ],
+      "state": "old"
+    },
+    "1,up,0": {
+      "arrival": 140,
+      "exposure": [
+        108,
+        110
+      ],
+      "state": "new"
+    },
+    "1,up,1": {
+      "arrival": 140,
+      "exposure": [
+        107,
+        111
+      ],
+      "state": "new"
+    },
+    "1,up,3": {
+      "arrival": 140,
+      "exposure": [
+        105,
+        113
+      ],
+      "state": "new"
+    },
+    "2,down,0": {
+      "arrival": 140,
+      "exposure": [
+        93,
+        95
+      ],
+      "state": "old"
+    },
+    "2,down,1": {
+      "arrival": 140,
+      "exposure": [
+        92,
+        96
+      ],
+      "state": "old"
+    },
+    "2,down,3": {
+      "arrival": 140,
+      "exposure": [
+        90,
+        98
+      ],
+      "state": "old"
+    },
+    "2,up,0": {
+      "arrival": 140,
+      "exposure": [
+        105,
+        107
+      ],
+      "state": "new"
+    },
+    "2,up,1": {
+      "arrival": 140,
+      "exposure": [
+        104,
+        108
+      ],
+      "state": "new"
+    },
+    "2,up,3": {
+      "arrival": 140,
+      "exposure": [
+        102,
+        110
+      ],
+      "state": "unresolved"
+    },
+    "3,down,0": {
+      "arrival": 140,
+      "exposure": [
+        96,
+        98
+      ],
+      "state": "old"
+    },
+    "3,down,1": {
+      "arrival": 140,
+      "exposure": [
+        95,
+        99
+      ],
+      "state": "old"
+    },
+    "3,down,3": {
+      "arrival": 140,
+      "exposure": [
+        93,
+        101
+      ],
+      "state": "unresolved"
+    },
+    "3,up,0": {
+      "arrival": 140,
+      "exposure": [
+        102,
+        104
+      ],
+      "state": "unresolved"
+    },
+    "3,up,1": {
+      "arrival": 140,
+      "exposure": [
+        101,
+        105
+      ],
+      "state": "unresolved"
+    },
+    "3,up,3": {
+      "arrival": 140,
+      "exposure": [
+        99,
+        107
+      ],
+      "state": "unresolved"
+    },
+    "4,down,0": {
+      "arrival": 140,
+      "exposure": [
+        99,
+        101
+      ],
+      "state": "unresolved"
+    },
+    "4,down,1": {
+      "arrival": 140,
+      "exposure": [
+        98,
+        102
+      ],
+      "state": "unresolved"
+    },
+    "4,down,3": {
+      "arrival": 140,
+      "exposure": [
+        96,
+        104
+      ],
+      "state": "unresolved"
+    },
+    "4,up,0": {
+      "arrival": 140,
+      "exposure": [
+        99,
+        101
+      ],
+      "state": "unresolved"
+    },
+    "4,up,1": {
+      "arrival": 140,
+      "exposure": [
+        98,
+        102
+      ],
+      "state": "unresolved"
+    },
+    "4,up,3": {
+      "arrival": 140,
+      "exposure": [
+        96,
+        104
+      ],
+      "state": "unresolved"
+    },
+    "5,down,0": {
+      "arrival": 140,
+      "exposure": [
+        102,
+        104
+      ],
+      "state": "unresolved"
+    },
+    "5,down,1": {
+      "arrival": 140,
+      "exposure": [
+        101,
+        105
+      ],
+      "state": "unresolved"
+    },
+    "5,down,3": {
+      "arrival": 140,
+      "exposure": [
+        99,
+        107
+      ],
+      "state": "unresolved"
+    },
+    "5,up,0": {
+      "arrival": 140,
+      "exposure": [
+        96,
+        98
+      ],
+      "state": "old"
+    },
+    "5,up,1": {
+      "arrival": 140,
+      "exposure": [
+        95,
+        99
+      ],
+      "state": "old"
+    },
+    "5,up,3": {
+      "arrival": 140,
+      "exposure": [
+        93,
+        101
+      ],
+      "state": "unresolved"
+    },
+    "6,down,0": {
+      "arrival": 140,
+      "exposure": [
+        105,
+        107
+      ],
+      "state": "new"
+    },
+    "6,down,1": {
+      "arrival": 140,
+      "exposure": [
+        104,
+        108
+      ],
+      "state": "new"
+    },
+    "6,down,3": {
+      "arrival": 140,
+      "exposure": [
+        102,
+        110
+      ],
+      "state": "unresolved"
+    },
+    "6,up,0": {
+      "arrival": 140,
+      "exposure": [
+        93,
+        95
+      ],
+      "state": "old"
+    },
+    "6,up,1": {
+      "arrival": 140,
+      "exposure": [
+        92,
+        96
+      ],
+      "state": "old"
+    },
+    "6,up,3": {
+      "arrival": 140,
+      "exposure": [
+        90,
+        98
+      ],
+      "state": "old"
+    },
+    "7,down,0": {
+      "arrival": 140,
+      "exposure": [
+        108,
+        110
+      ],
+      "state": "new"
+    },
+    "7,down,1": {
+      "arrival": 140,
+      "exposure": [
+        107,
+        111
+      ],
+      "state": "new"
+    },
+    "7,down,3": {
+      "arrival": 140,
+      "exposure": [
+        105,
+        113
+      ],
+      "state": "new"
+    },
+    "7,up,0": {
+      "arrival": 140,
+      "exposure": [
+        90,
+        92
+      ],
+      "state": "old"
+    },
+    "7,up,1": {
+      "arrival": 140,
+      "exposure": [
+        89,
+        93
+      ],
+      "state": "old"
+    },
+    "7,up,3": {
+      "arrival": 140,
+      "exposure": [
+        87,
+        95
+      ],
+      "state": "old"
+    },
+    "8,down,0": {
+      "arrival": 140,
+      "exposure": [
+        111,
+        113
+      ],
+      "state": "new"
+    },
+    "8,down,1": {
+      "arrival": 140,
+      "exposure": [
+        110,
+        114
+      ],
+      "state": "new"
+    },
+    "8,down,3": {
+      "arrival": 140,
+      "exposure": [
+        108,
+        116
+      ],
+      "state": "new"
+    },
+    "8,up,0": {
+      "arrival": 140,
+      "exposure": [
+        87,
+        89
+      ],
+      "state": "old"
+    },
+    "8,up,1": {
+      "arrival": 140,
+      "exposure": [
+        86,
+        90
+      ],
+      "state": "old"
+    },
+    "8,up,3": {
+      "arrival": 140,
+      "exposure": [
+        84,
+        92
+      ],
+      "state": "old"
+    }
+  },
+  "scope": "synthetic-time-intervals"
+}

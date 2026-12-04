@@ -1,0 +1,11 @@
+{
+  "initial":"suspended","delay":3,"last_busy":0,
+  "events":[
+    [0,"get-sync","甲",false],[0,"start","甲"],[0,"put","甲"],
+    [1,"resume-get","乙",false],[1,"put","乙"],
+    [2,"resume-get","丙",true],[2,"start","丙"],[3,"put","丙"],
+    [5,"finish","丙"],[5,"put","丙"],
+    [7,"auto",0,true,true],[8,"auto",1,true,true],
+    [8,"auto",0,true,false],[8,"auto",0,true,true]
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "before": {
+    "snapshot": "r1",
+    "purpose": "train",
+    "chosen": {
+      "alignment": {
+        "version": "mixed-v1",
+        "roots": [
+          "A",
+          "B"
+        ]
+      },
+      "internal": {
+        "version": "internal-v1",
+        "roots": [
+          "C"
+        ]
+      },
+      "old-only": {
+        "version": "old-only-v1",
+        "roots": [
+          "A"
+        ]
+      },
+      "short": {
+        "version": "short-v1",
+        "roots": [
+          "D"
+        ]
+      }
+    },
+    "rejected": {
+      "missing-v1": [
+        "F:missing"
+      ],
+      "unclear-v1": [
+        "E:unknown"
+      ]
+    },
+    "digest": "8c9381e61061d033f6b9e69137e09e1616c29c23a395b3ba0517e1bbe1b9b69b"
+  },
+  "after": {
+    "snapshot": "r2",
+    "purpose": "train",
+    "chosen": {
+      "alignment": {
+        "version": "independent-v2",
+        "roots": [
+          "B"
+        ]
+      },
+      "internal": {
+        "version": "internal-v1",
+        "roots": [
+          "C"
+        ]
+      },
+      "short": {
+        "version": "short-v1",
+        "roots": [
+          "D"
+        ]
+      }
+    },
+    "rejected": {
+      "mixed-v1": [
+        "A:denied"
+      ],
+      "missing-v1": [
+        "F:missing"
+      ],
+      "old-only-v1": [
+        "A:denied"
+      ],
+      "unclear-v1": [
+        "E:unknown"
+      ]
+    },
+    "digest": "541a1680428f6eef598720d29010e831909d69b907f640ad4527ce9596adbc96"
+  },
+  "delta": {
+    "kept": [
+      "internal",
+      "short"
+    ],
+    "changed": [
+      "alignment"
+    ],
+    "added": [],
+    "removed": [
+      "old-only"
+    ]
+  },
+  "publish_r2": {
+    "snapshot": "r2",
+    "purpose": "publish",
+    "chosen": {
+      "alignment": {
+        "version": "mixed-v1",
+        "roots": [
+          "A",
+          "B"
+        ]
+      },
+      "old-only": {
+        "version": "old-only-v1",
+        "roots": [
+          "A"
+        ]
+      },
+      "short": {
+        "version": "short-v1",
+        "roots": [
+          "D"
+        ]
+      }
+    },
+    "rejected": {
+      "internal-v1": [
+        "C:unknown"
+      ],
+      "missing-v1": [
+        "F:missing"
+      ],
+      "unclear-v1": [
+        "E:unknown"
+      ]
+    },
+    "digest": "d5475be71659619c6098c9c5d898b2ae53004e30a453cb6e35efd3948f1b63f3"
+  }
+}

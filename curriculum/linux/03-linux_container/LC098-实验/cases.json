@@ -1,0 +1,4 @@
+{"nodes":["change","catalog","worker","screen","archive","other"],"seed":"change","edges":[
+["change","catalog","open"],["catalog","worker","open"],["worker","catalog","open"],
+["worker","screen","unknown"],["screen","archive","open"],["change","other","closed"]],
+"expected":{"direct":["catalog"],"lower":["catalog","change","worker"],"upper":["archive","catalog","change","screen","worker"]}}

@@ -1,0 +1,10 @@
+case,left_delta,right_delta,left_raise,right_raise,visual_label
+raised_surprise_scene,3,3,True,True,bilateral_raise
+raised_signal_scene,3,3,True,True,bilateral_raise
+raised_no_context,3,3,True,True,bilateral_raise
+translated,0,0,False,False,no_raise_threshold
+one_side_only,3,0,True,False,unilateral_raise
+occlusion,,3,,True,bilateral_unknown
+no_marker,,,,,bilateral_unknown
+small_raise,1,1,False,False,no_raise_threshold
+lowered,-3,-3,False,False,no_raise_threshold

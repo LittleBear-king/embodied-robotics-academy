@@ -1,0 +1,152 @@
+{
+  "cases": {
+    "exception_expired": {
+      "reason": "VALID_OPTIONAL_EXCEPTION_MISSING",
+      "state": "REWORK_REPORT"
+    },
+    "exception_other_case": {
+      "reason": "VALID_OPTIONAL_EXCEPTION_MISSING",
+      "state": "REWORK_REPORT"
+    },
+    "exception_past_limit": {
+      "reason": "VALID_OPTIONAL_EXCEPTION_MISSING",
+      "state": "REWORK_REPORT"
+    },
+    "hard_breach": {
+      "reason": "HARD_DEVIATION",
+      "state": "PAPER_STOP"
+    },
+    "hard_over_exception": {
+      "reason": "HARD_DEVIATION",
+      "state": "PAPER_STOP"
+    },
+    "hard_over_malformed_report": {
+      "reason": "HARD_DEVIATION",
+      "state": "PAPER_STOP"
+    },
+    "hazard_over_exception": {
+      "reason": "EVENT_REPORTED",
+      "state": "PAPER_STOP"
+    },
+    "improper_numeric": {
+      "reason": "INPUT_CONTRACT",
+      "state": "HOLD_EVIDENCE"
+    },
+    "mark_missing": {
+      "reason": "UNPROVEN_OBSERVATION",
+      "state": "HOLD_EVIDENCE"
+    },
+    "normal_edge": {
+      "exception_used": false,
+      "hardware": "NOT_RUN",
+      "reason": "ORDINARY",
+      "state": "PAPER_ELIGIBLE"
+    },
+    "other_fixture": {
+      "reason": "WRONG_CONTEXT",
+      "state": "HOLD_EVIDENCE"
+    },
+    "report_exception_ok": {
+      "exception_used": true,
+      "hardware": "NOT_RUN",
+      "reason": "REPORT_ONLY_EXCEPTION",
+      "state": "PAPER_ELIGIBLE"
+    },
+    "report_late": {
+      "reason": "VALID_OPTIONAL_EXCEPTION_MISSING",
+      "state": "REWORK_REPORT"
+    },
+    "stop_no_recovery": {
+      "reason": "SEPARATE_REVIEW_UNPROVEN",
+      "state": "HOLD_RECOVERY"
+    },
+    "stop_recovered_on_paper": {
+      "exception_used": false,
+      "hardware": "NOT_RUN",
+      "reason": "ORDINARY",
+      "state": "PAPER_ELIGIBLE"
+    },
+    "stop_stale_recovery": {
+      "reason": "SEPARATE_REVIEW_UNPROVEN",
+      "state": "HOLD_RECOVERY"
+    },
+    "unproven_event": {
+      "reason": "UNPROVEN_OBSERVATION",
+      "state": "HOLD_EVIDENCE"
+    }
+  },
+  "contract": "ARM010-paper-v1",
+  "grid": [
+    "PAPER_ELIGIBLE",
+    "PAPER_ELIGIBLE",
+    "PAPER_ELIGIBLE",
+    "PAPER_ELIGIBLE",
+    "PAPER_ELIGIBLE",
+    "PAPER_ELIGIBLE",
+    "PAPER_ELIGIBLE",
+    "PAPER_ELIGIBLE",
+    "REWORK_REPORT",
+    "PAPER_ELIGIBLE",
+    "REWORK_REPORT",
+    "PAPER_ELIGIBLE",
+    "REWORK_REPORT",
+    "REWORK_REPORT",
+    "PAPER_ELIGIBLE",
+    "PAPER_ELIGIBLE",
+    "PAPER_ELIGIBLE",
+    "PAPER_ELIGIBLE",
+    "PAPER_ELIGIBLE",
+    "PAPER_ELIGIBLE",
+    "PAPER_ELIGIBLE",
+    "PAPER_ELIGIBLE",
+    "REWORK_REPORT",
+    "PAPER_ELIGIBLE",
+    "REWORK_REPORT",
+    "PAPER_ELIGIBLE",
+    "REWORK_REPORT",
+    "REWORK_REPORT",
+    "PAPER_ELIGIBLE",
+    "PAPER_ELIGIBLE",
+    "PAPER_ELIGIBLE",
+    "PAPER_ELIGIBLE",
+    "PAPER_ELIGIBLE",
+    "PAPER_ELIGIBLE",
+    "PAPER_ELIGIBLE",
+    "PAPER_ELIGIBLE",
+    "REWORK_REPORT",
+    "PAPER_ELIGIBLE",
+    "REWORK_REPORT",
+    "PAPER_ELIGIBLE",
+    "REWORK_REPORT",
+    "REWORK_REPORT",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP",
+    "PAPER_STOP"
+  ],
+  "hardware": "NOT_RUN"
+}

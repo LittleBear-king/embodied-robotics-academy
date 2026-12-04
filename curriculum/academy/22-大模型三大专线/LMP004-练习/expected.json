@@ -1,0 +1,77 @@
+{
+  "serial": {
+    "prefill": {
+      "tokens": 24,
+      "active_ms": 8,
+      "per_active_s": 3000.0
+    },
+    "decode": {
+      "tokens": 4,
+      "active_ms": 20,
+      "per_active_s": 200.0
+    },
+    "shared_busy_ms": 28,
+    "span_ms": 30,
+    "output_per_elapsed_s": 133.33333333333334
+  },
+  "overlap": {
+    "prefill": {
+      "tokens": 39,
+      "active_ms": 10,
+      "per_active_s": 3900.0
+    },
+    "decode": {
+      "tokens": 7,
+      "active_ms": 20,
+      "per_active_s": 350.0
+    },
+    "shared_busy_ms": 30,
+    "span_ms": 30,
+    "output_per_elapsed_s": 233.33333333333334
+  },
+  "cache": {
+    "prefill": {
+      "tokens": 12,
+      "active_ms": 8,
+      "per_active_s": 1500.0
+    },
+    "decode": {
+      "tokens": 4,
+      "active_ms": 20,
+      "per_active_s": 200.0
+    },
+    "shared_busy_ms": 28,
+    "span_ms": 30,
+    "output_per_elapsed_s": 133.33333333333334
+  },
+  "no_output": {
+    "prefill": {
+      "tokens": 24,
+      "active_ms": 8,
+      "per_active_s": 3000.0
+    },
+    "decode": {
+      "tokens": 0,
+      "active_ms": 0,
+      "per_active_s": null
+    },
+    "shared_busy_ms": 8,
+    "span_ms": 8,
+    "output_per_elapsed_s": 0.0
+  },
+  "empty": {
+    "prefill": {
+      "tokens": 0,
+      "active_ms": 0,
+      "per_active_s": null
+    },
+    "decode": {
+      "tokens": 0,
+      "active_ms": 0,
+      "per_active_s": null
+    },
+    "shared_busy_ms": 0,
+    "span_ms": 0,
+    "output_per_elapsed_s": null
+  }
+}

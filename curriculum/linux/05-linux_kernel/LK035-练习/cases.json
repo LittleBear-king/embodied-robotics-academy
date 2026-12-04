@@ -1,0 +1,5 @@
+{
+ "window":10,
+ "events":[[2,"want"],[3,"point"],[5,"point"],[7,"point"],[9,"point"]],
+ "modes":{"unblocked":[],"nested":[[1,"enter"],[2,"enter"],[4,"exit"],[6,"exit"]]}
+}
