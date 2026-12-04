@@ -1,0 +1,10 @@
+{
+ "context":{"request":"Q","thread":"W","scope":"C","clock":"M","start":0,"end":20},
+ "wait":[[4,7],[10,14],[16,18]],
+ "pressure":[[2,6],[9,13],[12,15]],
+ "receipts":[
+  {"request":"Q","thread":"W","scope":"C","clock":"M","kind":"direct-wait","at":[11,13]},
+  {"request":"X","thread":"W","scope":"C","clock":"M","kind":"direct-wait","at":[16,18]},
+  {"request":"Q","thread":"W","scope":"C","clock":"M","kind":"background","at":[4,7]}
+ ]
+}

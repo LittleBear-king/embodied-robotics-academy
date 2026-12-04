@@ -1,0 +1,8 @@
+{
+ "owner":"duck-A",
+ "old":4,
+ "new":5,
+ "steps":["map","zero","manifest","pointer","reclaim"],
+ "seed":7070,
+ "trials":256
+}

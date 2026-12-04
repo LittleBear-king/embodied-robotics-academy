@@ -1,0 +1,157 @@
+{
+  "all_scheduled": {
+    "budget_bounds": [
+      "2/3",
+      "4/5"
+    ],
+    "counts": {
+      "miss": 3,
+      "pass": 10,
+      "unknown": 2
+    },
+    "exact": [
+      4,
+      4,
+      5,
+      5,
+      5,
+      6,
+      7,
+      8,
+      8,
+      9,
+      12,
+      20
+    ],
+    "mean_exact": "31/4",
+    "plan": 15
+  },
+  "budget": 10,
+  "first_available_index": {
+    "A": 1,
+    "B": 2,
+    "C": 2,
+    "D": 1,
+    "E": 1
+  },
+  "first_scheduled": {
+    "budget_bounds": [
+      "1/5",
+      "2/5"
+    ],
+    "counts": {
+      "miss": 3,
+      "pass": 1,
+      "unknown": 1
+    },
+    "exact": [
+      8,
+      12,
+      20
+    ],
+    "mean_exact": "40/3",
+    "plan": 5
+  },
+  "later_scheduled": {
+    "budget_bounds": [
+      "9/10",
+      "1"
+    ],
+    "counts": {
+      "miss": 0,
+      "pass": 9,
+      "unknown": 1
+    },
+    "exact": [
+      4,
+      4,
+      5,
+      5,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "mean_exact": "53/9",
+    "plan": 10
+  },
+  "paired_first_second": {
+    "A": -8,
+    "D": -1,
+    "E": -12
+  },
+  "paired_mean": "-7",
+  "records": {
+    "A": [
+      [
+        "observed",
+        12
+      ],
+      [
+        "observed",
+        4
+      ],
+      [
+        "observed",
+        5
+      ]
+    ],
+    "B": [
+      [
+        "censored",
+        20
+      ],
+      [
+        "observed",
+        5
+      ],
+      [
+        "observed",
+        4
+      ]
+    ],
+    "C": [
+      [
+        "missing",
+        null
+      ],
+      [
+        "observed",
+        6
+      ],
+      [
+        "missing",
+        null
+      ]
+    ],
+    "D": [
+      [
+        "observed",
+        8
+      ],
+      [
+        "observed",
+        7
+      ],
+      [
+        "observed",
+        9
+      ]
+    ],
+    "E": [
+      [
+        "observed",
+        20
+      ],
+      [
+        "observed",
+        8
+      ],
+      [
+        "observed",
+        5
+      ]
+    ]
+  }
+}

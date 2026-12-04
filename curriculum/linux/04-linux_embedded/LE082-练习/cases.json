@@ -1,0 +1,11 @@
+{
+ "context":{"package":"paper-P7","manifest":"paper-M3","target":"paper-slot-B","delivery":"round-C"},
+ "examples":{
+   "download-only":{"transfer":true},
+   "matched-not-authorized":{"transfer":true,"authorized":false,"bytes":true},
+   "wrong-target":{"transfer":true,"authorized":true,"bytes":true,"compatible":false},
+   "ready-to-install":{"transfer":true,"authorized":true,"bytes":true,"compatible":true},
+   "committed-but-unread":{"transfer":true,"authorized":true,"bytes":true,"compatible":true,"committed":true},
+   "install-evidence":{"transfer":true,"authorized":true,"bytes":true,"compatible":true,"committed":true,"readback":true}
+ }
+}

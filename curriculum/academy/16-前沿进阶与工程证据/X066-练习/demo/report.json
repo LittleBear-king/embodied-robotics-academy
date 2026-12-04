@@ -1,0 +1,91 @@
+{
+  "best_energy_per_result": "E",
+  "best_throughput": "B",
+  "cases": {
+    "A": {
+      "avg_power": "5",
+      "energy": 30,
+      "energy_per_qualified": "15/4",
+      "peak_segment_power": 6,
+      "qualified": 8,
+      "qualified_rate": "4/3",
+      "raw": 10,
+      "status": "eligible"
+    },
+    "B": {
+      "avg_power": "5",
+      "energy": 30,
+      "energy_per_qualified": "10/3",
+      "peak_segment_power": 7,
+      "qualified": 9,
+      "qualified_rate": "3/2",
+      "raw": 11,
+      "status": "eligible"
+    },
+    "C": {
+      "avg_power": "5",
+      "energy": 30,
+      "energy_per_qualified": "3",
+      "peak_segment_power": 8,
+      "qualified": 10,
+      "qualified_rate": "5/3",
+      "raw": 12,
+      "status": "over_segment_peak"
+    },
+    "D": {
+      "avg_power": "16/3",
+      "energy": 32,
+      "energy_per_qualified": "32/11",
+      "peak_segment_power": 6,
+      "qualified": 11,
+      "qualified_rate": "11/6",
+      "raw": 12,
+      "status": "over_energy"
+    },
+    "E": {
+      "avg_power": "11/3",
+      "energy": 22,
+      "energy_per_qualified": "11/4",
+      "peak_segment_power": 4,
+      "qualified": 8,
+      "qualified_rate": "4/3",
+      "raw": 11,
+      "status": "eligible"
+    },
+    "F": {
+      "avg_power": null,
+      "energy": null,
+      "energy_per_qualified": null,
+      "peak_segment_power": null,
+      "qualified": 11,
+      "qualified_rate": "11/6",
+      "raw": 12,
+      "status": "missing_segment"
+    },
+    "G": {
+      "avg_power": null,
+      "energy": null,
+      "energy_per_qualified": null,
+      "peak_segment_power": null,
+      "qualified": 12,
+      "qualified_rate": "2",
+      "raw": 12,
+      "status": "different_boundary"
+    }
+  },
+  "eligible": [
+    "A",
+    "B",
+    "E"
+  ],
+  "exact_budget_eligible": [
+    "A",
+    "B"
+  ],
+  "limits": [
+    30,
+    7
+  ],
+  "planned": 12,
+  "window": 6
+}

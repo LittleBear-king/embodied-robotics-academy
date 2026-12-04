@@ -1,0 +1,83 @@
+{
+  "reference": [
+    [
+      1,
+      6
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      2,
+      7
+    ]
+  ],
+  "scene_results": {
+    "adjacent": {
+      "meets": 0,
+      "range": [
+        "0",
+        "0"
+      ],
+      "scores": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "none"
+    },
+    "core": {
+      "meets": 4,
+      "range": [
+        "2/3",
+        "1"
+      ],
+      "scores": [
+        "4/5",
+        "2/3",
+        "1",
+        "4/5"
+      ],
+      "status": "all"
+    },
+    "hull": {
+      "meets": 4,
+      "range": [
+        "2/3",
+        "1"
+      ],
+      "scores": [
+        "5/6",
+        "1",
+        "2/3",
+        "5/6"
+      ],
+      "status": "all"
+    },
+    "split": {
+      "meets": 1,
+      "range": [
+        "1/2",
+        "3/4"
+      ],
+      "scores": [
+        "3/5",
+        "1/2",
+        "3/4",
+        "3/5"
+      ],
+      "status": "mixed"
+    }
+  },
+  "threshold": "2/3",
+  "unsupported": {
+    "clock_disagreement": null,
+    "no_end_witness": null
+  }
+}

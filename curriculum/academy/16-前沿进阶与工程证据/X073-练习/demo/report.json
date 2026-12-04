@@ -1,0 +1,317 @@
+{
+  "cards": {
+    "adjacent": {
+      "known_overlap": 0,
+      "overlap_by_root": {},
+      "overlap_exact": 0,
+      "shared_roots": [
+        "S/0"
+      ],
+      "status": "same_source",
+      "test": {
+        "by_root": {
+          "S/0": [
+            [
+              4,
+              8
+            ]
+          ]
+        },
+        "known_unique": 4,
+        "raw_slots": 4,
+        "unresolved_slots": 0
+      },
+      "train": {
+        "by_root": {
+          "S/0": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        "known_unique": 4,
+        "raw_slots": 4,
+        "unresolved_slots": 0
+      }
+    },
+    "epoch_reset": {
+      "known_overlap": 0,
+      "overlap_by_root": {},
+      "overlap_exact": 0,
+      "shared_roots": [],
+      "status": "disjoint_sources",
+      "test": {
+        "by_root": {
+          "S/1": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        "known_unique": 5,
+        "raw_slots": 5,
+        "unresolved_slots": 0
+      },
+      "train": {
+        "by_root": {
+          "S/0": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        "known_unique": 5,
+        "raw_slots": 5,
+        "unresolved_slots": 0
+      }
+    },
+    "known_overlap_and_gap": {
+      "known_overlap": 1,
+      "overlap_by_root": {
+        "S/0": [
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      "overlap_exact": null,
+      "shared_roots": [
+        "S/0"
+      ],
+      "status": "same_source",
+      "test": {
+        "by_root": {
+          "S/0": [
+            [
+              3,
+              6
+            ]
+          ]
+        },
+        "known_unique": 3,
+        "raw_slots": 3,
+        "unresolved_slots": 0
+      },
+      "train": {
+        "by_root": {
+          "S/0": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        "known_unique": 4,
+        "raw_slots": 6,
+        "unresolved_slots": 2
+      }
+    },
+    "multi_parent": {
+      "known_overlap": 1,
+      "overlap_by_root": {
+        "Q/0": [
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      "overlap_exact": 1,
+      "shared_roots": [
+        "Q/0"
+      ],
+      "status": "same_source",
+      "test": {
+        "by_root": {
+          "Q/0": [
+            [
+              3,
+              6
+            ]
+          ],
+          "S/1": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        "known_unique": 6,
+        "raw_slots": 6,
+        "unresolved_slots": 0
+      },
+      "train": {
+        "by_root": {
+          "Q/0": [
+            [
+              2,
+              4
+            ]
+          ],
+          "S/0": [
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        "known_unique": 3,
+        "raw_slots": 3,
+        "unresolved_slots": 0
+      }
+    },
+    "nested": {
+      "known_overlap": 1,
+      "overlap_by_root": {
+        "S/0": [
+          [
+            5,
+            6
+          ]
+        ]
+      },
+      "overlap_exact": 1,
+      "shared_roots": [
+        "S/0"
+      ],
+      "status": "same_source",
+      "test": {
+        "by_root": {
+          "S/0": [
+            [
+              5,
+              8
+            ]
+          ]
+        },
+        "known_unique": 3,
+        "raw_slots": 3,
+        "unresolved_slots": 0
+      },
+      "train": {
+        "by_root": {
+          "S/0": [
+            [
+              3,
+              6
+            ]
+          ]
+        },
+        "known_unique": 3,
+        "raw_slots": 3,
+        "unresolved_slots": 0
+      }
+    },
+    "out_of_bounds": {
+      "reason": "out_of_bounds",
+      "status": "invalid_manifest"
+    },
+    "overlap": {
+      "known_overlap": 2,
+      "overlap_by_root": {
+        "S/0": [
+          [
+            4,
+            6
+          ]
+        ]
+      },
+      "overlap_exact": 2,
+      "shared_roots": [
+        "S/0"
+      ],
+      "status": "same_source",
+      "test": {
+        "by_root": {
+          "S/0": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        "known_unique": 6,
+        "raw_slots": 6,
+        "unresolved_slots": 0
+      },
+      "train": {
+        "by_root": {
+          "S/0": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        "known_unique": 6,
+        "raw_slots": 6,
+        "unresolved_slots": 0
+      }
+    },
+    "repeated_slots": {
+      "known_overlap": 0,
+      "overlap_by_root": {},
+      "overlap_exact": 0,
+      "shared_roots": [],
+      "status": "disjoint_sources",
+      "test": {
+        "by_root": {
+          "Q/0": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        "known_unique": 3,
+        "raw_slots": 3,
+        "unresolved_slots": 0
+      },
+      "train": {
+        "by_root": {
+          "S/0": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        "known_unique": 3,
+        "raw_slots": 6,
+        "unresolved_slots": 0
+      }
+    },
+    "source_gap_only": {
+      "known_overlap": 0,
+      "overlap_by_root": {},
+      "overlap_exact": null,
+      "shared_roots": [],
+      "status": "unknown_source",
+      "test": {
+        "by_root": {
+          "Q/0": [
+            [
+              2,
+              4
+            ]
+          ]
+        },
+        "known_unique": 2,
+        "raw_slots": 2,
+        "unresolved_slots": 0
+      },
+      "train": {
+        "by_root": {},
+        "known_unique": 0,
+        "raw_slots": 2,
+        "unresolved_slots": 2
+      }
+    }
+  },
+  "scope": "synthetic_only",
+  "unit": "source_cell"
+}

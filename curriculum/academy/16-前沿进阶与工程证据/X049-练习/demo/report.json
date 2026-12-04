@@ -1,0 +1,104 @@
+{
+  "common": {
+    "0": [
+      "1/5",
+      "1/10",
+      "1/10"
+    ],
+    "1": [
+      "9/10",
+      "4/5",
+      "1/10"
+    ],
+    "1/2": [
+      "11/20",
+      "9/20",
+      "1/10"
+    ],
+    "1/4": [
+      "3/8",
+      "11/40",
+      "1/10"
+    ],
+    "3/4": [
+      "29/40",
+      "5/8",
+      "1/10"
+    ]
+  },
+  "decomposition": {
+    "different_mix": "-63/110",
+    "same_target": "1/10"
+  },
+  "layer": {
+    "E": [
+      "9/10",
+      "4/5",
+      "1/10"
+    ],
+    "H": [
+      "1/5",
+      "1/10",
+      "1/10"
+    ]
+  },
+  "partial_mismatch": {
+    "equal_band": [
+      "2/5",
+      "9/10"
+    ],
+    "equal_difference_A_minus_B": [
+      "-7/20",
+      "3/20"
+    ],
+    "observed_conditional": "4/5",
+    "raw_plan_band": [
+      "8/11",
+      "9/11"
+    ],
+    "reasons": {
+      "E": {
+        "numerator": 80,
+        "planned": 100,
+        "status": "eligible"
+      },
+      "H": {
+        "numerator": 1,
+        "planned": 10,
+        "status": "different_definition"
+      }
+    }
+  },
+  "partial_missing": {
+    "equal_band": [
+      "2/5",
+      "9/10"
+    ],
+    "equal_difference_A_minus_B": [
+      "-7/20",
+      "3/20"
+    ],
+    "observed_conditional": "4/5",
+    "raw_plan_band": [
+      "8/11",
+      "9/11"
+    ],
+    "reasons": {
+      "E": {
+        "numerator": 80,
+        "planned": 100,
+        "status": "eligible"
+      },
+      "H": {
+        "numerator": null,
+        "planned": 10,
+        "status": "missing"
+      }
+    }
+  },
+  "raw": [
+    "29/110",
+    "81/110",
+    "-26/55"
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "cases": {
+    "carries": {
+      "budget": "pass",
+      "owner_sum_by_cell": [
+        4,
+        4,
+        7,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "owner_sum_peak": 7,
+      "peak_cells": [
+        2
+      ],
+      "reason": null,
+      "sampled_peak": 7,
+      "unique_area": 30,
+      "unique_by_cell": [
+        4,
+        4,
+        7,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "unique_peak": 7
+    },
+    "missing_middle": {
+      "budget": "unknown",
+      "owner_sum_by_cell": null,
+      "owner_sum_peak": null,
+      "peak_cells": null,
+      "reason": "missing_middle",
+      "sampled_peak": null,
+      "unique_area": null,
+      "unique_by_cell": null,
+      "unique_peak": null
+    },
+    "outside_end": {
+      "budget": "pass",
+      "owner_sum_by_cell": [
+        0,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        0
+      ],
+      "owner_sum_peak": 4,
+      "peak_cells": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "reason": null,
+      "sampled_peak": 4,
+      "unique_area": 24,
+      "unique_by_cell": [
+        0,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        0
+      ],
+      "unique_peak": 4
+    },
+    "reset_scope_unknown": {
+      "budget": "unknown",
+      "owner_sum_by_cell": null,
+      "owner_sum_peak": null,
+      "peak_cells": null,
+      "reason": "reset_scope_unknown",
+      "sampled_peak": null,
+      "unique_area": null,
+      "unique_by_cell": null,
+      "unique_peak": null
+    },
+    "same_tick_replace": {
+      "budget": "pass",
+      "owner_sum_by_cell": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "owner_sum_peak": 5,
+      "peak_cells": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "reason": null,
+      "sampled_peak": 5,
+      "unique_area": 40,
+      "unique_by_cell": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "unique_peak": 5
+    },
+    "short_shared": {
+      "budget": "miss",
+      "owner_sum_by_cell": [
+        4,
+        4,
+        10,
+        17,
+        10,
+        10,
+        4,
+        4
+      ],
+      "owner_sum_peak": 17,
+      "peak_cells": [
+        3
+      ],
+      "reason": null,
+      "sampled_peak": 7,
+      "unique_area": 51,
+      "unique_by_cell": [
+        4,
+        4,
+        7,
+        14,
+        7,
+        7,
+        4,
+        4
+      ],
+      "unique_peak": 14
+    }
+  },
+  "limit": 9,
+  "samples": [
+    0,
+    2,
+    4,
+    6
+  ],
+  "window": [
+    0,
+    8
+  ]
+}

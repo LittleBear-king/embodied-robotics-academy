@@ -1,0 +1,11 @@
+{
+ "context":{"domain":"P","epoch":"B","clock":"M","start":0,"end":10},
+ "observation":[20,8],
+ "examples":{
+  "idle":{"idle-entry":true,"idle-residency":true,"idle-exit-window":true},
+  "dvfs":{"active":true,"request-selects-low":true,"effective-fits-selection":true},
+  "thermal":{"thermal-policy":true,"cap-applied":true,"work-cap-bound":true},
+  "coexist":{"idle-entry":true,"idle-residency":true,"idle-exit-window":true,"active":true,"request-selects-low":true,"effective-fits-selection":true,"thermal-policy":true,"cap-applied":true,"work-cap-bound":true},
+  "unknown":{}
+ }
+}

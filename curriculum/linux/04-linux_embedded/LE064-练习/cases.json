@@ -1,0 +1,1 @@
+{"era":"e2","object":"new","directory":"parent","steps":[["prepare","new","e2",true],["write_complete","new","e2",true],["file_sync","new","e2",true],["rename","parent","e2",true],["directory_sync","parent","e2",true]]}

@@ -1,0 +1,9 @@
+[
+ {"id":"paper-pass","scope":"match","manifest":"match","content":"match","compatibility":"match","return_data":"match"},
+ {"id":"foreign-scope","scope":"mismatch","manifest":"match","content":"match","compatibility":"match","return_data":"match"},
+ {"id":"readback-missing","scope":"match","manifest":"match","content":"unknown","compatibility":"match","return_data":"unknown"},
+ {"id":"mixed","scope":"match","manifest":"match","content":"unknown","compatibility":"mismatch","return_data":"unknown"},
+ {"id":"shared-data-conflict","scope":"match","manifest":"match","content":"match","compatibility":"match","return_data":"mismatch"},
+ {"id":"other-manifest","scope":"match","manifest":"mismatch","content":"match","compatibility":"match","return_data":"match"},
+ {"id":"no-evidence","scope":"unknown","manifest":"unknown","content":"unknown","compatibility":"unknown","return_data":"unknown"}
+]

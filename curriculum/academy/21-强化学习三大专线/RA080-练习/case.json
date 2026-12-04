@@ -1,0 +1,15 @@
+{
+  "scope": "synthetic observations, no hardware, service or training",
+  "metric": {"higher_is_better": true, "comparison": "B minus A", "primary": "equal_task", "fail_limit": 0},
+  "protocol": {"version": "synthetic-task-v1", "gate": "any B-only task failure rejects stage"},
+  "tasks": {"floor": ["f1", "f2", "f3", "f4"], "ramp": ["r1", "r2"]},
+  "blocks": {
+    "f1": {"a": 4, "b": 7, "a_pass": true, "b_pass": true},
+    "f2": {"a": 5, "b": 8, "a_pass": true, "b_pass": true},
+    "f3": {"a": 4, "b": 7, "a_pass": true, "b_pass": true},
+    "f4": {"a": 6, "b": 9, "a_pass": true, "b_pass": true},
+    "r1": {"a": 7, "b": 5, "a_pass": true, "b_pass": true},
+    "r2": {"a": 9, "b": 1, "a_pass": true, "b_pass": false}
+  },
+  "missing_delta_support": [-10, 4]
+}

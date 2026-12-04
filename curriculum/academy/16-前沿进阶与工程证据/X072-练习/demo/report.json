@@ -1,0 +1,157 @@
+{
+  "cards": {
+    "alias_same": {
+      "disjoint_worlds": 0,
+      "example_disjoint": null,
+      "example_overlap": {
+        "e": "A",
+        "t": "A"
+      },
+      "overlap_worlds": 1,
+      "possible_pairs": [
+        [
+          "t",
+          "e"
+        ]
+      ],
+      "status": "forced_overlap",
+      "unavoidable_pairs": [
+        [
+          "t",
+          "e"
+        ]
+      ],
+      "worlds": 1
+    },
+    "duplicate_event_id": {
+      "reason": "duplicate_event_id",
+      "status": "invalid_manifest"
+    },
+    "forced_without_fixed_pair": {
+      "disjoint_worlds": 0,
+      "example_disjoint": null,
+      "example_overlap": {
+        "e": "A",
+        "t1": "A",
+        "t2": "B"
+      },
+      "overlap_worlds": 2,
+      "possible_pairs": [
+        [
+          "t1",
+          "e"
+        ],
+        [
+          "t2",
+          "e"
+        ]
+      ],
+      "status": "forced_overlap",
+      "unavoidable_pairs": [],
+      "worlds": 2
+    },
+    "incompatible_evidence": {
+      "disjoint_worlds": 0,
+      "example_disjoint": null,
+      "example_overlap": null,
+      "overlap_worlds": 0,
+      "possible_pairs": [],
+      "status": "inconsistent",
+      "unavoidable_pairs": null,
+      "worlds": 0
+    },
+    "mixed_worlds": {
+      "disjoint_worlds": 1,
+      "example_disjoint": {
+        "e": "C",
+        "t": "A"
+      },
+      "example_overlap": {
+        "e": "A",
+        "t": "A"
+      },
+      "overlap_worlds": 1,
+      "possible_pairs": [
+        [
+          "t",
+          "e"
+        ]
+      ],
+      "status": "mixed",
+      "unavoidable_pairs": [],
+      "worlds": 2
+    },
+    "open_catalog": {
+      "missing_domains": [
+        "e"
+      ],
+      "status": "unresolved_manifest"
+    },
+    "reused_mark": {
+      "disjoint_worlds": 1,
+      "example_disjoint": {
+        "e": "B",
+        "t": "A"
+      },
+      "example_overlap": null,
+      "overlap_worlds": 0,
+      "possible_pairs": [],
+      "status": "proved_disjoint",
+      "unavoidable_pairs": [],
+      "worlds": 1
+    },
+    "same_object_bridge": {
+      "disjoint_worlds": 0,
+      "example_disjoint": null,
+      "example_overlap": {
+        "e": "A",
+        "n": "A",
+        "t": "A"
+      },
+      "overlap_worlds": 1,
+      "possible_pairs": [
+        [
+          "t",
+          "e"
+        ]
+      ],
+      "status": "forced_overlap",
+      "unavoidable_pairs": [
+        [
+          "t",
+          "e"
+        ]
+      ],
+      "worlds": 1
+    },
+    "separation_witness": {
+      "disjoint_worlds": 1,
+      "example_disjoint": {
+        "e": "B",
+        "n": "A",
+        "t": "A"
+      },
+      "example_overlap": null,
+      "overlap_worlds": 0,
+      "possible_pairs": [],
+      "status": "proved_disjoint",
+      "unavoidable_pairs": [],
+      "worlds": 1
+    },
+    "unresolved_but_disjoint": {
+      "disjoint_worlds": 2,
+      "example_disjoint": {
+        "e": "B",
+        "t": "A"
+      },
+      "example_overlap": null,
+      "overlap_worlds": 0,
+      "possible_pairs": [],
+      "status": "proved_disjoint",
+      "unavoidable_pairs": [],
+      "worlds": 2
+    }
+  },
+  "policy": "physical_instance_holdout",
+  "scope": "synthetic_only"
+}

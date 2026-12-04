@@ -1,0 +1,224 @@
+{
+  "cards": {
+    "clean": {
+      "development_reads": [
+        "A",
+        "B"
+      ],
+      "gaps": [],
+      "status": "pass_on_manifest",
+      "used_artifacts": [
+        "candidates",
+        "normalizer",
+        "winner"
+      ],
+      "violations": []
+    },
+    "failure_with_unknown": {
+      "development_reads": [
+        "A",
+        "B",
+        "C"
+      ],
+      "gaps": [
+        "artifact:manual_note"
+      ],
+      "status": "rejected",
+      "used_artifacts": [
+        "candidates",
+        "normalizer",
+        "winner"
+      ],
+      "violations": [
+        "forbidden_read:winner:C",
+        "score_already_consumed:C"
+      ]
+    },
+    "orphan_historical_artifact": {
+      "development_reads": [
+        "A",
+        "B"
+      ],
+      "gaps": [],
+      "status": "pass_on_manifest",
+      "used_artifacts": [
+        "candidates",
+        "normalizer",
+        "winner"
+      ],
+      "violations": []
+    },
+    "score_same_selection": {
+      "development_reads": [
+        "A",
+        "B"
+      ],
+      "gaps": [],
+      "status": "rejected",
+      "used_artifacts": [
+        "candidates",
+        "normalizer",
+        "winner"
+      ],
+      "violations": [
+        "not_final_score:B",
+        "score_already_consumed:B"
+      ]
+    },
+    "score_trained_on": {
+      "development_reads": [
+        "A",
+        "B"
+      ],
+      "gaps": [],
+      "status": "rejected",
+      "used_artifacts": [
+        "candidates",
+        "normalizer",
+        "winner"
+      ],
+      "violations": [
+        "not_final_score:A",
+        "score_already_consumed:A"
+      ]
+    },
+    "selection_as_fit_input": {
+      "development_reads": [
+        "A",
+        "B"
+      ],
+      "gaps": [],
+      "status": "rejected",
+      "used_artifacts": [
+        "candidates",
+        "normalizer",
+        "preselection_fit",
+        "winner"
+      ],
+      "violations": [
+        "role_backflow:preselection_fit:winner"
+      ]
+    },
+    "selection_fit": {
+      "development_reads": [
+        "A",
+        "B"
+      ],
+      "gaps": [],
+      "status": "rejected",
+      "used_artifacts": [
+        "candidates",
+        "normalizer",
+        "winner"
+      ],
+      "violations": [
+        "forbidden_read:normalizer:B"
+      ]
+    },
+    "test_fit_indirect": {
+      "development_reads": [
+        "A",
+        "B",
+        "C"
+      ],
+      "gaps": [],
+      "status": "rejected",
+      "used_artifacts": [
+        "candidates",
+        "normalizer",
+        "winner"
+      ],
+      "violations": [
+        "forbidden_read:normalizer:C",
+        "score_already_consumed:C"
+      ]
+    },
+    "test_selected": {
+      "development_reads": [
+        "A",
+        "B",
+        "C"
+      ],
+      "gaps": [],
+      "status": "rejected",
+      "used_artifacts": [
+        "candidates",
+        "normalizer",
+        "winner"
+      ],
+      "violations": [
+        "forbidden_read:winner:C",
+        "score_already_consumed:C"
+      ]
+    },
+    "unknown_dependency": {
+      "development_reads": [
+        "A",
+        "B"
+      ],
+      "gaps": [
+        "artifact:manual_note"
+      ],
+      "status": "unknown",
+      "used_artifacts": [
+        "candidates",
+        "normalizer",
+        "winner"
+      ],
+      "violations": []
+    },
+    "unknown_group": {
+      "development_reads": [
+        "A",
+        "B",
+        "D"
+      ],
+      "gaps": [
+        "group:D"
+      ],
+      "status": "unknown",
+      "used_artifacts": [
+        "candidates",
+        "normalizer",
+        "winner"
+      ],
+      "violations": []
+    }
+  },
+  "exact": {
+    "complementary_candidates": {
+      "fresh_rate": "1/2",
+      "selection_minus_fresh": "1/4",
+      "selection_rate": "3/4",
+      "selection_worlds": 4,
+      "winning_correct_histogram": [
+        0,
+        2,
+        2
+      ]
+    },
+    "identical_candidates": {
+      "fresh_rate": "1/2",
+      "selection_minus_fresh": "0",
+      "selection_rate": "1/2",
+      "selection_worlds": 4,
+      "winning_correct_histogram": [
+        1,
+        2,
+        1
+      ]
+    },
+    "independent_candidates": {
+      "fresh_rate": "1/2",
+      "selection_minus_fresh": "3/16",
+      "selection_rate": "11/16",
+      "selection_worlds": 16,
+      "winning_correct_histogram": [
+        1,
+        8,
+        7
+      ]
+    }
+  },
+  "scope": "synthetic_only"
+}

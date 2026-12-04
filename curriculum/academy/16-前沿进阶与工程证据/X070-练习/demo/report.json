@@ -1,0 +1,314 @@
+{
+  "cards": {
+    "A": {
+      "accurate": [
+        7,
+        7,
+        "pass"
+      ],
+      "correct_and_timely": [
+        5,
+        5
+      ],
+      "hard": [
+        4,
+        4,
+        "pass"
+      ],
+      "rankable": true,
+      "resource": "pass",
+      "slack": [
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "status": "pass",
+      "timely": [
+        6,
+        6,
+        "pass"
+      ],
+      "total": 17
+    },
+    "B": {
+      "accurate": [
+        6,
+        6,
+        "pass"
+      ],
+      "correct_and_timely": [
+        6,
+        6
+      ],
+      "hard": [
+        3,
+        3,
+        "pass"
+      ],
+      "rankable": true,
+      "resource": "pass",
+      "slack": [
+        2,
+        3,
+        4,
+        4,
+        4
+      ],
+      "status": "pass",
+      "timely": [
+        8,
+        8,
+        "pass"
+      ],
+      "total": 16
+    },
+    "C": {
+      "accurate": [
+        6,
+        6,
+        "pass"
+      ],
+      "correct_and_timely": [
+        4,
+        4
+      ],
+      "hard": [
+        3,
+        3,
+        "pass"
+      ],
+      "rankable": true,
+      "resource": "pass",
+      "slack": [
+        2,
+        3,
+        3,
+        2,
+        2
+      ],
+      "status": "pass",
+      "timely": [
+        6,
+        6,
+        "pass"
+      ],
+      "total": 18
+    },
+    "D": {
+      "accurate": [
+        8,
+        8,
+        "pass"
+      ],
+      "correct_and_timely": [
+        8,
+        8
+      ],
+      "hard": [
+        4,
+        4,
+        "pass"
+      ],
+      "rankable": false,
+      "resource": "fail",
+      "slack": [
+        2,
+        -1,
+        1,
+        2,
+        4
+      ],
+      "status": "fail",
+      "timely": [
+        8,
+        8,
+        "pass"
+      ],
+      "total": 16
+    },
+    "E": {
+      "accurate": [
+        6,
+        6,
+        "pass"
+      ],
+      "correct_and_timely": [
+        6,
+        6
+      ],
+      "hard": [
+        2,
+        2,
+        "fail"
+      ],
+      "rankable": false,
+      "resource": "pass",
+      "slack": [
+        2,
+        3,
+        4,
+        4,
+        4
+      ],
+      "status": "fail",
+      "timely": [
+        8,
+        8,
+        "pass"
+      ],
+      "total": 16
+    },
+    "F": {
+      "accurate": [
+        7,
+        8,
+        "pass"
+      ],
+      "correct_and_timely": [
+        7,
+        8
+      ],
+      "hard": [
+        3,
+        4,
+        "pass"
+      ],
+      "rankable": false,
+      "resource": "unknown",
+      "slack": [
+        2,
+        3,
+        null,
+        null,
+        null
+      ],
+      "status": "unknown",
+      "timely": [
+        7,
+        8,
+        "pass"
+      ],
+      "total": null
+    },
+    "G": {
+      "reason": "configuration_mismatch",
+      "status": "inadmissible"
+    },
+    "H": {
+      "accurate": [
+        8,
+        8,
+        "pass"
+      ],
+      "correct_and_timely": [
+        5,
+        5
+      ],
+      "hard": [
+        4,
+        4,
+        "pass"
+      ],
+      "rankable": false,
+      "resource": "pass",
+      "slack": [
+        2,
+        3,
+        4,
+        4,
+        4
+      ],
+      "status": "fail",
+      "timely": [
+        5,
+        5,
+        "fail"
+      ],
+      "total": 16
+    },
+    "I": {
+      "reason": "identity_collision_or_scope",
+      "status": "inadmissible"
+    },
+    "J": {
+      "accurate": [
+        5,
+        6,
+        "unknown"
+      ],
+      "correct_and_timely": [
+        2,
+        3
+      ],
+      "hard": [
+        1,
+        2,
+        "fail"
+      ],
+      "rankable": false,
+      "resource": "pass",
+      "slack": [
+        2,
+        3,
+        4,
+        4,
+        4
+      ],
+      "status": "fail",
+      "timely": [
+        4,
+        5,
+        "fail"
+      ],
+      "total": 16
+    },
+    "K": {
+      "accurate": [
+        7,
+        8,
+        "pass"
+      ],
+      "correct_and_timely": [
+        7,
+        8
+      ],
+      "hard": [
+        3,
+        4,
+        "pass"
+      ],
+      "rankable": false,
+      "resource": "pass",
+      "slack": [
+        2,
+        3,
+        4,
+        4,
+        4
+      ],
+      "status": "pass",
+      "timely": [
+        7,
+        8,
+        "pass"
+      ],
+      "total": 16
+    }
+  },
+  "dominators": {
+    "A": [],
+    "B": [],
+    "C": [
+      "A",
+      "B"
+    ]
+  },
+  "front": [
+    "A",
+    "B"
+  ],
+  "observations": "synthetic-only",
+  "policy": "frozen-paper-v1"
+}

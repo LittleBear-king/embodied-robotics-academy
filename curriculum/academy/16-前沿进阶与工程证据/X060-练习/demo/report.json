@@ -1,0 +1,92 @@
+{
+  "X051-boundary": {
+    "equal": "1",
+    "touch": "0"
+  },
+  "X052-cycle": {
+    "restart": 1,
+    "two": 2
+  },
+  "X053-stop": {
+    "first": [
+      1,
+      3
+    ],
+    "last_state": "I",
+    "no_complete": null
+  },
+  "X054-lag": {
+    "base": 1,
+    "both_shifted": 1,
+    "only_reference_shifted": -2
+  },
+  "X055-direction": {
+    "dot": [
+      50,
+      -50
+    ],
+    "squared": [
+      25,
+      25
+    ]
+  },
+  "X056-alignment": {
+    "forbidden_cross": [
+      [
+        0,
+        1
+      ]
+    ],
+    "same_cost": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  "X057-shape": {
+    "aligned": 8,
+    "endpoints": 0
+  },
+  "X058-recovery": {
+    "at_limit_or_no": [
+      [
+        4
+      ],
+      [
+        4
+      ],
+      [
+        "miss",
+        "pass"
+      ]
+    ],
+    "confirmed": [
+      [
+        4
+      ],
+      [],
+      [
+        "pass"
+      ]
+    ]
+  },
+  "X059-task": {
+    "endpoint_but_missing": [
+      2,
+      "unknown"
+    ],
+    "prefix_then_fail": [
+      3,
+      "fail"
+    ],
+    "prefix_then_pass": [
+      3,
+      "pass"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "cards": [
+    {"id":"old", "schema":1, "unit":"deci", "offset":-37, "level":3,"binding":true,"extension":false},
+    {"id":"exact", "schema":2, "unit":"milli", "offset":-3700, "level":75,"binding":true,"extension":false},
+    {"id":"granular", "schema":2, "unit":"milli", "offset":-3701, "level":86,"binding":true,"extension":false},
+    {"id":"extension", "schema":2, "unit":"milli", "offset":0, "level":25,"binding":true,"extension":true},
+    {"id":"missing", "schema":1, "unit":"deci", "offset":null, "level":1,"binding":true,"extension":false},
+    {"id":"unbound", "schema":2, "unit":"milli", "offset":100, "level":50,"binding":null,"extension":false},
+    {"id":"wrong", "schema":2, "unit":"deci", "offset":100, "level":50,"binding":true,"extension":false}
+  ],
+  "release": ["bound","new_verified","old_verified","publish_committed"]
+}

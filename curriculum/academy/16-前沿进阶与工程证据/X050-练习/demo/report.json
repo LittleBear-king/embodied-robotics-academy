@@ -1,0 +1,184 @@
+{
+  "complete": {
+    "feasible_fail": 0,
+    "feasible_pass": 1,
+    "gain_band": [
+      "1/32",
+      "1/32"
+    ],
+    "observed_guard_violations": [],
+    "rows": {
+      "A": {
+        "base": 6,
+        "delta": "1/8",
+        "qualifier": "eligible",
+        "seen": 7
+      },
+      "B": {
+        "base": 6,
+        "delta": "0",
+        "qualifier": "eligible",
+        "seen": 6
+      },
+      "C": {
+        "base": 4,
+        "delta": "-1/8",
+        "qualifier": "eligible",
+        "seen": 3
+      },
+      "D": {
+        "base": 4,
+        "delta": "1/8",
+        "qualifier": "eligible",
+        "seen": 5
+      }
+    },
+    "state": "accept"
+  },
+  "guard": {
+    "feasible_fail": 1,
+    "feasible_pass": 0,
+    "gain_band": [
+      "1/8",
+      "1/8"
+    ],
+    "observed_guard_violations": [
+      "C"
+    ],
+    "rows": {
+      "A": {
+        "base": 6,
+        "delta": "1/4",
+        "qualifier": "eligible",
+        "seen": 8
+      },
+      "B": {
+        "base": 6,
+        "delta": "1/4",
+        "qualifier": "eligible",
+        "seen": 8
+      },
+      "C": {
+        "base": 4,
+        "delta": "-1/4",
+        "qualifier": "eligible",
+        "seen": 2
+      },
+      "D": {
+        "base": 4,
+        "delta": "1/4",
+        "qualifier": "eligible",
+        "seen": 6
+      }
+    },
+    "state": "reject"
+  },
+  "incompatible": {
+    "feasible_fail": 5,
+    "feasible_pass": 4,
+    "gain_band": [
+      "-1/8",
+      "1/8"
+    ],
+    "observed_guard_violations": [],
+    "rows": {
+      "A": {
+        "base": 6,
+        "delta": "1/8",
+        "qualifier": "eligible",
+        "seen": 7
+      },
+      "B": {
+        "base": 6,
+        "delta": "0",
+        "qualifier": "eligible",
+        "seen": 6
+      },
+      "C": {
+        "base": 4,
+        "delta": "-1/8",
+        "qualifier": "eligible",
+        "seen": 3
+      },
+      "D": {
+        "base": 4,
+        "delta": null,
+        "qualifier": "wrong_contract",
+        "seen": 5
+      }
+    },
+    "state": "not_comparable"
+  },
+  "missing": {
+    "feasible_fail": 5,
+    "feasible_pass": 4,
+    "gain_band": [
+      "-1/8",
+      "1/8"
+    ],
+    "observed_guard_violations": [],
+    "rows": {
+      "A": {
+        "base": 6,
+        "delta": "1/8",
+        "qualifier": "eligible",
+        "seen": 7
+      },
+      "B": {
+        "base": 6,
+        "delta": "0",
+        "qualifier": "eligible",
+        "seen": 6
+      },
+      "C": {
+        "base": 4,
+        "delta": "-1/8",
+        "qualifier": "eligible",
+        "seen": 3
+      },
+      "D": {
+        "base": 4,
+        "delta": null,
+        "qualifier": "missing",
+        "seen": null
+      }
+    },
+    "state": "unresolved"
+  },
+  "zero": {
+    "feasible_fail": 1,
+    "feasible_pass": 0,
+    "gain_band": [
+      "0",
+      "0"
+    ],
+    "observed_guard_violations": [],
+    "rows": {
+      "A": {
+        "base": 6,
+        "delta": "0",
+        "qualifier": "eligible",
+        "seen": 6
+      },
+      "B": {
+        "base": 6,
+        "delta": "0",
+        "qualifier": "eligible",
+        "seen": 6
+      },
+      "C": {
+        "base": 4,
+        "delta": "0",
+        "qualifier": "eligible",
+        "seen": 4
+      },
+      "D": {
+        "base": 4,
+        "delta": "0",
+        "qualifier": "eligible",
+        "seen": 4
+      }
+    },
+    "state": "reject"
+  }
+}

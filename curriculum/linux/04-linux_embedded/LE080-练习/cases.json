@@ -1,0 +1,10 @@
+{
+ "context":"paper-duck-A",
+ "rows":[
+  {"id":"cpu","context":"paper-duck-A","unit":"exec-credit","window":"steady","required":true,"supply":[70,80],"demand":[48,63]},
+  {"id":"memory","context":"paper-duck-A","unit":"memory-credit","window":"transition","required":true,"supply":[230,260],"demand":[200,285]},
+  {"id":"storage","context":"paper-duck-A","unit":"storage-credit","window":"rotation","required":true,"supply":[40,50],"demand":[60,70]},
+  {"id":"bus","context":"paper-duck-A","unit":"bus-credit","window":"burst","required":true,"supply":null,"demand":[5,10]},
+  {"id":"thermal","context":"paper-other","unit":"thermal-credit","window":"steady","required":false,"supply":[10,20],"demand":[1,5]}
+ ]
+}

@@ -1,0 +1,141 @@
+{
+  "clean": {
+    "counts": [
+      2
+    ],
+    "forced_closings": [
+      2,
+      6
+    ],
+    "multiplicities": [
+      1
+    ],
+    "possible_closings": [
+      2,
+      6
+    ],
+    "word": "ABCAABC"
+  },
+  "constant": {
+    "counts": [
+      0
+    ],
+    "forced_closings": [],
+    "multiplicities": [
+      1
+    ],
+    "possible_closings": [],
+    "word": "AAAA"
+  },
+  "left_unknown": {
+    "counts": [
+      0,
+      1
+    ],
+    "forced_closings": [],
+    "multiplicities": [
+      2,
+      1
+    ],
+    "possible_closings": [
+      2
+    ],
+    "word": "?BC"
+  },
+  "one_gap": {
+    "counts": [
+      1,
+      2
+    ],
+    "forced_closings": [
+      5
+    ],
+    "multiplicities": [
+      2,
+      1
+    ],
+    "possible_closings": [
+      2,
+      5
+    ],
+    "word": "AB?ABC"
+  },
+  "plateau": {
+    "counts": [
+      2
+    ],
+    "forced_closings": [
+      5,
+      9
+    ],
+    "multiplicities": [
+      1
+    ],
+    "possible_closings": [
+      5,
+      9
+    ],
+    "word": "AAABBCCABC"
+  },
+  "restart": {
+    "counts": [
+      1
+    ],
+    "forced_closings": [
+      4
+    ],
+    "multiplicities": [
+      1
+    ],
+    "possible_closings": [
+      4
+    ],
+    "word": "ABABC"
+  },
+  "right_unknown": {
+    "counts": [
+      0,
+      1
+    ],
+    "forced_closings": [],
+    "multiplicities": [
+      2,
+      1
+    ],
+    "possible_closings": [
+      2
+    ],
+    "word": "AB?"
+  },
+  "two_gaps": {
+    "counts": [
+      0,
+      1
+    ],
+    "forced_closings": [],
+    "multiplicities": [
+      6,
+      3
+    ],
+    "possible_closings": [
+      2,
+      3
+    ],
+    "word": "A??C"
+  },
+  "unfinished": {
+    "counts": [
+      1
+    ],
+    "forced_closings": [
+      3
+    ],
+    "multiplicities": [
+      1
+    ],
+    "possible_closings": [
+      3
+    ],
+    "word": "CABCAB"
+  }
+}

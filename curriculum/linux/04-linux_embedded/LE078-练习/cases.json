@@ -1,0 +1,10 @@
+{
+ "context":{"attempt":"wake-B","role":"state-read","clock":"toy","wake":10,"end":20,"ttl":3},
+ "examples":{
+  "accept":{"identity":true,"config":true,"state":true,"sample":true},
+  "changed":{"identity":false,"config":true,"state":true,"sample":true},
+  "incomplete":{"identity":true,"config":true,"sample":true},
+  "callback-only":{},
+  "failed-state":{"identity":true,"config":true,"state":false,"sample":true}
+ }
+}

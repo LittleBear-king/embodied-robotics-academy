@@ -1,0 +1,12 @@
+{
+  "context":{"epoch":"run-B","stream":"egress","clock":"toy","base":0,"limit":5},
+  "beats":[1,2,3,4,5,6,7,8],
+  "receipts":[
+    {"epoch":"run-B","stream":"egress","clock":"toy","seq":1,"when":1,"seen":2,"ok":true},
+    {"epoch":"run-B","stream":"egress","clock":"toy","seq":1,"when":1,"seen":6,"ok":true},
+    {"epoch":"run-A","stream":"egress","clock":"toy","seq":7,"when":6,"seen":7,"ok":true},
+    {"epoch":"run-B","stream":"egress","clock":"toy","seq":2,"when":6,"seen":8,"ok":true}
+  ],
+  "snapshots":[[2,"work"],[6,"work"],[7,"work"],[8,"work"],[8,"idle"],[8,null]],
+  "budget":{"normal":4,"notice":1,"poll":2,"restore":3,"horizon":12}
+}

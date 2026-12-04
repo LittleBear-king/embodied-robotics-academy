@@ -1,0 +1,10 @@
+{
+ "context":{"image":"paper-B","ticket":"t2","role":"current-read","clock":"toy","begin":10,"end":20,"ttl":3,"gap":2},
+ "examples":{
+  "service-only":[["service",13,14,true]],
+  "peripheral-only":[["peripheral",14,15,true]],
+  "two":[["service",13,14,true],["peripheral",14,15,true]],
+  "cache-old":[["service",13,14,true],["peripheral",9,15,true]],
+  "failed":[["service",13,14,true],["peripheral",14,15,false]]
+ }
+}

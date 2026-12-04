@@ -1,0 +1,83 @@
+{
+  "cancellation": {
+    "absolute_mean": "4/3",
+    "errors": [
+      -2,
+      2,
+      0
+    ],
+    "signed_mean": "0",
+    "within": 2
+  },
+  "scenes": {
+    "cross_epoch": {
+      "differences": null,
+      "direction": null,
+      "reason": "cross_epoch",
+      "tolerance": null
+    },
+    "early": {
+      "differences": [
+        -3,
+        -2
+      ],
+      "direction": "early",
+      "reason": "comparable",
+      "tolerance": "none"
+    },
+    "edges": {
+      "differences": [
+        -1,
+        2
+      ],
+      "direction": "mixed",
+      "reason": "comparable",
+      "tolerance": "all"
+    },
+    "equal": {
+      "differences": [
+        0
+      ],
+      "direction": "equal",
+      "reason": "comparable",
+      "tolerance": "all"
+    },
+    "late": {
+      "differences": [
+        3,
+        5
+      ],
+      "direction": "late",
+      "reason": "comparable",
+      "tolerance": "none"
+    },
+    "missing_event": {
+      "differences": null,
+      "direction": null,
+      "reason": "missing_event",
+      "tolerance": null
+    },
+    "shared": {
+      "differences": [
+        1
+      ],
+      "direction": "late",
+      "reason": "comparable",
+      "tolerance": "all"
+    },
+    "unlinked": {
+      "differences": [
+        -2,
+        1,
+        4
+      ],
+      "direction": "mixed",
+      "reason": "comparable",
+      "tolerance": "mixed"
+    }
+  },
+  "tolerance": [
+    -1,
+    2
+  ]
+}

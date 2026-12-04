@@ -1,0 +1,180 @@
+{
+  "cases": {
+    "forward": {
+      "frame": "paper",
+      "input_end": [
+        4,
+        6
+      ],
+      "metrics": {
+        "direction": "positive",
+        "dot": 50,
+        "goal_residual2": 25,
+        "length2": 25,
+        "projection_coeff": "1/2",
+        "vector": [
+          3,
+          4
+        ]
+      }
+    },
+    "mirror_label": {
+      "frame": "paper",
+      "input_end": [
+        -3,
+        6
+      ],
+      "metrics": {
+        "direction": "positive",
+        "dot": 8,
+        "goal_residual2": 116,
+        "length2": 32,
+        "projection_coeff": "2/25",
+        "vector": [
+          -4,
+          4
+        ]
+      }
+    },
+    "perpendicular": {
+      "frame": "paper",
+      "input_end": [
+        -3,
+        5
+      ],
+      "metrics": {
+        "direction": "transverse",
+        "dot": 0,
+        "goal_residual2": 125,
+        "length2": 25,
+        "projection_coeff": "0",
+        "vector": [
+          -4,
+          3
+        ]
+      }
+    },
+    "reverse": {
+      "frame": "paper",
+      "input_end": [
+        -2,
+        -2
+      ],
+      "metrics": {
+        "direction": "negative",
+        "dot": -50,
+        "goal_residual2": 225,
+        "length2": 25,
+        "projection_coeff": "-1/2",
+        "vector": [
+          -3,
+          -4
+        ]
+      }
+    },
+    "rotated_known": {
+      "frame": "quarter_turn",
+      "input_end": [
+        -6,
+        4
+      ],
+      "metrics": {
+        "direction": "positive",
+        "dot": 50,
+        "goal_residual2": 25,
+        "length2": 25,
+        "projection_coeff": "1/2",
+        "vector": [
+          3,
+          4
+        ]
+      }
+    },
+    "unknown_frame": {
+      "frame": "unknown",
+      "input_end": [
+        4,
+        6
+      ],
+      "metrics": null
+    },
+    "zero": {
+      "frame": "paper",
+      "input_end": [
+        1,
+        2
+      ],
+      "metrics": {
+        "direction": "stationary",
+        "dot": 0,
+        "goal_residual2": 100,
+        "length2": 0,
+        "projection_coeff": "0",
+        "vector": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "goal_vector": [
+    6,
+    8
+  ],
+  "paths": {
+    "detour": {
+      "net": {
+        "direction": "positive",
+        "dot": 50,
+        "goal_residual2": 25,
+        "length2": 25,
+        "projection_coeff": "1/2",
+        "vector": [
+          3,
+          4
+        ]
+      },
+      "segment_squared": [
+        9,
+        16
+      ]
+    },
+    "direct": {
+      "net": {
+        "direction": "positive",
+        "dot": 50,
+        "goal_residual2": 25,
+        "length2": 25,
+        "projection_coeff": "1/2",
+        "vector": [
+          3,
+          4
+        ]
+      },
+      "segment_squared": [
+        25
+      ]
+    },
+    "return": {
+      "net": {
+        "direction": "stationary",
+        "dot": 0,
+        "goal_residual2": 100,
+        "length2": 0,
+        "projection_coeff": "0",
+        "vector": [
+          0,
+          0
+        ]
+      },
+      "segment_squared": [
+        25,
+        25
+      ]
+    }
+  },
+  "start": [
+    1,
+    2
+  ]
+}

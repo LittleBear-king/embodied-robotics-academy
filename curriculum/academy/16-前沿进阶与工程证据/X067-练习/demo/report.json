@@ -1,0 +1,103 @@
+{
+  "cases": {
+    "bounded_gap": {
+      "budget": [
+        "miss",
+        "pass"
+      ],
+      "observations": [
+        {
+          "avg_capacity": "7/2",
+          "capacity_total": 14,
+          "finish": "11/4",
+          "work_by_deadline": "8"
+        },
+        {
+          "avg_capacity": "9/2",
+          "capacity_total": 18,
+          "finish": "11/6",
+          "work_by_deadline": "12"
+        }
+      ],
+      "status": "alternatives"
+    },
+    "exact_deadline": {
+      "budget": [
+        "pass"
+      ],
+      "observations": [
+        {
+          "avg_capacity": "4",
+          "capacity_total": 16,
+          "finish": "5/2",
+          "work_by_deadline": "9"
+        }
+      ],
+      "status": "comparable"
+    },
+    "fast_first": {
+      "budget": [
+        "pass"
+      ],
+      "observations": [
+        {
+          "avg_capacity": "4",
+          "capacity_total": 16,
+          "finish": "3/2",
+          "work_by_deadline": "13"
+        }
+      ],
+      "status": "comparable"
+    },
+    "same_capacity_less_work": {
+      "budget": [
+        "miss"
+      ],
+      "observations": [
+        {
+          "avg_capacity": "4",
+          "capacity_total": 16,
+          "finish": null,
+          "work_by_deadline": "3"
+        }
+      ],
+      "status": "comparable"
+    },
+    "slow_first": {
+      "budget": [
+        "miss"
+      ],
+      "observations": [
+        {
+          "avg_capacity": "4",
+          "capacity_total": 16,
+          "finish": "17/6",
+          "work_by_deadline": "7"
+        }
+      ],
+      "status": "comparable"
+    },
+    "stable": {
+      "budget": [
+        "pass"
+      ],
+      "observations": [
+        {
+          "avg_capacity": "4",
+          "capacity_total": 16,
+          "finish": "9/4",
+          "work_by_deadline": "10"
+        }
+      ],
+      "status": "comparable"
+    },
+    "wrong_reference": {
+      "budget": null,
+      "observations": null,
+      "status": "uncomparable"
+    }
+  },
+  "deadline": "5/2",
+  "goal": 9,
+  "window": 4
+}

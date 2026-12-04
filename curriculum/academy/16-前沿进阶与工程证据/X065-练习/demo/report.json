@@ -1,0 +1,64 @@
+{
+  "cases": {
+    "A": {
+      "age": 4,
+      "budget": "pass",
+      "state": "delivered"
+    },
+    "B": {
+      "age": null,
+      "budget": "miss",
+      "state": "no_capture"
+    },
+    "C": {
+      "age": null,
+      "budget": "miss",
+      "state": "ingress_drop"
+    },
+    "D": {
+      "age": 6,
+      "budget": "miss",
+      "state": "delivered"
+    },
+    "E": {
+      "age": null,
+      "budget": "miss",
+      "state": "no_sink_witness"
+    },
+    "F": {
+      "age": 1,
+      "budget": "pass",
+      "state": "delivered"
+    },
+    "G": {
+      "age": null,
+      "budget": "unknown",
+      "state": "incomparable_clock"
+    },
+    "H": {
+      "age": null,
+      "budget": "miss",
+      "state": "still_inflight"
+    }
+  },
+  "counts": {
+    "accepted": 6,
+    "captured": 7,
+    "distinct_sink_ids": 4,
+    "inference_finished": 5,
+    "planned": 8,
+    "raw_sink_rows": 5,
+    "timed_sink_ids": 3
+  },
+  "deadline": 4,
+  "planned_budget_bounds": [
+    "1/4",
+    "3/8"
+  ],
+  "sink_comparable_order": [
+    "A",
+    "F",
+    "D"
+  ],
+  "window": 18
+}

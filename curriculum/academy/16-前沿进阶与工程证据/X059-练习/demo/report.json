@@ -1,0 +1,86 @@
+{
+  "A": {
+    "cards": [
+      "PPPP",
+      "PPPF",
+      "PPPF",
+      "PPP?",
+      "PFPP",
+      null
+    ],
+    "endpoint": {
+      "fail": 2,
+      "pass": 2,
+      "unknown": 2
+    },
+    "local_cell_rate": [
+      "7/9",
+      "17/18"
+    ],
+    "missing_cards": 1,
+    "prefix": {
+      "fail": 1,
+      "pass": 4,
+      "unknown": 1
+    },
+    "whole": {
+      "fail": 3,
+      "pass": 1,
+      "unknown": 2
+    },
+    "whole_rate": [
+      "1/6",
+      "1/2"
+    ],
+    "whole_rows": [
+      "pass",
+      "fail",
+      "fail",
+      "unknown",
+      "fail",
+      "unknown"
+    ]
+  },
+  "B": {
+    "cards": [
+      "PPPP",
+      "PPPP",
+      "PPPP",
+      "PFPF",
+      "PP?P",
+      null
+    ],
+    "endpoint": {
+      "fail": 1,
+      "pass": 4,
+      "unknown": 1
+    },
+    "local_cell_rate": [
+      "13/18",
+      "17/18"
+    ],
+    "missing_cards": 1,
+    "prefix": {
+      "fail": 1,
+      "pass": 3,
+      "unknown": 2
+    },
+    "whole": {
+      "fail": 1,
+      "pass": 3,
+      "unknown": 2
+    },
+    "whole_rate": [
+      "1/2",
+      "5/6"
+    ],
+    "whole_rows": [
+      "pass",
+      "pass",
+      "pass",
+      "fail",
+      "unknown",
+      "unknown"
+    ]
+  }
+}

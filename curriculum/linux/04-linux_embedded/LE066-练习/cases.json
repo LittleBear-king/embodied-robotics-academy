@@ -1,0 +1,5 @@
+{
+ "steady":{"records":[80000,120000],"size":[200,240],"ratio":[[1,4],[1,2]],"metadata":[1000000,2000000],"base":[6000000,9000000],"media":null},
+ "rotation":{"start":520,"raw":160,"archive":70,"other":30,"remove":100,"cap":760,"order":["raw","other","archive","remove"]},
+ "retention":{"budget":330,"days":[60,70,120,140],"required":3}
+}

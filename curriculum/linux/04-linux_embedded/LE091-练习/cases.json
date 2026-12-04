@@ -1,0 +1,9 @@
+[
+  {"id":"nomap","revision":"B","assembly":"option","demand":[0,1,0]},
+  {"id":"common","revision":null,"assembly":null,"demand":[0,7,0]},
+  {"id":"limits-differ","revision":"A","assembly":null,"demand":[5,1,0]},
+  {"id":"conflict","revision":"A","assembly":"base","demand":[1,1,1]},
+  {"id":"boundary","revision":"A","assembly":"option","demand":[4,8,0]},
+  {"id":"all-blocked","revision":null,"assembly":null,"demand":[0,10,0]},
+  {"id":"base-joint","revision":null,"assembly":"base","demand":[0,7,2]}
+]

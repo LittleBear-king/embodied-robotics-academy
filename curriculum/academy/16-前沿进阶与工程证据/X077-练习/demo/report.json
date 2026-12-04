@@ -1,0 +1,243 @@
+{
+  "cards": {
+    "absence_not_certified": {
+      "arrival_for_diagnostics_only": null,
+      "blind_sources": 2,
+      "effective_interval": null,
+      "eligible": null,
+      "exposure": "unresolved_exposure",
+      "review": "corroborated",
+      "terminal_interval": [
+        8,
+        9
+      ],
+      "terminal_value": 1
+    },
+    "after_terminal": {
+      "arrival_for_diagnostics_only": [
+        13,
+        14
+      ],
+      "blind_sources": 2,
+      "effective_interval": [
+        12,
+        13
+      ],
+      "eligible": "unassisted_descriptive",
+      "exposure": "after_outcome",
+      "review": "corroborated",
+      "terminal_interval": [
+        8,
+        9
+      ],
+      "terminal_value": 1
+    },
+    "arrives_late_effective_early": {
+      "arrival_for_diagnostics_only": [
+        11,
+        12
+      ],
+      "blind_sources": 2,
+      "effective_interval": [
+        3,
+        4
+      ],
+      "eligible": "assisted_descriptive",
+      "exposure": "during_before_outcome",
+      "review": "corroborated",
+      "terminal_interval": [
+        8,
+        9
+      ],
+      "terminal_value": 1
+    },
+    "assisted_failure": {
+      "arrival_for_diagnostics_only": [
+        5,
+        6
+      ],
+      "blind_sources": 2,
+      "effective_interval": [
+        3,
+        4
+      ],
+      "eligible": "assisted_descriptive",
+      "exposure": "during_before_outcome",
+      "review": "corroborated",
+      "terminal_interval": [
+        8,
+        9
+      ],
+      "terminal_value": 0
+    },
+    "contradictory_same_source": {
+      "arrival_for_diagnostics_only": null,
+      "blind_sources": 2,
+      "effective_interval": null,
+      "eligible": null,
+      "exposure": "no_prior_guidance",
+      "review": "same_source_conflict",
+      "terminal_interval": [
+        8,
+        9
+      ],
+      "terminal_value": 1
+    },
+    "disagreement": {
+      "arrival_for_diagnostics_only": null,
+      "blind_sources": 2,
+      "effective_interval": null,
+      "eligible": null,
+      "exposure": "no_prior_guidance",
+      "review": "disagreement",
+      "terminal_interval": [
+        8,
+        9
+      ],
+      "terminal_value": 1
+    },
+    "informed_ratings_only": {
+      "arrival_for_diagnostics_only": null,
+      "blind_sources": 0,
+      "effective_interval": null,
+      "eligible": null,
+      "exposure": "no_prior_guidance",
+      "review": "insufficient_independent_blind",
+      "terminal_interval": [
+        8,
+        9
+      ],
+      "terminal_value": 1
+    },
+    "intent_only": {
+      "arrival_for_diagnostics_only": [
+        3,
+        4
+      ],
+      "blind_sources": 2,
+      "effective_interval": null,
+      "eligible": null,
+      "exposure": "unresolved_exposure",
+      "review": "corroborated",
+      "terminal_interval": [
+        8,
+        9
+      ],
+      "terminal_value": 1
+    },
+    "no_guidance": {
+      "arrival_for_diagnostics_only": null,
+      "blind_sources": 2,
+      "effective_interval": null,
+      "eligible": "unassisted_descriptive",
+      "exposure": "no_prior_guidance",
+      "review": "corroborated",
+      "terminal_interval": [
+        8,
+        9
+      ],
+      "terminal_value": 1
+    },
+    "no_terminal_witness": {
+      "arrival_for_diagnostics_only": [
+        5,
+        6
+      ],
+      "blind_sources": 2,
+      "effective_interval": [
+        3,
+        4
+      ],
+      "eligible": null,
+      "exposure": "missing_outcome_time",
+      "review": "missing_endpoint_witness",
+      "terminal_interval": null,
+      "terminal_value": null
+    },
+    "pretrial_carry": {
+      "arrival_for_diagnostics_only": [
+        0,
+        1
+      ],
+      "blind_sources": 2,
+      "effective_interval": [
+        -2,
+        -1
+      ],
+      "eligible": null,
+      "exposure": "carry_unresolved",
+      "review": "corroborated",
+      "terminal_interval": [
+        8,
+        9
+      ],
+      "terminal_value": 1
+    },
+    "same_source_copies": {
+      "arrival_for_diagnostics_only": null,
+      "blind_sources": 1,
+      "effective_interval": null,
+      "eligible": null,
+      "exposure": "no_prior_guidance",
+      "review": "insufficient_independent_blind",
+      "terminal_interval": [
+        8,
+        9
+      ],
+      "terminal_value": 1
+    },
+    "touch_is_uncertain": {
+      "arrival_for_diagnostics_only": [
+        9,
+        10
+      ],
+      "blind_sources": 2,
+      "effective_interval": [
+        7,
+        8
+      ],
+      "eligible": null,
+      "exposure": "order_unresolved",
+      "review": "corroborated",
+      "terminal_interval": [
+        8,
+        9
+      ],
+      "terminal_value": 1
+    },
+    "unmapped_clock": {
+      "arrival_for_diagnostics_only": [
+        4,
+        5
+      ],
+      "blind_sources": 2,
+      "effective_interval": [
+        2,
+        3
+      ],
+      "eligible": null,
+      "exposure": "incomparable_time",
+      "review": "corroborated",
+      "terminal_interval": [
+        8,
+        9
+      ],
+      "terminal_value": 1
+    }
+  },
+  "scope": "symbolic_cards_only",
+  "selection_example": {
+    "finite_potential_difference_bounds": [
+      "-11/20",
+      "9/20"
+    ],
+    "observed_assisted_minus_unassisted": "-1/10",
+    "observed_counts": [
+      7,
+      10,
+      6,
+      10
+    ],
+    "standardized_descriptive_half_each": "5/16"
+  }
+}

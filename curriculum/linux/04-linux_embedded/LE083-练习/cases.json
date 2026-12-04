@@ -1,0 +1,15 @@
+{
+ "context":{"target":"paper-device-A","delivery":"P7"},
+ "authorized":true,
+ "matrix":[
+  {"id":"one","family":"owl","revision":"r1","boot":"legacy","layout":"small","profile":"a"},
+  {"id":"two","family":"owl","revision":"r2","boot":"modern","layout":"large","profile":"b"}
+ ],
+ "examples":{
+  "ok1":{"family":"owl","revision":"r1","boot":"legacy","layout":"small","profile":"a"},
+  "ok2":{"family":"owl","revision":"r2","boot":"modern","layout":"large","profile":"b"},
+  "mixed":{"family":"owl","revision":"r2","boot":"modern","layout":"small","profile":"b"},
+  "unknown":{"family":"owl","revision":"r1","boot":"legacy","layout":"small"},
+  "cross-board":{"family":"duck","revision":"r1","boot":"legacy","layout":"small","profile":"a"}
+ }
+}

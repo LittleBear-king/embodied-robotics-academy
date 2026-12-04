@@ -1,0 +1,279 @@
+{
+  "burst": {
+    "areas": [
+      6,
+      4,
+      10
+    ],
+    "counts": {
+      "accept": 4,
+      "cancel": 0,
+      "done": 4,
+      "reject": 0,
+      "request_cancel": 0,
+      "start": 4
+    },
+    "reason": null,
+    "residences": {
+      "A": [
+        1,
+        true
+      ],
+      "B": [
+        2,
+        true
+      ],
+      "C": [
+        3,
+        true
+      ],
+      "D": [
+        4,
+        true
+      ]
+    },
+    "snapshots": [
+      [
+        0,
+        [
+          "B",
+          "C",
+          "D"
+        ],
+        [
+          "A"
+        ]
+      ],
+      [
+        1,
+        [
+          "C",
+          "D"
+        ],
+        [
+          "B"
+        ]
+      ],
+      [
+        2,
+        [
+          "D"
+        ],
+        [
+          "C"
+        ]
+      ],
+      [
+        3,
+        [],
+        [
+          "D"
+        ]
+      ],
+      [
+        4,
+        [],
+        []
+      ],
+      [
+        5,
+        [],
+        []
+      ],
+      [
+        6,
+        [],
+        []
+      ]
+    ]
+  },
+  "mixed": {
+    "areas": [
+      7,
+      6,
+      13
+    ],
+    "counts": {
+      "accept": 5,
+      "cancel": 1,
+      "done": 2,
+      "reject": 1,
+      "request_cancel": 1,
+      "start": 3
+    },
+    "reason": null,
+    "residences": {
+      "A": [
+        3,
+        true
+      ],
+      "B": [
+        4,
+        true
+      ],
+      "C": [
+        2,
+        true
+      ],
+      "D": [
+        3,
+        false
+      ],
+      "E": [
+        1,
+        false
+      ]
+    },
+    "snapshots": [
+      [
+        0,
+        [
+          "B"
+        ],
+        [
+          "A"
+        ]
+      ],
+      [
+        1,
+        [
+          "B",
+          "C"
+        ],
+        [
+          "A"
+        ]
+      ],
+      [
+        2,
+        [
+          "B",
+          "C"
+        ],
+        [
+          "A"
+        ]
+      ],
+      [
+        3,
+        [
+          "D"
+        ],
+        [
+          "B"
+        ]
+      ],
+      [
+        4,
+        [],
+        [
+          "D"
+        ]
+      ],
+      [
+        5,
+        [
+          "E"
+        ],
+        [
+          "D"
+        ]
+      ],
+      [
+        6,
+        [
+          "E"
+        ],
+        [
+          "D"
+        ]
+      ]
+    ]
+  },
+  "spread": {
+    "areas": [
+      0,
+      4,
+      4
+    ],
+    "counts": {
+      "accept": 4,
+      "cancel": 0,
+      "done": 4,
+      "reject": 0,
+      "request_cancel": 0,
+      "start": 4
+    },
+    "reason": null,
+    "residences": {
+      "A": [
+        1,
+        true
+      ],
+      "B": [
+        1,
+        true
+      ],
+      "C": [
+        1,
+        true
+      ],
+      "D": [
+        1,
+        true
+      ]
+    },
+    "snapshots": [
+      [
+        0,
+        [],
+        [
+          "A"
+        ]
+      ],
+      [
+        1,
+        [],
+        [
+          "B"
+        ]
+      ],
+      [
+        2,
+        [],
+        [
+          "C"
+        ]
+      ],
+      [
+        3,
+        [],
+        [
+          "D"
+        ]
+      ],
+      [
+        4,
+        [],
+        []
+      ],
+      [
+        5,
+        [],
+        []
+      ],
+      [
+        6,
+        [],
+        []
+      ]
+    ]
+  },
+  "wrong_epoch": {
+    "areas": null,
+    "counts": null,
+    "reason": "wrong_epoch",
+    "residences": null,
+    "snapshots": null
+  }
+}

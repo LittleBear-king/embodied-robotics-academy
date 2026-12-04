@@ -1,0 +1,88 @@
+{
+  "cases": {
+    "alien_clock": {
+      "durations": null,
+      "evidence": "uncomparable",
+      "right_censor_ages": null,
+      "verdicts": null
+    },
+    "ambiguous_onset": {
+      "durations": [
+        3,
+        5
+      ],
+      "evidence": "bounded",
+      "right_censor_ages": [],
+      "verdicts": [
+        "miss",
+        "pass"
+      ]
+    },
+    "at_budget": {
+      "durations": [
+        4
+      ],
+      "evidence": "exact",
+      "right_censor_ages": [],
+      "verdicts": [
+        "pass"
+      ]
+    },
+    "hole_at_tail": {
+      "durations": [
+        4
+      ],
+      "evidence": "conditional",
+      "right_censor_ages": [
+        4
+      ],
+      "verdicts": [
+        "miss",
+        "pass"
+      ]
+    },
+    "hole_before": {
+      "durations": [
+        3,
+        5
+      ],
+      "evidence": "bounded",
+      "right_censor_ages": [],
+      "verdicts": [
+        "miss",
+        "pass"
+      ]
+    },
+    "late": {
+      "durations": [
+        6
+      ],
+      "evidence": "exact",
+      "right_censor_ages": [],
+      "verdicts": [
+        "miss"
+      ]
+    },
+    "short": {
+      "durations": [],
+      "evidence": "right-censored",
+      "right_censor_ages": [
+        2
+      ],
+      "verdicts": [
+        "unknown"
+      ]
+    },
+    "split_gate": {
+      "durations": [],
+      "evidence": "right-censored",
+      "right_censor_ages": [
+        4
+      ],
+      "verdicts": [
+        "miss"
+      ]
+    }
+  },
+  "deadline": 4
+}

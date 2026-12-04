@@ -1,0 +1,11 @@
+{
+ "context":"paper-fit","limit":2,
+ "rows":[
+  {"id":"A","on":11,"off":10,"scope":"paper-fit","order":"off-on"},
+  {"id":"B","on":13,"off":11,"scope":"paper-fit","order":"on-off"},
+  {"id":"C","on":11,"off":8,"scope":"paper-fit","order":"on-off"},
+  {"id":"D","on":13,"off":9,"scope":"paper-fit","order":"off-on"},
+  {"id":"E","on":12,"off":7,"scope":"paper-fit","order":"off-on"},
+  {"id":"F","on":16,"off":10,"scope":"paper-fit","order":"on-off"}
+ ]
+}

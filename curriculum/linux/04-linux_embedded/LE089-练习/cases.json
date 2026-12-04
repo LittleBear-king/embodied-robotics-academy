@@ -1,0 +1,11 @@
+{
+ "context":{"target":"paper-duck","scope":"release","policy":"root-3","object":"payload-A"},
+ "threshold":2,
+ "grants":{
+  "red":{"begin":10,"end":30,"revoked":20},
+  "blue":{"begin":10,"end":30,"revoked":null},
+  "green":{"begin":13,"end":19,"revoked":null}
+ },
+ "audits":{"history":15,"now":25},
+ "records":[["red",true],["red",true],["blue",true]]
+}

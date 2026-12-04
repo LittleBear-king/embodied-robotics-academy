@@ -1,0 +1,130 @@
+{
+  "cheap_forbidden": {
+    "diagonal_counts": [
+      0
+    ],
+    "forced": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "optimum": 6,
+    "solutions": [
+      [
+        1,
+        0
+      ]
+    ],
+    "status": "unique"
+  },
+  "greedy_trap": {
+    "diagonal_counts": [
+      0
+    ],
+    "forced": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "optimum": 3,
+    "solutions": [
+      [
+        1,
+        0
+      ]
+    ],
+    "status": "unique"
+  },
+  "independent_label": {
+    "diagonal_counts": [
+      2
+    ],
+    "forced": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "optimum": 4,
+    "solutions": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "unique"
+  },
+  "no_full": {
+    "diagonal_counts": [],
+    "forced": [],
+    "optimum": null,
+    "solutions": [],
+    "status": "infeasible"
+  },
+  "partial_certainty": {
+    "diagonal_counts": [
+      1,
+      3
+    ],
+    "forced": [
+      [
+        2,
+        2
+      ]
+    ],
+    "optimum": 5,
+    "solutions": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        0,
+        2
+      ]
+    ],
+    "status": "multiple"
+  },
+  "symmetric": {
+    "diagonal_counts": [
+      0,
+      2
+    ],
+    "forced": [],
+    "optimum": 4,
+    "solutions": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "status": "multiple"
+  },
+  "uncertain_scope": {
+    "diagonal_counts": null,
+    "forced": null,
+    "optimum": null,
+    "solutions": null,
+    "status": "missing_scope"
+  }
+}

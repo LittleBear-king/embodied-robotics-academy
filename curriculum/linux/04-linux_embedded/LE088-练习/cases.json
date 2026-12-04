@@ -1,0 +1,6 @@
+{
+ "device":"paper-duck",
+ "current":{"generation":9,"fine":9,"extension":false},
+ "latest_shadow":{"device":"paper-duck","generation":8,"coarse":2,"verified":true},
+ "snapshot":{"device":"paper-duck","generation":8,"coarse":2,"verified":true}
+}

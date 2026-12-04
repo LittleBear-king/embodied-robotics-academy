@@ -1,0 +1,9 @@
+{
+ "horizon":6, "cpu":8,"mem":9,
+ "tasks":[
+  {"id":"A","critical":true,"cpu":4,"mem":5,"begin":0,"end":3},
+  {"id":"B","critical":false,"cpu":3,"mem":5,"begin":1,"end":4},
+  {"id":"C","critical":false,"cpu":2,"mem":4,"begin":3,"end":6},
+  {"id":"D","critical":true,"cpu":2,"mem":6,"begin":2,"end":5}
+ ]
+}

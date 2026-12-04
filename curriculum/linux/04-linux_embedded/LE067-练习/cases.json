@@ -1,0 +1,12 @@
+{
+ "context":{"epoch":"B","config":"R8","device":"D","clock":"M","request":"Q","start":10,"deadline":20,"ttl":3},
+ "scenes":{
+   "only-process":{"at":12,"process":true,"bound":true,"receipt":null},
+   "old-epoch":{"at":14,"process":true,"bound":true,"receipt":{"epoch":"A","config":"R8","device":"D","clock":"M","request":"Q","sent":12,"measured":13,"seen":14,"valid":true}},
+   "ready":{"at":17,"process":true,"bound":true,"receipt":{"epoch":"B","config":"R8","device":"D","clock":"M","request":"Q","sent":15,"measured":16,"seen":17,"valid":true}},
+   "stale":{"at":20,"process":true,"bound":true,"receipt":{"epoch":"B","config":"R8","device":"D","clock":"M","request":"Q","sent":15,"measured":16,"seen":17,"valid":true}},
+   "wrong-role":{"at":17,"process":true,"bound":true,"receipt":{"epoch":"B","config":"R8","device":"X","clock":"M","request":"Q","sent":15,"measured":16,"seen":17,"valid":true}},
+   "expired":{"at":21,"process":true,"bound":true,"receipt":{"epoch":"B","config":"R8","device":"D","clock":"M","request":"Q","sent":15,"measured":16,"seen":17,"valid":true}},
+   "unbound":{"at":17,"process":true,"bound":null,"receipt":{"epoch":"B","config":"R8","device":"D","clock":"M","request":"Q","sent":15,"measured":16,"seen":17,"valid":true}}
+ }
+}

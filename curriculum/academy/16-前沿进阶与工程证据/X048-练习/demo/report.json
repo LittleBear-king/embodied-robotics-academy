@@ -1,0 +1,356 @@
+{
+  "seen_samples": {
+    "bands": {
+      "color": [
+        "1",
+        "1"
+      ],
+      "shape": [
+        "1",
+        "1"
+      ]
+    },
+    "conditional": {
+      "color": "1",
+      "shape": "1"
+    },
+    "counts": {
+      "seen_pair": 2
+    },
+    "pure": false,
+    "rows": {
+      "A2": {
+        "atoms": [
+          "R",
+          "O"
+        ],
+        "color": 1,
+        "shape": 1,
+        "source": "A2",
+        "status": "seen_pair"
+      },
+      "B2": {
+        "atoms": [
+          "B",
+          "S"
+        ],
+        "color": 1,
+        "shape": 1,
+        "source": "B2",
+        "status": "seen_pair"
+      }
+    },
+    "scored": 2,
+    "test": [
+      "A2",
+      "B2"
+    ],
+    "train": [
+      "A1",
+      "B1"
+    ]
+  },
+  "shared_source": {
+    "bands": {
+      "color": [
+        "0",
+        "1/4"
+      ],
+      "shape": [
+        "3/4",
+        "1"
+      ]
+    },
+    "conditional": {
+      "color": "0",
+      "shape": "1"
+    },
+    "counts": {
+      "new_pair": 3,
+      "source_overlap": 1
+    },
+    "pure": false,
+    "rows": {
+      "C1": {
+        "atoms": [
+          "R",
+          "S"
+        ],
+        "color": 0,
+        "shape": 1,
+        "source": "C1",
+        "status": "new_pair"
+      },
+      "C2": {
+        "atoms": [
+          "R",
+          "S"
+        ],
+        "color": 0,
+        "shape": 1,
+        "source": "C2",
+        "status": "new_pair"
+      },
+      "D1": {
+        "atoms": [
+          "B",
+          "O"
+        ],
+        "color": 0,
+        "shape": 1,
+        "source": "D1",
+        "status": "new_pair"
+      },
+      "D2": {
+        "atoms": [
+          "B",
+          "O"
+        ],
+        "color": null,
+        "shape": null,
+        "source": "A1",
+        "status": "source_overlap"
+      }
+    },
+    "scored": 3,
+    "test": [
+      "C1",
+      "C2",
+      "D1",
+      "D2"
+    ],
+    "train": [
+      "A1",
+      "A2",
+      "B1",
+      "B2"
+    ]
+  },
+  "unknown_shape": {
+    "bands": {
+      "color": [
+        "0",
+        "1/4"
+      ],
+      "shape": [
+        "3/4",
+        "1"
+      ]
+    },
+    "conditional": {
+      "color": "0",
+      "shape": "1"
+    },
+    "counts": {
+      "new_pair": 3,
+      "unknown_factor": 1
+    },
+    "pure": false,
+    "rows": {
+      "C1": {
+        "atoms": [
+          "R",
+          "S"
+        ],
+        "color": 0,
+        "shape": 1,
+        "source": "C1",
+        "status": "new_pair"
+      },
+      "C2": {
+        "atoms": [
+          "R",
+          "S"
+        ],
+        "color": 0,
+        "shape": 1,
+        "source": "C2",
+        "status": "new_pair"
+      },
+      "D1": {
+        "atoms": [
+          "B",
+          "O"
+        ],
+        "color": 0,
+        "shape": 1,
+        "source": "D1",
+        "status": "new_pair"
+      },
+      "D2": {
+        "atoms": [
+          "B",
+          null
+        ],
+        "color": null,
+        "shape": null,
+        "source": "D2",
+        "status": "unknown_factor"
+      }
+    },
+    "scored": 3,
+    "test": [
+      "C1",
+      "C2",
+      "D1",
+      "D2"
+    ],
+    "train": [
+      "A1",
+      "A2",
+      "B1",
+      "B2"
+    ]
+  },
+  "unseen_color": {
+    "bands": {
+      "color": [
+        "0",
+        "1/4"
+      ],
+      "shape": [
+        "3/4",
+        "1"
+      ]
+    },
+    "conditional": {
+      "color": "0",
+      "shape": "1"
+    },
+    "counts": {
+      "new_atom": 1,
+      "new_pair": 3
+    },
+    "pure": false,
+    "rows": {
+      "C1": {
+        "atoms": [
+          "R",
+          "S"
+        ],
+        "color": 0,
+        "shape": 1,
+        "source": "C1",
+        "status": "new_pair"
+      },
+      "C2": {
+        "atoms": [
+          "R",
+          "S"
+        ],
+        "color": 0,
+        "shape": 1,
+        "source": "C2",
+        "status": "new_pair"
+      },
+      "D1": {
+        "atoms": [
+          "B",
+          "O"
+        ],
+        "color": 0,
+        "shape": 1,
+        "source": "D1",
+        "status": "new_pair"
+      },
+      "D2": {
+        "atoms": [
+          "G",
+          "O"
+        ],
+        "color": null,
+        "shape": null,
+        "source": "D2",
+        "status": "new_atom"
+      }
+    },
+    "scored": 3,
+    "test": [
+      "C1",
+      "C2",
+      "D1",
+      "D2"
+    ],
+    "train": [
+      "A1",
+      "A2",
+      "B1",
+      "B2"
+    ]
+  },
+  "unseen_combo": {
+    "bands": {
+      "color": [
+        "0",
+        "0"
+      ],
+      "shape": [
+        "1",
+        "1"
+      ]
+    },
+    "conditional": {
+      "color": "0",
+      "shape": "1"
+    },
+    "counts": {
+      "new_pair": 4
+    },
+    "pure": true,
+    "rows": {
+      "C1": {
+        "atoms": [
+          "R",
+          "S"
+        ],
+        "color": 0,
+        "shape": 1,
+        "source": "C1",
+        "status": "new_pair"
+      },
+      "C2": {
+        "atoms": [
+          "R",
+          "S"
+        ],
+        "color": 0,
+        "shape": 1,
+        "source": "C2",
+        "status": "new_pair"
+      },
+      "D1": {
+        "atoms": [
+          "B",
+          "O"
+        ],
+        "color": 0,
+        "shape": 1,
+        "source": "D1",
+        "status": "new_pair"
+      },
+      "D2": {
+        "atoms": [
+          "B",
+          "O"
+        ],
+        "color": 0,
+        "shape": 1,
+        "source": "D2",
+        "status": "new_pair"
+      }
+    },
+    "scored": 4,
+    "test": [
+      "C1",
+      "C2",
+      "D1",
+      "D2"
+    ],
+    "train": [
+      "A1",
+      "A2",
+      "B1",
+      "B2"
+    ]
+  }
+}

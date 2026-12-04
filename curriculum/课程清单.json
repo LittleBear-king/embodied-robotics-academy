@@ -1,5 +1,5 @@
 {
-  "accepted": 1965,
+  "accepted": 2124,
   "planned": 3300,
   "lessons": [
     {
@@ -301,6 +301,60 @@
       "direction": "ARM",
       "path": "academy/17-机械臂全栈项目/ARM050-资产交付.md",
       "sha256": "7b05e6f9938158f60cb7be98cbe12b0547603834e78bbbb8f9228e8b8060c6ec"
+    },
+    {
+      "id": "ARM051",
+      "direction": "ARM",
+      "path": "academy/17-机械臂全栈项目/ARM051-从姿态列表到路径.md",
+      "sha256": "9bc0ccc8055405b99597653b812311344d6c695f2a23d05fb87d7b20d33a2a36"
+    },
+    {
+      "id": "ARM052",
+      "direction": "ARM",
+      "path": "academy/17-机械臂全栈项目/ARM052-梯形速度与节拍.md",
+      "sha256": "1a86c88b070050a22f3a165deb34db4226d33602a75268449dfbe08a0a67814e"
+    },
+    {
+      "id": "ARM053",
+      "direction": "ARM",
+      "path": "academy/17-机械臂全栈项目/ARM053-关节同步时间.md",
+      "sha256": "123963bad8980d306465cd8d905baea0ab99e2528da20371a7b5849efab816f2"
+    },
+    {
+      "id": "ARM054",
+      "direction": "ARM",
+      "path": "academy/17-机械臂全栈项目/ARM054-跃度与结构振动.md",
+      "sha256": "47c23e2f7cd6b1c025c242caa4ffdcf4aa8fa1f3a05c6856f7f88f9baf85e413"
+    },
+    {
+      "id": "ARM055",
+      "direction": "ARM",
+      "path": "academy/17-机械臂全栈项目/ARM055-插值的坐标差异.md",
+      "sha256": "5629ed50a730925017ad919c6c4fda99279f2dabb35fa9174b06d3270a5bcfd7"
+    },
+    {
+      "id": "ARM056",
+      "direction": "ARM",
+      "path": "academy/17-机械臂全栈项目/ARM056-离散路径漏判.md",
+      "sha256": "b958257e732aa1fcb711dc3cbb532c263e12729406c23e19742418e59034a7f9"
+    },
+    {
+      "id": "ARM057",
+      "direction": "ARM",
+      "path": "academy/17-机械臂全栈项目/ARM057-静态环境规划.md",
+      "sha256": "32b39875150112bfa83681b4ef106b83ffe041e42f9ac8a7e6946ad0c6a2ee7c"
+    },
+    {
+      "id": "ARM058",
+      "direction": "ARM",
+      "path": "academy/17-机械臂全栈项目/ARM058-环境更新延迟.md",
+      "sha256": "37d0c116317b5937e1b3ea389f0f1d6aa7fbba61440a32ca015ebfa20cbcd67a"
+    },
+    {
+      "id": "ARM059",
+      "direction": "ARM",
+      "path": "academy/17-机械臂全栈项目/ARM059-轨迹跟踪误差.md",
+      "sha256": "225e86e516b829d222d87908949076d7727f7d5f10ba39e484689b8b88752b55"
     },
     {
       "id": "BD001",
@@ -799,6 +853,108 @@
       "direction": "BD",
       "path": "academy/20-嵌入式六大专线/02-板级启动与驱动/BD083-用模拟总线记录指令.md",
       "sha256": "38b7c9c19b87fe9ab4670dd77392b9d134ed79f6cf29f4f50e44682fc9c62681"
+    },
+    {
+      "id": "BD084",
+      "direction": "BD",
+      "path": "academy/20-嵌入式六大专线/02-板级启动与驱动/BD084-检查跨平台填充和对齐.md",
+      "sha256": "dcd8629539fadcdb9ca1fa5eeec470cb646c730ccc0a6d9d831c16c76bf1adb4"
+    },
+    {
+      "id": "BD085",
+      "direction": "BD",
+      "path": "academy/20-嵌入式六大专线/02-板级启动与驱动/BD085-处理器件勘误影响评估.md",
+      "sha256": "0d74fce6f9ec7b87b90ea1d8287cc8c77bbca23f43c6f9e97d7078110f66e0c9"
+    },
+    {
+      "id": "BD086",
+      "direction": "BD",
+      "path": "academy/20-嵌入式六大专线/02-板级启动与驱动/BD086-审查板级引脚重分配.md",
+      "sha256": "c08f5d89336c9ce4195fca34c75bc2d0f9e768f0124ebe6405f22f6ef457809c"
+    },
+    {
+      "id": "BD087",
+      "direction": "BD",
+      "path": "academy/20-嵌入式六大专线/02-板级启动与驱动/BD087-建立驱动级资源消耗基线.md",
+      "sha256": "9d89b8715cebceb4d39a9bfd214dc6e780cf55002a0c21375b1c78ae251ba2d9"
+    },
+    {
+      "id": "BD088",
+      "direction": "BD",
+      "path": "academy/20-嵌入式六大专线/02-板级启动与驱动/BD088-分离芯片厂家与板厂文档.md",
+      "sha256": "f74cc5dbb2e5322d4a816f3dd6f380f80d246f9704f83d893ecdf93cfeaabfd5"
+    },
+    {
+      "id": "BD089",
+      "direction": "BD",
+      "path": "academy/20-嵌入式六大专线/02-板级启动与驱动/BD089-回滚不兼容的寄存器配置.md",
+      "sha256": "6aa8a33d16628d2aaa5c6a0eb7fa0b6cb8264595b463470538882dc34f79105a"
+    },
+    {
+      "id": "BD090",
+      "direction": "BD",
+      "path": "academy/20-嵌入式六大专线/02-板级启动与驱动/BD090-交付两板一驱动验收.md",
+      "sha256": "83c1978ba9ecd04d0f63c7fae754f03d65a272c5a1697b0db72221fff03df153"
+    },
+    {
+      "id": "BD091",
+      "direction": "BD",
+      "path": "academy/20-嵌入式六大专线/02-板级启动与驱动/BD091-从BOM回建资源清单.md",
+      "sha256": "6ff12233e4efa5ed17a5060927880582aa33986c89ad18fcf1291e8474069f91"
+    },
+    {
+      "id": "BD092",
+      "direction": "BD",
+      "path": "academy/20-嵌入式六大专线/02-板级启动与驱动/BD092-制定无设备时启动计划.md",
+      "sha256": "6a276e7856fa60b61c87c680b27480230596bc98ff9d9c0c3d3fd6d2c72baac5"
+    },
+    {
+      "id": "BD093",
+      "direction": "BD",
+      "path": "academy/20-嵌入式六大专线/02-板级启动与驱动/BD093-读取构建产物标识.md",
+      "sha256": "5edd2e32b22874917aa4928fe2501132fccbad20823a9cfa02bd998335da0f8d"
+    },
+    {
+      "id": "BD094",
+      "direction": "BD",
+      "path": "academy/20-嵌入式六大专线/02-板级启动与驱动/BD094-梳理电源就绪证据.md",
+      "sha256": "d21cbdc72753407437e12902173a4598a18a1d1949c3d92d143749b0bac61a7e"
+    },
+    {
+      "id": "BD095",
+      "direction": "BD",
+      "path": "academy/20-嵌入式六大专线/02-板级启动与驱动/BD095-组织仪器测量脚本说明.md",
+      "sha256": "f731984dc68f2e37357c684ec1c9e78661e411869988985c27612323137e606c"
+    },
+    {
+      "id": "BD096",
+      "direction": "BD",
+      "path": "academy/20-嵌入式六大专线/02-板级启动与驱动/BD096-将引脚表转为交叉检查.md",
+      "sha256": "e4c739616c1d50bbdb82a09bad5a7a08ac539814e9c88a75693558e7decc8163"
+    },
+    {
+      "id": "BD097",
+      "direction": "BD",
+      "path": "academy/20-嵌入式六大专线/02-板级启动与驱动/BD097-建立首板阶段放行关卡.md",
+      "sha256": "c52ee9457cb67e640dff93b2a910b4895e7ced8d8a4344cc3e0888239f2d05c2"
+    },
+    {
+      "id": "BD098",
+      "direction": "BD",
+      "path": "academy/20-嵌入式六大专线/02-板级启动与驱动/BD098-记录接线与图纸变化.md",
+      "sha256": "12bfaf8d8215d502bbc6a7f885feaa4257f41b553b6afe0fe89ecf2185a7c359"
+    },
+    {
+      "id": "BD099",
+      "direction": "BD",
+      "path": "academy/20-嵌入式六大专线/02-板级启动与驱动/BD099-准备独立维护者的故障包.md",
+      "sha256": "4d2b7a8012c41168e22077a6322454c6556e4d52967e97cc310f6d31a88b70e7"
+    },
+    {
+      "id": "BD100",
+      "direction": "BD",
+      "path": "academy/20-嵌入式六大专线/02-板级启动与驱动/BD100-交付板级软件支持包.md",
+      "sha256": "4ef2c822e199118194d7888b7486f78f806a5a8225d576bb05807cb578c12285"
     },
     {
       "id": "BF001",
@@ -5979,6 +6135,180 @@
       "sha256": "802ba104c5e2765c0bcb8c3aa65fc6a81f85de250cea0aa84350dae4403e58ed"
     },
     {
+      "id": "LE064",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE064-解释页缓存原子替换和持久性.md",
+      "sha256": "628eae94f0249c74a558679994f4bda1282902569ff0c453bf3ef9a8e598307e"
+    },
+    {
+      "id": "LE065",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE065-设计配置版本与迁移规则.md",
+      "sha256": "711b5baddd70f09e33c50cd44bb07aa9ec0a9befbbbb0012322146bd3fea75cf"
+    },
+    {
+      "id": "LE066",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE066-评估日志寿命轮转和写入放大.md",
+      "sha256": "9409bc7cb86dc1b0857d7bb743177d534bb2dae17d7959db8af199fc4a1069ae"
+    },
+    {
+      "id": "LE067",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE067-给设备服务定义启动就绪.md",
+      "sha256": "ba47e23b5503502b6cf0286b76a36910ee677412e3bef522c9d3a5348b11e761"
+    },
+    {
+      "id": "LE068",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE068-设置看门狗的进度条件.md",
+      "sha256": "e74bb1a539cfe1b454506295ebdf169703d28785191336b6e9e2f42fb34936c0"
+    },
+    {
+      "id": "LE069",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE069-区分服务关停和意外失电.md",
+      "sha256": "00346f82a37641822f6e88bb233d4db1c63a1d0ed220054d734184de47b146ed"
+    },
+    {
+      "id": "LE070",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE070-验收可恢复数据目录.md",
+      "sha256": "85bc47d8997bee55f3ff2c46207e3ec5f14bae6e3d4886378d03259436d23aa1"
+    },
+    {
+      "id": "LE071",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE071-理解实时任务和截止时间.md",
+      "sha256": "69bf0ba90788a71e1e2a8e82a65e8661b2091abbac0fd23f5859623aeee5a212"
+    },
+    {
+      "id": "LE072",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE072-区分平均速度和尾部抖动.md",
+      "sha256": "ca4fe302c8df55bfde905ae2730990a099909fc7e88de98a7bebc762f84570be"
+    },
+    {
+      "id": "LE073",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE073-比较线程CPU时间和墙钟等待.md",
+      "sha256": "adbeb285ec80014f6c268a9ffafe4a37930393b6a16025258d1234bbd5553840"
+    },
+    {
+      "id": "LE074",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE074-评估PREEMPT_RT对阻塞的影响边界.md",
+      "sha256": "fb4278a2d59bc8560f9b97c8a800d1458c27686079f40786b6863355ab504b6c"
+    },
+    {
+      "id": "LE075",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE075-测量内存压力与延迟的联系.md",
+      "sha256": "b5e304e23cbca2f6e875d855a9414979c4fda89eb7de3f8a9bafde956f834e2e"
+    },
+    {
+      "id": "LE076",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE076-给前台采集划定CPU内存预算.md",
+      "sha256": "355a054799ae88b95f09f8ee4f2179ae258ea27e9372bf1a4b9eaab7674c9d05"
+    },
+    {
+      "id": "LE077",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE077-区分空闲状态调频和热降频.md",
+      "sha256": "e171d8efd2460aff3b6596c6a6860f398aba45ff17932aa6b68c9dfbbd9a769c"
+    },
+    {
+      "id": "LE078",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE078-给休眠唤醒定义恢复条件.md",
+      "sha256": "5641971f7cdaee43645e2080367e04a11ff1eef0b3a833e6449c90c8da490765"
+    },
+    {
+      "id": "LE079",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE079-度量后台观测对前台的影响.md",
+      "sha256": "6daa093b395d6f69055e35ac0581d188de97d14f0b1b1aa7dc7e75aa8fa36ef4"
+    },
+    {
+      "id": "LE080",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE080-交付一张板级资源容量说明.md",
+      "sha256": "58bb2c7218f8bc97eb4760bb6be3e3973163471f61044b4251d037d74ea475f7"
+    },
+    {
+      "id": "LE081",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE081-设计AB镜像元数据.md",
+      "sha256": "186281f744893e3fca2eccb3c403a4e862cc37d81b328080439702a8a7a327d6"
+    },
+    {
+      "id": "LE082",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE082-分离下载完整与安装有效.md",
+      "sha256": "8845bca27939f990f8d55636da89b576386ba2720c06f781e4dcabbb2731301d"
+    },
+    {
+      "id": "LE083",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE083-校验更新包目标型号.md",
+      "sha256": "316e25fb76777755e53271d89d67c33fad57f77c207ece616367dc6385fd76e3"
+    },
+    {
+      "id": "LE084",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE084-处理未完成写入和重复请求.md",
+      "sha256": "82c0bff6f5aa25e61404a625358f64ebd7fbcf7fa5441e0a8635c63cf118e6db"
+    },
+    {
+      "id": "LE085",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE085-模拟切换前后的每一处断电.md",
+      "sha256": "8dbed7c47aee4ea84e9039fef048d27194f969758a9421b540ecc91dd8ebb6fd"
+    },
+    {
+      "id": "LE086",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE086-设计首次启动的健康门限.md",
+      "sha256": "066a7b9fa3832dbc671ce812b2848efe6710550751014789587ffedcbf3d0950"
+    },
+    {
+      "id": "LE087",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE087-定义健康确认之前的失败回滚.md",
+      "sha256": "9c89a7d8159b97d0e5adb26ecd16ac38e94dfb816f7a2b914d5a25be0c534414"
+    },
+    {
+      "id": "LE088",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE088-兼容共享数据结构以支持回退.md",
+      "sha256": "7ede5dc27854b5304a3b5de3c0325b6903a517b87439607909ac118b93ef3da9"
+    },
+    {
+      "id": "LE089",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE089-管理签名信任根和更新记录.md",
+      "sha256": "54f074222c4853f7571471fbcb07fa8b9c9440da104e86229288b021d9e8512b"
+    },
+    {
+      "id": "LE090",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE090-发布文件模型的升级演练包.md",
+      "sha256": "c95b9fbe21a02dee26af11465892b22c1eb3799e411eecd86605063f6b1f4c45"
+    },
+    {
+      "id": "LE091",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE091-建立多板型硬件配置合同.md",
+      "sha256": "3e2ebdcf5eaab939ef8c4b423cc98ee50b05c4bdd6a05af7e518cfbbf289f69e"
+    },
+    {
+      "id": "LE092",
+      "direction": "LE",
+      "path": "linux/04-linux_embedded/LE092-测定启动阶段和影像版本的对应.md",
+      "sha256": "9bd488a109db646fd51741d3c13c064f02ba0016a0d35dc016148bee588b0fee"
+    },
+    {
       "id": "LK001",
       "direction": "LK",
       "path": "linux/05-linux_kernel/LK001-同名内核不是同一次构建.md",
@@ -8145,6 +8475,156 @@
       "sha256": "a7e0b872d9e443d7fb596f98eb5e92ba8b52796825a62f98a808fb07cf8a473a"
     },
     {
+      "id": "LR008",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR008-向量归属.md",
+      "sha256": "8fc54a4ed9f306ce05d769f1eb517f3368358d58541e8c5ed201e77cf9f8393e"
+    },
+    {
+      "id": "LR009",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR009-单位故障反例.md",
+      "sha256": "94f5396dfd8496a362544d60ce787b5a8f053134988e0eca8c08e3fd0a2e9626"
+    },
+    {
+      "id": "LR010",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR010-静态坐标闭合实验.md",
+      "sha256": "8b01c7b53c3745d434095d9ddc7bd48e8f877305af6d923bc23ad4de898573f6"
+    },
+    {
+      "id": "LR011",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR011-线性组合.md",
+      "sha256": "7f8daaed6613485e173f034124eb41c63ead448d4b51b93f88d464517d6548ac"
+    },
+    {
+      "id": "LR012",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR012-投影.md",
+      "sha256": "0c6ad841c3ea0ca01e0c827b3e08ba9bf48d612a697f77fa0778714c9d49c493"
+    },
+    {
+      "id": "LR013",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR013-最小二乘.md",
+      "sha256": "4fb675839a30aaa40399251ba8964cb88ced693f0a4341a96dc104be797c0dd3"
+    },
+    {
+      "id": "LR014",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR014-病态矩阵.md",
+      "sha256": "94230b71a3d62153a67226fbacc485f72663404abd49b1d970054239d8303984"
+    },
+    {
+      "id": "LR015",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR015-概率条件.md",
+      "sha256": "9a8b959fa0e4dbbaa6ec6f5191ce2a66609b1739d994fb939b7b1428b2fb8d8d"
+    },
+    {
+      "id": "LR016",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR016-协方差.md",
+      "sha256": "f87b9927274585510fbbbf87a1833b49f3d817da0b89d539b018bc2978f337dd"
+    },
+    {
+      "id": "LR017",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR017-优化约束.md",
+      "sha256": "2010c40c5099f42fd85a4dad5d764703e0a210a543a0474e7b187bbf6f87a303"
+    },
+    {
+      "id": "LR018",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR018-正则项.md",
+      "sha256": "342af824115d4595c007c46022bfd9bdfd022a750a84f83df16ac22939794a02"
+    },
+    {
+      "id": "LR019",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR019-Pareto取舍.md",
+      "sha256": "6e92bb2b5ff25c14afffce119b3ff38a442139afb01ddbfc82c16a8685c8cee1"
+    },
+    {
+      "id": "LR020",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR020-合成校准优化.md",
+      "sha256": "02eb6a0c6713d5d8d1f1511afe480011010623971d4192d6f27fe8cdee199166"
+    },
+    {
+      "id": "LR021",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR021-编码器模型.md",
+      "sha256": "0336461c7b81d59333837dc213a88da91aa794a8704e29390fa0eb091e85b5d6"
+    },
+    {
+      "id": "LR022",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR022-IMU噪声.md",
+      "sha256": "eb798cf112cb79ece6a846fa3a8afa2e740c1823a3f59ce12cabaea6ece218a9"
+    },
+    {
+      "id": "LR023",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR023-测距不确定度.md",
+      "sha256": "820be328a37abf1224eb31a1673acf5be3bb7263275c7ad4f73b5225130cae9b"
+    },
+    {
+      "id": "LR024",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR024-外参.md",
+      "sha256": "5965ca2fdb6a822ff5dcb3dee6b01f798f7f2c920e1d32446dfdee76caee770b"
+    },
+    {
+      "id": "LR025",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR025-时间校准.md",
+      "sha256": "d64c2ebe4fc33be3ba0fa85a59fdcc47ebfe6928c7b6416bc897e18004f15ac4"
+    },
+    {
+      "id": "LR026",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR026-地面地图.md",
+      "sha256": "da92c2cbfaba9a6953739fb31f32379c52f42152c6615d1443b8b6e3b255bb1f"
+    },
+    {
+      "id": "LR027",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR027-角度零位.md",
+      "sha256": "37da95e34163e7804dfa7219f7fd7b8253ad67cad50bf4e5c3354b29acf1d5cf"
+    },
+    {
+      "id": "LR028",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR028-跨域投影.md",
+      "sha256": "f936fdf1a8652e91349e6a92d1818116d64a8668f8b39f8778392adde151bdfb"
+    },
+    {
+      "id": "LR029",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR029-低信号时的拒绝.md",
+      "sha256": "4a1ca431d65a574361723973ea629e35bc4030252210be16ff78f77bbf008fdb"
+    },
+    {
+      "id": "LR030",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR030-同源数据校验.md",
+      "sha256": "b194bd259ab3a0d53d0b470375edfb73302717d89a863720d57f2fd0030757bf"
+    },
+    {
+      "id": "LR031",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR031-差速模型.md",
+      "sha256": "30cca23024d2426e779756c9c21972c754e689b959eba736ac1d0809f3239919"
+    },
+    {
+      "id": "LR032",
+      "direction": "LR",
+      "path": "linux/09-robotics_mastery/LR032-曲率与半径.md",
+      "sha256": "1f6337fc011aa2f027bb9168bfbc0308b06e97f646285092d739c8081c0059f3"
+    },
+    {
       "id": "LS001",
       "direction": "LS",
       "path": "linux/08-linux_security/LS001-主体资源和授权.md",
@@ -9789,6 +10269,174 @@
       "sha256": "b4a52e3c74864974e411c4ca19c27c58cf91341b641dd7d0a53ae46137583c5f"
     },
     {
+      "id": "PW068",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW068-区分RAM备份域与永久存储.md",
+      "sha256": "1733c25290ab4aab92e2c549b8dcd44f2e9f6df456e353832b88ef6917a36400"
+    },
+    {
+      "id": "PW069",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW069-隔离旧版本格式迁移.md",
+      "sha256": "2e0bc0adc26a35a9db0c07d634a5689f55b1a3b1c609cbeeae8f3b713543e15b"
+    },
+    {
+      "id": "PW070",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW070-交付断电恢复模拟器.md",
+      "sha256": "d748b6d4d5785d8a3eac1136fb3e1fdd590e49758d518980fc2dff29243cfb71"
+    },
+    {
+      "id": "PW071",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW071-把温升分为环境和自热.md",
+      "sha256": "846d514854c627241a035991032647acdc8fe71db2f9d538a36f0d434595ac26"
+    },
+    {
+      "id": "PW072",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW072-计算热时间常数.md",
+      "sha256": "5ad366b6757d7ff6b40960985c143c5789dc252ddafbf27b528243ec930a6c4c"
+    },
+    {
+      "id": "PW073",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW073-处理温度传感滞后.md",
+      "sha256": "c971abb259b6a9e5bc948559abc59b4865aeaba81a4d3b7f479917fd2fd6920f"
+    },
+    {
+      "id": "PW074",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW074-审查振动连接器接触.md",
+      "sha256": "8434088065f6638d7e7c19a03bb5040888e84ac213e313db4ef623424ab62247"
+    },
+    {
+      "id": "PW075",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW075-识别粉尘与凝露风险.md",
+      "sha256": "0a68d1c396ba1e932755c4b7789aaddedaa209e94d420da9d18cedb1800d5162"
+    },
+    {
+      "id": "PW076",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW076-读取器件降额范围.md",
+      "sha256": "5b1aad739053aafaf812eaaf47f8fa513764e8daf874323d6da48ccc870f1d6e"
+    },
+    {
+      "id": "PW077",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW077-检查线束运动引起的间歇故障.md",
+      "sha256": "e0994b291389246025933d240cde952c882f0ec2f0127ad9bc46a0e4be92f745"
+    },
+    {
+      "id": "PW078",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW078-设计环境验证样本.md",
+      "sha256": "79c71374b746b240818885ce9d8b540490be91886933021da7abf458a1b2ec23"
+    },
+    {
+      "id": "PW079",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW079-限制加速试验的结论.md",
+      "sha256": "8d2ce63a0c7e60f7b5bc9e050eb0ef541c0762b24c551ae3559f681f62c56b79"
+    },
+    {
+      "id": "PW080",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW080-交付环境验收说明.md",
+      "sha256": "5f96e5d83a4287a17eff3d6b9ec1352bf264c21c347abc0d2cfc57d50fd67b34"
+    },
+    {
+      "id": "PW081",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW081-区分瞬态和持续异常.md",
+      "sha256": "e6b7adbcd295a4a76bd3d8d28a673d2e4af199a3c7b0c5a6abbbcbf551971278"
+    },
+    {
+      "id": "PW082",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW082-诊断低压与电机堵转共现.md",
+      "sha256": "5841be4e481a9cf4454de86ce0e32d01bf4d3f3d4044f2a2f9ed5011b3eaa004"
+    },
+    {
+      "id": "PW083",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW083-识别复位导致日志消失.md",
+      "sha256": "2d3d4757acf5854bebbfb71f735f65e49903dce020d11e478e58c6f78c981273"
+    },
+    {
+      "id": "PW084",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW084-为低电停机设置迟滞.md",
+      "sha256": "1cbd3195eb8a7449ab1adc81f17859fd230b9ef26afd166e1522097d7203cd56"
+    },
+    {
+      "id": "PW085",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW085-保护关键数据的最后提交.md",
+      "sha256": "bd98b120d77920f2e34db5878cd8090b3e49ac8ad5583e101375526698a187e8"
+    },
+    {
+      "id": "PW086",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW086-确保弱电源不反复启动.md",
+      "sha256": "70bdea8fb29955d0e01a5c250f70515417b76f68cf7be2c1c755881740f4d174"
+    },
+    {
+      "id": "PW087",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW087-将寿命模型绑定负载版本.md",
+      "sha256": "967863e0acda30a1ffc7b765435e85444c8eda39df9a8f55b16ce8b577d127fb"
+    },
+    {
+      "id": "PW088",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW088-量化诊断本身能耗.md",
+      "sha256": "a337eb994937b8617596da5eff587fededfec8117ea29f1a98014e95af16fdbe"
+    },
+    {
+      "id": "PW089",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW089-对两类电池数据做留出.md",
+      "sha256": "4375c7cb41d010a760b5b2e25ae2c41b88b056aa95923b0feaa8a9a85371d5b0"
+    },
+    {
+      "id": "PW090",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW090-交付综合仿真故障报告.md",
+      "sha256": "6ba7f25396d0ee42a40e572dec0a1fde41b6f7037d4ee529c129ed155e6ac065"
+    },
+    {
+      "id": "PW091",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW091-给小鸭定义桌面待机任务.md",
+      "sha256": "b41e58231128f1fab7b244eaac399a1da5ec9a485f1bef65b7fa971f25783682"
+    },
+    {
+      "id": "PW092",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW092-分开计算计算板与外设负荷.md",
+      "sha256": "776e277eeb176b436a7a7593d8d06c160f88e122246927a117fa70921a48bdfc"
+    },
+    {
+      "id": "PW093",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW093-标注关节峰值电流未知.md",
+      "sha256": "18bc40f89bb43a16cedde10d32d7d223fd789edbf79872cac09ef06d28a9ab80"
+    },
+    {
+      "id": "PW094",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW094-评估降帧率的多目标影响.md",
+      "sha256": "9726fc3485d25c1daa4fa87d6245ff70652149e8e6b3a2ce632aa25ddd69fb77"
+    },
+    {
+      "id": "PW095",
+      "direction": "PW",
+      "path": "academy/20-嵌入式六大专线/05-低功耗与可靠性/PW095-建立停止后余量策略.md",
+      "sha256": "596dd82dfecff6a2fc0ab5dcc687bd0e17d427c1794a5bb337c06dfd570c875e"
+    },
+    {
       "id": "RA001",
       "direction": "RA",
       "path": "academy/21-强化学习三大专线/RA001-回合与状态：一只小鸭为何看见同一张图却该做两种决定.md",
@@ -10165,6 +10813,132 @@
       "direction": "RA",
       "path": "academy/21-强化学习三大专线/RA063-训练批次.md",
       "sha256": "a066c4a748e590397e8db0d8f0317914ee638f8fc9dbdd15e64a159fe4f3c853"
+    },
+    {
+      "id": "RA064",
+      "direction": "RA",
+      "path": "academy/21-强化学习三大专线/RA064-mini-batch复用.md",
+      "sha256": "ca2c9041ea9fced9ac011334fbc7960fe93b8bfbde97553214d8178faec83de7"
+    },
+    {
+      "id": "RA065",
+      "direction": "RA",
+      "path": "academy/21-强化学习三大专线/RA065-步长梯度范数.md",
+      "sha256": "0fa562636621e0af65580d918782f29c372e8b74bd3da462ca0e8c6a2895fb4c"
+    },
+    {
+      "id": "RA066",
+      "direction": "RA",
+      "path": "academy/21-强化学习三大专线/RA066-TRPO的近似.md",
+      "sha256": "2acb224b70737dc8b1aa54a974d6fb8fa8f612a9a65ae40596006db189bd2bbf"
+    },
+    {
+      "id": "RA067",
+      "direction": "RA",
+      "path": "academy/21-强化学习三大专线/RA067-连续tanh和修正.md",
+      "sha256": "db2d7247224ba37503c94a1b20f0c3df72e06e1165c7c2d103a3dd40e4594b3e"
+    },
+    {
+      "id": "RA068",
+      "direction": "RA",
+      "path": "academy/21-强化学习三大专线/RA068-SAC熵项.md",
+      "sha256": "2b752668c8c328adb1ce4801299d824b6c81010e5c97987aa752eafa6d38bcc7"
+    },
+    {
+      "id": "RA069",
+      "direction": "RA",
+      "path": "academy/21-强化学习三大专线/RA069-TD3延迟更新.md",
+      "sha256": "4eb75639483c4140e53c993a4b8397bd8c76024ab995841508ba7aacfc92c84d"
+    },
+    {
+      "id": "RA070",
+      "direction": "RA",
+      "path": "academy/21-强化学习三大专线/RA070-同数据基线对比.md",
+      "sha256": "7da1521863f0a9d880eca8e25e2a9190488bcb3f101bc00f905366674e3b0bf7"
+    },
+    {
+      "id": "RA071",
+      "direction": "RA",
+      "path": "academy/21-强化学习三大专线/RA071-不同成本预算.md",
+      "sha256": "8ed54f273458a9726d58c87a66de1d3e64fdb175bf245739f61c376fc9434c49"
+    },
+    {
+      "id": "RA072",
+      "direction": "RA",
+      "path": "academy/21-强化学习三大专线/RA072-固定任务簇.md",
+      "sha256": "d0a4fbb01e789fafb075d75a081180e8a60e69662a5901e27ab71dcd61ac8779"
+    },
+    {
+      "id": "RA073",
+      "direction": "RA",
+      "path": "academy/21-强化学习三大专线/RA073-配对种子.md",
+      "sha256": "64b99b358086a019088bc47dbee76ad1e1f2fac05baab841c66e067894e38fb7"
+    },
+    {
+      "id": "RA074",
+      "direction": "RA",
+      "path": "academy/21-强化学习三大专线/RA074-IQM.md",
+      "sha256": "fcf72c4b6c52beda820dba4da3ae957f34fee10f6bfd93488adc01cd66e84042"
+    },
+    {
+      "id": "RA075",
+      "direction": "RA",
+      "path": "academy/21-强化学习三大专线/RA075-bootstrap成组.md",
+      "sha256": "f711f513c997af22428feaf8d0ab3d3ccd0381d1b7f28a7de3332158d1cfb102"
+    },
+    {
+      "id": "RA076",
+      "direction": "RA",
+      "path": "academy/21-强化学习三大专线/RA076-训练曲线积分.md",
+      "sha256": "b9d7439d84fe7b87a072c3c6451898fd9a643729849ddfd13bab3275919c96c9"
+    },
+    {
+      "id": "RA077",
+      "direction": "RA",
+      "path": "academy/21-强化学习三大专线/RA077-尾部失效.md",
+      "sha256": "ba1f7f347afd8c4bad732fb0a13a16434a326fb16e00c030da1059cf6733f847"
+    },
+    {
+      "id": "RA078",
+      "direction": "RA",
+      "path": "academy/21-强化学习三大专线/RA078-变体与超参搜索.md",
+      "sha256": "e16b709d8d42ac52dc9a6db242ca290280fc77a5a2472def73744aa6e80c78e9"
+    },
+    {
+      "id": "RA079",
+      "direction": "RA",
+      "path": "academy/21-强化学习三大专线/RA079-保留集隔离.md",
+      "sha256": "0dc89ca275c3c559227417069aa49895d068618d5eb533e8fdd3f4569933dd2f"
+    },
+    {
+      "id": "RA080",
+      "direction": "RA",
+      "path": "academy/21-强化学习三大专线/RA080-争议结果复核.md",
+      "sha256": "1d9fedfa47664508a84f23ff2b0ddfda37d1ea7a724d13767454afaa85770948"
+    },
+    {
+      "id": "RA081",
+      "direction": "RA",
+      "path": "academy/21-强化学习三大专线/RA081-环境版本.md",
+      "sha256": "d646a8b6451afd4bcaca574e119646fa136dc354dfa527af7b175c681dc853a1"
+    },
+    {
+      "id": "RA082",
+      "direction": "RA",
+      "path": "academy/21-强化学习三大专线/RA082-渲染与仿真分离.md",
+      "sha256": "ade2dfbf1119cb10342df56a873a02fa4a448a3c38e1c49703d90922a0455f1a"
+    },
+    {
+      "id": "RA083",
+      "direction": "RA",
+      "path": "academy/21-强化学习三大专线/RA083-确定性与浮点.md",
+      "sha256": "236506b2aa99019dc0201ec836289e783894bd8ffe91a8ad78fc687195568ebb"
+    },
+    {
+      "id": "RA084",
+      "direction": "RA",
+      "path": "academy/21-强化学习三大专线/RA084-并行采样偏差.md",
+      "sha256": "d120df4cc94b31b05c943cfd138b58d592c535a2749fdb84bdb52ac55f8044ce"
     },
     {
       "id": "RB001",
@@ -11779,6 +12553,186 @@
       "direction": "X",
       "path": "academy/16-前沿进阶与工程证据/X047-迟到观测扰动.md",
       "sha256": "2b8b6f4a3b1d0aaca715f6bb083389a18eb477bdd93e7761d7ca38ba63af7739"
+    },
+    {
+      "id": "X048",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X048-未见组合而非未见样本.md",
+      "sha256": "353a5aaff34412da92e98fd6b22daf26dca2775563c002073bd7d6a1d74f0a39"
+    },
+    {
+      "id": "X049",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X049-混合难度反转.md",
+      "sha256": "cc41280bec3253fc6d4776b3694577dc2799066a998f6285534a22d2fed72c31"
+    },
+    {
+      "id": "X050",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X050-迁移成绩卡.md",
+      "sha256": "8fed6d03ba7d3e93fab6f3f0c3345c1d4fd9776ebd63b5e64c20ca8192330087"
+    },
+    {
+      "id": "X051",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X051-行为片段如何界定.md",
+      "sha256": "3c10482c52b6406287b04389cff836b0fb0419d68e57a059b6a6a62979ab9d75"
+    },
+    {
+      "id": "X052",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X052-重复动作计数.md",
+      "sha256": "dedbbe07d3b65b0c0ef649c3b37091b88387ad0c158772e8d58f7814d1480a27"
+    },
+    {
+      "id": "X053",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X053-停止事件识别.md",
+      "sha256": "705e587cdc92bede32b184fd1b574975484de9835417a973655a4e08ef576526"
+    },
+    {
+      "id": "X054",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X054-滞后与提前.md",
+      "sha256": "9bae98f82f910dd0feb0266374acbe721591d07576d8d87b00be2e3d20311791"
+    },
+    {
+      "id": "X055",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X055-方向相反但距离相同.md",
+      "sha256": "6156b39d0d307785de85f4881b8d2d37f3b05f1460cbd4618ddac1790fa14049"
+    },
+    {
+      "id": "X056",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X056-多解目标对齐.md",
+      "sha256": "afb81ae7a0f5c2f7d20010cad8355cee504e48b32cd4076fc35b88b54c5cd519"
+    },
+    {
+      "id": "X057",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X057-多峰轨迹聚类.md",
+      "sha256": "f58b27c2c02214780e1217b07f993cef172fc95eabfbc08cc5c6a222933dcfd3"
+    },
+    {
+      "id": "X058",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X058-恢复时间.md",
+      "sha256": "073fb5a0ab538251f30a6589ab58ce85cc08db2b89ac6fbe6acc118de6d3c895"
+    },
+    {
+      "id": "X059",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X059-局部成功和最后失败.md",
+      "sha256": "84b9e0f5f1d802bd7aa78af34769c43d7424ecb777f5c731440201e7a4ae91ca"
+    },
+    {
+      "id": "X060",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X060-轨迹反例仓.md",
+      "sha256": "b4d902f9f2e7d42dc1f7ae4412561f79f6bebf9520ce4904bb197c52f2cf9161"
+    },
+    {
+      "id": "X061",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X061-测端到端热启动.md",
+      "sha256": "8edc7902de5d946b2770a559e25b5dd02ac5b523305f96b702393a2a37c5f290"
+    },
+    {
+      "id": "X062",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X062-首轮耗时另列.md",
+      "sha256": "c3d3d76f098de211dd48b6e7c6bb15b04f04371f00515cb5f02852655ffc1d37"
+    },
+    {
+      "id": "X063",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X063-批处理掩盖延迟.md",
+      "sha256": "4ecda92fd7390b0c1253428d1adaf5649a46eb1749d873cb7bd90f58e0bcfe18"
+    },
+    {
+      "id": "X064",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X064-动作队列积压.md",
+      "sha256": "1927c237c70cfdbf38598fa2a3cd1330b5d8feaf32e0bc454387e4b5f2265118"
+    },
+    {
+      "id": "X065",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X065-异步推理掉帧.md",
+      "sha256": "cb1e820457705f3a61ce5a70b6616dcf253bec6c8d9b35adb7665f4d373b5c13"
+    },
+    {
+      "id": "X066",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X066-固定功耗下吞吐.md",
+      "sha256": "41840e5fc12837af696b813e26107ba77959689cd4bcfd488ff154a7118fa219"
+    },
+    {
+      "id": "X067",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X067-处理器频率漂移.md",
+      "sha256": "9f79208a72043714c8043dbce2243c6c211833d85e1a5d875fdcf40b91d81410"
+    },
+    {
+      "id": "X068",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X068-内存峰值窗口.md",
+      "sha256": "45920970c2fe4eb26fdd1898d2a72a04dca05e7362832a60e39905501cfa0e53"
+    },
+    {
+      "id": "X069",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X069-累积预算曲线.md",
+      "sha256": "7450aaa956201f683d13e721641958745817c9152ce032a9010fcc9b8223216e"
+    },
+    {
+      "id": "X070",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X070-资源和准确率共同答辩.md",
+      "sha256": "4f81767f5af59cd3187a21a2ab46aeaf69a9d40f59ad114b61f34acabab21928"
+    },
+    {
+      "id": "X071",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X071-遥操作数据是否泄漏.md",
+      "sha256": "6a7427a9a291819862227d69ac29fa50798d8111ca6fcf8d14f98e12ad8cb996"
+    },
+    {
+      "id": "X072",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X072-重复物体身份.md",
+      "sha256": "4efc703f7a087c25f33c81f0def5837988c1ec48d747cd5d6c9753940654d063"
+    },
+    {
+      "id": "X073",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X073-同一演示裁成多段.md",
+      "sha256": "3948cc7ab78456418d2c326422e7e6e5c3e78b10bfbba39400e84821a92e72f1"
+    },
+    {
+      "id": "X074",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X074-训练集与选择集交叉.md",
+      "sha256": "38a1072b7b3d63885c349db55866ffdcbdad14eaa10916d5ad34c12dd009d6ec"
+    },
+    {
+      "id": "X075",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X075-因招募产生的偏差.md",
+      "sha256": "07ef04c7c884a146e6e5755dae9461115c243f7b7c7c8e1914cfb015abc4fa9d"
+    },
+    {
+      "id": "X076",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X076-动作接口优势.md",
+      "sha256": "35bfa20098db53c637d384e1126a97b2b1c39bcf2c92fc8e90515b290fa6a38c"
+    },
+    {
+      "id": "X077",
+      "direction": "X",
+      "path": "academy/16-前沿进阶与工程证据/X077-操作者反馈影响标签.md",
+      "sha256": "bbcaebbae0f4dbf08800a249c3476312af63e0e8e65b5f3d6e1ccc4b2729c319"
     },
     {
       "id": "Y001",

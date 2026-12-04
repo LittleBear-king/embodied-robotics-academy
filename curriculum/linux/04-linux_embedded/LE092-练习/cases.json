@@ -1,0 +1,9 @@
+[
+ {"id":"full","run":"t","observations":[["t","early","E2","witness"],["t","kernel","K2","witness"],["t","root","R2","witness"]]},
+ {"id":"late-only","run":"t","observations":[["t","kernel","K2","witness"],["t","root","R2","witness"]]},
+ {"id":"root-only","run":"t","observations":[["t","root","R3","witness"]]},
+ {"id":"old-run","run":"t","observations":[["old","early","E2","witness"],["t","kernel","K2","witness"],["t","root","R2","witness"]]},
+ {"id":"advertised","run":"t","observations":[["t","early","E2","claim"],["t","root","R2","witness"]]},
+ {"id":"outside-catalog","run":"t","observations":[["t","early","E1","witness"],["t","root","R3","witness"]]},
+ {"id":"silent","run":"t","observations":[]}
+]

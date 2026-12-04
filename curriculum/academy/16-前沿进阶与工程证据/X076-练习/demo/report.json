@@ -1,0 +1,321 @@
+{
+  "contrasts": {
+    "diagonal": -10,
+    "interaction": 0,
+    "matched_policy_at_pair": -6,
+    "matched_policy_at_single": -6,
+    "matched_wrapper_for_P": -4,
+    "matched_wrapper_for_Q": -4
+  },
+  "counterexamples": {
+    "border_exact": {
+      "blocked_ticks": [],
+      "dispatches": 2,
+      "elapsed": 8,
+      "final": 4,
+      "outcome": "pass",
+      "packets": [
+        "FF",
+        "FF"
+      ],
+      "reason": "none",
+      "seen_source_ticks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_ticks": 4,
+      "trace": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "forbidden_middle_hidden": {
+      "blocked_ticks": [
+        3
+      ],
+      "dispatches": 2,
+      "elapsed": 8,
+      "final": 4,
+      "outcome": "fail",
+      "packets": [
+        "FF",
+        "FF"
+      ],
+      "reason": "intermediate",
+      "seen_source_ticks": [
+        2,
+        4
+      ],
+      "source_ticks": 4,
+      "trace": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "known_miss_without_dispatch": {
+      "blocked_ticks": [],
+      "dispatches": 2,
+      "elapsed": null,
+      "final": 4,
+      "outcome": "fail",
+      "packets": [
+        "FF",
+        "FF"
+      ],
+      "reason": "deadline",
+      "seen_source_ticks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_ticks": 4,
+      "trace": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "new_word": {
+      "blocked_ticks": [],
+      "dispatches": 2,
+      "elapsed": 6,
+      "final": 4,
+      "outcome": "pass",
+      "packets": [
+        "J",
+        "J"
+      ],
+      "reason": "none",
+      "seen_source_ticks": [
+        1,
+        2
+      ],
+      "source_ticks": 2,
+      "trace": [
+        2,
+        4
+      ]
+    },
+    "opaque_packet": {
+      "blocked_ticks": [],
+      "dispatches": 2,
+      "elapsed": 8,
+      "final": 4,
+      "outcome": "pass",
+      "packets": [
+        "FF",
+        "FF"
+      ],
+      "reason": "none",
+      "seen_source_ticks": [
+        2,
+        4
+      ],
+      "source_ticks": 4,
+      "trace": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "two_disjoint_runs": {
+      "blocked_ticks": [],
+      "dispatches": 3,
+      "elapsed": 11,
+      "final": 3,
+      "outcome": "fail",
+      "packets": [
+        "FF",
+        "B",
+        "FF"
+      ],
+      "reason": "deadline",
+      "seen_source_ticks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_ticks": 5,
+      "trace": [
+        1,
+        2,
+        1,
+        2,
+        3
+      ]
+    },
+    "unknown_dispatch": {
+      "blocked_ticks": [],
+      "dispatches": 2,
+      "elapsed": null,
+      "final": 4,
+      "outcome": "unknown",
+      "packets": [
+        "FF",
+        "FF"
+      ],
+      "reason": "unknown_time",
+      "seen_source_ticks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_ticks": 4,
+      "trace": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "matrix": {
+    "P_pair": {
+      "blocked_ticks": [],
+      "dispatches": 4,
+      "elapsed": 14,
+      "final": 4,
+      "outcome": "fail",
+      "packets": [
+        "FF",
+        "FF",
+        "F",
+        "B"
+      ],
+      "reason": "deadline",
+      "seen_source_ticks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source_ticks": 6,
+      "trace": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        4
+      ]
+    },
+    "P_single": {
+      "blocked_ticks": [],
+      "dispatches": 6,
+      "elapsed": 18,
+      "final": 4,
+      "outcome": "fail",
+      "packets": [
+        "F",
+        "F",
+        "F",
+        "F",
+        "F",
+        "B"
+      ],
+      "reason": "deadline",
+      "seen_source_ticks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source_ticks": 6,
+      "trace": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        4
+      ]
+    },
+    "Q_pair": {
+      "blocked_ticks": [],
+      "dispatches": 2,
+      "elapsed": 8,
+      "final": 4,
+      "outcome": "pass",
+      "packets": [
+        "FF",
+        "FF"
+      ],
+      "reason": "none",
+      "seen_source_ticks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_ticks": 4,
+      "trace": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "Q_single": {
+      "blocked_ticks": [],
+      "dispatches": 4,
+      "elapsed": 12,
+      "final": 4,
+      "outcome": "fail",
+      "packets": [
+        "F",
+        "F",
+        "F",
+        "F"
+      ],
+      "reason": "deadline",
+      "seen_source_ticks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_ticks": 4,
+      "trace": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "new_word_is_fair_policy_comparison": false,
+  "reachable_at_most_two": {
+    "even_steps": [
+      -4,
+      -2,
+      0,
+      2,
+      4
+    ],
+    "unit_steps": [
+      -2,
+      -1,
+      0,
+      1,
+      2
+    ],
+    "zero_step_included": true
+  },
+  "scope": "abstract_paper_marks_only"
+}

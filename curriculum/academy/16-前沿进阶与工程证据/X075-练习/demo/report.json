@@ -1,0 +1,378 @@
+{
+  "cards": {
+    "A": {
+      "bounds": {
+        "enrolled": [
+          "1/2",
+          "21/34"
+        ],
+        "frame": [
+          "17/77",
+          "64/77"
+        ],
+        "invited": [
+          "17/45",
+          "32/45"
+        ],
+        "target": [
+          "17/100",
+          "87/100"
+        ]
+      },
+      "counts": [
+        100,
+        77,
+        45,
+        34,
+        30,
+        17
+      ],
+      "crude_observed": "17/30",
+      "standardized_if_exchangeable": "7/10",
+      "status": "arithmetic_only",
+      "strata": {
+        "challenging": {
+          "counts": [
+            40,
+            27,
+            25,
+            22,
+            20,
+            8
+          ],
+          "observed_rate": "2/5",
+          "support": "observed"
+        },
+        "ordinary": {
+          "counts": [
+            60,
+            50,
+            20,
+            12,
+            10,
+            9
+          ],
+          "observed_rate": "9/10",
+          "support": "observed"
+        }
+      },
+      "weight_only_ess": "250/11"
+    },
+    "B": {
+      "bounds": {
+        "enrolled": [
+          "6/11",
+          "7/11"
+        ],
+        "frame": [
+          "18/77",
+          "65/77"
+        ],
+        "invited": [
+          "6/13",
+          "9/13"
+        ],
+        "target": [
+          "9/50",
+          "22/25"
+        ]
+      },
+      "counts": [
+        100,
+        77,
+        39,
+        33,
+        30,
+        18
+      ],
+      "crude_observed": "3/5",
+      "standardized_if_exchangeable": "14/25",
+      "status": "arithmetic_only",
+      "strata": {
+        "challenging": {
+          "counts": [
+            40,
+            27,
+            15,
+            11,
+            10,
+            2
+          ],
+          "observed_rate": "1/5",
+          "support": "observed"
+        },
+        "ordinary": {
+          "counts": [
+            60,
+            50,
+            24,
+            22,
+            20,
+            16
+          ],
+          "observed_rate": "4/5",
+          "support": "observed"
+        }
+      },
+      "weight_only_ess": "500/17"
+    },
+    "census": {
+      "bounds": {
+        "enrolled": [
+          "7/10",
+          "7/10"
+        ],
+        "frame": [
+          "7/10",
+          "7/10"
+        ],
+        "invited": [
+          "7/10",
+          "7/10"
+        ],
+        "target": [
+          "7/10",
+          "7/10"
+        ]
+      },
+      "counts": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        70
+      ],
+      "crude_observed": "7/10",
+      "standardized_if_exchangeable": "7/10",
+      "status": "arithmetic_only",
+      "strata": {
+        "challenging": {
+          "counts": [
+            40,
+            40,
+            40,
+            40,
+            40,
+            16
+          ],
+          "observed_rate": "2/5",
+          "support": "observed"
+        },
+        "ordinary": {
+          "counts": [
+            60,
+            60,
+            60,
+            60,
+            60,
+            54
+          ],
+          "observed_rate": "9/10",
+          "support": "observed"
+        }
+      },
+      "weight_only_ess": "100"
+    },
+    "invalid": {
+      "reason": "population_chain:challenging",
+      "status": "invalid"
+    },
+    "never_covered": {
+      "bounds": {
+        "enrolled": [
+          "8/11",
+          "9/11"
+        ],
+        "frame": [
+          "8/25",
+          "23/25"
+        ],
+        "invited": [
+          "16/25",
+          "21/25"
+        ],
+        "target": [
+          "4/25",
+          "24/25"
+        ]
+      },
+      "counts": [
+        100,
+        50,
+        25,
+        22,
+        20,
+        16
+      ],
+      "crude_observed": "4/5",
+      "standardized_if_exchangeable": null,
+      "status": "arithmetic_only",
+      "strata": {
+        "challenging": {
+          "counts": [
+            40,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "observed_rate": null,
+          "support": "absent_frame"
+        },
+        "ordinary": {
+          "counts": [
+            60,
+            50,
+            25,
+            22,
+            20,
+            16
+          ],
+          "observed_rate": "4/5",
+          "support": "observed"
+        }
+      },
+      "weight_only_ess": null
+    },
+    "scoring_gap": {
+      "bounds": {
+        "enrolled": [
+          "16/27",
+          "23/27"
+        ],
+        "frame": [
+          "16/77",
+          "73/77"
+        ],
+        "invited": [
+          "8/15",
+          "13/15"
+        ],
+        "target": [
+          "4/25",
+          "24/25"
+        ]
+      },
+      "counts": [
+        100,
+        77,
+        30,
+        27,
+        20,
+        16
+      ],
+      "crude_observed": "4/5",
+      "standardized_if_exchangeable": null,
+      "status": "arithmetic_only",
+      "strata": {
+        "challenging": {
+          "counts": [
+            40,
+            27,
+            5,
+            5,
+            0,
+            0
+          ],
+          "observed_rate": null,
+          "support": "no_score"
+        },
+        "ordinary": {
+          "counts": [
+            60,
+            50,
+            25,
+            22,
+            20,
+            16
+          ],
+          "observed_rate": "4/5",
+          "support": "observed"
+        }
+      },
+      "weight_only_ess": null
+    },
+    "sparse": {
+      "bounds": {
+        "enrolled": [
+          "3/4",
+          "13/16"
+        ],
+        "frame": [
+          "24/77",
+          "71/77"
+        ],
+        "invited": [
+          "3/5",
+          "17/20"
+        ],
+        "target": [
+          "6/25",
+          "47/50"
+        ]
+      },
+      "counts": [
+        100,
+        77,
+        40,
+        32,
+        30,
+        24
+      ],
+      "crude_observed": "4/5",
+      "standardized_if_exchangeable": "127/145",
+      "status": "arithmetic_only",
+      "strata": {
+        "challenging": {
+          "counts": [
+            40,
+            27,
+            5,
+            1,
+            1,
+            1
+          ],
+          "observed_rate": "1",
+          "support": "singleton"
+        },
+        "ordinary": {
+          "counts": [
+            60,
+            50,
+            35,
+            31,
+            29,
+            23
+          ],
+          "observed_rate": "23/29",
+          "support": "observed"
+        }
+      },
+      "weight_only_ess": "29/5"
+    }
+  },
+  "comparison": {
+    "crude_A_minus_B": "-1/30",
+    "standardized_A_minus_B": "7/50",
+    "target_difference_bounds_no_joint_constraints": [
+      "-71/100",
+      "69/100"
+    ]
+  },
+  "design_demo": {
+    "draw_probabilities": [
+      "3/4",
+      "1/4"
+    ],
+    "ht_estimates": [
+      "0",
+      "2"
+    ],
+    "mean_ht": "1/2",
+    "mean_unweighted": "1/4",
+    "target_mean": "1/2"
+  },
+  "scope": "synthetic_cards_no_participants"
+}

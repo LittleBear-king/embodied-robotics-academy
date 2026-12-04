@@ -1,0 +1,114 @@
+{
+  "budget": 9,
+  "cases": {
+    "early_cut": {
+      "cut_age": 6,
+      "latency": null,
+      "result": "unknown",
+      "state": [
+        true,
+        true
+      ]
+    },
+    "fast": {
+      "cut_age": null,
+      "latency": 5,
+      "result": "pass",
+      "state": [
+        true,
+        true
+      ]
+    },
+    "late": {
+      "cut_age": null,
+      "latency": 11,
+      "result": "miss",
+      "state": [
+        true,
+        true
+      ]
+    },
+    "neither": {
+      "cut_age": null,
+      "latency": 16,
+      "result": "miss",
+      "state": [
+        false,
+        false
+      ]
+    },
+    "normal": {
+      "cut_age": null,
+      "latency": 8,
+      "result": "pass",
+      "state": [
+        true,
+        true
+      ]
+    },
+    "not_resident_cache_ready": {
+      "cut_age": null,
+      "latency": 13,
+      "result": "miss",
+      "state": [
+        false,
+        true
+      ]
+    },
+    "other_era": {
+      "cut_age": null,
+      "latency": null,
+      "result": "uncomparable",
+      "state": [
+        true,
+        true
+      ]
+    },
+    "resident_cache_miss": {
+      "cut_age": null,
+      "latency": 12,
+      "result": "miss",
+      "state": [
+        true,
+        false
+      ]
+    },
+    "retry": {
+      "cut_age": null,
+      "latency": 9,
+      "result": "pass",
+      "state": [
+        true,
+        true
+      ]
+    },
+    "stale_only": {
+      "cut_age": 14,
+      "latency": null,
+      "result": "miss",
+      "state": [
+        true,
+        true
+      ]
+    }
+  },
+  "parallel": {
+    "base": 10,
+    "improve_long": 7,
+    "improve_short": 10
+  },
+  "warm_warm": {
+    "given_completed": [
+      5,
+      8,
+      9,
+      11
+    ],
+    "p95_nearest_rank": 11,
+    "plan": 7,
+    "within_bounds": [
+      "3/7",
+      "5/7"
+    ]
+  }
+}

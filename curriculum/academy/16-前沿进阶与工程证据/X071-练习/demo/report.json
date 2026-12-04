@@ -1,0 +1,106 @@
+{
+  "cards": {
+    "canonical_copy": {
+      "crossing_components": [
+        [
+          "a1",
+          "b1"
+        ]
+      ],
+      "gaps": [],
+      "local_witnesses": [
+        "payload:a1:b1"
+      ],
+      "verdict": "fail"
+    },
+    "chain_of_groups": {
+      "crossing_components": [
+        [
+          "a1",
+          "a2",
+          "b1"
+        ]
+      ],
+      "gaps": [],
+      "local_witnesses": [
+        "payload:a2:b1"
+      ],
+      "verdict": "fail"
+    },
+    "clean": {
+      "crossing_components": [],
+      "gaps": [],
+      "local_witnesses": [],
+      "verdict": "pass_on_manifest"
+    },
+    "known_failure_and_gap": {
+      "crossing_components": [
+        [
+          "a1",
+          "b1"
+        ]
+      ],
+      "gaps": [
+        "root:b1"
+      ],
+      "local_witnesses": [
+        "payload:a1:b1"
+      ],
+      "verdict": "fail"
+    },
+    "shared_fit": {
+      "crossing_components": [],
+      "gaps": [],
+      "local_witnesses": [
+        "learned_statistic:b1"
+      ],
+      "verdict": "fail"
+    },
+    "siblings": {
+      "crossing_components": [
+        [
+          "a1",
+          "b1"
+        ]
+      ],
+      "gaps": [],
+      "local_witnesses": [
+        "common_source:a1:b1:a0",
+        "episode:a1:b1"
+      ],
+      "verdict": "fail"
+    },
+    "transitive": {
+      "crossing_components": [
+        [
+          "a1",
+          "b1"
+        ]
+      ],
+      "gaps": [],
+      "local_witnesses": [
+        "ancestor:a1:b1",
+        "common_source:a1:b1:a0"
+      ],
+      "verdict": "fail"
+    },
+    "unknown_fit_input": {
+      "crossing_components": [],
+      "gaps": [
+        "fit_input:unresolved"
+      ],
+      "local_witnesses": [],
+      "verdict": "unknown"
+    },
+    "unknown_root": {
+      "crossing_components": [],
+      "gaps": [
+        "root:b1"
+      ],
+      "local_witnesses": [],
+      "verdict": "unknown"
+    }
+  },
+  "claim": "held-out-episode",
+  "scope": "synthetic-only"
+}

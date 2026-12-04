@@ -1,0 +1,117 @@
+{
+  "rule": {
+    "previous_R": true,
+    "slot_base": 0,
+    "streak": 3
+  },
+  "scenes": {
+    "clean": {
+      "class": "exact",
+      "pair_counts": [
+        1
+      ],
+      "possible_pairs": [
+        [
+          2,
+          4
+        ]
+      ],
+      "without_witness": 0,
+      "word": "RRIIII"
+    },
+    "double_gap": {
+      "class": "conditional",
+      "pair_counts": [
+        1,
+        1
+      ],
+      "possible_pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "without_witness": 2,
+      "word": "RI??II"
+    },
+    "gap_early": {
+      "class": "bounded",
+      "pair_counts": [
+        1,
+        1
+      ],
+      "possible_pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "without_witness": 0,
+      "word": "RI?III"
+    },
+    "gap_tail": {
+      "class": "conditional",
+      "pair_counts": [
+        1
+      ],
+      "possible_pairs": [
+        [
+          1,
+          3
+        ]
+      ],
+      "without_witness": 1,
+      "word": "RII?"
+    },
+    "interrupt": {
+      "class": "exact",
+      "pair_counts": [
+        1
+      ],
+      "possible_pairs": [
+        [
+          4,
+          6
+        ]
+      ],
+      "without_witness": 0,
+      "word": "RIIRIII"
+    },
+    "left_cut": {
+      "class": "not-witnessed",
+      "pair_counts": [],
+      "possible_pairs": [],
+      "without_witness": 1,
+      "word": "IIII"
+    },
+    "resumes": {
+      "class": "exact",
+      "pair_counts": [
+        1
+      ],
+      "possible_pairs": [
+        [
+          1,
+          3
+        ]
+      ],
+      "without_witness": 0,
+      "word": "RIIIRI"
+    },
+    "right_edge": {
+      "class": "not-witnessed",
+      "pair_counts": [],
+      "possible_pairs": [],
+      "without_witness": 1,
+      "word": "RII"
+    }
+  }
+}
