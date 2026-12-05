@@ -1,0 +1,106 @@
+{
+  "alias": {
+    "eighth_grid_witness": {
+      "index": 1,
+      "k1": 1,
+      "k5": 5
+    },
+    "sampled_quarter": {
+      "k1": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "k5": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "rotate_report": [
+    "1",
+    "-2",
+    "-3"
+  ],
+  "rows": {
+    "epoch_change": {
+      "fit": null,
+      "period_steps": null,
+      "phase_step": null,
+      "status": "epoch_unbound",
+      "time_law_8_absolute": null
+    },
+    "fast": {
+      "fit": [
+        "1",
+        "3",
+        "-2"
+      ],
+      "period_steps": 4,
+      "phase_step": "1/4",
+      "status": "eligible",
+      "time_law_8_absolute": [
+        0,
+        null,
+        1,
+        null
+      ]
+    },
+    "missing_bin": {
+      "fit": null,
+      "period_steps": null,
+      "phase_step": null,
+      "status": "coverage_unqualified",
+      "time_law_8_absolute": null
+    },
+    "slow": {
+      "fit": [
+        "1",
+        "3",
+        "-2"
+      ],
+      "period_steps": 8,
+      "phase_step": "1/4",
+      "status": "eligible",
+      "time_law_8_absolute": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "unpaired_reference": {
+      "fit": null,
+      "period_steps": null,
+      "phase_step": null,
+      "status": "reference_unbound",
+      "time_law_8_absolute": null
+    },
+    "wrong_anchor": {
+      "fit": null,
+      "period_steps": null,
+      "phase_step": null,
+      "status": "anchor_unbound",
+      "time_law_8_absolute": null
+    }
+  },
+  "stagnant": {
+    "all_phase_zero": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "identifiable": [
+      "offset_plus_cosine"
+    ],
+    "unavailable": [
+      "sine",
+      "separate_offset",
+      "separate_cosine"
+    ]
+  }
+}

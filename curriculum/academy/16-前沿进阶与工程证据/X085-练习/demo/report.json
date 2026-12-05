@@ -1,0 +1,271 @@
+{
+  "intentional_rule_changes": {
+    "acceptance_is_delivery": {
+      "aggregate_only": [
+        "not_delivered"
+      ],
+      "detailed": [
+        "not_delivered"
+      ]
+    },
+    "arrival_is_effective": {
+      "aggregate_only": [
+        "late_receipt"
+      ],
+      "detailed": [
+        "late_receipt"
+      ]
+    },
+    "ignore_epoch": {
+      "aggregate_only": [
+        "wrong_epoch"
+      ],
+      "detailed": [
+        "wrong_epoch"
+      ]
+    },
+    "last_duplicate_wins": {
+      "aggregate_only": [
+        "duplicate"
+      ],
+      "detailed": [
+        "duplicate"
+      ]
+    },
+    "missing_is_failure": {
+      "aggregate_only": [
+        "lost_row"
+      ],
+      "detailed": [
+        "lost_row"
+      ]
+    },
+    "shrink_denominator": {
+      "aggregate_only": [
+        "lost_row"
+      ],
+      "detailed": [
+        "lost_row"
+      ]
+    },
+    "strict_cutoff": {
+      "aggregate_only": [
+        "boundary"
+      ],
+      "detailed": [
+        "boundary"
+      ]
+    },
+    "swap_attribution": {
+      "aggregate_only": [],
+      "detailed": [
+        "ambiguous_cut",
+        "boundary",
+        "explicit_rejected",
+        "late_receipt",
+        "lost_row",
+        "not_delivered",
+        "wrong_epoch"
+      ]
+    }
+  },
+  "reference": {
+    "ambiguous_cut": {
+      "counts": {
+        "hit": 0,
+        "miss": 1,
+        "unknown": 1
+      },
+      "details": {
+        "A": [
+          "unknown",
+          "deadline_boundary_unresolved"
+        ],
+        "B": [
+          "miss",
+          "delivered_late"
+        ]
+      },
+      "planned_bounds": [
+        "0",
+        "1/2"
+      ],
+      "planned_count": 2,
+      "status": "paper_only"
+    },
+    "boundary": {
+      "counts": {
+        "hit": 1,
+        "miss": 1,
+        "unknown": 0
+      },
+      "details": {
+        "A": [
+          "hit",
+          "delivered_on_time"
+        ],
+        "B": [
+          "miss",
+          "delivered_late"
+        ]
+      },
+      "planned_bounds": [
+        "1/2",
+        "1/2"
+      ],
+      "planned_count": 2,
+      "status": "paper_only"
+    },
+    "duplicate": {
+      "reason": "duplicate_identity",
+      "status": "invalid"
+    },
+    "explicit_rejected": {
+      "counts": {
+        "hit": 1,
+        "miss": 1,
+        "unknown": 0
+      },
+      "details": {
+        "A": [
+          "miss",
+          "explicit_rejection"
+        ],
+        "B": [
+          "hit",
+          "delivered_on_time"
+        ]
+      },
+      "planned_bounds": [
+        "1/2",
+        "1/2"
+      ],
+      "planned_count": 2,
+      "status": "paper_only"
+    },
+    "late_receipt": {
+      "counts": {
+        "hit": 1,
+        "miss": 1,
+        "unknown": 0
+      },
+      "details": {
+        "A": [
+          "hit",
+          "delivered_on_time"
+        ],
+        "B": [
+          "miss",
+          "delivered_late"
+        ]
+      },
+      "planned_bounds": [
+        "1/2",
+        "1/2"
+      ],
+      "planned_count": 2,
+      "status": "paper_only"
+    },
+    "lost_row": {
+      "counts": {
+        "hit": 1,
+        "miss": 0,
+        "unknown": 1
+      },
+      "details": {
+        "A": [
+          "hit",
+          "delivered_on_time"
+        ],
+        "B": [
+          "unknown",
+          "no_record"
+        ]
+      },
+      "planned_bounds": [
+        "1/2",
+        "1"
+      ],
+      "planned_count": 2,
+      "status": "paper_only"
+    },
+    "malformed": {
+      "reason": "invalid_interval",
+      "status": "invalid"
+    },
+    "not_delivered": {
+      "counts": {
+        "hit": 1,
+        "miss": 0,
+        "unknown": 1
+      },
+      "details": {
+        "A": [
+          "unknown",
+          "accepted_without_delivery"
+        ],
+        "B": [
+          "hit",
+          "delivered_on_time"
+        ]
+      },
+      "planned_bounds": [
+        "1/2",
+        "1"
+      ],
+      "planned_count": 2,
+      "status": "paper_only"
+    },
+    "out_of_scope": {
+      "reason": "unplanned_identity",
+      "status": "invalid"
+    },
+    "simple": {
+      "counts": {
+        "hit": 2,
+        "miss": 0,
+        "unknown": 0
+      },
+      "details": {
+        "A": [
+          "hit",
+          "delivered_on_time"
+        ],
+        "B": [
+          "hit",
+          "delivered_on_time"
+        ]
+      },
+      "planned_bounds": [
+        "1",
+        "1"
+      ],
+      "planned_count": 2,
+      "status": "paper_only"
+    },
+    "wrong_epoch": {
+      "counts": {
+        "hit": 1,
+        "miss": 0,
+        "unknown": 1
+      },
+      "details": {
+        "A": [
+          "unknown",
+          "epoch_mismatch"
+        ],
+        "B": [
+          "hit",
+          "delivered_on_time"
+        ]
+      },
+      "planned_bounds": [
+        "1/2",
+        "1"
+      ],
+      "planned_count": 2,
+      "status": "paper_only"
+    }
+  },
+  "scope": "fictional_evaluator_under_test_no_system"
+}

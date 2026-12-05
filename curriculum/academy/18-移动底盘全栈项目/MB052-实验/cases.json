@@ -1,0 +1,4 @@
+[
+{"id":"flat_mount","meaning":"specific_force","units":"classroom","columns":["-y","+x","+z"],"force":[0,0,10],"rates":[[0,1,0],[-1,0,0],[0,0,1]]},
+{"id":"tilted_mount","meaning":"specific_force","units":"classroom","columns":["+x","+z","-y"],"force":[0,10,0],"rates":[[1,0,0],[0,0,-1],[0,1,0]]}
+]

@@ -1,0 +1,115 @@
+{
+  "cases": [
+    {
+      "bound": [
+        0,
+        4
+      ],
+      "case": "nothing_established",
+      "failing_witness": "0000",
+      "passing_witness": "0011",
+      "quarantined": [],
+      "status": "unresolved",
+      "worlds": 16
+    },
+    {
+      "bound": [
+        2,
+        2
+      ],
+      "case": "joint_support",
+      "failing_witness": null,
+      "passing_witness": "0101",
+      "quarantined": [],
+      "status": "supports",
+      "worlds": 2
+    },
+    {
+      "bound": [
+        1,
+        1
+      ],
+      "case": "joint_reject",
+      "failing_witness": "0100",
+      "passing_witness": null,
+      "quarantined": [],
+      "status": "refutes",
+      "worlds": 2
+    },
+    {
+      "bound": null,
+      "case": "conflict",
+      "failing_witness": null,
+      "passing_witness": null,
+      "quarantined": [],
+      "status": "inconsistent",
+      "worlds": 0
+    },
+    {
+      "bound": [
+        1,
+        4
+      ],
+      "case": "wrong_revision",
+      "failing_witness": "1000",
+      "passing_witness": "1001",
+      "quarantined": [
+        "r2"
+      ],
+      "status": "unresolved",
+      "worlds": 8
+    },
+    {
+      "bound": [
+        1,
+        4
+      ],
+      "case": "same_statement_twice",
+      "failing_witness": "1000",
+      "passing_witness": "1001",
+      "quarantined": [],
+      "status": "unresolved",
+      "worlds": 8
+    },
+    {
+      "bound": null,
+      "case": "bad_identity",
+      "failing_witness": null,
+      "passing_witness": null,
+      "quarantined": [],
+      "status": "invalid",
+      "worlds": null
+    },
+    {
+      "bound": null,
+      "case": "unknown_predicate",
+      "failing_witness": null,
+      "passing_witness": null,
+      "quarantined": [],
+      "status": "invalid",
+      "worlds": null
+    },
+    {
+      "bound": [
+        2,
+        4
+      ],
+      "case": "after_review",
+      "failing_witness": null,
+      "passing_witness": "1100",
+      "quarantined": [
+        "r2"
+      ],
+      "status": "supports",
+      "worlds": 4
+    }
+  ],
+  "reopening": {
+    "action": "append_independent_v1_record",
+    "child": "after_review",
+    "parent": "wrong_revision",
+    "parent_quarantine_retained": [
+      "r2"
+    ]
+  }
+}

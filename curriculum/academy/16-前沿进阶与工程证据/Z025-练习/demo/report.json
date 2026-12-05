@@ -1,0 +1,198 @@
+{
+  "downstream_projection": {
+    "end": "-2",
+    "output": [
+      "0",
+      "2",
+      "2",
+      "2",
+      "2",
+      "1",
+      "0",
+      "-1",
+      "-2"
+    ],
+    "state": [
+      "0",
+      "2",
+      "2",
+      "2",
+      "2",
+      "1",
+      "0",
+      "-1",
+      "-2"
+    ]
+  },
+  "errors": [
+    "2",
+    "2",
+    "2",
+    "2",
+    "-1",
+    "-1",
+    "-1",
+    "-1",
+    "-1"
+  ],
+  "local_projection": {
+    "end": "-2",
+    "output": [
+      "0",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "1",
+      "0",
+      "-1"
+    ],
+    "state": [
+      "0",
+      "2",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "0",
+      "-1"
+    ]
+  },
+  "plain": {
+    "end": "3",
+    "output": [
+      "0",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2"
+    ],
+    "state": [
+      "0",
+      "2",
+      "4",
+      "6",
+      "8",
+      "7",
+      "6",
+      "5",
+      "4"
+    ]
+  },
+  "rows": {
+    "asynchronous": {
+      "accepted": "3",
+      "changed": [
+        "current_target_clamp"
+      ],
+      "observed": null,
+      "status": "unpaired_observation",
+      "target": "2"
+    },
+    "both": {
+      "accepted": "3",
+      "changed": [
+        "outer_clamp",
+        "current_target_clamp"
+      ],
+      "observed": "7/4",
+      "status": "reported",
+      "target": "2"
+    },
+    "equal_bound": {
+      "accepted": "2",
+      "changed": [],
+      "observed": "2",
+      "status": "reported",
+      "target": "2"
+    },
+    "inner": {
+      "accepted": "3",
+      "changed": [
+        "current_target_clamp"
+      ],
+      "observed": "7/4",
+      "status": "reported",
+      "target": "2"
+    },
+    "measured_above_target": {
+      "accepted": "3",
+      "changed": [
+        "outer_clamp",
+        "current_target_clamp"
+      ],
+      "observed": "9/4",
+      "status": "reported",
+      "target": "2"
+    },
+    "mirrored": {
+      "accepted": "-3",
+      "changed": [
+        "outer_clamp",
+        "current_target_clamp"
+      ],
+      "observed": "-7/4",
+      "status": "reported",
+      "target": "-2"
+    },
+    "neither": {
+      "accepted": "2",
+      "changed": [],
+      "observed": "1",
+      "status": "reported",
+      "target": "2"
+    },
+    "no_measurement": {
+      "accepted": "3",
+      "changed": [
+        "current_target_clamp"
+      ],
+      "observed": null,
+      "status": "missing_observation",
+      "target": "2"
+    },
+    "no_status": {
+      "accepted": "3",
+      "changed": [],
+      "observed": null,
+      "status": "downstream_limit_unknown",
+      "target": null
+    },
+    "outer": {
+      "accepted": "3",
+      "changed": [
+        "outer_clamp"
+      ],
+      "observed": "11/4",
+      "status": "reported",
+      "target": "3"
+    },
+    "tripped": {
+      "accepted": "3",
+      "changed": [],
+      "observed": null,
+      "status": "fault_path",
+      "target": null
+    },
+    "wrong_unit": {
+      "accepted": null,
+      "changed": [],
+      "observed": null,
+      "status": "schema_unqualified",
+      "target": null
+    }
+  },
+  "vector": {
+    "projected": [
+      "9/5",
+      "12/5"
+    ],
+    "scales": "3/5"
+  }
+}

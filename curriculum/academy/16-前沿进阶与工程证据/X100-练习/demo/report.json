@@ -1,0 +1,177 @@
+{
+  "cards": [
+    {
+      "artifact_check_recorded": true,
+      "disposition": "synthetic_closure_ready",
+      "id": "full_synthetic_case",
+      "independent_recheck_recorded": true,
+      "new": {
+        "passing": 1,
+        "verdict": "supported",
+        "worlds": 1
+      },
+      "within": {
+        "passing": 1,
+        "verdict": "supported",
+        "worlds": 1
+      }
+    },
+    {
+      "artifact_check_recorded": true,
+      "disposition": "report_unresolved",
+      "id": "new_condition_pending",
+      "independent_recheck_recorded": true,
+      "new": {
+        "passing": 1,
+        "verdict": "unresolved",
+        "worlds": 2
+      },
+      "within": {
+        "passing": 1,
+        "verdict": "supported",
+        "worlds": 1
+      }
+    },
+    {
+      "artifact_check_recorded": true,
+      "disposition": "report_bounded_refutation",
+      "id": "new_condition_refuted",
+      "independent_recheck_recorded": true,
+      "new": {
+        "passing": 0,
+        "verdict": "refuted",
+        "worlds": 2
+      },
+      "within": {
+        "passing": 1,
+        "verdict": "supported",
+        "worlds": 1
+      }
+    },
+    {
+      "artifact_check_recorded": false,
+      "disposition": "handoff_pending",
+      "id": "artifact_pending",
+      "independent_recheck_recorded": true,
+      "new": {
+        "passing": 1,
+        "verdict": "supported",
+        "worlds": 1
+      },
+      "within": {
+        "passing": 1,
+        "verdict": "supported",
+        "worlds": 1
+      }
+    },
+    {
+      "artifact_check_recorded": true,
+      "disposition": "keep_domain_only_no_transfer",
+      "id": "new_seen_during_selection",
+      "independent_recheck_recorded": true,
+      "new": {
+        "passing": null,
+        "verdict": "not_held_out",
+        "worlds": null
+      },
+      "within": {
+        "passing": 1,
+        "verdict": "supported",
+        "worlds": 1
+      }
+    },
+    {
+      "artifact_check_recorded": true,
+      "disposition": "comparison_blocked",
+      "id": "baseline_not_qualified",
+      "independent_recheck_recorded": true,
+      "new": {
+        "passing": null,
+        "verdict": "incomparable",
+        "worlds": null
+      },
+      "within": {
+        "passing": null,
+        "verdict": "incomparable",
+        "worlds": null
+      }
+    },
+    {
+      "artifact_check_recorded": true,
+      "disposition": "independent_recheck_pending",
+      "id": "no_independent_recheck",
+      "independent_recheck_recorded": false,
+      "new": {
+        "passing": 1,
+        "verdict": "supported",
+        "worlds": 1
+      },
+      "within": {
+        "passing": 1,
+        "verdict": "supported",
+        "worlds": 1
+      }
+    },
+    {
+      "artifact_check_recorded": true,
+      "disposition": "report_unresolved",
+      "id": "unknown_in_both",
+      "independent_recheck_recorded": true,
+      "new": {
+        "passing": 5,
+        "verdict": "unresolved",
+        "worlds": 256
+      },
+      "within": {
+        "passing": 5,
+        "verdict": "unresolved",
+        "worlds": 256
+      }
+    },
+    {
+      "artifact_check_recorded": true,
+      "disposition": "invalid_material",
+      "id": "scope_card_malformed",
+      "independent_recheck_recorded": true,
+      "new": {
+        "passing": null,
+        "verdict": "invalid",
+        "worlds": null
+      },
+      "within": {
+        "passing": 1,
+        "verdict": "supported",
+        "worlds": 1
+      }
+    },
+    {
+      "artifact_check_recorded": true,
+      "disposition": "report_bounded_refutation",
+      "id": "in_domain_fails",
+      "independent_recheck_recorded": true,
+      "new": {
+        "passing": 1,
+        "verdict": "supported",
+        "worlds": 1
+      },
+      "within": {
+        "passing": 0,
+        "verdict": "refuted",
+        "worlds": 2
+      }
+    }
+  ],
+  "counts": {
+    "comparison_blocked": 1,
+    "handoff_pending": 1,
+    "independent_recheck_pending": 1,
+    "invalid_material": 1,
+    "keep_domain_only_no_transfer": 1,
+    "report_bounded_refutation": 2,
+    "report_unresolved": 2,
+    "synthetic_closure_ready": 1
+  },
+  "deployment_verified": false,
+  "external_release": false,
+  "report_scope": "synthetic-paper-only"
+}

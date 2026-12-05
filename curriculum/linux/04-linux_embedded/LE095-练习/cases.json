@@ -1,0 +1,9 @@
+[
+ [["N0","left","A","verified","before"],["N0","left","B","verified","after"]],
+ [["N0","left","A","verified","before"],["N1","right","A","verified","after"]],
+ [["N0","left","A","verified","before"],["N0","left","A","weak","after"]],
+ [["N0","left","A","verified","before"],["N0","left","A","verified","before"]],
+ [["N0","left","A","verified","before"],["N0","left","A","collision","after"]],
+ [["N0","left",null,"weak","before"],["N1","right","C","verified","after"]],
+ [["N0","left","A","verified","before"],["N1","left","A","verified","after"]]
+]

@@ -1,0 +1,479 @@
+{
+  "register": {
+    "A": {
+      "target": "T",
+      "contract": "U",
+      "ids": [
+        "cfg1",
+        "cal1",
+        "model1"
+      ],
+      "hashes": [
+        "576a6805fdfa86a6be49041e8aa4a666eb39c2759f2c8a9e1a3755136ed13e12",
+        "0234bae97a95cba069b95c90016fd6b8ad6e8df1709d460c17032ea2ac57b1fc",
+        "dd33b96d331c5ffa609ec4dcae266262d53ea18d62412f414bde9197629b5448"
+      ]
+    },
+    "B": {
+      "target": "T",
+      "contract": "U",
+      "ids": [
+        "cfg2",
+        "cal2",
+        "model2"
+      ],
+      "hashes": [
+        "eb31594d1d4a29fb28c618a953d6953ee4a8d98b2bbcd4c5ba4bfcff4ec46a12",
+        "ba9c8965d8e2cde2335c3e184b13eb51ed957c6119d3ff60abdcd8be68ff7e5c",
+        "325002e98d7148c110b892839cb4febb5176623bed9edaad47f314e66af8700e"
+      ]
+    },
+    "broken": {
+      "target": "T",
+      "contract": "U",
+      "ids": [
+        "cfg3",
+        "cal3",
+        "model3"
+      ],
+      "hashes": [
+        "0c2c107256cdea952cb01c6f470ab48e4360a85564bbf6c196441095d5221e18",
+        "87b5fae6ca89bc6046ac9b8253d38ce6e409c5d60c5889fa2e77cdf8ec53d5fe",
+        "bbd0f18f3314815d0be4626a0054d3006ea1c16b4863cf9c05b7803293d5d306"
+      ]
+    },
+    "other": {
+      "target": "T",
+      "contract": "D",
+      "ids": [
+        "cfg4",
+        "cal4",
+        "model4"
+      ],
+      "hashes": [
+        "cf654f5d58663fd4833a348e060696a4aebe58a87cc18c09394894dc1ddb68b6",
+        "87be7b00563953b516303ef6284c24fb447c982749ce95f8208986aa9da4b28c",
+        "d08d058d50c921fe70d6f856fb66f2b8bda7e895359b940839247889cf982f4c"
+      ]
+    }
+  },
+  "objects": [
+    {
+      "cfg": {
+        "role": "cfg",
+        "id": "cfg1",
+        "body": {
+          "target": "T",
+          "contract": "U",
+          "word": "toy-cfg-1"
+        },
+        "hint": "rack-A"
+      },
+      "cal": {
+        "role": "cal",
+        "id": "cal1",
+        "body": {
+          "target": "T",
+          "contract": "U",
+          "word": "toy-cal-1"
+        },
+        "hint": "rack-A"
+      },
+      "model": {
+        "role": "model",
+        "id": "model1",
+        "body": {
+          "target": "T",
+          "contract": "U",
+          "word": "toy-model-1",
+          "needs": [
+            "cfg1",
+            "cal1"
+          ]
+        },
+        "hint": "rack-A"
+      }
+    },
+    {
+      "cfg": {
+        "role": "cfg",
+        "id": "cfg2",
+        "body": {
+          "target": "T",
+          "contract": "U",
+          "word": "toy-cfg-2"
+        },
+        "hint": "rack-A"
+      },
+      "cal": {
+        "role": "cal",
+        "id": "cal2",
+        "body": {
+          "target": "T",
+          "contract": "U",
+          "word": "toy-cal-2"
+        },
+        "hint": "rack-A"
+      },
+      "model": {
+        "role": "model",
+        "id": "model2",
+        "body": {
+          "target": "T",
+          "contract": "U",
+          "word": "toy-model-2",
+          "needs": [
+            "cfg2",
+            "cal2"
+          ]
+        },
+        "hint": "rack-A"
+      }
+    },
+    {
+      "cfg": {
+        "role": "cfg",
+        "id": "cfg3",
+        "body": {
+          "target": "T",
+          "contract": "U",
+          "word": "toy-cfg-3"
+        },
+        "hint": "rack-A"
+      },
+      "cal": {
+        "role": "cal",
+        "id": "cal3",
+        "body": {
+          "target": "T",
+          "contract": "U",
+          "word": "toy-cal-3"
+        },
+        "hint": "rack-A"
+      },
+      "model": {
+        "role": "model",
+        "id": "model3",
+        "body": {
+          "target": "T",
+          "contract": "U",
+          "word": "toy-model-3",
+          "needs": [
+            "cfg1",
+            "cal3"
+          ]
+        },
+        "hint": "rack-A"
+      }
+    },
+    {
+      "cfg": {
+        "role": "cfg",
+        "id": "cfg4",
+        "body": {
+          "target": "T",
+          "contract": "U",
+          "word": "toy-cfg-4"
+        },
+        "hint": "rack-A"
+      },
+      "cal": {
+        "role": "cal",
+        "id": "cal4",
+        "body": {
+          "target": "T",
+          "contract": "U",
+          "word": "toy-cal-4"
+        },
+        "hint": "rack-A"
+      },
+      "model": {
+        "role": "model",
+        "id": "model4",
+        "body": {
+          "target": "T",
+          "contract": "U",
+          "word": "toy-model-4",
+          "needs": [
+            "cfg4",
+            "cal4"
+          ]
+        },
+        "hint": "rack-A"
+      }
+    }
+  ],
+  "prior": "A",
+  "requests": [
+    {
+      "release": "B",
+      "target": "T",
+      "materials": {
+        "cfg": {
+          "role": "cfg",
+          "id": "cfg2",
+          "body": {
+            "target": "T",
+            "contract": "U",
+            "word": "toy-cfg-2"
+          },
+          "hint": "rack-A"
+        },
+        "cal": {
+          "role": "cal",
+          "id": "cal1",
+          "body": {
+            "target": "T",
+            "contract": "U",
+            "word": "toy-cal-1"
+          },
+          "hint": "rack-A"
+        },
+        "model": {
+          "role": "model",
+          "id": "model2",
+          "body": {
+            "target": "T",
+            "contract": "U",
+            "word": "toy-model-2",
+            "needs": [
+              "cfg2",
+              "cal2"
+            ]
+          },
+          "hint": "rack-A"
+        }
+      }
+    },
+    {
+      "release": "B",
+      "target": "T",
+      "materials": {
+        "cfg": {
+          "role": "cfg",
+          "id": "cfg2",
+          "body": {
+            "target": "T",
+            "contract": "U",
+            "word": "toy-cfg-2"
+          },
+          "hint": "rack-A"
+        },
+        "model": {
+          "role": "model",
+          "id": "model2",
+          "body": {
+            "target": "T",
+            "contract": "U",
+            "word": "toy-model-2",
+            "needs": [
+              "cfg2",
+              "cal2"
+            ]
+          },
+          "hint": "rack-A"
+        }
+      }
+    },
+    {
+      "release": "B",
+      "target": "T",
+      "materials": {
+        "cfg": {
+          "role": "cfg",
+          "id": "cfg2",
+          "body": {
+            "target": "T",
+            "contract": "U",
+            "word": "toy-cfg-2"
+          },
+          "hint": "rack-A"
+        },
+        "cal": {
+          "role": "cal",
+          "id": "cal2",
+          "body": {
+            "target": "T",
+            "contract": "U",
+            "word": "toy-cal-2"
+          },
+          "hint": "rack-A"
+        },
+        "model": {
+          "role": "model",
+          "id": "model2",
+          "body": {
+            "target": "T",
+            "contract": "U",
+            "word": "changed",
+            "needs": [
+              "cfg2",
+              "cal2"
+            ]
+          },
+          "hint": "rack-A"
+        }
+      }
+    },
+    {
+      "release": "B",
+      "target": "X",
+      "materials": {
+        "cfg": {
+          "role": "cfg",
+          "id": "cfg2",
+          "body": {
+            "target": "T",
+            "contract": "U",
+            "word": "toy-cfg-2"
+          },
+          "hint": "rack-A"
+        },
+        "cal": {
+          "role": "cal",
+          "id": "cal2",
+          "body": {
+            "target": "T",
+            "contract": "U",
+            "word": "toy-cal-2"
+          },
+          "hint": "rack-A"
+        },
+        "model": {
+          "role": "model",
+          "id": "model2",
+          "body": {
+            "target": "T",
+            "contract": "U",
+            "word": "toy-model-2",
+            "needs": [
+              "cfg2",
+              "cal2"
+            ]
+          },
+          "hint": "rack-A"
+        }
+      }
+    },
+    {
+      "release": "broken",
+      "target": "T",
+      "materials": {
+        "cfg": {
+          "role": "cfg",
+          "id": "cfg3",
+          "body": {
+            "target": "T",
+            "contract": "U",
+            "word": "toy-cfg-3"
+          },
+          "hint": "rack-A"
+        },
+        "cal": {
+          "role": "cal",
+          "id": "cal3",
+          "body": {
+            "target": "T",
+            "contract": "U",
+            "word": "toy-cal-3"
+          },
+          "hint": "rack-A"
+        },
+        "model": {
+          "role": "model",
+          "id": "model3",
+          "body": {
+            "target": "T",
+            "contract": "U",
+            "word": "toy-model-3",
+            "needs": [
+              "cfg1",
+              "cal3"
+            ]
+          },
+          "hint": "rack-A"
+        }
+      }
+    },
+    {
+      "release": "other",
+      "target": "T",
+      "materials": {
+        "cfg": {
+          "role": "cfg",
+          "id": "cfg4",
+          "body": {
+            "target": "T",
+            "contract": "U",
+            "word": "toy-cfg-4"
+          },
+          "hint": "rack-A"
+        },
+        "cal": {
+          "role": "cal",
+          "id": "cal4",
+          "body": {
+            "target": "T",
+            "contract": "U",
+            "word": "toy-cal-4"
+          },
+          "hint": "rack-A"
+        },
+        "model": {
+          "role": "model",
+          "id": "model4",
+          "body": {
+            "target": "T",
+            "contract": "U",
+            "word": "toy-model-4",
+            "needs": [
+              "cfg4",
+              "cal4"
+            ]
+          },
+          "hint": "rack-A"
+        }
+      }
+    },
+    {
+      "release": "B",
+      "target": "T",
+      "materials": {
+        "cfg": {
+          "role": "cfg",
+          "id": "cfg2",
+          "body": {
+            "target": "T",
+            "contract": "U",
+            "word": "toy-cfg-2"
+          },
+          "hint": "rack-L"
+        },
+        "cal": {
+          "role": "cal",
+          "id": "cal2",
+          "body": {
+            "target": "T",
+            "contract": "U",
+            "word": "toy-cal-2"
+          },
+          "hint": "rack-L"
+        },
+        "model": {
+          "role": "model",
+          "id": "model2",
+          "body": {
+            "target": "T",
+            "contract": "U",
+            "word": "toy-model-2",
+            "needs": [
+              "cfg2",
+              "cal2"
+            ]
+          },
+          "hint": "rack-L"
+        }
+      }
+    }
+  ]
+}

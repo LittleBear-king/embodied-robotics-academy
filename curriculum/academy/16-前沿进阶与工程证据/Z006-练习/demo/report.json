@@ -1,0 +1,345 @@
+{
+  "cards": [
+    {
+      "augmented": 2,
+      "dimension": 1,
+      "id": "two_rows",
+      "position": [
+        "0",
+        "0"
+      ],
+      "q": [
+        "1",
+        "2",
+        "3"
+      ],
+      "rank": 2,
+      "status": "regular",
+      "system": "affine",
+      "tangent": [
+        "0",
+        "0"
+      ],
+      "v": [
+        "-1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "augmented": 2,
+      "dimension": 1,
+      "id": "duplicate",
+      "position": [
+        "0",
+        "0",
+        "0"
+      ],
+      "q": [
+        "1",
+        "2",
+        "3"
+      ],
+      "rank": 2,
+      "status": "regular",
+      "system": "affine",
+      "tangent": [
+        "0",
+        "0",
+        "0"
+      ],
+      "v": [
+        "-1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "augmented": 3,
+      "dimension": null,
+      "id": "conflict",
+      "position": [
+        "0",
+        "0",
+        "-1"
+      ],
+      "q": [
+        "1",
+        "2",
+        "3"
+      ],
+      "rank": 2,
+      "status": "inconsistent_system",
+      "system": "affine",
+      "tangent": [
+        "0",
+        "0",
+        "0"
+      ],
+      "v": [
+        "-1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "augmented": 2,
+      "dimension": 1,
+      "id": "off_manifold",
+      "position": [
+        "0",
+        "1"
+      ],
+      "q": [
+        "1",
+        "2",
+        "4"
+      ],
+      "rank": 2,
+      "status": "off_manifold",
+      "system": "affine",
+      "tangent": [
+        "0",
+        "0"
+      ],
+      "v": [
+        "-1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "augmented": 2,
+      "dimension": 1,
+      "id": "bad_velocity",
+      "position": [
+        "0",
+        "0"
+      ],
+      "q": [
+        "1",
+        "2",
+        "3"
+      ],
+      "rank": 2,
+      "status": "not_tangent",
+      "system": "affine",
+      "tangent": [
+        "1",
+        "0"
+      ],
+      "v": [
+        "0",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "augmented": 3,
+      "dimension": 0,
+      "id": "anchored",
+      "position": [
+        "0",
+        "0",
+        "0"
+      ],
+      "q": [
+        "1",
+        "2",
+        "3"
+      ],
+      "rank": 3,
+      "status": "regular",
+      "system": "affine",
+      "tangent": [
+        "0",
+        "0",
+        "0"
+      ],
+      "v": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "a": [
+        "-3",
+        "-4",
+        "0"
+      ],
+      "acceleration": [
+        "0",
+        "0"
+      ],
+      "dimension": 1,
+      "id": "circle_correct",
+      "position": [
+        "0",
+        "0"
+      ],
+      "q": [
+        "3",
+        "4",
+        "0"
+      ],
+      "rank": 2,
+      "status": "regular",
+      "system": "circle",
+      "tangent": [
+        "0",
+        "0"
+      ],
+      "trial": [
+        "1/4",
+        "0"
+      ],
+      "v": [
+        "4",
+        "-3",
+        "0"
+      ]
+    },
+    {
+      "a": [
+        "0",
+        "0",
+        "0"
+      ],
+      "acceleration": [
+        "50",
+        "0"
+      ],
+      "dimension": 1,
+      "id": "circle_bad_accel",
+      "position": [
+        "0",
+        "0"
+      ],
+      "q": [
+        "3",
+        "4",
+        "0"
+      ],
+      "rank": 2,
+      "status": "curvature_residual",
+      "system": "circle",
+      "tangent": [
+        "0",
+        "0"
+      ],
+      "trial": null,
+      "v": [
+        "4",
+        "-3",
+        "0"
+      ]
+    },
+    {
+      "dimension": 2,
+      "id": "square_conflict",
+      "linear_nullity": 3,
+      "position": [
+        "0"
+      ],
+      "q": [
+        "0",
+        "0",
+        "0"
+      ],
+      "rank": 0,
+      "ray_coefficient": "1",
+      "ray_degree": 2,
+      "status": "ray_conflict",
+      "system": "square",
+      "tangent": [
+        "0"
+      ],
+      "v": [
+        "1",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "dimension": null,
+      "id": "cross_ray_x",
+      "linear_nullity": 3,
+      "position": [
+        "0"
+      ],
+      "q": [
+        "0",
+        "0",
+        "0"
+      ],
+      "rank": 0,
+      "ray_coefficient": "0",
+      "ray_degree": 2,
+      "status": "ray_feasible",
+      "system": "cross",
+      "tangent": [
+        "0"
+      ],
+      "v": [
+        "1",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "dimension": null,
+      "id": "cross_ray_y",
+      "linear_nullity": 3,
+      "position": [
+        "0"
+      ],
+      "q": [
+        "0",
+        "0",
+        "0"
+      ],
+      "rank": 0,
+      "ray_coefficient": "0",
+      "ray_degree": 2,
+      "status": "ray_feasible",
+      "system": "cross",
+      "tangent": [
+        "0"
+      ],
+      "v": [
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "dimension": null,
+      "id": "cross_ray_sum",
+      "linear_nullity": 3,
+      "position": [
+        "0"
+      ],
+      "q": [
+        "0",
+        "0",
+        "0"
+      ],
+      "rank": 0,
+      "ray_coefficient": "1",
+      "ray_degree": 2,
+      "status": "ray_conflict",
+      "system": "cross",
+      "tangent": [
+        "0"
+      ],
+      "v": [
+        "1",
+        "1",
+        "0"
+      ]
+    }
+  ],
+  "schema": "Z006-paper-constraints-v1",
+  "units": "normalized_paper_coordinates"
+}

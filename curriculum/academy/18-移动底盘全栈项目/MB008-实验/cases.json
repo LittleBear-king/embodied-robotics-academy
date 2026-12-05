@@ -1,0 +1,10 @@
+[
+ {"regime":"lifted","wheel_window":"same","left":4,"right":4,"ground_ref":null},
+ {"regime":"slip","wheel_window":"same","left":4,"right":4,"ground_ref":{"window":"same","dx":2}},
+ {"regime":"unverified","wheel_window":"same","left":4,"right":4,"ground_ref":null},
+ {"regime":"rolling","wheel_window":"same","left":4,"right":4,"ground_ref":null},
+ {"regime":"rolling","wheel_window":"other","left":4,"right":4,"ground_ref":{"window":"same","dx":5}},
+ {"regime":"rolling","wheel_window":"same","left":2,"right":4,"ground_ref":{"window":"other","dx":4}},
+ {"regime":"rolling","wheel_window":"same","left":-2,"right":2,"ground_ref":{"window":"same","dx":0}},
+ {"regime":"lifted","wheel_window":"same","left":4,"right":4,"ground_ref":{"window":"same","dx":0}}
+]

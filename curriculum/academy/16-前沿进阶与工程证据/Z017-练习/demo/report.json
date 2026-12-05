@@ -1,0 +1,116 @@
+{
+  "designs": [
+    {
+      "alternate": [
+        "3",
+        "6",
+        "-3"
+      ],
+      "id": "A",
+      "outputs": [
+        "3",
+        "6",
+        "-3"
+      ],
+      "rank": 1
+    },
+    {
+      "count": 24,
+      "id": "repeated_A",
+      "rank": 1
+    },
+    {
+      "id": "A_plus_first_hold",
+      "outputs": [
+        "3",
+        "6",
+        "-3",
+        "1"
+      ],
+      "rank": 2
+    },
+    {
+      "id": "qualified_union",
+      "outputs": [
+        "3",
+        "6",
+        "-3",
+        "1",
+        "4"
+      ],
+      "rank": 3
+    },
+    {
+      "eligible_count": 3,
+      "id": "unpaired_hold_excluded",
+      "rank": 1
+    }
+  ],
+  "near_collinear": {
+    "after": [
+      "1",
+      "2"
+    ],
+    "det": "1/1000",
+    "fitted": [
+      "2",
+      "1"
+    ],
+    "observation_delta": [
+      "0",
+      "1/1000"
+    ],
+    "observed": [
+      "3",
+      "3001/1000"
+    ]
+  },
+  "schema": "Z017-paper-identifiability-v1",
+  "targets": [
+    {
+      "estimable_on_A": true,
+      "id": "identified_sum",
+      "identifiable_prediction": "3",
+      "witnesses": [
+        "3",
+        "3"
+      ]
+    },
+    {
+      "estimable_on_A": true,
+      "id": "multiple_of_sum",
+      "identifiable_prediction": "9",
+      "witnesses": [
+        "9",
+        "9"
+      ]
+    },
+    {
+      "estimable_on_A": false,
+      "id": "first_parameter",
+      "identifiable_prediction": null,
+      "witnesses": [
+        "2",
+        "1"
+      ]
+    },
+    {
+      "estimable_on_A": false,
+      "id": "signed_difference",
+      "identifiable_prediction": null,
+      "witnesses": [
+        "1",
+        "-1"
+      ]
+    },
+    {
+      "estimable_on_A": false,
+      "id": "third_parameter",
+      "identifiable_prediction": null,
+      "witnesses": [
+        "4",
+        "7"
+      ]
+    }
+  ]
+}

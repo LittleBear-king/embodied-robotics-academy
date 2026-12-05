@@ -1,0 +1,7 @@
+[
+ {"id":"A","start":1,"end":3,"region":["a"],"obs":[[1,"a","clear"],[2,"a","unknown"]],"world":[[1,"a",false],[2,"a",false]]},
+ {"id":"B","start":1,"end":3,"region":["a"],"obs":[[1,"a","clear"],[2,"a","unknown"]],"world":[[1,"a",false],[2,"a",true]]},
+ {"id":"C","start":1,"end":3,"region":["a"],"obs":[[1,"a","hit"],[2,"a","unknown"]],"world":[[1,"a",true]]},
+ {"id":"D","start":1,"end":3,"region":["a"],"obs":[[1,"a","clear"],[2,"a","clear"],[3,"a","hit"],[1,"b","unknown"]],"world":[[1,"a",false],[2,"a",false],[3,"a",true]]},
+ {"id":"E","start":1,"end":3,"region":["a"],"obs":[[1,"a","clear"]],"world":[[1,"a",false]]}
+]

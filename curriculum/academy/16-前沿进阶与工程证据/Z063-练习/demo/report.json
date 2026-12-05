@@ -1,0 +1,115 @@
+{
+  "branch": {
+    "-4": {
+      "Q": "3",
+      "balance": "-3",
+      "m": "3/8",
+      "work": "3"
+    },
+    "4": {
+      "Q": "-3",
+      "balance": "3",
+      "m": "-3/8",
+      "work": "-3"
+    }
+  },
+  "finite": {
+    "axis_first": [
+      "1",
+      "-1"
+    ],
+    "finite_work": "1/2",
+    "local_work": "0",
+    "square_step": "1/4",
+    "unit_path_back": "-2",
+    "unit_path_forward": "2"
+  },
+  "grid": [
+    15625,
+    6611,
+    "095064e298bc96a7f2ffc8f16a088a9d66fb0c90c0737ec5b44655ce6ffd1b93"
+  ],
+  "matrix": {
+    "output_step": [
+      "3",
+      "5"
+    ],
+    "projected": [
+      "6",
+      "-10"
+    ],
+    "work": "2"
+  },
+  "rank_one": {
+    "first": [
+      "3",
+      "6"
+    ],
+    "input_null": [
+      "0",
+      "0"
+    ],
+    "invisible": [
+      "0",
+      "0"
+    ],
+    "second": [
+      "3",
+      "6"
+    ],
+    "target_1_0": "incompatible"
+  },
+  "reaction": {
+    "R": [
+      "-3",
+      "2"
+    ],
+    "nonadmissible_work": "2",
+    "tangent": [
+      "2",
+      "3"
+    ],
+    "work": "0"
+  },
+  "rotation": {
+    "generalized": "-5",
+    "radial": "0",
+    "rotated": "-5"
+  },
+  "scalar": {
+    "negative": {
+      "balance": "2",
+      "output_step": "-1",
+      "projected": "-2",
+      "reciprocal": "-2",
+      "work": "-4"
+    },
+    "positive": {
+      "balance": "-6",
+      "output_step": "3",
+      "projected": "6",
+      "reciprocal": "2/3",
+      "work": "12"
+    },
+    "zero": {
+      "balance": "0",
+      "output_step": "0",
+      "projected": "0",
+      "reciprocal": null,
+      "work": "0"
+    }
+  },
+  "scaled": {
+    "output_step": [
+      "6",
+      "5/2"
+    ],
+    "projected": [
+      "6",
+      "-10"
+    ],
+    "work": "2"
+  },
+  "schema": "Z063.paper.v1",
+  "scope": "synthetic-work-only"
+}

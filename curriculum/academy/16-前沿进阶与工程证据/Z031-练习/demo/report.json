@@ -1,0 +1,266 @@
+{
+  "physical_context": "paper_only",
+  "rows": {
+    "boundary": {
+      "contact_c": [
+        "-12",
+        "-15",
+        "6"
+      ],
+      "contact_p": [
+        "0",
+        "0",
+        "0"
+      ],
+      "friction": "boundary",
+      "moment_residual": [
+        "-12",
+        "-15",
+        "6"
+      ],
+      "reason": "eligible",
+      "total_c": [
+        "-12",
+        "-15",
+        "6"
+      ],
+      "total_force": [
+        "3",
+        "0",
+        "0"
+      ],
+      "total_o": [
+        "-12",
+        "-6",
+        "6"
+      ],
+      "total_p": [
+        "-12",
+        "-6",
+        "0"
+      ]
+    },
+    "local_couple": {
+      "contact_c": null,
+      "contact_p": null,
+      "friction": null,
+      "moment_residual": null,
+      "reason": "not_a_point_force",
+      "total_c": null,
+      "total_force": null,
+      "total_o": null,
+      "total_p": null
+    },
+    "lost_point": {
+      "contact_c": null,
+      "contact_p": null,
+      "friction": null,
+      "moment_residual": null,
+      "reason": "point_unqualified",
+      "total_c": null,
+      "total_force": null,
+      "total_o": null,
+      "total_p": null
+    },
+    "negative_normal": {
+      "contact_c": null,
+      "contact_p": null,
+      "friction": null,
+      "moment_residual": null,
+      "reason": "normal_contact_unqualified",
+      "total_c": null,
+      "total_force": null,
+      "total_o": null,
+      "total_p": null
+    },
+    "normal": {
+      "contact_c": [
+        "-15",
+        "-12",
+        "3"
+      ],
+      "contact_p": [
+        "0",
+        "0",
+        "0"
+      ],
+      "friction": "inside",
+      "moment_residual": [
+        "0",
+        "0",
+        "0"
+      ],
+      "reason": "eligible",
+      "total_c": [
+        "-15",
+        "-12",
+        "3"
+      ],
+      "total_force": [
+        "2",
+        "-1",
+        "0"
+      ],
+      "total_o": [
+        "-12",
+        "-6",
+        "3"
+      ],
+      "total_p": [
+        "-12",
+        "-6",
+        "0"
+      ]
+    },
+    "offset_requirement": {
+      "contact_c": [
+        "-15",
+        "-12",
+        "3"
+      ],
+      "contact_p": [
+        "0",
+        "0",
+        "0"
+      ],
+      "friction": "inside",
+      "moment_residual": [
+        "-2",
+        "1",
+        "-6"
+      ],
+      "reason": "eligible",
+      "total_c": [
+        "-15",
+        "-12",
+        "3"
+      ],
+      "total_force": [
+        "2",
+        "-1",
+        "0"
+      ],
+      "total_o": [
+        "-12",
+        "-6",
+        "3"
+      ],
+      "total_p": [
+        "-12",
+        "-6",
+        "0"
+      ]
+    },
+    "outside": {
+      "contact_c": [
+        "-12",
+        "-18",
+        "8"
+      ],
+      "contact_p": [
+        "0",
+        "0",
+        "0"
+      ],
+      "friction": "outside",
+      "moment_residual": [
+        "-12",
+        "-18",
+        "8"
+      ],
+      "reason": "eligible",
+      "total_c": [
+        "-12",
+        "-18",
+        "8"
+      ],
+      "total_force": [
+        "4",
+        "0",
+        "0"
+      ],
+      "total_o": [
+        "-12",
+        "-6",
+        "8"
+      ],
+      "total_p": [
+        "-12",
+        "-6",
+        "0"
+      ]
+    },
+    "uncertain_contact": {
+      "contact_c": null,
+      "contact_p": null,
+      "friction": null,
+      "moment_residual": null,
+      "reason": "normal_contact_unqualified",
+      "total_c": null,
+      "total_force": null,
+      "total_o": null,
+      "total_p": null
+    },
+    "wrong_frame": {
+      "contact_c": null,
+      "contact_p": null,
+      "friction": null,
+      "moment_residual": null,
+      "reason": "frame_unqualified",
+      "total_c": null,
+      "total_force": null,
+      "total_o": null,
+      "total_p": null
+    },
+    "wrong_time": {
+      "contact_c": null,
+      "contact_p": null,
+      "friction": null,
+      "moment_residual": null,
+      "reason": "time_unqualified",
+      "total_c": null,
+      "total_force": null,
+      "total_o": null,
+      "total_p": null
+    },
+    "zero_sum_force": {
+      "contact_c": [
+        "-12",
+        "-6",
+        "0"
+      ],
+      "contact_p": [
+        "0",
+        "0",
+        "0"
+      ],
+      "friction": "inside",
+      "moment_residual": [
+        "-12",
+        "-6",
+        "0"
+      ],
+      "reason": "eligible",
+      "total_c": [
+        "-12",
+        "-6",
+        "0"
+      ],
+      "total_force": [
+        "0",
+        "0",
+        "0"
+      ],
+      "total_o": [
+        "-12",
+        "-6",
+        "0"
+      ],
+      "total_p": [
+        "-12",
+        "-6",
+        "0"
+      ]
+    }
+  }
+}

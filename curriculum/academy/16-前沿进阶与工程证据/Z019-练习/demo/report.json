@@ -1,0 +1,77 @@
+{
+  "census": {
+    "eligible": 2,
+    "rejected": 6
+  },
+  "fit_rows": 4,
+  "row_mae": "3/5",
+  "rows": {
+    "C-reused": {
+      "mae": null,
+      "maximum": null,
+      "mean_signed": null,
+      "n": null,
+      "reason": "already_seen",
+      "verdict": null
+    },
+    "D": {
+      "mae": "3/2",
+      "maximum": "2",
+      "mean_signed": "3/2",
+      "n": 2,
+      "reason": "eligible",
+      "verdict": "fail"
+    },
+    "D-copy": {
+      "mae": null,
+      "maximum": null,
+      "mean_signed": null,
+      "n": null,
+      "reason": "shared_fit_or_tune_origin",
+      "verdict": null
+    },
+    "E": {
+      "mae": "0",
+      "maximum": "0",
+      "mean_signed": "0",
+      "n": 3,
+      "reason": "eligible",
+      "verdict": "pass"
+    },
+    "changed-transform": {
+      "mae": null,
+      "maximum": null,
+      "mean_signed": null,
+      "n": null,
+      "reason": "contract_mismatch",
+      "verdict": null
+    },
+    "fit-derived-window": {
+      "mae": null,
+      "maximum": null,
+      "mean_signed": null,
+      "n": null,
+      "reason": "shared_fit_or_tune_origin",
+      "verdict": null
+    },
+    "suffix": {
+      "mae": null,
+      "maximum": null,
+      "mean_signed": null,
+      "n": null,
+      "reason": "state_unqualified",
+      "verdict": null
+    },
+    "two-sided": {
+      "mae": null,
+      "maximum": null,
+      "mean_signed": null,
+      "n": null,
+      "reason": "future_support",
+      "verdict": null
+    }
+  },
+  "theta": "2",
+  "threshold": "1",
+  "trace_mae": "3/4"
+}

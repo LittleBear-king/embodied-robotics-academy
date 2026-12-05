@@ -1,0 +1,423 @@
+{
+  "cards": [
+    {
+      "algebraic_reactions": [
+        {
+          "at": [
+            0,
+            0
+          ],
+          "components": [
+            "-5",
+            "18",
+            "34"
+          ]
+        }
+      ],
+      "closure": [
+        "0",
+        "0",
+        "0"
+      ],
+      "evidence": [],
+      "external": [
+        "5",
+        "-18",
+        "-34"
+      ],
+      "free_dimension": null,
+      "id": "fixed_main",
+      "kind": "fixed",
+      "origin": [
+        0,
+        0
+      ],
+      "required": [
+        "-5",
+        "18",
+        "34"
+      ],
+      "status": "unique",
+      "target": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "algebraic_reactions": [
+        {
+          "at": [
+            0,
+            0
+          ],
+          "components": [
+            "-5",
+            "18",
+            "34"
+          ]
+        }
+      ],
+      "closure": [
+        "0",
+        "0",
+        "0"
+      ],
+      "evidence": [],
+      "external": [
+        "5",
+        "-18",
+        "-26"
+      ],
+      "free_dimension": null,
+      "id": "fixed_shifted_reference",
+      "kind": "fixed",
+      "origin": [
+        1,
+        -2
+      ],
+      "required": [
+        "-5",
+        "18",
+        "26"
+      ],
+      "status": "unique",
+      "target": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "algebraic_reactions": [],
+      "closure": null,
+      "evidence": [
+        "34"
+      ],
+      "external": [
+        "5",
+        "-18",
+        "-34"
+      ],
+      "free_dimension": null,
+      "id": "pin_missing_moment",
+      "kind": "pin",
+      "origin": [
+        0,
+        0
+      ],
+      "required": [
+        "-5",
+        "18",
+        "34"
+      ],
+      "status": "inconsistent",
+      "target": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "algebraic_reactions": [
+        {
+          "at": [
+            0,
+            0
+          ],
+          "components": [
+            "-5",
+            "18",
+            "0"
+          ]
+        }
+      ],
+      "closure": [
+        "0",
+        "0",
+        "0"
+      ],
+      "evidence": [],
+      "external": [
+        "5",
+        "-18",
+        "0"
+      ],
+      "free_dimension": null,
+      "id": "pin_balanced_couple",
+      "kind": "pin",
+      "origin": [
+        0,
+        0
+      ],
+      "required": [
+        "-5",
+        "18",
+        "0"
+      ],
+      "status": "unique",
+      "target": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "algebraic_reactions": [
+        {
+          "at": [
+            0,
+            0
+          ],
+          "components": [
+            "-5",
+            "19/2",
+            "0"
+          ]
+        },
+        {
+          "at": [
+            4,
+            0
+          ],
+          "components": [
+            "0",
+            "17/2",
+            "0"
+          ]
+        }
+      ],
+      "closure": [
+        "0",
+        "0",
+        "0"
+      ],
+      "evidence": [],
+      "external": [
+        "5",
+        "-18",
+        "-34"
+      ],
+      "free_dimension": null,
+      "id": "pin_and_vertical",
+      "kind": "pin_and_vertical",
+      "origin": [
+        0,
+        0
+      ],
+      "required": [
+        "-5",
+        "18",
+        "34"
+      ],
+      "status": "unique",
+      "target": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "algebraic_reactions": [
+        {
+          "at": [
+            0,
+            0
+          ],
+          "components": [
+            "-5",
+            "19",
+            "0"
+          ]
+        },
+        {
+          "at": [
+            4,
+            0
+          ],
+          "components": [
+            "0",
+            "-1",
+            "0"
+          ]
+        }
+      ],
+      "closure": [
+        "0",
+        "0",
+        "0"
+      ],
+      "evidence": [
+        "-1"
+      ],
+      "external": [
+        "5",
+        "-18",
+        "4"
+      ],
+      "free_dimension": null,
+      "id": "vertical_requires_pull",
+      "kind": "pin_and_vertical",
+      "origin": [
+        0,
+        0
+      ],
+      "required": [
+        "-5",
+        "18",
+        "-4"
+      ],
+      "status": "inadmissible_unilateral",
+      "target": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "algebraic_reactions": [],
+      "closure": null,
+      "evidence": [
+        [
+          [
+            "-5",
+            "18",
+            "34"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "-7",
+            "17",
+            "33"
+          ],
+          [
+            "2",
+            "1",
+            "-3"
+          ]
+        ]
+      ],
+      "external": [
+        "5",
+        "-18",
+        "-34"
+      ],
+      "free_dimension": 3,
+      "id": "two_fixed",
+      "kind": "two_fixed",
+      "origin": [
+        0,
+        0
+      ],
+      "required": [
+        "-5",
+        "18",
+        "34"
+      ],
+      "status": "nonunique",
+      "target": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "algebraic_reactions": [
+        {
+          "at": [
+            0,
+            0
+          ],
+          "components": [
+            "0",
+            "0",
+            "8"
+          ]
+        }
+      ],
+      "closure": [
+        "0",
+        "0",
+        "0"
+      ],
+      "evidence": [],
+      "external": [
+        "0",
+        "0",
+        "-8"
+      ],
+      "free_dimension": null,
+      "id": "pure_couple",
+      "kind": "fixed",
+      "origin": [
+        0,
+        0
+      ],
+      "required": [
+        "0",
+        "0",
+        "8"
+      ],
+      "status": "unique",
+      "target": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "algebraic_reactions": [
+        {
+          "at": [
+            0,
+            0
+          ],
+          "components": [
+            "-2",
+            "16",
+            "43"
+          ]
+        }
+      ],
+      "closure": [
+        "0",
+        "0",
+        "0"
+      ],
+      "evidence": [],
+      "external": [
+        "5",
+        "-18",
+        "-34"
+      ],
+      "free_dimension": null,
+      "id": "prescribed_momentum_rate",
+      "kind": "fixed",
+      "origin": [
+        0,
+        0
+      ],
+      "required": [
+        "-2",
+        "16",
+        "43"
+      ],
+      "status": "unique",
+      "target": [
+        "3",
+        "-2",
+        "9"
+      ]
+    }
+  ],
+  "force_unit": "N",
+  "length_unit": "m",
+  "moment_unit": "N m",
+  "schema": "Z005-paper-support-v1"
+}

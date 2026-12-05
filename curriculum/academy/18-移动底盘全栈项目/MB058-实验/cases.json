@@ -1,0 +1,1 @@
+{"reference":{"xy":[0,0],"heading":0,"shift":[1,0],"mount":0,"ray":0,"normal":[1,0],"c":6},"variants":{"flat_A":{},"flat_B":{"shift":[1,2]},"slant_A":{"normal":[1,1]},"slant_B":{"normal":[1,1],"shift":[1,2]},"rotated_B":{"heading":1,"normal":[-1,1],"shift":[1,2]},"behind":{"ray":2},"parallel":{"ray":1},"coincident":{"ray":1,"c":1},"zero":{"c":1},"bad":{"normal":[0,0]}}}

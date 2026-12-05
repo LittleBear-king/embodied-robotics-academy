@@ -1,0 +1,18 @@
+{
+ "task":["demo","first"],
+ "cards":[
+ ["demo","first","p0","block",0],
+ ["demo","first","old","candidate",0],
+ ["demo","first","p1","candidate",1],
+ ["demo","second","A","cancel","external"],
+ ["demo","first","A","cancel","owner"],
+ ["demo","first","A","cancel","owner"],
+ ["demo","first","A","cancel","other"],
+ ["demo","first","B","cancel","owner"],
+ ["demo","first","ackB","confirm","B"],
+ ["demo","first","p2","block",1],
+ ["demo","first","ackA","confirm","A"],
+ ["demo","first","late","candidate",1],
+ ["demo","first","A","cancel","owner"]
+ ]
+}

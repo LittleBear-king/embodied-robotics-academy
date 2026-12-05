@@ -1,0 +1,7 @@
+[
+ {"id":"tail2","capacity":2,"age":3,"tail":2,"events":[["in",1,"A",0,5],["in",2,"B",1,6],["in",3,"C",3,7],["take",5],["take",6]]},
+ {"id":"tail1","capacity":2,"age":3,"tail":1,"events":[["in",1,"A",0,5],["in",2,"B",1,6],["in",3,"C",3,7],["take",5],["take",6]]},
+ {"id":"cap3","capacity":3,"age":3,"tail":2,"events":[["in",1,"A",0,5],["in",2,"B",1,6],["in",3,"C",3,7],["take",5],["take",6]]},
+ {"id":"empty-zero","capacity":1,"age":1,"tail":0,"events":[["take",0],["in",1,"zero",1,0],["take",1]]},
+ {"id":"not-source-order","capacity":2,"age":10,"tail":4,"events":[["in",3,"later-source",3,2],["in",4,"earlier-source",1,2],["take",4],["take",5]]}
+]

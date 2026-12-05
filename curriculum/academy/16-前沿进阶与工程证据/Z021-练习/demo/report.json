@@ -1,0 +1,142 @@
+{
+  "inertia": {
+    "locked_load_referred": "11",
+    "motor_referred": "11/16",
+    "rotor": "1/2",
+    "rotor_at_load": "8"
+  },
+  "rows": {
+    "asynchronous": {
+      "delta": null,
+      "loss_rate": null,
+      "p_into_element": null,
+      "p_to_load": null,
+      "reason": "pair_unbound",
+      "stored_rate": null,
+      "torque": null,
+      "vx": "1",
+      "x": "2"
+    },
+    "blocked": {
+      "delta": "1/2",
+      "loss_rate": "2",
+      "p_into_element": "5",
+      "p_to_load": "0",
+      "reason": "eligible",
+      "stored_rate": "3",
+      "torque": "5",
+      "vx": "1",
+      "x": "2"
+    },
+    "equal_speed": {
+      "delta": "1/2",
+      "loss_rate": "0",
+      "p_into_element": "3",
+      "p_to_load": "3",
+      "reason": "eligible",
+      "stored_rate": "0",
+      "torque": "3",
+      "vx": "1",
+      "x": "2"
+    },
+    "invalid_ratio": {
+      "delta": null,
+      "loss_rate": null,
+      "p_into_element": null,
+      "p_to_load": null,
+      "reason": "wrong_transform",
+      "stored_rate": null,
+      "torque": null,
+      "vx": null,
+      "x": null
+    },
+    "loaded": {
+      "delta": "1/2",
+      "loss_rate": "1/2",
+      "p_into_element": "4",
+      "p_to_load": "2",
+      "reason": "eligible",
+      "stored_rate": "3/2",
+      "torque": "4",
+      "vx": "1",
+      "x": "2"
+    },
+    "mirrored": {
+      "delta": "1/2",
+      "loss_rate": "1/2",
+      "p_into_element": "4",
+      "p_to_load": "2",
+      "reason": "eligible",
+      "stored_rate": "3/2",
+      "torque": "4",
+      "vx": "1",
+      "x": "2"
+    },
+    "missing_output": {
+      "delta": null,
+      "loss_rate": null,
+      "p_into_element": null,
+      "p_to_load": null,
+      "reason": "load_unobserved",
+      "stored_rate": null,
+      "torque": null,
+      "vx": "1",
+      "x": "2"
+    },
+    "no_engagement": {
+      "delta": null,
+      "loss_rate": null,
+      "p_into_element": null,
+      "p_to_load": null,
+      "reason": "elastic_model_unqualified",
+      "stored_rate": null,
+      "torque": null,
+      "vx": "1",
+      "x": "2"
+    },
+    "other_epoch": {
+      "delta": null,
+      "loss_rate": null,
+      "p_into_element": null,
+      "p_to_load": null,
+      "reason": "pair_unbound",
+      "stored_rate": null,
+      "torque": null,
+      "vx": "1",
+      "x": "2"
+    },
+    "release": {
+      "delta": "1/2",
+      "loss_rate": "2",
+      "p_into_element": "1",
+      "p_to_load": "2",
+      "reason": "eligible",
+      "stored_rate": "-3",
+      "torque": "1",
+      "vx": "1",
+      "x": "2"
+    },
+    "same_motor_other_load": {
+      "delta": "-1/2",
+      "loss_rate": "0",
+      "p_into_element": "-3",
+      "p_to_load": "-3",
+      "reason": "eligible",
+      "stored_rate": "0",
+      "torque": "-3",
+      "vx": "1",
+      "x": "2"
+    },
+    "wrong_model": {
+      "delta": null,
+      "loss_rate": null,
+      "p_into_element": null,
+      "p_to_load": null,
+      "reason": "wrong_transform",
+      "stored_rate": null,
+      "torque": null,
+      "vx": null,
+      "x": null
+    }
+  }
+}

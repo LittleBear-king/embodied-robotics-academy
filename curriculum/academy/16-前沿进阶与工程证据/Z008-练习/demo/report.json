@@ -1,0 +1,236 @@
+{
+  "conversions": [
+    {
+      "coefficient": "1",
+      "id": "half_turn_degrees",
+      "input": [
+        "180",
+        "deg"
+      ],
+      "kind": "angle",
+      "pi_power": 1,
+      "status": "converted"
+    },
+    {
+      "coefficient": "1",
+      "id": "half_turn_revolution",
+      "input": [
+        "1/2",
+        "turn"
+      ],
+      "kind": "angle",
+      "pi_power": 1,
+      "status": "converted"
+    },
+    {
+      "coefficient": "60",
+      "id": "moment_cm",
+      "input": [
+        "6000",
+        "N*cm"
+      ],
+      "kind": "moment",
+      "pi_power": 0,
+      "status": "converted"
+    },
+    {
+      "coefficient": "48",
+      "id": "energy_milli",
+      "input": [
+        "48000",
+        "mJ"
+      ],
+      "kind": "energy",
+      "pi_power": 0,
+      "status": "converted"
+    },
+    {
+      "coefficient": null,
+      "id": "energy_not_moment",
+      "input": [
+        "48",
+        "J"
+      ],
+      "kind": "moment",
+      "pi_power": null,
+      "status": "kind_mismatch"
+    },
+    {
+      "coefficient": "1/50",
+      "id": "interval_ms",
+      "input": [
+        "20",
+        "ms"
+      ],
+      "kind": "time",
+      "pi_power": 0,
+      "status": "converted"
+    }
+  ],
+  "model": "paper ideal pendulum at sin=3/5 cos=4/5",
+  "schema": "Z008-unit-contract-v1",
+  "snapshot": [
+    {
+      "canonical": [
+        "2",
+        "3",
+        "10",
+        "2",
+        "18"
+      ],
+      "id": "si",
+      "metrics": {
+        "energy": "48",
+        "gravity_moment": "36",
+        "predicted_inertia": "18",
+        "predicted_speed": "6",
+        "residual": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "reference": "pivot_O",
+      "status": "qualified"
+    },
+    {
+      "canonical": [
+        "2",
+        "3",
+        "10",
+        "2",
+        "18"
+      ],
+      "id": "multiscale",
+      "metrics": {
+        "energy": "48",
+        "gravity_moment": "36",
+        "predicted_inertia": "18",
+        "predicted_speed": "6",
+        "residual": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "reference": "pivot_O",
+      "status": "qualified"
+    },
+    {
+      "canonical": [
+        "2",
+        "300",
+        "10",
+        "2",
+        "18"
+      ],
+      "id": "length_cm_mislabeled",
+      "metrics": {
+        "energy": "361200",
+        "gravity_moment": "3600",
+        "predicted_inertia": "180000",
+        "predicted_speed": "600",
+        "residual": [
+          "-179982",
+          "297",
+          "594"
+        ]
+      },
+      "reference": "pivot_O",
+      "status": "inconsistent"
+    },
+    {
+      "canonical": [
+        "2",
+        "3",
+        "10",
+        "2",
+        "9/50"
+      ],
+      "id": "inertia_missed_square",
+      "metrics": {
+        "energy": "48",
+        "gravity_moment": "36",
+        "predicted_inertia": "18",
+        "predicted_speed": "6",
+        "residual": [
+          "-891/50",
+          "0",
+          "0"
+        ]
+      },
+      "reference": "pivot_O",
+      "status": "inconsistent"
+    },
+    {
+      "canonical": [
+        "2",
+        "3",
+        "10",
+        "2000",
+        "18"
+      ],
+      "id": "speed_mrad_mislabeled",
+      "metrics": {
+        "energy": "36000012",
+        "gravity_moment": "36",
+        "predicted_inertia": "18",
+        "predicted_speed": "6000",
+        "residual": [
+          "0",
+          "0",
+          "5994"
+        ]
+      },
+      "reference": "pivot_O",
+      "status": "inconsistent"
+    },
+    {
+      "canonical": [
+        "8",
+        "3/2",
+        "10",
+        "4",
+        "18"
+      ],
+      "id": "cancelled_inertia",
+      "metrics": {
+        "energy": "168",
+        "gravity_moment": "72",
+        "predicted_inertia": "18",
+        "predicted_speed": "6",
+        "residual": [
+          "0",
+          "-3/2",
+          "0"
+        ]
+      },
+      "reference": "pivot_O",
+      "status": "inconsistent"
+    },
+    {
+      "field": "mass",
+      "id": "moment_as_mass",
+      "metrics": null,
+      "status": "kind_mismatch"
+    },
+    {
+      "field": "length",
+      "id": "missing_unit",
+      "metrics": null,
+      "status": "unknown_unit"
+    },
+    {
+      "field": "ang_speed",
+      "id": "degree_rate",
+      "metrics": null,
+      "status": "symbolic_required"
+    },
+    {
+      "field": "inertia",
+      "id": "center_not_pivot",
+      "metrics": null,
+      "status": "reference_mismatch"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "cases": {
+    "all_empty": {
+      "blank": 8,
+      "intersection": 0,
+      "intersection_ranges": [],
+      "left_union": 0,
+      "peak_ranges": [
+        [
+          0,
+          8
+        ]
+      ],
+      "peak_records": 0,
+      "record_cells": 0,
+      "right_union": 0,
+      "status": "ok",
+      "union": 0
+    },
+    "distinct_ids_same_bounds": {
+      "blank": 5,
+      "intersection": 3,
+      "intersection_ranges": [
+        [
+          2,
+          5
+        ]
+      ],
+      "left_union": 3,
+      "peak_ranges": [
+        [
+          2,
+          5
+        ]
+      ],
+      "peak_records": 3,
+      "record_cells": 9,
+      "right_union": 3,
+      "status": "ok",
+      "union": 3
+    },
+    "duplicate_identity": {
+      "reason": "duplicate_identity",
+      "status": "rejected"
+    },
+    "nested": {
+      "blank": 2,
+      "intersection": 1,
+      "intersection_ranges": [
+        [
+          3,
+          4
+        ]
+      ],
+      "left_union": 6,
+      "peak_ranges": [
+        [
+          3,
+          4
+        ]
+      ],
+      "peak_records": 3,
+      "record_cells": 10,
+      "right_union": 1,
+      "status": "ok",
+      "union": 6
+    },
+    "out_of_window": {
+      "reason": "out_of_window",
+      "status": "rejected"
+    },
+    "overlap": {
+      "blank": 1,
+      "intersection": 3,
+      "intersection_ranges": [
+        [
+          3,
+          6
+        ]
+      ],
+      "left_union": 6,
+      "peak_ranges": [
+        [
+          3,
+          4
+        ]
+      ],
+      "peak_records": 3,
+      "record_cells": 12,
+      "right_union": 4,
+      "status": "ok",
+      "union": 7
+    },
+    "stitch": {
+      "blank": 0,
+      "intersection": 4,
+      "intersection_ranges": [
+        [
+          2,
+          6
+        ]
+      ],
+      "left_union": 8,
+      "peak_ranges": [
+        [
+          2,
+          6
+        ]
+      ],
+      "peak_records": 2,
+      "record_cells": 12,
+      "right_union": 4,
+      "status": "ok",
+      "union": 8
+    },
+    "touch_only": {
+      "blank": 0,
+      "intersection": 0,
+      "intersection_ranges": [],
+      "left_union": 4,
+      "peak_ranges": [
+        [
+          0,
+          8
+        ]
+      ],
+      "peak_records": 1,
+      "record_cells": 8,
+      "right_union": 4,
+      "status": "ok",
+      "union": 8
+    },
+    "unknown_lane": {
+      "reason": "unknown_lane",
+      "status": "rejected"
+    }
+  },
+  "horizon": 8,
+  "scope": "fictional_half_open_cells"
+}

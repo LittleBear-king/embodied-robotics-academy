@@ -1,0 +1,103 @@
+{
+  "cards": [
+    {
+      "available": true,
+      "interval": [
+        "3/4",
+        "3/4"
+      ],
+      "name": "intact",
+      "replay_matched": true,
+      "status": "supported"
+    },
+    {
+      "available": true,
+      "interval": [
+        "1/4",
+        "1"
+      ],
+      "name": "three_abandoned",
+      "replay_matched": true,
+      "status": "unresolved"
+    },
+    {
+      "available": true,
+      "interval": [
+        "1/4",
+        "1/2"
+      ],
+      "name": "two_definite_failures",
+      "replay_matched": true,
+      "status": "contradicted"
+    },
+    {
+      "available": true,
+      "interval": [
+        "1/2",
+        "3/4"
+      ],
+      "name": "threshold_at_upper",
+      "replay_matched": true,
+      "status": "unresolved"
+    },
+    {
+      "available": true,
+      "interval": null,
+      "name": "same_bytes_wrong_oracle",
+      "replay_matched": true,
+      "status": "oracle_disagreement"
+    },
+    {
+      "available": true,
+      "interval": null,
+      "name": "threshold_shift",
+      "replay_matched": true,
+      "status": "scope_mismatch"
+    },
+    {
+      "available": false,
+      "interval": null,
+      "name": "unavailable",
+      "replay_matched": false,
+      "status": "artifact_missing"
+    },
+    {
+      "available": true,
+      "interval": null,
+      "name": "looks_successful_but_unexecuted",
+      "replay_matched": false,
+      "status": "not_replayed"
+    },
+    {
+      "available": true,
+      "interval": null,
+      "name": "duplicate",
+      "replay_matched": true,
+      "status": "invalid_card"
+    },
+    {
+      "available": true,
+      "interval": null,
+      "name": "orphan",
+      "replay_matched": true,
+      "status": "invalid_card"
+    },
+    {
+      "available": true,
+      "interval": null,
+      "name": "bool_not_grade",
+      "replay_matched": true,
+      "status": "invalid_card"
+    }
+  ],
+  "histogram": {
+    "artifact_missing": 1,
+    "contradicted": 1,
+    "invalid_card": 3,
+    "not_replayed": 1,
+    "oracle_disagreement": 1,
+    "scope_mismatch": 1,
+    "supported": 1,
+    "unresolved": 2
+  }
+}

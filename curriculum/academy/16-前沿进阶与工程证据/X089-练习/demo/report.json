@@ -1,0 +1,124 @@
+{
+  "cases": [
+    {
+      "id": "complete_negative",
+      "interval": [
+        "0",
+        "0"
+      ],
+      "matched_pairs": 6,
+      "status": "bounded_negative"
+    },
+    {
+      "id": "bounded_negative",
+      "interval": [
+        "0",
+        "1/6"
+      ],
+      "matched_pairs": 5,
+      "status": "bounded_negative"
+    },
+    {
+      "id": "edge_open",
+      "interval": [
+        "0",
+        "1/3"
+      ],
+      "matched_pairs": 4,
+      "status": "unresolved"
+    },
+    {
+      "id": "edge_supported",
+      "interval": [
+        "1/3",
+        "1/2"
+      ],
+      "matched_pairs": 5,
+      "status": "supported"
+    },
+    {
+      "id": "negative_direction",
+      "interval": [
+        "-2/3",
+        "-1/3"
+      ],
+      "matched_pairs": 4,
+      "status": "bounded_negative"
+    },
+    {
+      "id": "scope_changed",
+      "interval": null,
+      "matched_pairs": null,
+      "status": "scope_mismatch"
+    },
+    {
+      "id": "not_run",
+      "interval": null,
+      "matched_pairs": null,
+      "status": "not_run"
+    },
+    {
+      "id": "invalid_flag",
+      "interval": null,
+      "matched_pairs": null,
+      "status": "invalid"
+    }
+  ],
+  "counts": {
+    "bounded_negative": 3,
+    "invalid": 1,
+    "not_run": 1,
+    "scope_mismatch": 1,
+    "supported": 1,
+    "unresolved": 1
+  },
+  "mock_manifest": {
+    "duplicate": {
+      "projected_names": [],
+      "reasons": [
+        "duplicate"
+      ],
+      "verdict": "reject"
+    },
+    "minimal": {
+      "projected_names": [
+        "claim.txt",
+        "contract.txt",
+        "limitations.txt",
+        "replay.json"
+      ],
+      "reasons": [],
+      "verdict": "mock_ready"
+    },
+    "missing_limitations": {
+      "projected_names": [],
+      "reasons": [
+        "missing_required"
+      ],
+      "verdict": "reject"
+    },
+    "restricted_override": {
+      "projected_names": [],
+      "reasons": [
+        "missing_required",
+        "required_not_authorized"
+      ],
+      "verdict": "reject"
+    },
+    "unexpected_public": {
+      "projected_names": [],
+      "reasons": [
+        "unexpected_public"
+      ],
+      "verdict": "reject"
+    },
+    "wrong_revision": {
+      "projected_names": [],
+      "reasons": [
+        "missing_required",
+        "wrong_revision"
+      ],
+      "verdict": "reject"
+    }
+  }
+}

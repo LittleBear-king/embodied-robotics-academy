@@ -1,0 +1,8655 @@
+{
+  "counts": {
+    "A": 4,
+    "B": 8,
+    "ambiguous": 8,
+    "not_observation": 384,
+    "outside": 4,
+    "wrong_clock": 96,
+    "wrong_identity": 48,
+    "wrong_version": 24
+  },
+  "rows": [
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": 0,
+      "reason": "A",
+      "value": 0,
+      "version": true,
+      "window": "A"
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": 2,
+      "reason": "A",
+      "value": 2,
+      "version": true,
+      "window": "A"
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": 0,
+      "reason": "A",
+      "value": 0,
+      "version": true,
+      "window": "A"
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": 2,
+      "reason": "A",
+      "value": 2,
+      "version": true,
+      "window": "A"
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        1,
+        1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": 0,
+      "reason": "B",
+      "value": 0,
+      "version": true,
+      "window": "B"
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": 2,
+      "reason": "B",
+      "value": 2,
+      "version": true,
+      "window": "B"
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": 0,
+      "reason": "B",
+      "value": 0,
+      "version": true,
+      "window": "B"
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": 2,
+      "reason": "B",
+      "value": 2,
+      "version": true,
+      "window": "B"
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        4,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "ambiguous",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "ambiguous",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "ambiguous",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "ambiguous",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        3,
+        4
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "ambiguous",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "ambiguous",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "ambiguous",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "ambiguous",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        7,
+        8
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "outside",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "outside",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "outside",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "outside",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        -1,
+        -1
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_clock",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": false,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_identity",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": false,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": null,
+      "reason": "wrong_version",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": false,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": 0,
+      "reason": "B",
+      "value": 0,
+      "version": true,
+      "window": "B"
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": 2,
+      "reason": "B",
+      "value": 2,
+      "version": true,
+      "window": "B"
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": 0,
+      "reason": "B",
+      "value": 0,
+      "version": true,
+      "window": "B"
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "observation",
+      "published": 2,
+      "reason": "B",
+      "value": 2,
+      "version": true,
+      "window": "B"
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "note",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 9,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 0,
+      "version": true,
+      "window": null
+    },
+    {
+      "arrival": 12,
+      "clock": true,
+      "effective": [
+        6,
+        7
+      ],
+      "identity": true,
+      "kind": "historical_intent",
+      "published": null,
+      "reason": "not_observation",
+      "value": 2,
+      "version": true,
+      "window": null
+    }
+  ],
+  "version": "Z094.paper.1"
+}

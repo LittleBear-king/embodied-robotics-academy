@@ -1,0 +1,249 @@
+{
+  "partitions": {
+    "challenge": {
+      "count": 2,
+      "coverage": {
+        "determinant": "0",
+        "gram": [
+          "32/25",
+          "48/25",
+          "72/25"
+        ],
+        "rank": 1
+      },
+      "metrics": {
+        "baseline": {
+          "mae": "13/5",
+          "max_abs": "13/5",
+          "mean": "0",
+          "mse": "169/25"
+        },
+        "damping_candidate": {
+          "mae": "1/5",
+          "max_abs": "1/5",
+          "mean": "0",
+          "mse": "1/25"
+        },
+        "gravity_alias": {
+          "mae": "1",
+          "max_abs": "1",
+          "mean": "0",
+          "mse": "1"
+        }
+      }
+    },
+    "fit": {
+      "count": 2,
+      "coverage": {
+        "determinant": "0",
+        "gram": [
+          "18/25",
+          "18/25",
+          "18/25"
+        ],
+        "rank": 1
+      },
+      "metrics": {
+        "baseline": {
+          "mae": "6/5",
+          "max_abs": "6/5",
+          "mean": "0",
+          "mse": "36/25"
+        },
+        "damping_candidate": {
+          "mae": "0",
+          "max_abs": "0",
+          "mean": "0",
+          "mse": "0"
+        },
+        "gravity_alias": {
+          "mae": "0",
+          "max_abs": "0",
+          "mean": "0",
+          "mse": "0"
+        }
+      }
+    },
+    "hold": {
+      "count": 4,
+      "coverage": {
+        "determinant": "324/625",
+        "gram": [
+          "36/25",
+          "-18/25",
+          "18/25"
+        ],
+        "rank": 2
+      },
+      "metrics": {
+        "baseline": {
+          "mae": "3/5",
+          "max_abs": "6/5",
+          "mean": "0",
+          "mse": "18/25"
+        },
+        "damping_candidate": {
+          "mae": "0",
+          "max_abs": "0",
+          "mean": "0",
+          "mse": "0"
+        },
+        "gravity_alias": {
+          "mae": "9/5",
+          "max_abs": "12/5",
+          "mean": "0",
+          "mse": "18/5"
+        }
+      }
+    }
+  },
+  "residual_convention": "observed_minus_prediction",
+  "rows": [
+    {
+      "gate": "eligible",
+      "id": "fit_positive",
+      "observed": "-21/5",
+      "partition": "fit",
+      "predicted": {
+        "baseline": "-3",
+        "damping_candidate": "-21/5",
+        "gravity_alias": "-21/5"
+      },
+      "residual": {
+        "baseline": "-6/5",
+        "damping_candidate": "0",
+        "gravity_alias": "0"
+      }
+    },
+    {
+      "gate": "eligible",
+      "id": "fit_negative",
+      "observed": "21/5",
+      "partition": "fit",
+      "predicted": {
+        "baseline": "3",
+        "damping_candidate": "21/5",
+        "gravity_alias": "21/5"
+      },
+      "residual": {
+        "baseline": "6/5",
+        "damping_candidate": "0",
+        "gravity_alias": "0"
+      }
+    },
+    {
+      "gate": "eligible",
+      "id": "hold_positive",
+      "observed": "-9/5",
+      "partition": "hold",
+      "predicted": {
+        "baseline": "-3",
+        "damping_candidate": "-9/5",
+        "gravity_alias": "-21/5"
+      },
+      "residual": {
+        "baseline": "6/5",
+        "damping_candidate": "0",
+        "gravity_alias": "12/5"
+      }
+    },
+    {
+      "gate": "eligible",
+      "id": "hold_negative",
+      "observed": "9/5",
+      "partition": "hold",
+      "predicted": {
+        "baseline": "3",
+        "damping_candidate": "9/5",
+        "gravity_alias": "21/5"
+      },
+      "residual": {
+        "baseline": "-6/5",
+        "damping_candidate": "0",
+        "gravity_alias": "-12/5"
+      }
+    },
+    {
+      "gate": "eligible",
+      "id": "hold_release_positive",
+      "observed": "-3",
+      "partition": "hold",
+      "predicted": {
+        "baseline": "-3",
+        "damping_candidate": "-3",
+        "gravity_alias": "-21/5"
+      },
+      "residual": {
+        "baseline": "0",
+        "damping_candidate": "0",
+        "gravity_alias": "6/5"
+      }
+    },
+    {
+      "gate": "eligible",
+      "id": "hold_release_negative",
+      "observed": "3",
+      "partition": "hold",
+      "predicted": {
+        "baseline": "3",
+        "damping_candidate": "3",
+        "gravity_alias": "21/5"
+      },
+      "residual": {
+        "baseline": "0",
+        "damping_candidate": "0",
+        "gravity_alias": "-6/5"
+      }
+    },
+    {
+      "gate": "eligible",
+      "id": "new_positive",
+      "observed": "-33/5",
+      "partition": "challenge",
+      "predicted": {
+        "baseline": "-4",
+        "damping_candidate": "-32/5",
+        "gravity_alias": "-28/5"
+      },
+      "residual": {
+        "baseline": "-13/5",
+        "damping_candidate": "-1/5",
+        "gravity_alias": "-1"
+      }
+    },
+    {
+      "gate": "eligible",
+      "id": "new_negative",
+      "observed": "33/5",
+      "partition": "challenge",
+      "predicted": {
+        "baseline": "4",
+        "damping_candidate": "32/5",
+        "gravity_alias": "28/5"
+      },
+      "residual": {
+        "baseline": "13/5",
+        "damping_candidate": "1/5",
+        "gravity_alias": "1"
+      }
+    },
+    {
+      "gate": "unit_unverified",
+      "id": "unknown_scale",
+      "observed": null,
+      "partition": "hold",
+      "predicted": null,
+      "residual": null
+    },
+    {
+      "gate": "time_unpaired",
+      "id": "different_instant",
+      "observed": null,
+      "partition": "hold",
+      "predicted": null,
+      "residual": null
+    }
+  ],
+  "same_snapshot_required": true,
+  "schema": "Z009-synthetic-residuals-v1"
+}

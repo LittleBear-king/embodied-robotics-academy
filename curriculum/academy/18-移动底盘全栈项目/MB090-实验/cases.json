@@ -1,0 +1,59 @@
+{
+  "manifest": {
+    "rule": "516ef57d4966ff139ec54985734b10dd1107cd8135e8032f1b1935dbd8bb09b2",
+    "cases": "cca6b8352a0740cf93f512d9d016190e7ee9cc3586d80928a5e961f370168d48",
+    "expected": "abad5ae4a94cee155d69acda2f9609e96932624b4cc1189fec6acf9d893087fa"
+  },
+  "records": {
+    "rule": "strict-paper-two-station",
+    "cases": [
+      [
+        "Q1",
+        6,
+        5,
+        1,
+        4,
+        null
+      ],
+      [
+        "Q2",
+        5,
+        5,
+        1,
+        5,
+        null
+      ],
+      [
+        "Q3",
+        6,
+        5,
+        1,
+        3,
+        3
+      ],
+      [
+        "Q4",
+        2,
+        5,
+        1,
+        4,
+        null
+      ],
+      [
+        "Q5",
+        7,
+        5,
+        1,
+        3,
+        7
+      ]
+    ],
+    "expected": {
+      "Q1": "complete",
+      "Q2": "timeout",
+      "Q3": "withdrawn",
+      "Q4": "pending",
+      "Q5": "complete"
+    }
+  }
+}

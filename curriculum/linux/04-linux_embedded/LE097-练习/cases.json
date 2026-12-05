@@ -1,0 +1,8 @@
+[
+ [["parser","desktop","P1","A","observed",0,1],["boot","model","M1","A","observed",0,2]],
+ [["deadline","model","M1","A","observed",0,1]],
+ [["deadline","board","D1","B","observed",0,1]],
+ [["deadline","board","D1","A","observed",2,4],["recovery","board","B1","A","not-run",0,0]],
+ [["deadline","board","D1","A","observed",0,3],["deadline","board","D1","A","observed",4,5]],
+ [["deadline","board","D1","A","observed",0,3],["recovery","board","B1","A","observed",0,4]]
+]

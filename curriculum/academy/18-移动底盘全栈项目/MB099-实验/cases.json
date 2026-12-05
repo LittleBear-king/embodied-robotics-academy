@@ -1,0 +1,11 @@
+{
+ "units":{"a1":["A","v1"],"a2":["A","v1"],"b1":["B","v2"],"b2":["B","v2"]},
+ "conditions":["light","heavy"],
+ "observations":[
+ ["a1","v1","light","pass"],["a1","v1","light","pass"],["a1","v1","heavy","pass"],
+ ["a2","v1","light","fail"],
+ ["b1","v1","light","pass"],["b1","v2","heavy","pass"],
+ ["b2","v2","light","fail"],["b2","v2","light","pass"],
+ ["outside","v2","heavy","pass"]
+ ]
+}

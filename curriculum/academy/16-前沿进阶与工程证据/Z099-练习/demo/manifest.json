@@ -1,0 +1,24 @@
+{
+  "files": {
+    "cases.json": {
+      "bytes": 26845,
+      "sha256": "9e6387a3c154d24eb17e342ac84f4cd99fb8df5668e25fed54af427a40c522bb"
+    },
+    "models.json": {
+      "bytes": 359,
+      "sha256": "315ab29c7ff7c5034f429593470cc8e457c8454d5a6146af3c1cb0921f631f03"
+    },
+    "residuals.json": {
+      "bytes": 20352,
+      "sha256": "0e7a69f5f40c07f8dab881b6124cbaf977ff9f653ccf205ce80652006afb1a9b"
+    }
+  },
+  "purpose": "offline_classroom",
+  "roles": {
+    "cases.json": "synthetic_examples",
+    "models.json": "model_contract",
+    "residuals.json": "derived_analysis"
+  },
+  "source": "made_from_scratch",
+  "version": "Z099.paper.1"
+}

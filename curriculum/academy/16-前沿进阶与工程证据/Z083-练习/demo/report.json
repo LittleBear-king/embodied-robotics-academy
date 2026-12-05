@@ -1,0 +1,39 @@
+{
+  "common": [
+    "1/2",
+    "1/2"
+  ],
+  "counts": [
+    7,
+    9
+  ],
+  "grid_count": 2400,
+  "grid_digest": "dd06bf6c1332ab865cec63f649d2888174e9f6c966cfc6e3f12fc8a8e6ed5792",
+  "hypothetical_cp": "1",
+  "hypothetical_cpk": "1/2",
+  "independent": [
+    "0",
+    "1"
+  ],
+  "inspected": [
+    "pass",
+    "unknown",
+    "fail"
+  ],
+  "lower_hard": [
+    "1/4",
+    "3/4"
+  ],
+  "nominal": "1/2",
+  "path": [
+    true,
+    false,
+    true
+  ],
+  "schema": "Z083-paper-v1",
+  "unknown": [
+    "real_process_capability",
+    "actual_fit",
+    "fabrication_status"
+  ]
+}

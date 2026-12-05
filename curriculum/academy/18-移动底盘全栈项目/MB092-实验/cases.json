@@ -1,0 +1,671 @@
+[
+  {
+    "id": "both",
+    "scope": "S",
+    "axis": "K",
+    "node": "P",
+    "metric": "C",
+    "limit": 5,
+    "window": [
+      0,
+      5
+    ],
+    "voltage": {
+      "scope": "S",
+      "axis": "K",
+      "window": [
+        0,
+        5
+      ],
+      "coverage": true,
+      "role": "P",
+      "range": [
+        4,
+        "9/2"
+      ],
+      "event": [
+        1,
+        2
+      ]
+    },
+    "counter": {
+      "scope": "S",
+      "axis": "K",
+      "window": [
+        0,
+        5
+      ],
+      "coverage": true,
+      "role": "C",
+      "endpoints": [
+        [
+          "E",
+          0,
+          10
+        ],
+        [
+          "E",
+          5,
+          12
+        ]
+      ],
+      "event": [
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "id": "low_zero",
+    "scope": "S",
+    "axis": "K",
+    "node": "P",
+    "metric": "C",
+    "limit": 5,
+    "window": [
+      0,
+      5
+    ],
+    "voltage": {
+      "scope": "S",
+      "axis": "K",
+      "window": [
+        0,
+        5
+      ],
+      "coverage": true,
+      "role": "P",
+      "range": [
+        4,
+        "9/2"
+      ],
+      "event": [
+        1,
+        2
+      ]
+    },
+    "counter": {
+      "scope": "S",
+      "axis": "K",
+      "window": [
+        0,
+        5
+      ],
+      "coverage": true,
+      "role": "C",
+      "endpoints": [
+        [
+          "E",
+          0,
+          10
+        ],
+        [
+          "E",
+          5,
+          10
+        ]
+      ],
+      "event": [
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "id": "high_growth",
+    "scope": "S",
+    "axis": "K",
+    "node": "P",
+    "metric": "C",
+    "limit": 5,
+    "window": [
+      0,
+      5
+    ],
+    "voltage": {
+      "scope": "S",
+      "axis": "K",
+      "window": [
+        0,
+        5
+      ],
+      "coverage": true,
+      "role": "P",
+      "range": [
+        5,
+        6
+      ],
+      "event": [
+        1,
+        2
+      ]
+    },
+    "counter": {
+      "scope": "S",
+      "axis": "K",
+      "window": [
+        0,
+        5
+      ],
+      "coverage": true,
+      "role": "C",
+      "endpoints": [
+        [
+          "E",
+          0,
+          10
+        ],
+        [
+          "E",
+          5,
+          12
+        ]
+      ],
+      "event": [
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "id": "high_zero",
+    "scope": "S",
+    "axis": "K",
+    "node": "P",
+    "metric": "C",
+    "limit": 5,
+    "window": [
+      0,
+      5
+    ],
+    "voltage": {
+      "scope": "S",
+      "axis": "K",
+      "window": [
+        0,
+        5
+      ],
+      "coverage": true,
+      "role": "P",
+      "range": [
+        5,
+        6
+      ],
+      "event": [
+        1,
+        2
+      ]
+    },
+    "counter": {
+      "scope": "S",
+      "axis": "K",
+      "window": [
+        0,
+        5
+      ],
+      "coverage": true,
+      "role": "C",
+      "endpoints": [
+        [
+          "E",
+          0,
+          10
+        ],
+        [
+          "E",
+          5,
+          10
+        ]
+      ],
+      "event": [
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "id": "touch_threshold",
+    "scope": "S",
+    "axis": "K",
+    "node": "P",
+    "metric": "C",
+    "limit": 5,
+    "window": [
+      0,
+      5
+    ],
+    "voltage": {
+      "scope": "S",
+      "axis": "K",
+      "window": [
+        0,
+        5
+      ],
+      "coverage": true,
+      "role": "P",
+      "range": [
+        4,
+        5
+      ],
+      "event": [
+        1,
+        2
+      ]
+    },
+    "counter": {
+      "scope": "S",
+      "axis": "K",
+      "window": [
+        0,
+        5
+      ],
+      "coverage": true,
+      "role": "C",
+      "endpoints": [
+        [
+          "E",
+          0,
+          10
+        ],
+        [
+          "E",
+          5,
+          12
+        ]
+      ],
+      "event": [
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "id": "reset",
+    "scope": "S",
+    "axis": "K",
+    "node": "P",
+    "metric": "C",
+    "limit": 5,
+    "window": [
+      0,
+      5
+    ],
+    "voltage": {
+      "scope": "S",
+      "axis": "K",
+      "window": [
+        0,
+        5
+      ],
+      "coverage": true,
+      "role": "P",
+      "range": [
+        4,
+        "9/2"
+      ],
+      "event": [
+        1,
+        2
+      ]
+    },
+    "counter": {
+      "scope": "S",
+      "axis": "K",
+      "window": [
+        0,
+        5
+      ],
+      "coverage": true,
+      "role": "C",
+      "endpoints": [
+        [
+          "E",
+          0,
+          10
+        ],
+        [
+          "F",
+          5,
+          12
+        ]
+      ],
+      "event": [
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "id": "touch_time",
+    "scope": "S",
+    "axis": "K",
+    "node": "P",
+    "metric": "C",
+    "limit": 5,
+    "window": [
+      0,
+      5
+    ],
+    "voltage": {
+      "scope": "S",
+      "axis": "K",
+      "window": [
+        0,
+        5
+      ],
+      "coverage": true,
+      "role": "P",
+      "range": [
+        4,
+        "9/2"
+      ],
+      "event": [
+        1,
+        4
+      ]
+    },
+    "counter": {
+      "scope": "S",
+      "axis": "K",
+      "window": [
+        0,
+        5
+      ],
+      "coverage": true,
+      "role": "C",
+      "endpoints": [
+        [
+          "E",
+          0,
+          10
+        ],
+        [
+          "E",
+          5,
+          12
+        ]
+      ],
+      "event": [
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "id": "reversed",
+    "scope": "S",
+    "axis": "K",
+    "node": "P",
+    "metric": "C",
+    "limit": 5,
+    "window": [
+      0,
+      5
+    ],
+    "voltage": {
+      "scope": "S",
+      "axis": "K",
+      "window": [
+        0,
+        5
+      ],
+      "coverage": true,
+      "role": "P",
+      "range": [
+        4,
+        "9/2"
+      ],
+      "event": [
+        4,
+        5
+      ]
+    },
+    "counter": {
+      "scope": "S",
+      "axis": "K",
+      "window": [
+        0,
+        5
+      ],
+      "coverage": true,
+      "role": "C",
+      "endpoints": [
+        [
+          "E",
+          0,
+          10
+        ],
+        [
+          "E",
+          5,
+          12
+        ]
+      ],
+      "event": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "missing_event",
+    "scope": "S",
+    "axis": "K",
+    "node": "P",
+    "metric": "C",
+    "limit": 5,
+    "window": [
+      0,
+      5
+    ],
+    "voltage": {
+      "scope": "S",
+      "axis": "K",
+      "window": [
+        0,
+        5
+      ],
+      "coverage": true,
+      "role": "P",
+      "range": [
+        4,
+        "9/2"
+      ],
+      "event": null
+    },
+    "counter": {
+      "scope": "S",
+      "axis": "K",
+      "window": [
+        0,
+        5
+      ],
+      "coverage": true,
+      "role": "C",
+      "endpoints": [
+        [
+          "E",
+          0,
+          10
+        ],
+        [
+          "E",
+          5,
+          12
+        ]
+      ],
+      "event": [
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "id": "wrong_axis",
+    "scope": "S",
+    "axis": "K",
+    "node": "P",
+    "metric": "C",
+    "limit": 5,
+    "window": [
+      0,
+      5
+    ],
+    "voltage": {
+      "scope": "S",
+      "axis": "other",
+      "window": [
+        0,
+        5
+      ],
+      "coverage": true,
+      "role": "P",
+      "range": [
+        4,
+        "9/2"
+      ],
+      "event": [
+        1,
+        2
+      ]
+    },
+    "counter": {
+      "scope": "S",
+      "axis": "K",
+      "window": [
+        0,
+        5
+      ],
+      "coverage": true,
+      "role": "C",
+      "endpoints": [
+        [
+          "E",
+          0,
+          10
+        ],
+        [
+          "E",
+          5,
+          12
+        ]
+      ],
+      "event": [
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "id": "wrong_window",
+    "scope": "S",
+    "axis": "K",
+    "node": "P",
+    "metric": "C",
+    "limit": 5,
+    "window": [
+      0,
+      5
+    ],
+    "voltage": {
+      "scope": "S",
+      "axis": "K",
+      "window": [
+        0,
+        5
+      ],
+      "coverage": true,
+      "role": "P",
+      "range": [
+        4,
+        "9/2"
+      ],
+      "event": [
+        1,
+        2
+      ]
+    },
+    "counter": {
+      "scope": "S",
+      "axis": "K",
+      "window": [
+        0,
+        6
+      ],
+      "coverage": true,
+      "role": "C",
+      "endpoints": [
+        [
+          "E",
+          0,
+          10
+        ],
+        [
+          "E",
+          5,
+          12
+        ]
+      ],
+      "event": [
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "id": "drop_counter",
+    "scope": "S",
+    "axis": "K",
+    "node": "P",
+    "metric": "C",
+    "limit": 5,
+    "window": [
+      0,
+      5
+    ],
+    "voltage": {
+      "scope": "S",
+      "axis": "K",
+      "window": [
+        0,
+        5
+      ],
+      "coverage": true,
+      "role": "P",
+      "range": [
+        4,
+        "9/2"
+      ],
+      "event": [
+        1,
+        2
+      ]
+    },
+    "counter": {
+      "scope": "S",
+      "axis": "K",
+      "window": [
+        0,
+        5
+      ],
+      "coverage": true,
+      "role": "C",
+      "endpoints": [
+        [
+          "E",
+          0,
+          10
+        ],
+        [
+          "E",
+          5,
+          9
+        ]
+      ],
+      "event": [
+        4,
+        5
+      ]
+    }
+  }
+]

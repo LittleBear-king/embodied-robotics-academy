@@ -1,0 +1,13 @@
+{
+ "policy":{"map_class":"paper-grid","representation":"xy-paper-v1","configuration":"cal-v2",
+           "frame":"fictional-base","unit":"paper-tick","limit":2},
+ "cases":[
+ ["novel_compatible","a",["unseen-map-a","paper-grid","xy-paper-v1","unseen-map-a"],["cal-v2","fictional-base","paper-tick",[2,-1]],["a","expected"]],
+ ["map_unwitnessed","b",["paper-b","paper-grid","xy-paper-v1",null],["cal-v2","fictional-base","paper-tick",[1,0]],["b","expected"]],
+ ["wrong_calibration","c",["paper-c","paper-grid","xy-paper-v1","paper-c"],["cal-v1","fictional-base","paper-tick",[1,0]],["c","expected"]],
+ ["unknown_fault","d",["paper-d","paper-grid","xy-paper-v1","paper-d"],["cal-v2","fictional-base","paper-tick",[0,0]],["d","unknown"]],
+ ["multiple_blocks","e",["paper-e","paper-grid","xy-paper-v1","paper-old"],["cal-v2","fictional-base","paper-tick",[2,0]],["e","unknown"]],
+ ["residual_exceeds","f",["paper-f","paper-grid","xy-paper-v1","paper-f"],["cal-v2","fictional-base","paper-tick",[3,0]],["f","expected"]],
+ ["fault_confirmed","g",["paper-g","paper-grid","xy-paper-v1","paper-g"],["cal-v2","fictional-base","paper-tick",[0,1]],["g","confirmed_failure"]]
+ ]
+}

@@ -1,0 +1,51 @@
+{
+  "count": 4320,
+  "crank_gap_squared": [
+    "36",
+    "244/5",
+    "100"
+  ],
+  "digest": "18c7d9d2e04fbed68bb492bd6c592f5de9a05dc1564aedc53fb29f0f96f2458b",
+  "kinetic_change": "17/4",
+  "line_clearance": "2",
+  "lower": [
+    "13/2",
+    "-6",
+    "-24",
+    "-4/3",
+    "1",
+    "-2",
+    "1/2",
+    "-11/2",
+    "0",
+    "0"
+  ],
+  "lower_clearance": "-10",
+  "midpoint_algebra": [
+    "-16",
+    "-16"
+  ],
+  "missing": [
+    "contact",
+    "observed_path"
+  ],
+  "potential_change": "12",
+  "reach_labels": [
+    "two",
+    "two",
+    "touch"
+  ],
+  "schema": "Z070-paper-v1",
+  "upper": [
+    "13/2",
+    "6",
+    "24",
+    "4/3",
+    "1",
+    "2",
+    "1/2",
+    "5/2",
+    "0",
+    "0"
+  ]
+}

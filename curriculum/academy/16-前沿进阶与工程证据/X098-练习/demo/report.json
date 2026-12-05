@@ -1,0 +1,135 @@
+{
+  "answers": [
+    {
+      "disposition": "supported",
+      "failing_count_witness": null,
+      "id": "boundary",
+      "interval": [
+        "1/4",
+        "1/4"
+      ],
+      "next": "state_frozen_hit",
+      "passing_count_witness": 2
+    },
+    {
+      "disposition": "refuted",
+      "failing_count_witness": 1,
+      "id": "confirmed_negative",
+      "interval": [
+        "1/8",
+        "1/8"
+      ],
+      "next": "state_frozen_miss",
+      "passing_count_witness": null
+    },
+    {
+      "disposition": "unresolved",
+      "failing_count_witness": 1,
+      "id": "interval_mixed",
+      "interval": [
+        "1/8",
+        "3/8"
+      ],
+      "next": "request_minimal_missing_witness",
+      "passing_count_witness": 2
+    },
+    {
+      "disposition": "supported",
+      "failing_count_witness": null,
+      "id": "missing_but_confirmed",
+      "interval": [
+        "1/4",
+        "1/2"
+      ],
+      "next": "state_frozen_hit",
+      "passing_count_witness": 2
+    },
+    {
+      "disposition": "incomparable",
+      "failing_count_witness": null,
+      "id": "wrong_unit",
+      "interval": null,
+      "next": "clarify_contract_without_scoring",
+      "passing_count_witness": null
+    },
+    {
+      "disposition": "incomparable",
+      "failing_count_witness": null,
+      "id": "wrong_scope",
+      "interval": null,
+      "next": "clarify_contract_without_scoring",
+      "passing_count_witness": null
+    },
+    {
+      "disposition": "unsupported_question",
+      "failing_count_witness": null,
+      "id": "future_probability",
+      "interval": null,
+      "next": "limit_claim_or_open_new_design",
+      "passing_count_witness": null
+    },
+    {
+      "disposition": "unsupported_question",
+      "failing_count_witness": null,
+      "id": "cause_question",
+      "interval": null,
+      "next": "limit_claim_or_open_new_design",
+      "passing_count_witness": null
+    },
+    {
+      "disposition": "permission_missing",
+      "failing_count_witness": null,
+      "id": "permitted_summary_missing",
+      "interval": null,
+      "next": "seek_approved_summary_not_raw_data",
+      "passing_count_witness": null
+    },
+    {
+      "disposition": "invalid_input",
+      "failing_count_witness": null,
+      "id": "invalid_counts",
+      "interval": null,
+      "next": "return_for_data_correction",
+      "passing_count_witness": null
+    },
+    {
+      "disposition": "unresolved",
+      "failing_count_witness": 0,
+      "id": "all_unknown",
+      "interval": [
+        "0",
+        "1"
+      ],
+      "next": "request_minimal_missing_witness",
+      "passing_count_witness": 2
+    },
+    {
+      "disposition": "unresolved",
+      "failing_count_witness": 1,
+      "id": "upper_on_edge",
+      "interval": [
+        "1/8",
+        "1/4"
+      ],
+      "next": "request_minimal_missing_witness",
+      "passing_count_witness": 2
+    },
+    {
+      "disposition": "unsupported_question",
+      "failing_count_witness": null,
+      "id": "guard_changed",
+      "interval": null,
+      "next": "limit_claim_or_open_new_design",
+      "passing_count_witness": null
+    }
+  ],
+  "counts": {
+    "incomparable": 2,
+    "invalid_input": 1,
+    "permission_missing": 1,
+    "refuted": 1,
+    "supported": 2,
+    "unresolved": 3,
+    "unsupported_question": 3
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "cases": [
+    {
+      "at_reference": [
+        [
+          22,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ],
+      "centered": [
+        [
+          22,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ],
+      "local_offset": [
+        0,
+        0,
+        0
+      ],
+      "mass": 12,
+      "name": "center",
+      "trace": 48,
+      "witness_unscaled": 30,
+      "world_offset": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "at_reference": [
+        [
+          78,
+          -36,
+          -72
+        ],
+        [
+          -36,
+          178,
+          -24
+        ],
+        [
+          -72,
+          -24,
+          128
+        ]
+      ],
+      "centered": [
+        [
+          18,
+          0,
+          0
+        ],
+        [
+          0,
+          22,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ],
+      "local_offset": [
+        1,
+        2,
+        3
+      ],
+      "mass": 12,
+      "name": "xz_local",
+      "trace": 384,
+      "witness_unscaled": 184,
+      "world_offset": [
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "at_reference": [
+        [
+          128,
+          -72,
+          24
+        ],
+        [
+          -72,
+          78,
+          36
+        ],
+        [
+          24,
+          36,
+          178
+        ]
+      ],
+      "centered": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          0,
+          22
+        ]
+      ],
+      "local_offset": [
+        1,
+        2,
+        3
+      ],
+      "mass": 12,
+      "name": "zx_local",
+      "trace": 384,
+      "witness_unscaled": 62,
+      "world_offset": [
+        -2,
+        -3,
+        1
+      ]
+    },
+    {
+      "at_reference": [
+        [
+          174,
+          -24,
+          -36
+        ],
+        [
+          -24,
+          142,
+          -72
+        ],
+        [
+          -36,
+          -72,
+          68
+        ]
+      ],
+      "centered": [
+        [
+          18,
+          0,
+          0
+        ],
+        [
+          0,
+          22,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ],
+      "local_offset": [
+        2,
+        3,
+        1
+      ],
+      "mass": 12,
+      "name": "xz_world",
+      "trace": 384,
+      "witness_unscaled": 268,
+      "world_offset": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "at_reference": [
+        [
+          78,
+          -36,
+          -72
+        ],
+        [
+          -36,
+          178,
+          -24
+        ],
+        [
+          -72,
+          -24,
+          128
+        ]
+      ],
+      "centered": [
+        [
+          18,
+          0,
+          0
+        ],
+        [
+          0,
+          22,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ],
+      "local_offset": [
+        -1,
+        -2,
+        -3
+      ],
+      "mass": 12,
+      "name": "xz_reverse_offset",
+      "trace": 384,
+      "witness_unscaled": 184,
+      "world_offset": [
+        -3,
+        -1,
+        -2
+      ]
+    },
+    {
+      "at_reference": [
+        [
+          18,
+          0,
+          0
+        ],
+        [
+          0,
+          22,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ],
+      "centered": [
+        [
+          18,
+          0,
+          0
+        ],
+        [
+          0,
+          22,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ],
+      "local_offset": [
+        0,
+        0,
+        0
+      ],
+      "mass": 12,
+      "name": "xz_zero_offset",
+      "trace": 48,
+      "witness_unscaled": 40,
+      "world_offset": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "length_unit": "mm",
+  "mass_unit": "g",
+  "mutant_untransformed_offset": {
+    "matches_local": false,
+    "matches_world": true,
+    "witness_unscaled": 268
+  },
+  "schema": "Z004-paper-placement-v1",
+  "tensor_unit": "g mm^2"
+}

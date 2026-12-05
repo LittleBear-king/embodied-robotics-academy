@@ -1,0 +1,11 @@
+{
+ "motor_A":[600,"rpm","motor",[[12,36,-1]],"1/10"],
+ "wheel_A_inverse":[-200,"rpm","wheel",[[12,36,-1]],"1/10"],
+ "two_stages":[600,"rpm","motor",[[12,36,-1],[10,20,-1]],"1/10"],
+ "radian_exact":[6,"rad_s","motor",[[12,36,-1]],"1/10"],
+ "wheel_forward_flip":[600,"rpm","motor",[[12,36,-1]],"1/10",-1],
+ "unknown_axis":[600,"rpm",null,[[12,36,-1]],"1/10"],
+ "uncovered":[600,"rpm","motor",[[12,36,-1]],"1/10",1,false],
+ "unknown_direction":[600,"rpm","motor",[[12,36,null]],"1/10"],
+ "invalid_radius":[600,"rpm","motor",[[12,36,-1]],0]
+}

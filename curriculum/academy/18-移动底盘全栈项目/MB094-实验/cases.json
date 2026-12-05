@@ -1,0 +1,11 @@
+{
+ "spec":{"unit":"U","fixture":"F","nominal":{"wL":"X","wR":"Y","chA":"L","chB":"R","sgA":1,"sgB":1,"sX":"+x","sY":"+y","sZ":"+z"}},
+ "cards":[
+   {"id":"nominal","unit":"U","fixture":"F","evidence":{"wL":"X","wR":"Y","chA":"L","chB":"R","sgA":1,"sgB":1,"sX":"+x","sY":"+y","sZ":"+z"}},
+   {"id":"double_swap","unit":"U","fixture":"F","evidence":{"wL":"Y","wR":"X","chA":"R","chB":"L","sgA":1,"sgB":1,"sX":"+x","sY":"+y","sZ":"+z"}},
+   {"id":"rotation","unit":"U","fixture":"F","evidence":{"wL":"X","wR":"Y","chA":"L","chB":"R","sgA":1,"sgB":1,"sX":"+y","sY":"-x","sZ":"+z"}},
+   {"id":"up_only","unit":"U","fixture":"F","evidence":{"sZ":"+z"}},
+   {"id":"wrong_fixture","unit":"U","fixture":"F2","evidence":{"sZ":"-z"}},
+   {"id":"mixed_missing","unit":"U","fixture":"F","evidence":{"sgA":-1,"sZ":"+z"}}
+ ]
+}

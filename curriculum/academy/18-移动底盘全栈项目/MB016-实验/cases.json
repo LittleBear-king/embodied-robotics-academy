@@ -1,0 +1,14 @@
+{
+ "forward":[[3,0],[1,0],1,1],
+ "parallel":[[3,0],[0,1],1,1],
+ "reverse":[[3,0],[-1,0],1,1],
+ "anti_parallel":[[3,0],[0,-1],1,1],
+ "diagonal":[[3,0],["3/5","4/5"],1,1],
+ "side_pivot":[[0,3],[1,0],1,1],
+ "same_config_reverse_turn":[[3,0],[1,0],1,-1],
+ "zero_trail_side":[[3,0],[1,0],0,1],
+ "zero_trail_along":[[3,0],[0,1],0,1],
+ "unknown_initial":[[3,0],null,1,1],
+ "unknown_contact":[[3,0],[1,0],1,1,false],
+ "bad_heading_vector":[[3,0],[1,1],1,1]
+}

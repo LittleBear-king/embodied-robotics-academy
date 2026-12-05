@@ -1,0 +1,160 @@
+{
+  "cases": {
+    "center": {
+      "diameter_diff": "2",
+      "kind": "inside",
+      "offset2": "0",
+      "radial": "1",
+      "unique_normal": false
+    },
+    "corner": {
+      "diameter_diff": "2",
+      "kind": "outside",
+      "offset2": "2",
+      "radial": "1",
+      "unique_normal": false
+    },
+    "inside": {
+      "diameter_diff": "2",
+      "kind": "inside",
+      "offset2": "1/2",
+      "radial": "1",
+      "unique_normal": false
+    },
+    "rim": {
+      "diameter_diff": "2",
+      "kind": "boundary",
+      "offset2": "1",
+      "radial": "1",
+      "unique_normal": true
+    },
+    "too_small": {
+      "diameter_diff": "-2",
+      "kind": "impossible",
+      "offset2": "0",
+      "radial": "-1",
+      "unique_normal": false
+    },
+    "zero": {
+      "diameter_diff": "0",
+      "kind": "boundary",
+      "offset2": "0",
+      "radial": "0",
+      "unique_normal": false
+    },
+    "zero_bad": {
+      "diameter_diff": "0",
+      "kind": "outside",
+      "offset2": "1/4",
+      "radial": "0",
+      "unique_normal": false
+    }
+  },
+  "closure": {
+    "0": {
+      "all_exact": false,
+      "best": "0",
+      "exists": true,
+      "shared_equals_exists": true,
+      "worst": "3/2"
+    },
+    "3/2": {
+      "all_exact": false,
+      "best": "0",
+      "exists": true,
+      "shared_equals_exists": false,
+      "worst": "3"
+    },
+    "8/5": {
+      "all_exact": false,
+      "best": "1/10",
+      "exists": false,
+      "shared_equals_exists": false,
+      "worst": "31/10"
+    }
+  },
+  "dimensions": {
+    "all": [
+      "4/5",
+      "6/5"
+    ],
+    "mixed": [
+      "-3/2",
+      "1/2"
+    ],
+    "mixed_conditioned": [
+      "0",
+      "1/2"
+    ],
+    "shared": [
+      "1",
+      "1"
+    ],
+    "supports_one_for_all": false,
+    "supports_one_for_some": true,
+    "unknown_relation_outer": [
+      "3/5",
+      "7/5"
+    ]
+  },
+  "grid": [
+    1225,
+    "bf948241ead7df60f3f8210add8bf2d08bef5ece1e0fec215e7f43c122b74b90"
+  ],
+  "image": {
+    "corner_joint": false,
+    "horizontal": "5/2",
+    "horizontal_output": [
+      "5/2",
+      "0"
+    ],
+    "horizontal_witness": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "-1/2"
+      ]
+    ],
+    "identity_independent": "2",
+    "identity_shared_opposite": "0",
+    "identity_shared_same": "2",
+    "vertical": "3/2"
+  },
+  "nonlinear": {
+    "endpoint": "5/8",
+    "linear": "1/2",
+    "quadratic_remainder_bound": "1/8"
+  },
+  "projection": {
+    "difference": "2",
+    "dir": [
+      "3/5",
+      "4/5"
+    ],
+    "nonunit_one_side": "5",
+    "opposites": [
+      [
+        "-3/5",
+        "-4/5"
+      ],
+      [
+        "3/5",
+        "4/5"
+      ]
+    ],
+    "pair": [
+      "-2",
+      "2"
+    ],
+    "same_state": "0",
+    "single": [
+      "-1",
+      "1"
+    ]
+  },
+  "schema": "Z066.paper.v1",
+  "scope": "synthetic-disk-only"
+}

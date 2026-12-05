@@ -1,0 +1,257 @@
+{
+  "cards": [
+    {
+      "bounds": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "claims": {
+        "independent_recompute": "unsupported",
+        "new_condition": "unsupported",
+        "same_package": "unsupported"
+      },
+      "id": "package_only",
+      "reported_owner_runs": 0,
+      "scope": "v1",
+      "status": "qualified_input"
+    },
+    {
+      "bounds": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "claims": {
+        "independent_recompute": "unsupported",
+        "new_condition": "unsupported",
+        "same_package": "supported"
+      },
+      "id": "owner_many",
+      "reported_owner_runs": 50,
+      "scope": "v1",
+      "status": "qualified_input"
+    },
+    {
+      "bounds": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "claims": {
+        "independent_recompute": "supported",
+        "new_condition": "unsupported",
+        "same_package": "supported"
+      },
+      "id": "independent_same_data",
+      "reported_owner_runs": 1,
+      "scope": "v1",
+      "status": "qualified_input"
+    },
+    {
+      "bounds": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "claims": {
+        "independent_recompute": "unsupported",
+        "new_condition": "unsupported",
+        "same_package": "supported"
+      },
+      "id": "new_condition_weak_path",
+      "reported_owner_runs": 2,
+      "scope": "v1",
+      "status": "qualified_input"
+    },
+    {
+      "bounds": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "claims": {
+        "independent_recompute": "supported",
+        "new_condition": "supported",
+        "same_package": "supported"
+      },
+      "id": "full_paper_chain",
+      "reported_owner_runs": 2,
+      "scope": "v1",
+      "status": "qualified_input"
+    },
+    {
+      "bounds": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "claims": {
+        "independent_recompute": "supported",
+        "new_condition": "unresolved",
+        "same_package": "supported"
+      },
+      "id": "heldout_unsettled",
+      "reported_owner_runs": 2,
+      "scope": "v1",
+      "status": "qualified_input"
+    },
+    {
+      "bounds": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "claims": {
+        "independent_recompute": "supported",
+        "new_condition": "unsupported",
+        "same_package": "supported"
+      },
+      "id": "artifact_target_tradeoff",
+      "reported_owner_runs": 1,
+      "scope": "v1",
+      "status": "qualified_input"
+    },
+    {
+      "bounds": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "claims": {
+        "independent_recompute": "unresolved",
+        "new_condition": "unsupported",
+        "same_package": "supported"
+      },
+      "id": "boundary_not_exercised",
+      "reported_owner_runs": 1,
+      "scope": "v1",
+      "status": "qualified_input"
+    },
+    {
+      "bounds": null,
+      "claims": null,
+      "id": "wrong_scope",
+      "reported_owner_runs": 4,
+      "scope": "v2",
+      "status": "incomparable"
+    },
+    {
+      "bounds": null,
+      "claims": null,
+      "id": "invalid_no_level",
+      "reported_owner_runs": 4,
+      "scope": "v1",
+      "status": "invalid"
+    }
+  ],
+  "pairs": [
+    [
+      "independent_same_data",
+      "new_condition_weak_path",
+      "no_certain_order"
+    ],
+    [
+      "independent_same_data",
+      "owner_many",
+      "left_no_weaker"
+    ],
+    [
+      "independent_same_data",
+      "wrong_scope",
+      "incomparable_scope"
+    ],
+    [
+      "full_paper_chain",
+      "artifact_target_tradeoff",
+      "left_no_weaker"
+    ],
+    [
+      "artifact_target_tradeoff",
+      "boundary_not_exercised",
+      "left_no_weaker"
+    ],
+    [
+      "heldout_unsettled",
+      "new_condition_weak_path",
+      "no_certain_order"
+    ],
+    [
+      "owner_many",
+      "owner_many",
+      "certain_equal"
+    ]
+  ]
+}

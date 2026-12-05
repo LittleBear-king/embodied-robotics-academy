@@ -1,0 +1,48 @@
+{
+  "case_scope": [
+    "old_result_preserved",
+    "real_transfer_not_run"
+  ],
+  "conflict_rejected": true,
+  "correct_link": true,
+  "counts": [
+    "5",
+    "3",
+    "1",
+    "1",
+    "1",
+    "1",
+    "12",
+    "10",
+    "8",
+    "5/8",
+    "1/2",
+    "5/12",
+    "3/5"
+  ],
+  "export_rows": 13,
+  "grid_count": 7776,
+  "grid_digest": "d4a21aeffb70c59b0665230df5fd95f8842fd6204b11852d4267a8d6bf951778",
+  "history": [
+    [
+      "C03",
+      "A1",
+      "r1",
+      "fail"
+    ],
+    [
+      "C03",
+      "A2",
+      "r2",
+      "pass"
+    ]
+  ],
+  "invalid_same_attempt": false,
+  "schema": "Z080-paper-v1",
+  "secondary_labels": [
+    "missing_reference",
+    "stop_event",
+    "precondition",
+    "not_started"
+  ]
+}

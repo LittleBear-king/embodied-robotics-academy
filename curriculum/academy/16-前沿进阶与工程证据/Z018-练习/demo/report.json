@@ -1,0 +1,95 @@
+{
+  "coeff": [
+    "2",
+    "1",
+    "3/2",
+    "0"
+  ],
+  "records": {
+    "boundary_control": {
+      "state_exceeds": false,
+      "state_residual": "1/2",
+      "static_exceeds": false,
+      "static_residual": "1/2",
+      "status": "stable_check"
+    },
+    "history_cold": {
+      "state_exceeds": false,
+      "state_residual": "0",
+      "static_exceeds": true,
+      "static_residual": "-15/4",
+      "status": "frozen_model_challenge"
+    },
+    "history_hot": {
+      "state_exceeds": false,
+      "state_residual": "0",
+      "static_exceeds": true,
+      "static_residual": "9/4",
+      "status": "frozen_model_challenge"
+    },
+    "late_high": {
+      "state_exceeds": false,
+      "state_residual": "0",
+      "static_exceeds": false,
+      "static_residual": "0",
+      "status": "stable_check"
+    },
+    "no_history": {
+      "state_exceeds": null,
+      "state_residual": null,
+      "static_exceeds": null,
+      "static_residual": null,
+      "status": "unknown_initial_thermal_state"
+    },
+    "no_reference": {
+      "state_exceeds": null,
+      "state_residual": null,
+      "static_exceeds": null,
+      "static_residual": null,
+      "status": "unknown_reference"
+    },
+    "out_of_domain": {
+      "state_exceeds": null,
+      "state_residual": null,
+      "static_exceeds": null,
+      "static_residual": null,
+      "status": "outside_rectangle"
+    },
+    "same_batch": {
+      "state_exceeds": false,
+      "state_residual": "0",
+      "static_exceeds": false,
+      "static_residual": "0",
+      "status": "stable_check"
+    },
+    "stable_unwitnessed": {
+      "state_exceeds": null,
+      "state_residual": null,
+      "static_exceeds": null,
+      "static_residual": null,
+      "status": "unwitnessed_stable_cell"
+    },
+    "wrong_channel": {
+      "state_exceeds": null,
+      "state_residual": null,
+      "static_exceeds": null,
+      "static_residual": null,
+      "status": "unknown_temperature_channel"
+    }
+  },
+  "threshold": "1/2",
+  "warmup_twins": [
+    [
+      "-1",
+      "-1"
+    ],
+    [
+      "3",
+      "3"
+    ],
+    [
+      "7",
+      "7"
+    ]
+  ]
+}

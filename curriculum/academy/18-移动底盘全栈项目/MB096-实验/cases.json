@@ -1,0 +1,18 @@
+{
+ "maps":{"wide":"wide-frozen-v1","narrow":"narrow-frozen-v1"},
+ "weights":{"equal":["1/4","1/4","1/4","1/4"],"wide":["1/2","1/4","1/8","1/8"]},
+ "blocks":[
+ ["WL1","wide","light",["wide-frozen-v1","timeout"],["wide-frozen-v1","success"]],
+ ["WL2","wide","light",["wide-frozen-v1","success"],["wide-frozen-v1","success"]],
+ ["WL3","wide","light",["wide-frozen-v1","protect"],["wide-frozen-v1","no_path"]],
+ ["WH1","wide","heavy",["wide-frozen-v1","success"],["wide-frozen-v1","protect"]],
+ ["WH2","wide","heavy",["wide-frozen-v1","no_path"],["wide-frozen-v1","no_path"]],
+ ["WH3","wide","heavy",["wide-frozen-v1","timeout"],["wide-frozen-v1","success"]],
+ ["NL1","narrow","light",["narrow-frozen-v1","success"],["narrow-frozen-v1","success"]],
+ ["NL2","narrow","light",["narrow-frozen-v1","success"],["narrow-frozen-v1","timeout"]],
+ ["NL3","narrow","light",["narrow-frozen-v1","failed_other"],["narrow-frozen-v1","protect"]],
+ ["NH1","narrow","heavy",["narrow-frozen-v1","success"],["narrow-frozen-v1","timeout"]],
+ ["NH2","narrow","heavy",["narrow-frozen-v1","no_path"],["narrow-unregistered","success"]],
+ ["NH3","narrow","heavy",["narrow-frozen-v1","unknown"],["narrow-frozen-v1","success"]]
+ ]
+}

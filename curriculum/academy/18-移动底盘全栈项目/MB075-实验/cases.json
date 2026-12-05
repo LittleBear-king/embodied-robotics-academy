@@ -1,0 +1,19 @@
+{
+ "grades":[0,1,2,3],
+ "registry":[
+ {"key":["R","chassis","berth","empty"],"T":"1/4","A":2,"O":0,"M":"1/2","requires":["reference"]},
+ {"key":["R","chassis","berth","overhang"],"T":"1/2","A":1,"O":"1/2","M":"1/2","requires":["reference","load-id"]}
+ ],
+ "cards":[
+ ["empty",["R","chassis","berth","E"],["E","empty",["reference"]],3],
+ ["loaded",["R","chassis","berth","E"],["E","overhang",["reference","load-id"]],3],
+ ["unknown",["R","chassis","berth","E"],["E",null,["reference"]],100],
+ ["stale",["R","chassis","berth","E"],["old","empty",["reference"]],3],
+ ["no row",["R","chassis","berth","E"],["E","other",["reference"]],3],
+ ["version",["Q","chassis","berth","E"],["E","empty",["reference"]],3],
+ ["no witness",["R","chassis","berth","E"],["E","overhang",["reference"]],3],
+ ["zero only",["R","chassis","berth","E"],["E","overhang",["reference","load-id"]],1],
+ ["no grade",["R","chassis","berth","E"],["E","overhang",["reference","load-id"]],"1/2"],
+ ["boundary",["R","chassis","berth","E"],["E","overhang",["reference","load-id"]],4]
+ ]
+}

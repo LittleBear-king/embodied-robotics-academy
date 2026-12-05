@@ -1,0 +1,147 @@
+{
+  "rows": {
+    "ambiguous": {
+      "a": null,
+      "friction": null,
+      "friction_power": null,
+      "max_static": null,
+      "reason": "velocity_branch_unresolved"
+    },
+    "bare": {
+      "a": "0",
+      "friction": "0",
+      "friction_power": [
+        "0",
+        "0"
+      ],
+      "max_static": "6",
+      "reason": "stick_admissible"
+    },
+    "crosses_zero": {
+      "a": null,
+      "friction": null,
+      "friction_power": null,
+      "max_static": null,
+      "reason": "velocity_branch_unresolved"
+    },
+    "edge": {
+      "a": "0",
+      "friction": "-6",
+      "friction_power": [
+        "0",
+        "0"
+      ],
+      "max_static": "6",
+      "reason": "stick_admissible"
+    },
+    "launch": {
+      "a": "3/2",
+      "friction": "-4",
+      "friction_power": [
+        "0",
+        "0"
+      ],
+      "max_static": "6",
+      "reason": "launch_one_sided_branch"
+    },
+    "low_normal": {
+      "a": "3/2",
+      "friction": "-2",
+      "friction_power": [
+        "0",
+        "0"
+      ],
+      "max_static": "3",
+      "reason": "launch_one_sided_branch"
+    },
+    "mid": {
+      "a": "0",
+      "friction": "-5",
+      "friction_power": [
+        "0",
+        "0"
+      ],
+      "max_static": "6",
+      "reason": "stick_admissible"
+    },
+    "mirror_launch": {
+      "a": "-3/2",
+      "friction": "4",
+      "friction_power": [
+        "0",
+        "0"
+      ],
+      "max_static": "6",
+      "reason": "launch_one_sided_branch"
+    },
+    "missing_normal": {
+      "a": null,
+      "friction": null,
+      "friction_power": null,
+      "max_static": null,
+      "reason": "contact_unqualified"
+    },
+    "no_v": {
+      "a": null,
+      "friction": null,
+      "friction_power": null,
+      "max_static": null,
+      "reason": "velocity_unknown"
+    },
+    "not_contact": {
+      "a": null,
+      "friction": null,
+      "friction_power": null,
+      "max_static": null,
+      "reason": "contact_unqualified"
+    },
+    "slip_negative": {
+      "a": "2",
+      "friction": "4",
+      "friction_power": [
+        "-8",
+        "-4"
+      ],
+      "max_static": "6",
+      "reason": "slip"
+    },
+    "slip_positive": {
+      "a": "1/2",
+      "friction": "-4",
+      "friction_power": [
+        "-8",
+        "-4"
+      ],
+      "max_static": "6",
+      "reason": "slip"
+    },
+    "wrong_pair": {
+      "a": null,
+      "friction": null,
+      "friction_power": null,
+      "max_static": null,
+      "reason": "unpaired"
+    },
+    "zero_friction_power": {
+      "a": "0",
+      "friction": "5",
+      "friction_power": [
+        "0",
+        "0"
+      ],
+      "max_static": "6",
+      "reason": "stick_admissible"
+    }
+  },
+  "stop": {
+    "distance": "1",
+    "friction_work": "-4",
+    "stop": "1",
+    "velocity": "0"
+  },
+  "vector": {
+    "diagonal": false,
+    "edge": true,
+    "inside": true
+  }
+}

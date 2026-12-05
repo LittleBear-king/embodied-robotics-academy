@@ -1,0 +1,98 @@
+{
+  "cases": {
+    "detour": {
+      "reason": "admitted_path",
+      "result": [
+        "0",
+        "2",
+        "1"
+      ]
+    },
+    "direct": {
+      "reason": "admitted_path",
+      "result": [
+        "0",
+        "0"
+      ]
+    },
+    "distinct_epoch": {
+      "reason": "missing_path_certificate",
+      "result": null
+    },
+    "unknown_intermediate": {
+      "reason": "missing_path_certificate",
+      "result": null
+    }
+  },
+  "dead": [
+    "0",
+    "2",
+    "1",
+    "0",
+    "0",
+    "-2",
+    "-1",
+    "0",
+    "0",
+    "2"
+  ],
+  "narrow_roundtrip": [
+    "2",
+    "2",
+    "2"
+  ],
+  "play": [
+    "0",
+    "2",
+    "2",
+    "2",
+    "1",
+    "-2",
+    "-2",
+    "-2",
+    "-1",
+    "2"
+  ],
+  "unknown_state_box": [
+    [
+      "-1",
+      "1"
+    ],
+    [
+      "-1/2",
+      "1"
+    ],
+    [
+      "2",
+      "2"
+    ],
+    [
+      "2",
+      "2"
+    ]
+  ],
+  "x": [
+    "0",
+    "3",
+    "2",
+    "1",
+    "0",
+    "-3",
+    "-2",
+    "-1",
+    "0",
+    "3"
+  ],
+  "zero_width": [
+    "0",
+    "3",
+    "2",
+    "1",
+    "0",
+    "-3",
+    "-2",
+    "-1",
+    "0",
+    "3"
+  ]
+}

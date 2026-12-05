@@ -1,0 +1,9 @@
+[
+ [["build","A","P","owner","pass"],["check","A","P","owner","pass"],["test","A","P","owner","pass"]],
+ [["build","A","P","owner","pass"],["check","A","P","owner","pass"],["test","B","P","owner","pass"]],
+ [["build","A","P","owner","pass"],["check","A","Q","owner","pass"],["test","A","P","guest","pass"]],
+ [["build","A","P","owner","pass"],["check","A","P","owner","fail"],["test","A","P","owner","pass"]],
+ [["build","A","P","owner","fail"],["build","A","P","owner","pass"],["test","A","P","owner","fail"]],
+ [["build","A","P","owner","pass"],["check","A","P","owner","pass"],["test","A","P","owner","skipped"]],
+ []
+]

@@ -1,0 +1,16 @@
+{
+ "templates":[
+  {"key":["base","rev1","back"],"need":[[0,"rear-a"],[1,"rear-b"]]},
+  {"key":["base","rev1","arc"],"need":[[0,"rear-a"],[1,"rear-b"],[1,"corner"]]}
+ ],
+ "cards":[
+  {"id":"S1","key":["base","rev1","back"],"epoch":"E","evidence":["base","rev1","E"],"field":[[0,"front"]],"observed":[[0,"rear-a","clear"]]},
+  {"id":"S2","key":["base","rev1","back"],"epoch":"E","evidence":["base","rev1","E"],"field":[[0,"rear-a"],[1,"rear-b"]],"observed":[[0,"rear-a","clear"]]},
+  {"id":"S3","key":["base","rev1","back"],"epoch":"E","evidence":["base","rev1","E"],"field":[[0,"rear-a"],[1,"rear-b"]],"observed":[[0,"rear-a","clear"],[1,"rear-b","clear"]]},
+  {"id":"S4","key":["base","rev1","back"],"epoch":"E","evidence":["base","rev1","E"],"field":[[0,"rear-a"],[1,"rear-b"]],"observed":[[0,"rear-a","hit"],[1,"rear-b","clear"]]},
+  {"id":"S5","key":["base","rev1","back"],"epoch":"E","evidence":["base","rev1","Z"],"field":[],"observed":[]},
+  {"id":"S6","key":["base","rev1","unnamed"],"epoch":"E","evidence":["base","rev1","E"],"field":[],"observed":[]},
+  {"id":"S7","key":["base","rev1","arc"],"epoch":"E","evidence":["base","rev1","E"],"field":[[0,"rear-a"],[1,"rear-b"]],"observed":[[0,"rear-a","clear"],[1,"rear-b","clear"]]},
+  {"id":"S8","key":["base","rev1","back"],"epoch":"E","evidence":["base","rev1","E"],"field":[[0,"rear-a"],[1,"rear-b"],[0,"rear-b"],[1,"rear-a"]],"observed":[[0,"rear-b","clear"],[1,"rear-a","clear"]]}
+ ]
+}

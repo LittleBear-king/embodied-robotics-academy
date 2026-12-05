@@ -1,0 +1,289 @@
+{
+  "cards": {
+    "mixed": {
+      "components": [
+        "3/4",
+        "1/2"
+      ],
+      "dual_weak": [
+        "0",
+        "1/8"
+      ],
+      "nearest_input": [
+        "3/4",
+        "1"
+      ],
+      "nearest_output": [
+        "7/20",
+        "27/40"
+      ],
+      "rank": 2,
+      "residual": [
+        "-3/10",
+        "9/40"
+      ],
+      "square": "9/64",
+      "status": "budget",
+      "target": [
+        "1/20",
+        "9/10"
+      ],
+      "unique_unbounded": [
+        "3/4",
+        "4"
+      ],
+      "weak_lost": null
+    },
+    "strong_0": {
+      "components": [
+        "1",
+        "0"
+      ],
+      "dual_weak": [
+        "0",
+        "0"
+      ],
+      "nearest_input": [
+        "1",
+        "0"
+      ],
+      "nearest_output": [
+        "3/5",
+        "4/5"
+      ],
+      "rank": 1,
+      "residual": [
+        "0",
+        "0"
+      ],
+      "square": "0",
+      "status": "exact",
+      "target": [
+        "3/5",
+        "4/5"
+      ],
+      "unique_unbounded": null,
+      "weak_lost": [
+        "-4/5",
+        "3/5"
+      ]
+    },
+    "weak_0": {
+      "components": [
+        "0",
+        "1/2"
+      ],
+      "dual_weak": [
+        "0",
+        "0"
+      ],
+      "nearest_input": [
+        "0",
+        "0"
+      ],
+      "nearest_output": [
+        "0",
+        "0"
+      ],
+      "rank": 1,
+      "residual": [
+        "-2/5",
+        "3/10"
+      ],
+      "square": "1/4",
+      "status": "structural",
+      "target": [
+        "-2/5",
+        "3/10"
+      ],
+      "unique_unbounded": null,
+      "weak_lost": [
+        "-4/5",
+        "3/5"
+      ]
+    },
+    "weak_1": {
+      "components": [
+        "0",
+        "1/2"
+      ],
+      "dual_weak": [
+        "0",
+        "1"
+      ],
+      "nearest_input": [
+        "0",
+        "1/2"
+      ],
+      "nearest_output": [
+        "-2/5",
+        "3/10"
+      ],
+      "rank": 2,
+      "residual": [
+        "0",
+        "0"
+      ],
+      "square": "0",
+      "status": "exact",
+      "target": [
+        "-2/5",
+        "3/10"
+      ],
+      "unique_unbounded": [
+        "0",
+        "1/2"
+      ],
+      "weak_lost": null
+    },
+    "weak_1/2": {
+      "components": [
+        "0",
+        "1/2"
+      ],
+      "dual_weak": [
+        "0",
+        "1/2"
+      ],
+      "nearest_input": [
+        "0",
+        "1"
+      ],
+      "nearest_output": [
+        "-2/5",
+        "3/10"
+      ],
+      "rank": 2,
+      "residual": [
+        "0",
+        "0"
+      ],
+      "square": "0",
+      "status": "exact",
+      "target": [
+        "-2/5",
+        "3/10"
+      ],
+      "unique_unbounded": [
+        "0",
+        "1"
+      ],
+      "weak_lost": null
+    },
+    "weak_1/8": {
+      "components": [
+        "0",
+        "1/2"
+      ],
+      "dual_weak": [
+        "0",
+        "1/8"
+      ],
+      "nearest_input": [
+        "0",
+        "1"
+      ],
+      "nearest_output": [
+        "-1/10",
+        "3/40"
+      ],
+      "rank": 2,
+      "residual": [
+        "-3/10",
+        "9/40"
+      ],
+      "square": "9/64",
+      "status": "budget",
+      "target": [
+        "-2/5",
+        "3/10"
+      ],
+      "unique_unbounded": [
+        "0",
+        "4"
+      ],
+      "weak_lost": null
+    },
+    "world_x_0": {
+      "components": [
+        "3/5",
+        "-4/5"
+      ],
+      "dual_weak": [
+        "0",
+        "0"
+      ],
+      "nearest_input": [
+        "3/5",
+        "0"
+      ],
+      "nearest_output": [
+        "9/25",
+        "12/25"
+      ],
+      "rank": 1,
+      "residual": [
+        "16/25",
+        "-12/25"
+      ],
+      "square": "16/25",
+      "status": "structural",
+      "target": [
+        "1",
+        "0"
+      ],
+      "unique_unbounded": null,
+      "weak_lost": [
+        "-4/5",
+        "3/5"
+      ]
+    }
+  },
+  "determinant_pair": {
+    "det": [
+      "1/100",
+      "1/100"
+    ],
+    "weak_gain": [
+      "1/100",
+      "1/10"
+    ]
+  },
+  "grid": [
+    [
+      352,
+      176,
+      472
+    ],
+    "6208b013c1432fefe4b33f779fe707fa7f0f256db34c58f4214f17f3bf60c634"
+  ],
+  "input_budgets": {
+    "ball": false,
+    "box": true,
+    "l1": false,
+    "l1_required": [
+      "3/4",
+      "1/2"
+    ],
+    "norm2": "25/16",
+    "required": [
+      "3/4",
+      "1"
+    ]
+  },
+  "schema": "Z065.paper.v1",
+  "scope": "synthetic-local-only",
+  "second_order": {
+    "full_vs_half_dx_ratio": "4",
+    "q_half_dx": "-1/4",
+    "q_half_point": [
+      "7/4",
+      "1/2"
+    ],
+    "q_quarter_dx": "-1/16",
+    "tangent": [
+      "0",
+      "1"
+    ]
+  }
+}

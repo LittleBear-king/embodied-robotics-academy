@@ -1,0 +1,15 @@
+{
+ "view":{"session":"B","seq":4,"value":"P","clock":"C","now":[12,12],"max_age":3},
+ "samples":[
+   {"session":"B","seq":5,"value":"P","clock":"C","sample":[9,9],"received":12},
+   {"session":"B","seq":6,"value":"P","clock":"C","sample":[4,5],"received":12},
+   {"session":"A","seq":20,"value":"P","clock":"C","sample":[12,12],"received":12},
+   {"session":"B","seq":4,"value":"P","clock":"C","sample":[12,12],"received":12},
+   {"session":"B","seq":4,"value":"Q","clock":"C","sample":[12,12],"received":12},
+   {"session":"B","seq":3,"value":"Q","clock":"C","sample":[12,12],"received":12},
+   {"session":"B","seq":7,"value":"Q","clock":"C","sample":[8,9],"received":12},
+   {"session":"B","seq":8,"value":"Q","clock":"D","sample":[9,9],"received":12},
+   {"session":"B","seq":9,"value":"Q","clock":"C","sample":null,"received":12},
+   {"session":"B","seq":10,"value":"Q","clock":"C","sample":[13,14],"received":12}
+ ]
+}

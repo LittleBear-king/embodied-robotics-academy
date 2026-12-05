@@ -1,0 +1,15 @@
+{
+ "anchor": {"era":"paper-a","clock":"paper-clock","tick":[20,22]},
+ "window": [-6,4],
+ "entries":[
+ {"id":"old-1","era":"paper-a","clock":"paper-clock","tick":[16,17],"kind":"protect","note":"PRIVATE-SYNTHETIC"},
+ {"id":"old-2","era":"paper-a","clock":"paper-clock","tick":[13,16],"kind":"command"},
+ {"id":"old-3","era":"paper-a","clock":"paper-clock","tick":[22,24],"kind":"recovery"},
+ {"id":"old-4","era":"paper-a","clock":"paper-clock","tick":[24,27],"kind":"state"},
+ {"id":"old-5","era":"paper-a","clock":"paper-clock","tick":[9,12],"kind":"state"},
+ {"id":"old-6","era":"paper-b","clock":"paper-clock","tick":[16,17],"kind":"protect"},
+ {"id":"old-7","era":"paper-a","clock":"paper-other","tick":[16,17],"kind":"protect"},
+ {"id":"old-8","era":"paper-a","clock":"paper-clock","tick":[18,19],"kind":"administrative"},
+ {"id":"old-9","era":"paper-a","clock":"paper-clock","tick":null,"kind":"protect"}
+ ]
+}

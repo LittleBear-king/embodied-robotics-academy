@@ -1,0 +1,10 @@
+{
+ "balanced_hypothesis":[[[2,1,1,3,"sustained"],[4,2,0,-2,"transient"],[1,0,0,5,"unknown"]],[3,4,1]],
+ "same_absorption_unknown_fate":[[[2,1,1,3,"sustained"],[4,2,0,-2,"transient"],[1,0,0,5,"unknown"]],null],
+ "same_absorption_other_fate":[[[2,1,1,3,"sustained"],[4,2,0,-2,"transient"],[1,0,0,5,"unknown"]],[0,8,0]],
+ "destination_gap":[[[4,2,0,-2,"transient"]],[1,2,3]],
+ "destination_excess":[[[4,2,0,-2,"transient"]],[3,4,2]],
+ "zero_net_crossing":[[[4,2,-2,-2,"transient"]],[1,3,0]],
+ "unknown_start":[[[4,null,-2,-2,"unknown"]],null],
+ "mismatched_axis":[[[4,2,-2,-2,"transient"]],[1,3,0],false]
+}

@@ -1,0 +1,15 @@
+{
+ "five_two":[5,2],
+ "ten_two":[10,2],
+ "ten_four":[10,4],
+ "almost_center":[5,"49/10"],
+ "center":[5,5],
+ "taller":[5,6],
+ "flat":[5,0],
+ "round_edge":[5,2,false],
+ "uncertain_planar":[5,2,true,null],
+ "not_rigid":[5,2,true,true,false],
+ "not_quasistatic":[5,2,true,true,true,false],
+ "unknown_height":[5,null],
+ "invalid_radius":[0,2]
+}

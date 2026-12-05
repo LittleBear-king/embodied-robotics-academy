@@ -1,0 +1,6 @@
+{
+ "base":{"track_m":"2","samples":[["travel",2,2,4,"1/2","m"],["travel",2,2,5,1,"m"],["yaw",2,2,1,"1/4","rad"],["yaw",2,2,2,"1/2","rad"]]},
+ "same_units_converted":{"track_m":"2","samples":[["travel",2,2,4000,500,"mm"],["travel",2,2,5000,1000,"mm"],["yaw",2,2,1000,250,"mrad"],["yaw",2,2,2000,500,"mrad"]]},
+ "same_direction_only":{"track_m":"2","samples":[["travel",2,2,4,"1/2","m"],["travel",4,4,8,1,"m"]]},
+ "algebra_outside_domain":{"track_m":"2","samples":[["travel",2,2,1,"1/2","m"],["yaw",2,2,3,"1/4","rad"]]}
+}

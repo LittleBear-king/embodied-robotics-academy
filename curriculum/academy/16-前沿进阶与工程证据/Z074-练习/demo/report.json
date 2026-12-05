@@ -1,0 +1,50 @@
+{
+  "cross_roots": [
+    [],
+    [
+      "P"
+    ]
+  ],
+  "grid_count": 1125,
+  "grid_digest": "06859b598a0ea1acb06c9ccaf0322cda4926246041e55baec1819a5fc372c57e",
+  "held": [
+    "-2",
+    "-1",
+    "0"
+  ],
+  "known": [
+    "1",
+    "1"
+  ],
+  "leaked_mid": [
+    "0"
+  ],
+  "leaked_model": [
+    "5/4",
+    "-1"
+  ],
+  "re_centered": [
+    "-1",
+    "0",
+    "1"
+  ],
+  "row_split": [
+    "0",
+    "0"
+  ],
+  "schema": "Z074-paper-v1",
+  "score": [
+    "-1",
+    "1",
+    "2"
+  ],
+  "uncertainty": [
+    "fail",
+    "unknown",
+    "pass"
+  ],
+  "unknown": [
+    "true_reference_error",
+    "other_methods"
+  ]
+}

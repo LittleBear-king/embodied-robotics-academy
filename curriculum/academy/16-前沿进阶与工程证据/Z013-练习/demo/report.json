@@ -1,0 +1,168 @@
+{
+  "arrivals": [
+    {
+      "arrival": [
+        "111",
+        "113"
+      ],
+      "delay": [
+        "4",
+        "9"
+      ],
+      "event": [
+        "102",
+        "109"
+      ],
+      "id": "bounded_event",
+      "state": "bounded"
+    },
+    {
+      "arrival": [
+        "111",
+        "113"
+      ],
+      "delay": null,
+      "event": null,
+      "id": "receipt_only",
+      "state": "delay_unverified"
+    },
+    {
+      "arrival": [
+        "111",
+        "113"
+      ],
+      "delay": [
+        "4",
+        "9"
+      ],
+      "event": null,
+      "id": "identity_missing",
+      "state": "identity_unverified"
+    }
+  ],
+  "delta": {
+    "marginal_only": [
+      "97",
+      "103"
+    ],
+    "same_mapping_shared_offset": [
+      "99",
+      "101"
+    ]
+  },
+  "four_stamp": {
+    "offset_bound": [
+      "-8",
+      "17"
+    ],
+    "rtt": "25",
+    "stamps": [
+      "100",
+      "117",
+      "121",
+      "129"
+    ],
+    "symmetry_point": "9/2",
+    "witnesses": [
+      {
+        "forward": "11",
+        "offset": "6",
+        "reverse": "14"
+      },
+      {
+        "forward": "17",
+        "offset": "0",
+        "reverse": "8"
+      }
+    ]
+  },
+  "mappings": [
+    {
+      "epoch": "boot-alpha",
+      "id": "at_anchor",
+      "reference": [
+        "500",
+        "502"
+      ],
+      "source": "1000",
+      "state": "bounded"
+    },
+    {
+      "epoch": "boot-alpha",
+      "id": "earlier_tick",
+      "reference": [
+        "399",
+        "403"
+      ],
+      "source": "900",
+      "state": "bounded"
+    },
+    {
+      "epoch": "boot-alpha",
+      "id": "later_tick",
+      "reference": [
+        "599",
+        "603"
+      ],
+      "source": "1100",
+      "state": "bounded"
+    },
+    {
+      "epoch": "boot-beta",
+      "id": "same_number_new_epoch",
+      "reference": null,
+      "source": "1100",
+      "state": "epoch_mismatch"
+    },
+    {
+      "epoch": "boot-alpha",
+      "id": "unverified_identity",
+      "reference": null,
+      "source": "1100",
+      "state": "mapping_identity_unverified"
+    },
+    {
+      "epoch": "boot-alpha",
+      "id": "out_of_validity",
+      "reference": null,
+      "source": "1300",
+      "state": "outside_mapping_validity"
+    }
+  ],
+  "orders": [
+    {
+      "delta": [
+        "1",
+        "12"
+      ],
+      "id": "definite",
+      "state": "before"
+    },
+    {
+      "delta": [
+        "-2",
+        "10"
+      ],
+      "id": "overlap",
+      "state": "order_unresolved"
+    },
+    {
+      "delta": [
+        "0",
+        "8"
+      ],
+      "id": "touch",
+      "state": "order_unresolved"
+    },
+    {
+      "delta": [
+        "-12",
+        "-1"
+      ],
+      "id": "reverse",
+      "state": "after"
+    }
+  ],
+  "schema": "Z013-paper-timestamp-v1",
+  "unit": "synthetic_ms"
+}

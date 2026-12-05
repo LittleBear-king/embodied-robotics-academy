@@ -1,0 +1,209 @@
+{
+  "cases": [
+    {
+      "axis_lines": [
+        [
+          1,
+          -2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "gap_squared": "100",
+      "id": "slanted",
+      "in_plane_moments": [
+        "10",
+        "20"
+      ],
+      "matrix_2d": [
+        [
+          "18",
+          "4"
+        ],
+        [
+          "4",
+          "12"
+        ]
+      ],
+      "normal_moment": "30",
+      "rank_3d": 3,
+      "status": "in_plane_lines",
+      "total_g": "6"
+    },
+    {
+      "axis_lines": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "gap_squared": "100",
+      "id": "reflected_y_coordinates",
+      "in_plane_moments": [
+        "10",
+        "20"
+      ],
+      "matrix_2d": [
+        [
+          "18",
+          "-4"
+        ],
+        [
+          "-4",
+          "12"
+        ]
+      ],
+      "normal_moment": "30",
+      "rank_3d": 3,
+      "status": "in_plane_lines",
+      "total_g": "6"
+    },
+    {
+      "axis_lines": null,
+      "gap_squared": "0",
+      "id": "equal_spread",
+      "in_plane_moments": [
+        "10",
+        "10"
+      ],
+      "matrix_2d": [
+        [
+          "10",
+          "0"
+        ],
+        [
+          "0",
+          "10"
+        ]
+      ],
+      "normal_moment": "20",
+      "rank_3d": 3,
+      "status": "repeated_in_plane",
+      "total_g": "4"
+    },
+    {
+      "axis_lines": [
+        [
+          1,
+          -2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "gap_squared": "1/100",
+      "id": "near_equal",
+      "in_plane_moments": [
+        "10",
+        "101/10"
+      ],
+      "matrix_2d": [
+        [
+          "252/25",
+          "1/25"
+        ],
+        [
+          "1/25",
+          "501/50"
+        ]
+      ],
+      "normal_moment": "201/10",
+      "rank_3d": 3,
+      "status": "in_plane_lines",
+      "total_g": "201/50"
+    },
+    {
+      "axis_lines": null,
+      "gap_squared": null,
+      "id": "offset_unverified",
+      "in_plane_moments": null,
+      "matrix_2d": null,
+      "normal_moment": null,
+      "rank_3d": null,
+      "status": "origin_not_com",
+      "total_g": "6"
+    },
+    {
+      "axis_lines": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "gap_squared": "64",
+      "id": "line_limit",
+      "in_plane_moments": [
+        "0",
+        "8"
+      ],
+      "matrix_2d": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "8"
+        ]
+      ],
+      "normal_moment": "8",
+      "rank_3d": 2,
+      "status": "in_plane_lines",
+      "total_g": "2"
+    },
+    {
+      "axis_lines": null,
+      "gap_squared": "20",
+      "id": "irrational_gap",
+      "in_plane_moments": null,
+      "matrix_2d": [
+        [
+          "2",
+          "-2"
+        ],
+        [
+          "-2",
+          "4"
+        ]
+      ],
+      "normal_moment": "6",
+      "rank_3d": 3,
+      "status": "irrational_gap_exact_matrix",
+      "total_g": "4"
+    },
+    {
+      "axis_lines": null,
+      "gap_squared": null,
+      "id": "unknown_origin",
+      "in_plane_moments": null,
+      "matrix_2d": null,
+      "normal_moment": null,
+      "rank_3d": null,
+      "status": "frame_unverified",
+      "total_g": null
+    },
+    {
+      "axis_lines": null,
+      "gap_squared": null,
+      "id": "negative_mass",
+      "in_plane_moments": null,
+      "matrix_2d": null,
+      "normal_moment": null,
+      "rank_3d": null,
+      "status": "invalid_mass",
+      "total_g": null
+    }
+  ],
+  "inertia_unit": "g*mm^2"
+}

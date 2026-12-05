@@ -1,0 +1,119 @@
+{
+  "extra_witness": {
+    "square_loads_a": [
+      "3",
+      "3",
+      "3",
+      "3"
+    ],
+    "square_loads_b": [
+      "6",
+      "0",
+      "6",
+      "0"
+    ],
+    "tangential_demand": "7",
+    "triangle_total_bound": "6"
+  },
+  "rows": {
+    "a_inactive": {
+      "capacity": null,
+      "geometry": "outside",
+      "loads": null,
+      "reason": "eligible"
+    },
+    "capped": {
+      "capacity": "exceeded",
+      "geometry": "interior",
+      "loads": [
+        "5",
+        "3",
+        "4"
+      ],
+      "reason": "eligible"
+    },
+    "dynamic": {
+      "capacity": null,
+      "geometry": null,
+      "loads": null,
+      "reason": "static_contract_unqualified"
+    },
+    "edge": {
+      "capacity": "unlimited_paper_model",
+      "geometry": "boundary",
+      "loads": [
+        "0",
+        "6",
+        "6"
+      ],
+      "reason": "eligible"
+    },
+    "external": {
+      "capacity": null,
+      "geometry": null,
+      "loads": null,
+      "reason": "gravity_only_unqualified"
+    },
+    "inside": {
+      "capacity": "unlimited_paper_model",
+      "geometry": "interior",
+      "loads": [
+        "5",
+        "3",
+        "4"
+      ],
+      "reason": "eligible"
+    },
+    "off_one": {
+      "capacity": null,
+      "geometry": "outside",
+      "loads": null,
+      "reason": "eligible"
+    },
+    "one": {
+      "capacity": "unlimited_paper_model",
+      "geometry": "lower_dimension",
+      "loads": [
+        "12"
+      ],
+      "reason": "eligible"
+    },
+    "outside": {
+      "capacity": null,
+      "geometry": "outside",
+      "loads": null,
+      "reason": "eligible"
+    },
+    "segment": {
+      "capacity": "unlimited_paper_model",
+      "geometry": "lower_dimension",
+      "loads": [
+        "6",
+        "6"
+      ],
+      "reason": "eligible"
+    },
+    "tilted": {
+      "capacity": null,
+      "geometry": null,
+      "loads": null,
+      "reason": "common_plane_unqualified"
+    },
+    "vertex": {
+      "capacity": "unlimited_paper_model",
+      "geometry": "boundary",
+      "loads": [
+        "12",
+        "0",
+        "0"
+      ],
+      "reason": "eligible"
+    },
+    "wrong_time": {
+      "capacity": null,
+      "geometry": null,
+      "loads": null,
+      "reason": "contact_time_unqualified"
+    }
+  }
+}

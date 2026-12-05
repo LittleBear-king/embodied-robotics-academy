@@ -1,0 +1,148 @@
+{
+  "interval": {
+    "g_max": "5",
+    "g_min": "4",
+    "integer_candidates": [
+      4,
+      5
+    ]
+  },
+  "rows": {
+    "G3": {
+      "limits": [
+        "motor_torque"
+      ],
+      "loss": "8",
+      "motor_speed": "6",
+      "motor_torque": "16/3",
+      "p_input": "32",
+      "p_output": "24",
+      "status": "limited"
+    },
+    "G4": {
+      "limits": [],
+      "loss": "8",
+      "motor_speed": "8",
+      "motor_torque": "4",
+      "p_input": "32",
+      "p_output": "24",
+      "status": "within"
+    },
+    "G5": {
+      "limits": [],
+      "loss": "8",
+      "motor_speed": "10",
+      "motor_torque": "16/5",
+      "p_input": "32",
+      "p_output": "24",
+      "status": "within"
+    },
+    "G6": {
+      "limits": [
+        "gear_speed"
+      ],
+      "loss": "8",
+      "motor_speed": "12",
+      "motor_torque": "8/3",
+      "p_input": "32",
+      "p_output": "24",
+      "status": "limited"
+    },
+    "impossible_power": {
+      "limits": [
+        "motor_power",
+        "gear_load_power"
+      ],
+      "loss": "10",
+      "motor_speed": "10",
+      "motor_torque": "4",
+      "p_input": "40",
+      "p_output": "30",
+      "status": "limited"
+    },
+    "mirrored": {
+      "limits": [],
+      "loss": "8",
+      "motor_speed": "-8",
+      "motor_torque": "-4",
+      "p_input": "32",
+      "p_output": "24",
+      "status": "within"
+    },
+    "negative_motion": {
+      "limits": [],
+      "loss": "8",
+      "motor_speed": "-8",
+      "motor_torque": "-4",
+      "p_input": "32",
+      "p_output": "24",
+      "status": "within"
+    },
+    "recoverable_paper": {
+      "limits": [],
+      "loss": "12",
+      "motor_speed": "8",
+      "motor_torque": "-3/2",
+      "p_input": "24",
+      "p_output": "12",
+      "status": "within"
+    },
+    "reverse_power": {
+      "limits": [
+        "motor_power",
+        "gear_load_power"
+      ],
+      "loss": "15",
+      "motor_speed": "8",
+      "motor_torque": "-15/8",
+      "p_input": "30",
+      "p_output": "15",
+      "status": "limited"
+    },
+    "stopped": {
+      "limits": [],
+      "loss": null,
+      "motor_speed": null,
+      "motor_torque": null,
+      "p_input": null,
+      "p_output": null,
+      "status": "zero_power_efficiency_undefined"
+    },
+    "unknown_storage": {
+      "limits": [],
+      "loss": null,
+      "motor_speed": null,
+      "motor_torque": null,
+      "p_input": null,
+      "p_output": null,
+      "status": "unknown_storage"
+    },
+    "unpaired": {
+      "limits": [],
+      "loss": null,
+      "motor_speed": null,
+      "motor_torque": null,
+      "p_input": null,
+      "p_output": null,
+      "status": "unpaired_ports"
+    },
+    "wrong_eta": {
+      "limits": [],
+      "loss": null,
+      "motor_speed": null,
+      "motor_torque": null,
+      "p_input": null,
+      "p_output": null,
+      "status": "invalid_contract"
+    },
+    "wrong_flow": {
+      "limits": [],
+      "loss": null,
+      "motor_speed": null,
+      "motor_torque": null,
+      "p_input": null,
+      "p_output": null,
+      "status": "unqualified_flow"
+    }
+  }
+}

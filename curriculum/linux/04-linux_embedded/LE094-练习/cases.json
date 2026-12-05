@@ -1,0 +1,10 @@
+[
+ [],
+ [{"seq":0,"event":"open"},{"seq":1,"event":"sample"},{"seq":1,"event":"sample"},{"seq":2,"event":"close"},{"seq":2,"event":"close"}],
+ [{"seq":0,"event":"open"},{"seq":1,"event":"sample"}],
+ [{"seq":0,"event":"open"},{"seq":2,"event":"close"},{"seq":1,"event":"sample"}],
+ [{"seq":0,"event":"open"},{"seq":0,"event":"sample"}],
+ [{"seq":0,"event":"open"},{"seq":1,"event":"close"},{"seq":2,"event":"sample"}],
+ [{"seq":0,"event":"open"},{"seq":1,"event":"sample"},{"seq":0,"event":"open"}],
+ [{"seq":0,"event":"close"}]
+]

@@ -1,0 +1,14 @@
+{
+ "budget":2048,"reserve":512,
+ "alloc":{"K":160,"C":300,"VH":640,"VP":310,"VL":340,"VLP":180,"RH":310,"RHP":120,"RL":80},
+ "base":{"steady":["K","C"],"peak":["K","C"]},
+ "groups":[
+  {"name":"vision","options":[
+   {"id":"high","rank":2,"refs":{"steady":["C","VH"],"peak":["C","VH","VP"]}},
+   {"id":"low","rank":1,"refs":{"steady":["C","VL"],"peak":["C","VL","VLP"]}}]},
+  {"name":"record","options":[
+   {"id":"high","rank":2,"refs":{"steady":["C","RH"],"peak":["C","RH","RHP"]}},
+   {"id":"low","rank":1,"refs":{"steady":["RL"],"peak":["RL"]}},
+   {"id":"off","rank":0,"refs":{"steady":[],"peak":[]}}]}
+ ]
+}

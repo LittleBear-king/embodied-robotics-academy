@@ -1,0 +1,10 @@
+[
+ {"package":"K","fallback":"qualified","events":["pack","stage","try","health","commit"]},
+ {"package":"J","fallback":"qualified","events":["pack","stage","try","health","commit"]},
+ {"package":"K","fallback":"qualified","events":["pack","stage","try","fail","commit"]},
+ {"package":"K","fallback":"unsafe","events":["pack","stage","try","fail"]},
+ {"package":"K","fallback":"unknown","events":["pack","stage","try","health","fail"]},
+ {"package":"K","fallback":"qualified","events":["pack","stage","try","health"]},
+ {"package":"K","fallback":"qualified","events":["pack","try","commit"]},
+ {"package":"K","fallback":"qualified","events":[]}
+]

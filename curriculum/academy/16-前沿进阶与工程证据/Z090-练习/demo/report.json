@@ -1,0 +1,6567 @@
+{
+  "anchors": {
+    "altered": [
+      "await_authority",
+      "await_action",
+      "outside_scope"
+    ],
+    "base": {
+      "action": "closed",
+      "decision": "approve_offline",
+      "nonblocking": "open",
+      "technical": "pass"
+    },
+    "edge": [
+      "pass",
+      "pass",
+      "unknown",
+      "fail"
+    ]
+  },
+  "counts": {
+    "approve_offline": 2,
+    "await_action": 12,
+    "await_authority": 2,
+    "missing_materials": 96,
+    "outside_scope": 192,
+    "technical_fail": 16,
+    "technical_unknown": 16,
+    "wrong_version": 48
+  },
+  "rows": [
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      false,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      false,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      false,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      false,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      false,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      false,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      false,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      false,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      false,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      false,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      false,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      false,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      false,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      false,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      false,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      false,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      true,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      true,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      true,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      true,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      true,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      true,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      true,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      true,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      true,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      true,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      true,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      true,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      true,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      true,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      true,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      false,
+      true,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      false,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      false,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      false,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      false,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      false,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      false,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      false,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      false,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      false,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      false,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      false,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      false,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      false,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      false,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      false,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      false,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      true,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      true,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      true,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      true,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      true,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      true,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      true,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      true,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      true,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "await_action",
+        "nonblocking": "open",
+        "technical": "pass"
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      true,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "await_action",
+        "nonblocking": "open",
+        "technical": "pass"
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      true,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "await_authority",
+        "nonblocking": "open",
+        "technical": "pass"
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      true,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "await_action",
+        "nonblocking": "open",
+        "technical": "pass"
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      true,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "await_action",
+        "nonblocking": "open",
+        "technical": "pass"
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      true,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "await_action",
+        "nonblocking": "open",
+        "technical": "pass"
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      true,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "approve_offline",
+        "nonblocking": "open",
+        "technical": "pass"
+      }
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      true,
+      true,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "await_action",
+        "nonblocking": "open",
+        "technical": "pass"
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      false,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      false,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      false,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      false,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      false,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      false,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      false,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      false,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      false,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      false,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      false,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      false,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      false,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      false,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      false,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      false,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      true,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      true,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      true,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      true,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      true,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      true,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      true,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      true,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      true,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      true,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      true,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      true,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      true,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      true,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      true,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      false,
+      true,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      false,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      false,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      false,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      false,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      false,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      false,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      false,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      false,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      false,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      false,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      false,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      false,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      false,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      false,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      false,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      false,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      true,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      true,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      true,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      true,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      true,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      true,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      true,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      true,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      true,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "await_action",
+        "nonblocking": "open",
+        "technical": "pass"
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      true,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "await_action",
+        "nonblocking": "open",
+        "technical": "pass"
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      true,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "await_authority",
+        "nonblocking": "open",
+        "technical": "pass"
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      true,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "await_action",
+        "nonblocking": "open",
+        "technical": "pass"
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      true,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "await_action",
+        "nonblocking": "open",
+        "technical": "pass"
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      true,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "await_action",
+        "nonblocking": "open",
+        "technical": "pass"
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      true,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "approve_offline",
+        "nonblocking": "open",
+        "technical": "pass"
+      }
+    ],
+    [
+      [
+        3,
+        4
+      ],
+      true,
+      true,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "await_action",
+        "nonblocking": "open",
+        "technical": "pass"
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      false,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      false,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      false,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      false,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      false,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      false,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      false,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      false,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      false,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      false,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      false,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      false,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      false,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      false,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      false,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      false,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      true,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      true,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      true,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      true,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      true,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      true,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      true,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      true,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      true,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      true,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      true,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      true,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      true,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      true,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      true,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      false,
+      true,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      false,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      false,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      false,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      false,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      false,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      false,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      false,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      false,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      false,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      false,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      false,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      false,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      false,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      false,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      false,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      false,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      true,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      true,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      true,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      true,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      true,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      true,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      true,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      true,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      true,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "technical_unknown",
+        "nonblocking": "open",
+        "technical": "unknown"
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      true,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "technical_unknown",
+        "nonblocking": "open",
+        "technical": "unknown"
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      true,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "technical_unknown",
+        "nonblocking": "open",
+        "technical": "unknown"
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      true,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "technical_unknown",
+        "nonblocking": "open",
+        "technical": "unknown"
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      true,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "technical_unknown",
+        "nonblocking": "open",
+        "technical": "unknown"
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      true,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "technical_unknown",
+        "nonblocking": "open",
+        "technical": "unknown"
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      true,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "technical_unknown",
+        "nonblocking": "open",
+        "technical": "unknown"
+      }
+    ],
+    [
+      [
+        3,
+        5
+      ],
+      true,
+      true,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "technical_unknown",
+        "nonblocking": "open",
+        "technical": "unknown"
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      false,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      false,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      false,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      false,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      false,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      false,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      false,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      false,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      false,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      false,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      false,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      false,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      false,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      false,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      false,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      false,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      true,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      true,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      true,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      true,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      true,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      true,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      true,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      true,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      true,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      true,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      true,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      true,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      true,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      true,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      true,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      false,
+      true,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      false,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      false,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      false,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      false,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      false,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      false,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      false,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      false,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      false,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      false,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      false,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      false,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      false,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      false,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      false,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      false,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      true,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      true,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      true,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      true,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      true,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      true,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      true,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      true,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      true,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "technical_fail",
+        "nonblocking": "open",
+        "technical": "fail"
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      true,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "technical_fail",
+        "nonblocking": "open",
+        "technical": "fail"
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      true,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "technical_fail",
+        "nonblocking": "open",
+        "technical": "fail"
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      true,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "technical_fail",
+        "nonblocking": "open",
+        "technical": "fail"
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      true,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "technical_fail",
+        "nonblocking": "open",
+        "technical": "fail"
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      true,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "technical_fail",
+        "nonblocking": "open",
+        "technical": "fail"
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      true,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "technical_fail",
+        "nonblocking": "open",
+        "technical": "fail"
+      }
+    ],
+    [
+      [
+        5,
+        6
+      ],
+      true,
+      true,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "technical_fail",
+        "nonblocking": "open",
+        "technical": "fail"
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      false,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      false,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      false,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      false,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      false,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      false,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      false,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      false,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      false,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      false,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      false,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      false,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      false,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      false,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      false,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      false,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      true,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      true,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      true,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      true,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      true,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      true,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      true,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      true,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      true,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      true,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      true,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      true,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      true,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      true,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      true,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      false,
+      true,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      false,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      false,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      false,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      false,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      false,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      false,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      false,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      false,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      false,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      false,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      false,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      false,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      false,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      false,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      false,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      false,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      true,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      true,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      true,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      true,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      true,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      true,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      true,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      true,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      true,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "technical_unknown",
+        "nonblocking": "open",
+        "technical": "unknown"
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      true,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "technical_unknown",
+        "nonblocking": "open",
+        "technical": "unknown"
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      true,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "technical_unknown",
+        "nonblocking": "open",
+        "technical": "unknown"
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      true,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "technical_unknown",
+        "nonblocking": "open",
+        "technical": "unknown"
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      true,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "technical_unknown",
+        "nonblocking": "open",
+        "technical": "unknown"
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      true,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "technical_unknown",
+        "nonblocking": "open",
+        "technical": "unknown"
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      true,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "technical_unknown",
+        "nonblocking": "open",
+        "technical": "unknown"
+      }
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      true,
+      true,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "technical_unknown",
+        "nonblocking": "open",
+        "technical": "unknown"
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      false,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      false,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      false,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      false,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      false,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      false,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      false,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      false,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      false,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      false,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      false,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      false,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      false,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      false,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      false,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      false,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      true,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      true,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      true,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      true,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      true,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      true,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      true,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      true,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      true,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      true,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      true,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      true,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      true,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      true,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      true,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      false,
+      true,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "outside_scope",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      false,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      false,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      false,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      false,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      false,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      false,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      false,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      false,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      false,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      false,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      false,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      false,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      false,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      false,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      false,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      false,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "missing_materials",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      true,
+      false,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      true,
+      false,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      true,
+      false,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      true,
+      false,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      true,
+      false,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      true,
+      false,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      true,
+      false,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      true,
+      false,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "wrong_version",
+        "nonblocking": "open",
+        "technical": null
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      true,
+      true,
+      false,
+      "open",
+      {
+        "action": "open",
+        "decision": "technical_fail",
+        "nonblocking": "open",
+        "technical": "fail"
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      true,
+      true,
+      false,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "technical_fail",
+        "nonblocking": "open",
+        "technical": "fail"
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      true,
+      true,
+      false,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "technical_fail",
+        "nonblocking": "open",
+        "technical": "fail"
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      true,
+      true,
+      false,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "technical_fail",
+        "nonblocking": "open",
+        "technical": "fail"
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      true,
+      true,
+      true,
+      "open",
+      {
+        "action": "open",
+        "decision": "technical_fail",
+        "nonblocking": "open",
+        "technical": "fail"
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      true,
+      true,
+      true,
+      "submitted",
+      {
+        "action": "needs_check",
+        "decision": "technical_fail",
+        "nonblocking": "open",
+        "technical": "fail"
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      true,
+      true,
+      true,
+      "confirmed",
+      {
+        "action": "closed",
+        "decision": "technical_fail",
+        "nonblocking": "open",
+        "technical": "fail"
+      }
+    ],
+    [
+      [
+        -2,
+        -1
+      ],
+      true,
+      true,
+      true,
+      true,
+      "old_epoch",
+      {
+        "action": "stale_evidence",
+        "decision": "technical_fail",
+        "nonblocking": "open",
+        "technical": "fail"
+      }
+    ]
+  ],
+  "technical": {
+    "fail": 16,
+    "pass": 16,
+    "unknown": 16
+  },
+  "version": "Z090.paper.1"
+}

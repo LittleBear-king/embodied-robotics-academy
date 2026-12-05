@@ -1,0 +1,251 @@
+{
+  "counts_per_turn": 4096,
+  "pairs": [
+    {
+      "bound": 30,
+      "codes": [
+        4090,
+        6
+      ],
+      "id": "forward_wrap",
+      "increments_counts": [
+        12
+      ],
+      "same_epoch": true,
+      "sign": 1,
+      "status": "unique_increment",
+      "unique_turns": "3/1024"
+    },
+    {
+      "bound": 30,
+      "codes": [
+        6,
+        4090
+      ],
+      "id": "reverse_wrap",
+      "increments_counts": [
+        -12
+      ],
+      "same_epoch": true,
+      "sign": 1,
+      "status": "unique_increment",
+      "unique_turns": "-3/1024"
+    },
+    {
+      "bound": 30,
+      "codes": [
+        4090,
+        6
+      ],
+      "id": "joint_sign_flip",
+      "increments_counts": [
+        -12
+      ],
+      "same_epoch": true,
+      "sign": -1,
+      "status": "unique_increment",
+      "unique_turns": "-3/1024"
+    },
+    {
+      "bound": 11,
+      "codes": [
+        4090,
+        6
+      ],
+      "id": "too_small_bound",
+      "increments_counts": [],
+      "same_epoch": true,
+      "sign": 1,
+      "status": "inconsistent_bound",
+      "unique_turns": null
+    },
+    {
+      "bound": 2048,
+      "codes": [
+        0,
+        2048
+      ],
+      "id": "half_tie",
+      "increments_counts": [
+        -2048,
+        2048
+      ],
+      "same_epoch": true,
+      "sign": 1,
+      "status": "ambiguous_increment",
+      "unique_turns": null
+    },
+    {
+      "bound": 2050,
+      "codes": [
+        0,
+        12
+      ],
+      "id": "wide_but_unique",
+      "increments_counts": [
+        12
+      ],
+      "same_epoch": true,
+      "sign": 1,
+      "status": "unique_increment",
+      "unique_turns": "3/1024"
+    },
+    {
+      "bound": 4108,
+      "codes": [
+        4090,
+        6
+      ],
+      "id": "long_gap",
+      "increments_counts": [
+        -4084,
+        12,
+        4108
+      ],
+      "same_epoch": true,
+      "sign": 1,
+      "status": "ambiguous_increment",
+      "unique_turns": null
+    },
+    {
+      "bound": null,
+      "codes": [
+        4090,
+        6
+      ],
+      "id": "missing_bound",
+      "increments_counts": null,
+      "same_epoch": true,
+      "sign": 1,
+      "status": "bound_missing",
+      "unique_turns": null
+    },
+    {
+      "bound": 30,
+      "codes": [
+        4090,
+        6
+      ],
+      "id": "epoch_change",
+      "increments_counts": null,
+      "same_epoch": false,
+      "sign": 1,
+      "status": "different_epoch",
+      "unique_turns": null
+    },
+    {
+      "bound": 4096,
+      "codes": [
+        4090,
+        4090
+      ],
+      "id": "same_code_not_zero_proof",
+      "increments_counts": [
+        -4096,
+        0,
+        4096
+      ],
+      "same_epoch": true,
+      "sign": 1,
+      "status": "ambiguous_increment",
+      "unique_turns": null
+    }
+  ],
+  "principal_range": "[-1/2,1/2) turn",
+  "references": {
+    "direction_witness_codes": [
+      4080,
+      16
+    ],
+    "direction_witness_delta": 32,
+    "same_shape_turns": [
+      "1/128",
+      "129/128",
+      "-127/128"
+    ]
+  },
+  "schema": "Z011-paper-angle-v1",
+  "snapshots": [
+    {
+      "code": 4080,
+      "id": "zero",
+      "offset": 4080,
+      "principal_counts": 0,
+      "sign": 1,
+      "status": "principal_only",
+      "turns": "0"
+    },
+    {
+      "code": 16,
+      "id": "positive_wrap",
+      "offset": 4080,
+      "principal_counts": 32,
+      "sign": 1,
+      "status": "principal_only",
+      "turns": "1/128"
+    },
+    {
+      "code": 4072,
+      "id": "negative_near_zero",
+      "offset": 4080,
+      "principal_counts": -8,
+      "sign": 1,
+      "status": "principal_only",
+      "turns": "-1/512"
+    },
+    {
+      "code": 16,
+      "id": "sign_flip",
+      "offset": 4080,
+      "principal_counts": -32,
+      "sign": -1,
+      "status": "principal_only",
+      "turns": "-1/128"
+    },
+    {
+      "code": 2032,
+      "id": "half_turn",
+      "offset": 4080,
+      "principal_counts": -2048,
+      "sign": 1,
+      "status": "principal_only",
+      "turns": "-1/2"
+    },
+    {
+      "code": 16,
+      "id": "offset_ring",
+      "offset": 8,
+      "principal_counts": 8,
+      "sign": 1,
+      "status": "principal_only",
+      "turns": "1/512"
+    },
+    {
+      "code": 16,
+      "id": "unverified_zero",
+      "offset": null,
+      "principal_counts": null,
+      "sign": 1,
+      "status": "zero_unverified",
+      "turns": null
+    },
+    {
+      "code": 16,
+      "id": "unverified_sign",
+      "offset": 4080,
+      "principal_counts": null,
+      "sign": null,
+      "status": "direction_unverified",
+      "turns": null
+    },
+    {
+      "code": 4096,
+      "id": "invalid_code",
+      "offset": null,
+      "principal_counts": null,
+      "sign": 1,
+      "status": "invalid_code",
+      "turns": null
+    }
+  ]
+}

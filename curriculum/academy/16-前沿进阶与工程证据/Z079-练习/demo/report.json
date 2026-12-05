@@ -1,0 +1,53 @@
+{
+  "common_a": [
+    "3",
+    "0"
+  ],
+  "common_b": [
+    "3",
+    "0"
+  ],
+  "common_delta": [
+    "0",
+    "0"
+  ],
+  "explicit": [
+    "2",
+    "-2"
+  ],
+  "fine": [
+    "3/2",
+    "-2"
+  ],
+  "grid_count": 3000,
+  "grid_digest": "eee5c352ce5eccb23fc0559995f5e98e2d97ef8c92d3836414cbccd99fe152d9",
+  "invariant_biased": [
+    "0",
+    "4"
+  ],
+  "masquerade_early": [
+    "1/2",
+    "2"
+  ],
+  "masquerade_final": [
+    "1",
+    "0"
+  ],
+  "reference": [
+    "1",
+    "-2"
+  ],
+  "reference_delta": [
+    "2",
+    "2"
+  ],
+  "schema": "Z079-paper-v1",
+  "semi_implicit": [
+    "0",
+    "-2"
+  ],
+  "unknown": [
+    "real_validation",
+    "shared_sources_not_checked_elsewhere"
+  ]
+}

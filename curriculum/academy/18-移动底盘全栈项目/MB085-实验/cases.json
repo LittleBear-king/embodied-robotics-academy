@@ -1,0 +1,17 @@
+{
+ "scope":["B-center","world-paper"],
+ "h":1,"wheels":[1,3],"start":[3,-1],"forward":[1,0],
+ "phases":[["a",1,0],["b","4/5","3/5"],["c",0,1]],
+ "pairs":[
+  {"id":"both","A":{"scope":["B-center","world-paper"],"rows":[["a",3,-1,1,0],["b","21/5","-3/5","4/5","3/5"],["c",5,1,0,1]]},
+             "B":{"scope":["B-center","world-paper"],"rows":[["a",3,-1,1,0],["b","21/5","-3/5","4/5","3/5"],["c",5,1,0,1]]}},
+  {"id":"shared-radius","A":{"scope":["B-center","world-paper"],"rows":[["a",3,-1,1,0],["b","18/5","-4/5","4/5","3/5"],["c",4,0,0,1]]},
+             "B":{"scope":["B-center","world-paper"],"rows":[["a",3,-1,1,0],["b","18/5","-4/5","4/5","3/5"],["c",4,0,0,1]]}},
+  {"id":"heading","A":{"scope":["B-center","world-paper"],"rows":[["a",3,-1,1,0],["b","21/5","-3/5",1,0],["c",5,1,0,1]]},
+             "B":{"scope":["B-center","world-paper"],"rows":[["a",3,-1,1,0],["b","21/5","-3/5","4/5","3/5"],["c",5,1,0,1]]}},
+  {"id":"missing","A":{"scope":["B-center","world-paper"],"rows":[["a",3,-1,1,0],["c",5,1,0,1]]},
+             "B":{"scope":["B-center","world-paper"],"rows":[["a",3,-1,1,0],["c",5,1,0,1]]}},
+  {"id":"scope","A":{"scope":["camera","world-paper"],"rows":[]},
+             "B":{"scope":["B-center","world-paper"],"rows":[["a",3,-1,1,0],["b","21/5","-3/5","4/5","3/5"],["c",5,1,0,1]]}}
+ ]
+}

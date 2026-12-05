@@ -1,0 +1,553 @@
+{
+  "cores": [
+    "ABC",
+    "DE"
+  ],
+  "grid": [
+    2250,
+    447,
+    4509,
+    "eb1d3f835e9679188ecbabc0f6f52c05f132b94769234b82ec61d9de97709a83"
+  ],
+  "paths": {
+    "bottleneck": {
+      "first_empty": 3,
+      "intervals": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        null
+      ],
+      "witness": null
+    },
+    "deadline": {
+      "first_empty": 3,
+      "intervals": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "2"
+        ],
+        null
+      ],
+      "witness": null
+    },
+    "early_empty": {
+      "first_empty": 1,
+      "intervals": [
+        [
+          "0",
+          "0"
+        ],
+        null,
+        null,
+        null
+      ],
+      "witness": null
+    },
+    "half": {
+      "first_empty": null,
+      "intervals": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "3/2"
+        ],
+        [
+          "5/2",
+          "5/2"
+        ]
+      ],
+      "witness": [
+        "0",
+        "1/2",
+        "3/2",
+        "5/2"
+      ]
+    },
+    "nonmax_witness": {
+      "first_empty": null,
+      "intervals": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "2"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "witness": [
+        "0",
+        "0",
+        "0",
+        "1"
+      ]
+    },
+    "reachable": {
+      "first_empty": null,
+      "intervals": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "2"
+        ],
+        [
+          "3",
+          "3"
+        ]
+      ],
+      "witness": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    }
+  },
+  "schema": "Z059.paper.v1",
+  "soft": {
+    "max": "1/2",
+    "max_point": [
+      "1/2",
+      "1/2"
+    ],
+    "original_feasible": false,
+    "sum": "1",
+    "sum_examples": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ]
+  },
+  "subsets": {
+    "": {
+      "certificate": null,
+      "witness": [
+        0,
+        0,
+        0
+      ]
+    },
+    "A": {
+      "certificate": null,
+      "witness": [
+        1,
+        0,
+        0
+      ]
+    },
+    "AB": {
+      "certificate": null,
+      "witness": [
+        1,
+        1,
+        0
+      ]
+    },
+    "ABC": {
+      "certificate": {
+        "ids": [
+          "A",
+          "B",
+          "C"
+        ],
+        "left": [
+          0,
+          0,
+          0
+        ],
+        "right": -1,
+        "weights": [
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "witness": null
+    },
+    "ABCD": {
+      "certificate": {
+        "ids": [
+          "A",
+          "B",
+          "C"
+        ],
+        "left": [
+          0,
+          0,
+          0
+        ],
+        "right": -1,
+        "weights": [
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "witness": null
+    },
+    "ABCDE": {
+      "certificate": {
+        "ids": [
+          "A",
+          "B",
+          "C"
+        ],
+        "left": [
+          0,
+          0,
+          0
+        ],
+        "right": -1,
+        "weights": [
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "witness": null
+    },
+    "ABCE": {
+      "certificate": {
+        "ids": [
+          "A",
+          "B",
+          "C"
+        ],
+        "left": [
+          0,
+          0,
+          0
+        ],
+        "right": -1,
+        "weights": [
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "witness": null
+    },
+    "ABD": {
+      "certificate": null,
+      "witness": [
+        1,
+        1,
+        1
+      ]
+    },
+    "ABDE": {
+      "certificate": {
+        "ids": [
+          "D",
+          "E"
+        ],
+        "left": [
+          0,
+          0,
+          0
+        ],
+        "right": -1,
+        "weights": [
+          "1",
+          "1"
+        ]
+      },
+      "witness": null
+    },
+    "ABE": {
+      "certificate": null,
+      "witness": [
+        1,
+        1,
+        0
+      ]
+    },
+    "AC": {
+      "certificate": null,
+      "witness": [
+        1,
+        0,
+        0
+      ]
+    },
+    "ACD": {
+      "certificate": null,
+      "witness": [
+        1,
+        0,
+        1
+      ]
+    },
+    "ACDE": {
+      "certificate": {
+        "ids": [
+          "D",
+          "E"
+        ],
+        "left": [
+          0,
+          0,
+          0
+        ],
+        "right": -1,
+        "weights": [
+          "1",
+          "1"
+        ]
+      },
+      "witness": null
+    },
+    "ACE": {
+      "certificate": null,
+      "witness": [
+        1,
+        0,
+        0
+      ]
+    },
+    "AD": {
+      "certificate": null,
+      "witness": [
+        1,
+        0,
+        1
+      ]
+    },
+    "ADE": {
+      "certificate": {
+        "ids": [
+          "D",
+          "E"
+        ],
+        "left": [
+          0,
+          0,
+          0
+        ],
+        "right": -1,
+        "weights": [
+          "1",
+          "1"
+        ]
+      },
+      "witness": null
+    },
+    "AE": {
+      "certificate": null,
+      "witness": [
+        1,
+        0,
+        0
+      ]
+    },
+    "B": {
+      "certificate": null,
+      "witness": [
+        0,
+        1,
+        0
+      ]
+    },
+    "BC": {
+      "certificate": null,
+      "witness": [
+        0,
+        1,
+        0
+      ]
+    },
+    "BCD": {
+      "certificate": null,
+      "witness": [
+        0,
+        1,
+        1
+      ]
+    },
+    "BCDE": {
+      "certificate": {
+        "ids": [
+          "D",
+          "E"
+        ],
+        "left": [
+          0,
+          0,
+          0
+        ],
+        "right": -1,
+        "weights": [
+          "1",
+          "1"
+        ]
+      },
+      "witness": null
+    },
+    "BCE": {
+      "certificate": null,
+      "witness": [
+        0,
+        1,
+        0
+      ]
+    },
+    "BD": {
+      "certificate": null,
+      "witness": [
+        0,
+        1,
+        1
+      ]
+    },
+    "BDE": {
+      "certificate": {
+        "ids": [
+          "D",
+          "E"
+        ],
+        "left": [
+          0,
+          0,
+          0
+        ],
+        "right": -1,
+        "weights": [
+          "1",
+          "1"
+        ]
+      },
+      "witness": null
+    },
+    "BE": {
+      "certificate": null,
+      "witness": [
+        0,
+        1,
+        0
+      ]
+    },
+    "C": {
+      "certificate": null,
+      "witness": [
+        0,
+        0,
+        0
+      ]
+    },
+    "CD": {
+      "certificate": null,
+      "witness": [
+        0,
+        0,
+        1
+      ]
+    },
+    "CDE": {
+      "certificate": {
+        "ids": [
+          "D",
+          "E"
+        ],
+        "left": [
+          0,
+          0,
+          0
+        ],
+        "right": -1,
+        "weights": [
+          "1",
+          "1"
+        ]
+      },
+      "witness": null
+    },
+    "CE": {
+      "certificate": null,
+      "witness": [
+        0,
+        0,
+        0
+      ]
+    },
+    "D": {
+      "certificate": null,
+      "witness": [
+        0,
+        0,
+        1
+      ]
+    },
+    "DE": {
+      "certificate": {
+        "ids": [
+          "D",
+          "E"
+        ],
+        "left": [
+          0,
+          0,
+          0
+        ],
+        "right": -1,
+        "weights": [
+          "1",
+          "1"
+        ]
+      },
+      "witness": null
+    },
+    "E": {
+      "certificate": null,
+      "witness": [
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+[
+ {"frame":"body","front":[109,111],"rear":[-1,1],"left":[99,101],"right":[-101,-99],"diameter":[99,101]},
+ {"frame":"body","front":null,"rear":[-1,1],"left":[99,101],"right":[-101,-99],"diameter":[99,101]},
+ {"frame":"body","front":[109,111],"rear":[-1,1],"left":[-101,-99],"right":[99,101],"diameter":[99,101]},
+ {"frame":"body","front":[0,2],"rear":[1,2],"left":[98,100],"right":[-100,-98],"diameter":[100,100]},
+ {"frame":null,"front":[109,111],"rear":[-1,1],"left":[99,101],"right":[-101,-99],"diameter":[99,101]},
+ {"frame":"body","front":[110,110],"rear":[0,0],"left":[100,100],"right":[-100,-100],"diameter":[0,1]},
+ {"frame":"body","front":[0,0],"rear":[0,0],"left":null,"right":[0,0],"diameter":null}
+]

@@ -1,0 +1,92 @@
+{
+  "design": {
+    "bound": "5",
+    "challenge": [
+      4
+    ],
+    "gap": "1",
+    "initial": "0",
+    "lever": "3/2",
+    "normal": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "retention": "1/2",
+    "slope": "2"
+  },
+  "full_reverse": [
+    "9",
+    "17/2",
+    "21/4",
+    "21/8",
+    "21/16"
+  ],
+  "grid_digest": "5cd285d59218ded694582720786832a4785ff8e9ad236405ae7f96c0e3ed7bee",
+  "grid_rows": 13824,
+  "roles": {
+    "R": "expected",
+    "S": "challenge",
+    "U": "unknown",
+    "X": "excluded_identity"
+  },
+  "schema": "Z081-paper-v1",
+  "shifted": [
+    "0",
+    "1",
+    "3",
+    "5",
+    "7"
+  ],
+  "synthetic_missing_input": [
+    "0",
+    "0",
+    null,
+    null,
+    null
+  ],
+  "table": [
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "2",
+      "3",
+      "1",
+      "1"
+    ],
+    [
+      "4",
+      "6",
+      "4",
+      "9/2"
+    ],
+    [
+      "6",
+      "9",
+      "9",
+      "45/4"
+    ]
+  ],
+  "thermal_cap": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "fail"
+  ],
+  "unknown": [
+    "physical_contact",
+    "real_thermal_margin"
+  ]
+}

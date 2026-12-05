@@ -1,0 +1,169 @@
+{
+  "rows": {
+    "early_glitch": {
+      "effective_to_motor": [
+        "3",
+        "6"
+      ],
+      "motor_to_arrival": [
+        "4",
+        "7"
+      ],
+      "motor_to_load": [
+        "1",
+        "4"
+      ],
+      "onset": [
+        "7",
+        "9"
+      ],
+      "reason": "eligible",
+      "send_to_motor": [
+        "6",
+        "9"
+      ]
+    },
+    "good": {
+      "effective_to_motor": [
+        "3",
+        "6"
+      ],
+      "motor_to_arrival": [
+        "4",
+        "7"
+      ],
+      "motor_to_load": [
+        "1",
+        "4"
+      ],
+      "onset": [
+        "7",
+        "9"
+      ],
+      "reason": "eligible",
+      "send_to_motor": [
+        "6",
+        "9"
+      ]
+    },
+    "left_censored": {
+      "effective_to_motor": null,
+      "motor_to_arrival": null,
+      "motor_to_load": null,
+      "onset": null,
+      "reason": "bracket_or_hold_missing",
+      "send_to_motor": null
+    },
+    "no_load": {
+      "effective_to_motor": [
+        "3",
+        "6"
+      ],
+      "motor_to_arrival": [
+        "4",
+        "7"
+      ],
+      "motor_to_load": null,
+      "onset": [
+        "7",
+        "9"
+      ],
+      "reason": "eligible",
+      "send_to_motor": [
+        "6",
+        "9"
+      ]
+    },
+    "overlap": {
+      "effective_to_motor": [
+        "-3",
+        "1"
+      ],
+      "motor_to_arrival": [
+        "4",
+        "7"
+      ],
+      "motor_to_load": [
+        "1",
+        "4"
+      ],
+      "onset": [
+        "7",
+        "9"
+      ],
+      "reason": "eligible",
+      "send_to_motor": [
+        "6",
+        "9"
+      ]
+    },
+    "processed_republication": {
+      "effective_to_motor": null,
+      "motor_to_arrival": null,
+      "motor_to_load": null,
+      "onset": null,
+      "reason": "witness_not_independent",
+      "send_to_motor": null
+    },
+    "right_censored": {
+      "effective_to_motor": null,
+      "motor_to_arrival": null,
+      "motor_to_load": null,
+      "onset": null,
+      "reason": "bracket_or_hold_missing",
+      "send_to_motor": null
+    },
+    "uncertain_sample": {
+      "effective_to_motor": [
+        "1",
+        "6"
+      ],
+      "motor_to_arrival": [
+        "4",
+        "9"
+      ],
+      "motor_to_load": [
+        "1",
+        "6"
+      ],
+      "onset": [
+        "5",
+        "9"
+      ],
+      "reason": "eligible",
+      "send_to_motor": [
+        "4",
+        "9"
+      ]
+    },
+    "wrong_clock": {
+      "effective_to_motor": null,
+      "motor_to_arrival": null,
+      "motor_to_load": null,
+      "onset": null,
+      "reason": "timebase_unbound",
+      "send_to_motor": null
+    },
+    "wrong_event": {
+      "effective_to_motor": null,
+      "motor_to_arrival": null,
+      "motor_to_load": null,
+      "onset": null,
+      "reason": "command_unbound",
+      "send_to_motor": null
+    }
+  },
+  "same_screen_delta_witness": {
+    "apparent": "6",
+    "conditional_actual": "4",
+    "offset": "2"
+  },
+  "separate_offset": [
+    "-1",
+    "10"
+  ],
+  "shared_offset": [
+    "3",
+    "6"
+  ]
+}

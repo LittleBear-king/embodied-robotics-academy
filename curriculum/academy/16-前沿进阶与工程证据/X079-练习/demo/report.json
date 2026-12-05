@@ -1,0 +1,427 @@
+{
+  "assumption": "conditional_bounds_assume_stable_slice_rates_for_supported_mass",
+  "cards": {
+    "benchmark_as_published": {
+      "covered_target_conditional": [
+        "51/65",
+        "4/5"
+      ],
+      "descriptor_compatible_mass": "13/20",
+      "difference_conditional_bounds": [
+        "-9/25",
+        "17/50"
+      ],
+      "excluded_source_only_labels": [],
+      "numeric_support_mass": "13/20",
+      "slices": {
+        "assistance": {
+          "different": [
+            "guidance"
+          ],
+          "missing": [],
+          "status": "mismatch",
+          "weight": "1/10"
+        },
+        "deadline": {
+          "different": [
+            "event"
+          ],
+          "missing": [],
+          "status": "mismatch",
+          "weight": "3/20"
+        },
+        "novel": {
+          "status": "out_of_support",
+          "weight": "1/10"
+        },
+        "ordinary": {
+          "different": [],
+          "missing": [],
+          "status": "supported_on_paper",
+          "weight": "2/5"
+        },
+        "stress": {
+          "different": [],
+          "missing": [],
+          "status": "supported_on_paper",
+          "weight": "1/4"
+        }
+      },
+      "source_mixed_observed_rows_only": [
+        "21/25",
+        "33/50"
+      ],
+      "status": "scope_audit",
+      "target_conditional_bounds": [
+        [
+          "51/100",
+          "43/50"
+        ],
+        [
+          "13/25",
+          "87/100"
+        ]
+      ],
+      "without_transport_assumption": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ]
+    },
+    "compatible_slice_without_rate": {
+      "covered_target_conditional": [
+        "9/10",
+        "4/5"
+      ],
+      "descriptor_compatible_mass": "13/20",
+      "difference_conditional_bounds": [
+        "-14/25",
+        "16/25"
+      ],
+      "excluded_source_only_labels": [],
+      "numeric_support_mass": "2/5",
+      "slices": {
+        "assistance": {
+          "different": [
+            "guidance"
+          ],
+          "missing": [],
+          "status": "mismatch",
+          "weight": "1/10"
+        },
+        "deadline": {
+          "different": [
+            "event"
+          ],
+          "missing": [],
+          "status": "mismatch",
+          "weight": "3/20"
+        },
+        "novel": {
+          "status": "out_of_support",
+          "weight": "1/10"
+        },
+        "ordinary": {
+          "different": [],
+          "missing": [],
+          "status": "supported_on_paper",
+          "weight": "2/5"
+        },
+        "stress": {
+          "different": [],
+          "missing": [],
+          "status": "no_slice_rate",
+          "weight": "1/4"
+        }
+      },
+      "source_mixed_observed_rows_only": [
+        "9/10",
+        "5/8"
+      ],
+      "status": "scope_audit",
+      "target_conditional_bounds": [
+        [
+          "9/25",
+          "24/25"
+        ],
+        [
+          "8/25",
+          "23/25"
+        ]
+      ],
+      "without_transport_assumption": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ]
+    },
+    "complete_paper_bridge": {
+      "covered_target_conditional": [
+        "141/200",
+        "149/200"
+      ],
+      "descriptor_compatible_mass": "1",
+      "difference_conditional_bounds": [
+        "-1/25",
+        "-1/25"
+      ],
+      "excluded_source_only_labels": [],
+      "numeric_support_mass": "1",
+      "slices": {
+        "assistance": {
+          "different": [],
+          "missing": [],
+          "status": "supported_on_paper",
+          "weight": "1/10"
+        },
+        "deadline": {
+          "different": [],
+          "missing": [],
+          "status": "supported_on_paper",
+          "weight": "3/20"
+        },
+        "novel": {
+          "different": [],
+          "missing": [],
+          "status": "supported_on_paper",
+          "weight": "1/10"
+        },
+        "ordinary": {
+          "different": [],
+          "missing": [],
+          "status": "supported_on_paper",
+          "weight": "2/5"
+        },
+        "stress": {
+          "different": [],
+          "missing": [],
+          "status": "supported_on_paper",
+          "weight": "1/4"
+        }
+      },
+      "source_mixed_observed_rows_only": [
+        "2/3",
+        "11/15"
+      ],
+      "status": "scope_audit",
+      "target_conditional_bounds": [
+        [
+          "141/200",
+          "141/200"
+        ],
+        [
+          "149/200",
+          "149/200"
+        ]
+      ],
+      "without_transport_assumption": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ]
+    },
+    "duplicate_slice": {
+      "reason": "duplicate_slice",
+      "status": "invalid_manifest"
+    },
+    "mismatch_and_gap": {
+      "covered_target_conditional": [
+        "51/65",
+        "4/5"
+      ],
+      "descriptor_compatible_mass": "13/20",
+      "difference_conditional_bounds": [
+        "-9/25",
+        "17/50"
+      ],
+      "excluded_source_only_labels": [],
+      "numeric_support_mass": "13/20",
+      "slices": {
+        "assistance": {
+          "different": [
+            "guidance"
+          ],
+          "missing": [],
+          "status": "mismatch",
+          "weight": "1/10"
+        },
+        "deadline": {
+          "different": [
+            "event"
+          ],
+          "missing": [
+            "clock"
+          ],
+          "status": "mismatch",
+          "weight": "3/20"
+        },
+        "novel": {
+          "status": "out_of_support",
+          "weight": "1/10"
+        },
+        "ordinary": {
+          "different": [],
+          "missing": [],
+          "status": "supported_on_paper",
+          "weight": "2/5"
+        },
+        "stress": {
+          "different": [],
+          "missing": [],
+          "status": "supported_on_paper",
+          "weight": "1/4"
+        }
+      },
+      "source_mixed_observed_rows_only": [
+        "21/25",
+        "33/50"
+      ],
+      "status": "scope_audit",
+      "target_conditional_bounds": [
+        [
+          "51/100",
+          "43/50"
+        ],
+        [
+          "13/25",
+          "87/100"
+        ]
+      ],
+      "without_transport_assumption": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ]
+    },
+    "renamed_narrow_target": {
+      "covered_target_conditional": [
+        "3/4",
+        "4/5"
+      ],
+      "descriptor_compatible_mass": "1",
+      "difference_conditional_bounds": [
+        "-1/20",
+        "-1/20"
+      ],
+      "excluded_source_only_labels": [
+        "assistance",
+        "deadline"
+      ],
+      "numeric_support_mass": "1",
+      "slices": {
+        "ordinary": {
+          "different": [],
+          "missing": [],
+          "status": "supported_on_paper",
+          "weight": "1/2"
+        },
+        "stress": {
+          "different": [],
+          "missing": [],
+          "status": "supported_on_paper",
+          "weight": "1/2"
+        }
+      },
+      "source_mixed_observed_rows_only": [
+        "21/25",
+        "33/50"
+      ],
+      "status": "scope_audit",
+      "target_conditional_bounds": [
+        [
+          "3/4",
+          "3/4"
+        ],
+        [
+          "4/5",
+          "4/5"
+        ]
+      ],
+      "without_transport_assumption": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ]
+    },
+    "unknown_clock": {
+      "covered_target_conditional": [
+        "9/10",
+        "4/5"
+      ],
+      "descriptor_compatible_mass": "2/5",
+      "difference_conditional_bounds": [
+        "-14/25",
+        "16/25"
+      ],
+      "excluded_source_only_labels": [],
+      "numeric_support_mass": "2/5",
+      "slices": {
+        "assistance": {
+          "different": [
+            "guidance"
+          ],
+          "missing": [],
+          "status": "mismatch",
+          "weight": "1/10"
+        },
+        "deadline": {
+          "different": [
+            "event"
+          ],
+          "missing": [],
+          "status": "mismatch",
+          "weight": "3/20"
+        },
+        "novel": {
+          "status": "out_of_support",
+          "weight": "1/10"
+        },
+        "ordinary": {
+          "different": [],
+          "missing": [],
+          "status": "supported_on_paper",
+          "weight": "2/5"
+        },
+        "stress": {
+          "different": [],
+          "missing": [
+            "clock"
+          ],
+          "status": "unverified",
+          "weight": "1/4"
+        }
+      },
+      "source_mixed_observed_rows_only": [
+        "21/25",
+        "33/50"
+      ],
+      "status": "scope_audit",
+      "target_conditional_bounds": [
+        [
+          "9/25",
+          "24/25"
+        ],
+        [
+          "8/25",
+          "23/25"
+        ]
+      ],
+      "without_transport_assumption": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ]
+    }
+  },
+  "scope": "fictional_paper_benchmark"
+}

@@ -1,0 +1,17 @@
+{
+ "points":{"accept":"task","publish":"handoff","act":"independent","view":"display","note":"summary"},
+ "hypotheses":{
+  "entry":{"accept":[0],"publish":[0],"act":[0],"view":[0],"note":[0,1]},
+  "before_publish":{"accept":[1],"publish":[0],"act":[0],"view":[0],"note":[0,1]},
+  "before_act":{"accept":[1],"publish":[1],"act":[0],"view":[0],"note":[0,1]},
+  "view_only":{"accept":[1],"publish":[1],"act":[1],"view":[0],"note":[0,1]}
+ },
+ "scenarios":[
+  {"id":"symptom","scope":"E","window":[0,5],"evidence":[["E",1,"view","display",0]]},
+  {"id":"handoff","scope":"E","window":[0,5],"evidence":[["E",1,"view","display",0],["E",2,"publish","handoff",1]]},
+  {"id":"specific","scope":"E","window":[0,5],"evidence":[["E",1,"view","display",0],["E",2,"publish","handoff",1],["E",3,"act","independent",1]]},
+  {"id":"unqualified","scope":"E","window":[0,5],"evidence":[["E",1,"view","display",0],["O",2,"publish","handoff",1],["E",5,"publish","handoff",1],["E",2,"publish","display",1]]},
+  {"id":"contradiction","scope":"E","window":[0,5],"evidence":[["E",1,"accept","task",0],["E",2,"accept","task",1]]},
+  {"id":"outside_model","scope":"E","window":[0,5],"evidence":[["E",1,"accept","task",0],["E",2,"publish","handoff",1]]}
+ ]
+}

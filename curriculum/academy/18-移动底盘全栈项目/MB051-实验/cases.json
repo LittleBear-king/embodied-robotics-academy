@@ -1,0 +1,4 @@
+[
+{"id":"old","global_tag":["m1","o1",20],"local_tag":["m1","o1",20],"global":[1,8,2],"edges":[["map","odom","global","dynamic",1,9,-3],["odom","base_link","local","dynamic",0,5,1],["base_link","marker","geometry","static",0,2,1]]},
+{"id":"new","global_tag":["m1","o1",21],"local_tag":["m1","o1",21],"global":[1,11,3],"edges":[["base_link","marker","geometry","static",0,2,1],["odom","base_link","local","dynamic",0,6,1],["map","odom","global","dynamic",1,12,-3]]}
+]

@@ -1,0 +1,62 @@
+{
+  "affine_count": 726,
+  "affine_digest": "7ca90040ca8a23e20e8adc88fb94f96747625816a224a40988bf3cf0c4058bf2",
+  "drift": [
+    "9",
+    "9"
+  ],
+  "freshness": [
+    "missing",
+    "stale",
+    "joined_same_state"
+  ],
+  "geometry_count": 15120,
+  "geometry_digest": "5fa03ad65186b2d6beac5a330c4643774bc289bedaadb62ac5858e4a6ac21262",
+  "near_tangent": [
+    "-1/10000",
+    "1/100",
+    "1/50"
+  ],
+  "normalized_peak": [
+    "4/5",
+    "6/5",
+    "6/5",
+    "1/5"
+  ],
+  "position": {
+    "lower": [
+      "0",
+      "0"
+    ],
+    "mid": [
+      "-16",
+      "-16"
+    ],
+    "off": [
+      "33/16",
+      "33/16"
+    ],
+    "upper": [
+      "0",
+      "0"
+    ]
+  },
+  "schema": "Z069-paper-v1",
+  "still_velocity": [
+    "0",
+    "0"
+  ],
+  "tangent_step": [
+    "25/4096",
+    "25/4096"
+  ],
+  "tiny_scaled_row": [
+    "1/4096",
+    "1/4",
+    "125/512"
+  ],
+  "velocity": [
+    "0",
+    "0"
+  ]
+}

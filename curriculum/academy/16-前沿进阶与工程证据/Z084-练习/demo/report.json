@@ -1,0 +1,41 @@
+{
+  "acquisition": [
+    "valid",
+    "unknown",
+    "invalid",
+    "unknown",
+    "invalid",
+    "unknown"
+  ],
+  "epochs": [
+    "epoch1:4:unique",
+    "epoch2:4:distinct"
+  ],
+  "grid_count": 2916,
+  "grid_digest": "20612ff521d1b16aa532ea79a1a8bfb20ebc660ceaeef1dbda5a874a247faec1",
+  "guaranteed": [
+    "4",
+    "8",
+    "left_closed_right_open"
+  ],
+  "missing": [
+    "actual_device_data",
+    "real_assembly_validation"
+  ],
+  "permutations": 24,
+  "possible": [
+    "3",
+    "9",
+    "left_closed_right_open"
+  ],
+  "qualified": [
+    "RAMC"
+  ],
+  "schema": "Z084-paper-v1",
+  "structure": [
+    "MRAC",
+    "RACM",
+    "RAMC",
+    "RMAC"
+  ]
+}

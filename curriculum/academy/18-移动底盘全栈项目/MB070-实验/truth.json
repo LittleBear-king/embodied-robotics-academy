@@ -1,0 +1,1 @@
+{"door":{"version":"v2","frame":"m","rows":["..#..","..#..","....."],"start":[0,0],"goal":[4,0]},"unknown":{"version":"v3","frame":"m","rows":[".?."],"start":[0,0],"goal":[2,0]},"bypass":{"version":"v4","frame":"m","rows":[".?.","..."],"start":[0,0],"goal":[2,0]}}

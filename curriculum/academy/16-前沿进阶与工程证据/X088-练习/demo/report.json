@@ -1,0 +1,122 @@
+{
+  "cards": [
+    {
+      "delta_mm": "0",
+      "id": "same_bytes",
+      "reasons": [],
+      "status": "exact"
+    },
+    {
+      "delta_mm": "0",
+      "id": "different_scale",
+      "reasons": [],
+      "status": "canonical_equal"
+    },
+    {
+      "delta_mm": "1/4",
+      "id": "within_closed",
+      "reasons": [],
+      "status": "within"
+    },
+    {
+      "delta_mm": "1/3",
+      "id": "outside_closed",
+      "reasons": [],
+      "status": "outside"
+    },
+    {
+      "delta_mm": null,
+      "id": "different_input",
+      "reasons": [
+        "input"
+      ],
+      "status": "incomparable"
+    },
+    {
+      "delta_mm": null,
+      "id": "different_rule",
+      "reasons": [
+        "rule"
+      ],
+      "status": "incomparable"
+    },
+    {
+      "delta_mm": null,
+      "id": "coverage_changed",
+      "reasons": [
+        "coverage"
+      ],
+      "status": "incomparable"
+    },
+    {
+      "delta_mm": null,
+      "id": "missing_output",
+      "reasons": [
+        "output_missing"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "delta_mm": null,
+      "id": "not_run",
+      "reasons": [
+        "not_run"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "delta_mm": null,
+      "id": "unknown_unit",
+      "reasons": [
+        "unit"
+      ],
+      "status": "incomparable"
+    },
+    {
+      "delta_mm": null,
+      "id": "invalid_numeric",
+      "reasons": [
+        "numeric"
+      ],
+      "status": "invalid"
+    }
+  ],
+  "crossed": {
+    "reversal": {
+      "a_at_zero": 4,
+      "b_at_zero": 2,
+      "baseline": 10,
+      "diagonal": 0,
+      "interaction": -6,
+      "main_a_twice": 2,
+      "main_b_twice": -2
+    },
+    "same_diagonal_additive": {
+      "a_at_zero": 4,
+      "b_at_zero": -4,
+      "baseline": 10,
+      "diagonal": 0,
+      "interaction": 0,
+      "main_a_twice": 8,
+      "main_b_twice": -8
+    },
+    "same_diagonal_null": {
+      "a_at_zero": 0,
+      "b_at_zero": 0,
+      "baseline": 10,
+      "diagonal": 0,
+      "interaction": 0,
+      "main_a_twice": 0,
+      "main_b_twice": 0
+    }
+  },
+  "histogram": {
+    "canonical_equal": 1,
+    "exact": 1,
+    "incomparable": 4,
+    "invalid": 1,
+    "outside": 1,
+    "unresolved": 2,
+    "within": 1
+  }
+}

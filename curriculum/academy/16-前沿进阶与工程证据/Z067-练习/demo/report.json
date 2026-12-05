@@ -1,0 +1,81 @@
+{
+  "fixed": {
+    "axial": {
+      "compliance": "1/20",
+      "force2_x": "1/10"
+    },
+    "boundary": {
+      "blocked": [
+        "1/2",
+        "0"
+      ],
+      "reaction_magnitude": "1/2",
+      "unblocked": [
+        "4/7",
+        "-2/7"
+      ]
+    },
+    "cases": {
+      "mid": [
+        "1/32",
+        "3/160",
+        "1/80"
+      ],
+      "mixed": [
+        "7/60",
+        "1/10",
+        "13/60"
+      ],
+      "moment": [
+        "1/10",
+        "1/10",
+        "1/5"
+      ],
+      "point": [
+        "1/10",
+        "3/40",
+        "3/20"
+      ],
+      "uniform": [
+        "3/80",
+        "1/40",
+        "9/400"
+      ]
+    },
+    "det": "1/4800",
+    "matrix": [
+      [
+        "1/30",
+        "1/40"
+      ],
+      [
+        "1/40",
+        "1/40"
+      ]
+    ],
+    "networks": {
+      "parallel": "1/50",
+      "series": "1/12",
+      "virtual": "1/20"
+    },
+    "nonlinear": {
+      "load2_secant": "11/300",
+      "load2_tangent": "13/300",
+      "load2_x": "11/150",
+      "origin_tangent": "1/30"
+    },
+    "proxy": {
+      "angle": null,
+      "mid_gap": "11/160",
+      "p3_x": "1/10",
+      "training": "tip-point-force-to-tip-translation",
+      "uniform_gap": "1/16"
+    }
+  },
+  "grid": [
+    756,
+    "3209a171268b3dbe2b50875c7561e61c2ed6ae208374f881f3ea0171ab7c68c4"
+  ],
+  "schema": "Z067.paper.v1",
+  "scope": "synthetic-compliance-only"
+}

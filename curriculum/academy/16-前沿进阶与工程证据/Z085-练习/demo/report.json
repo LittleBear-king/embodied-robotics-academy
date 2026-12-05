@@ -1,0 +1,45 @@
+{
+  "balanced": [
+    "4",
+    "6",
+    "5",
+    "5",
+    "2",
+    "0",
+    "1"
+  ],
+  "carry": [
+    "4",
+    "13/2",
+    "5",
+    "5",
+    "5/2",
+    "0",
+    "5/4"
+  ],
+  "decoded": [
+    "1",
+    "-1"
+  ],
+  "grid_count": 320,
+  "grid_digest": "6f1e19361a8fca8750f4de4d1ca8cca533320de119621acae3f5b143c1868541",
+  "independent": [
+    "-1/4",
+    "3/4",
+    "unknown"
+  ],
+  "open": [
+    "missing_pair",
+    "real_interchangeability"
+  ],
+  "same_numerals": [
+    "1",
+    "1"
+  ],
+  "schema": "Z085-paper-v1",
+  "shared": [
+    "1/4",
+    "1/4",
+    "pass"
+  ]
+}

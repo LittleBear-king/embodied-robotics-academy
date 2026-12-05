@@ -1,0 +1,8 @@
+[
+ {"name":"left","h":1,"k":"1/2","limits":[4,4,4,4],"candidate":3},
+ {"name":"reverse bottleneck","h":1,"k":2,"limits":[1,4,4,4],"candidate":2},
+ {"name":"no reverse","h":1,"k":2,"limits":[0,4,4,4],"candidate":1},
+ {"name":"zero coefficient","h":1,"k":1,"limits":[0,0,4,4],"candidate":2},
+ {"name":"joint tie","h":1,"k":"1/2","limits":[4,4,4,4],"yaw":"4/3","linear":"8/3","candidate":3},
+ {"name":"negative bend","h":"3/2","k":-2,"limits":[1,8,2,3],"candidate":1}
+]

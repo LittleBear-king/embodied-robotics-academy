@@ -1,0 +1,306 @@
+{
+  "angular": {
+    "cards": {
+      "-1/5": {
+        "R2": "504/5",
+        "kind": "none"
+      },
+      "-5/27": {
+        "R2": "100",
+        "kind": "tangent"
+      },
+      "0": {
+        "R2": "90",
+        "kind": "two"
+      },
+      "1": {
+        "R2": "36",
+        "kind": "two"
+      }
+    },
+    "cos_min": "-5/27",
+    "range_R2": [
+      "36",
+      "144"
+    ]
+  },
+  "cases": {
+    "coincident": {
+      "B": [
+        "3",
+        "0"
+      ],
+      "D": [
+        "3",
+        "0"
+      ],
+      "R2": "0",
+      "ell2": null,
+      "k": null,
+      "kind": "coincident",
+      "solutions": []
+    },
+    "coincident_unequal": {
+      "B": [
+        "3",
+        "0"
+      ],
+      "D": [
+        "3",
+        "0"
+      ],
+      "R2": "0",
+      "ell2": null,
+      "k": null,
+      "kind": "none",
+      "solutions": []
+    },
+    "external": {
+      "B": [
+        "-3",
+        "0"
+      ],
+      "D": [
+        "9",
+        "0"
+      ],
+      "R2": "144",
+      "ell2": "0",
+      "k": "5/12",
+      "kind": "tangent",
+      "solutions": [
+        {
+          "C": [
+            "2",
+            "0"
+          ],
+          "block_det": "0",
+          "proper_crossing": false,
+          "side": 0
+        }
+      ]
+    },
+    "internal": {
+      "B": [
+        "3",
+        "0"
+      ],
+      "D": [
+        "9",
+        "0"
+      ],
+      "R2": "36",
+      "ell2": "0",
+      "k": "4/3",
+      "kind": "tangent",
+      "solutions": [
+        {
+          "C": [
+            "11",
+            "0"
+          ],
+          "block_det": "0",
+          "proper_crossing": false,
+          "side": 0
+        }
+      ]
+    },
+    "main": {
+      "B": [
+        "3",
+        "0"
+      ],
+      "D": [
+        "9",
+        "0"
+      ],
+      "R2": "36",
+      "ell2": "4/9",
+      "k": "1/2",
+      "kind": "two",
+      "solutions": [
+        {
+          "C": [
+            "6",
+            "4"
+          ],
+          "block_det": "96",
+          "proper_crossing": false,
+          "side": 1
+        },
+        {
+          "C": [
+            "6",
+            "-4"
+          ],
+          "block_det": "-96",
+          "proper_crossing": false,
+          "side": -1
+        }
+      ]
+    },
+    "middle": {
+      "B": [
+        "0",
+        "3"
+      ],
+      "D": [
+        "9",
+        "0"
+      ],
+      "R2": "90",
+      "ell2": "1/36",
+      "k": "1/2",
+      "kind": "two",
+      "solutions": [
+        {
+          "C": [
+            "5",
+            "3"
+          ],
+          "block_det": "60",
+          "proper_crossing": false,
+          "side": 1
+        },
+        {
+          "C": [
+            "4",
+            "0"
+          ],
+          "block_det": "-60",
+          "proper_crossing": false,
+          "side": -1
+        }
+      ]
+    },
+    "mirror": {
+      "B": [
+        "3",
+        "-4"
+      ],
+      "D": [
+        "6",
+        "0"
+      ],
+      "R2": "25",
+      "ell2": "9/64",
+      "k": "1/2",
+      "kind": "two",
+      "solutions": [
+        {
+          "C": [
+            "3",
+            "-7/8"
+          ],
+          "block_det": "75/2",
+          "proper_crossing": false,
+          "side": 1
+        },
+        {
+          "C": [
+            "6",
+            "-25/8"
+          ],
+          "block_det": "-75/2",
+          "proper_crossing": false,
+          "side": -1
+        }
+      ]
+    },
+    "nested": {
+      "B": [
+        "3",
+        "0"
+      ],
+      "D": [
+        "9",
+        "0"
+      ],
+      "R2": "36",
+      "ell2": "-1105/5184",
+      "k": "113/72",
+      "kind": "none",
+      "solutions": []
+    },
+    "oblique": {
+      "B": [
+        "3",
+        "4"
+      ],
+      "D": [
+        "6",
+        "0"
+      ],
+      "R2": "25",
+      "ell2": "9/64",
+      "k": "1/2",
+      "kind": "two",
+      "solutions": [
+        {
+          "C": [
+            "6",
+            "25/8"
+          ],
+          "block_det": "75/2",
+          "proper_crossing": false,
+          "side": 1
+        },
+        {
+          "C": [
+            "3",
+            "7/8"
+          ],
+          "block_det": "-75/2",
+          "proper_crossing": false,
+          "side": -1
+        }
+      ]
+    },
+    "opposite": {
+      "B": [
+        "-3",
+        "0"
+      ],
+      "D": [
+        "9",
+        "0"
+      ],
+      "R2": "144",
+      "ell2": "-11/144",
+      "k": "1/2",
+      "kind": "none",
+      "solutions": []
+    },
+    "radical": {
+      "B": [
+        "3",
+        "0"
+      ],
+      "D": [
+        "9",
+        "0"
+      ],
+      "R2": "36",
+      "ell2": "7/36",
+      "k": "1/2",
+      "kind": "two",
+      "solutions": []
+    }
+  },
+  "fixed_input_jump": {
+    "continuity": "not-supported",
+    "distance_squared": "64",
+    "ordered_sides": [
+      1,
+      -1
+    ]
+  },
+  "grid": [
+    10368,
+    6271,
+    "19b5ce861ee9aa2c031f0d4e612497139f731fa3c6c0d5a4d0b6ff63073b7785"
+  ],
+  "invalid": 3,
+  "schema": "Z062.paper.v1",
+  "scope": "synthetic-plane-only"
+}

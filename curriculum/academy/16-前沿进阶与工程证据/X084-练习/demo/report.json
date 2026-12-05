@@ -1,0 +1,287 @@
+{
+  "main": {
+    "all_planned_pair_bounds": [
+      "-5/12",
+      "7/12"
+    ],
+    "cards": {
+      "A": {
+        "gaps": [],
+        "planned_difference_bounds": [
+          0,
+          0
+        ],
+        "qualified_difference_bounds": [
+          0,
+          0
+        ],
+        "raw_arms": [
+          1,
+          1
+        ],
+        "reasons": [],
+        "sentinels": [
+          1,
+          0
+        ],
+        "status": "qualified"
+      },
+      "B": {
+        "gaps": [],
+        "planned_difference_bounds": [
+          1,
+          1
+        ],
+        "qualified_difference_bounds": [
+          1,
+          1
+        ],
+        "raw_arms": [
+          1,
+          0
+        ],
+        "reasons": [],
+        "sentinels": [
+          1,
+          0
+        ],
+        "status": "qualified"
+      },
+      "C": {
+        "gaps": [],
+        "planned_difference_bounds": [
+          -1,
+          -1
+        ],
+        "qualified_difference_bounds": [
+          -1,
+          -1
+        ],
+        "raw_arms": [
+          0,
+          1
+        ],
+        "reasons": [],
+        "sentinels": [
+          1,
+          0
+        ],
+        "status": "qualified"
+      },
+      "D": {
+        "gaps": [],
+        "planned_difference_bounds": [
+          -1,
+          1
+        ],
+        "qualified_difference_bounds": null,
+        "raw_arms": [
+          1,
+          0
+        ],
+        "reasons": [
+          "control_clock_not_comparable"
+        ],
+        "sentinels": [
+          1,
+          0
+        ],
+        "status": "blocked"
+      },
+      "E": {
+        "gaps": [
+          "negative_sentinel_missing"
+        ],
+        "planned_difference_bounds": [
+          -1,
+          1
+        ],
+        "qualified_difference_bounds": null,
+        "raw_arms": [
+          1,
+          0
+        ],
+        "reasons": [
+          "positive_sentinel_unexpected"
+        ],
+        "sentinels": [
+          0,
+          null
+        ],
+        "status": "blocked"
+      },
+      "F": {
+        "gaps": [],
+        "planned_difference_bounds": [
+          1,
+          1
+        ],
+        "qualified_difference_bounds": [
+          1,
+          1
+        ],
+        "raw_arms": [
+          1,
+          0
+        ],
+        "reasons": [],
+        "sentinels": [
+          1,
+          0
+        ],
+        "status": "qualified"
+      },
+      "G": {
+        "gaps": [],
+        "planned_difference_bounds": [
+          -1,
+          1
+        ],
+        "qualified_difference_bounds": null,
+        "raw_arms": [
+          1,
+          0
+        ],
+        "reasons": [
+          "negative_sentinel_unexpected"
+        ],
+        "sentinels": [
+          1,
+          1
+        ],
+        "status": "blocked"
+      },
+      "H": {
+        "gaps": [],
+        "planned_difference_bounds": [
+          0,
+          1
+        ],
+        "qualified_difference_bounds": [
+          0,
+          1
+        ],
+        "raw_arms": [
+          1,
+          null
+        ],
+        "reasons": [],
+        "sentinels": [
+          1,
+          0
+        ],
+        "status": "qualified"
+      },
+      "I": {
+        "gaps": [],
+        "planned_difference_bounds": [
+          -1,
+          0
+        ],
+        "qualified_difference_bounds": [
+          -1,
+          0
+        ],
+        "raw_arms": [
+          null,
+          1
+        ],
+        "reasons": [],
+        "sentinels": [
+          1,
+          0
+        ],
+        "status": "qualified"
+      },
+      "J": {
+        "gaps": [
+          "pair_membership_unproved"
+        ],
+        "planned_difference_bounds": [
+          -1,
+          1
+        ],
+        "qualified_difference_bounds": null,
+        "raw_arms": [
+          1,
+          0
+        ],
+        "reasons": [],
+        "sentinels": [
+          1,
+          0
+        ],
+        "status": "pending"
+      },
+      "K": {
+        "gaps": [],
+        "planned_difference_bounds": [
+          0,
+          0
+        ],
+        "qualified_difference_bounds": [
+          0,
+          0
+        ],
+        "raw_arms": [
+          0,
+          0
+        ],
+        "reasons": [],
+        "sentinels": [
+          1,
+          0
+        ],
+        "status": "qualified"
+      },
+      "L": {
+        "gaps": [
+          "positive_sentinel_missing"
+        ],
+        "planned_difference_bounds": [
+          -1,
+          1
+        ],
+        "qualified_difference_bounds": null,
+        "raw_arms": [
+          1,
+          0
+        ],
+        "reasons": [],
+        "sentinels": [
+          null,
+          0
+        ],
+        "status": "pending"
+      }
+    },
+    "complete_paired_difference": "1/5",
+    "planned_pairs": 12,
+    "qualification_counts": {
+      "blocked": 3,
+      "pending": 2,
+      "qualified": 7
+    },
+    "qualified_complete_count": 5,
+    "qualified_pair_bounds": [
+      "0",
+      "2/7"
+    ],
+    "status": "descriptive_ledger"
+  },
+  "negative_manifest_controls": {
+    "dropped": {
+      "reason": "planned_roster_or_duplicate",
+      "status": "invalid_manifest"
+    },
+    "duplicated": {
+      "reason": "planned_roster_or_duplicate",
+      "status": "invalid_manifest"
+    },
+    "nonbinary": {
+      "reason": "invalid_binary_outcome",
+      "status": "invalid_manifest"
+    }
+  },
+  "scope": "fictional_pairs_no_causal_claim"
+}

@@ -1,0 +1,147 @@
+{
+  "cases": [
+    {
+      "conditional_failure_cost": {
+        "defined_worlds_can_have": [
+          "1"
+        ],
+        "undefined_possible": false
+      },
+      "cost": [
+        "1/4",
+        "1/4"
+      ],
+      "exceeds_four": [
+        "0",
+        "0"
+      ],
+      "failure": [
+        "1/4",
+        "1/4"
+      ],
+      "id": "A",
+      "pairs": [
+        [
+          "1/4",
+          "1/4"
+        ]
+      ],
+      "status": "descriptive"
+    },
+    {
+      "conditional_failure_cost": {
+        "defined_worlds_can_have": [
+          "8"
+        ],
+        "undefined_possible": false
+      },
+      "cost": [
+        "1",
+        "1"
+      ],
+      "exceeds_four": [
+        "1/8",
+        "1/8"
+      ],
+      "failure": [
+        "1/8",
+        "1/8"
+      ],
+      "id": "B",
+      "pairs": [
+        [
+          "1/8",
+          "1"
+        ]
+      ],
+      "status": "descriptive"
+    },
+    {
+      "conditional_failure_cost": {
+        "defined_worlds_can_have": [
+          "11/2",
+          "2",
+          "3/2",
+          "4"
+        ],
+        "undefined_possible": false
+      },
+      "cost": [
+        "1/4",
+        "3/2"
+      ],
+      "exceeds_four": [
+        "0",
+        "1/8"
+      ],
+      "failure": [
+        "1/8",
+        "3/8"
+      ],
+      "id": "C",
+      "pairs": [
+        [
+          "1/8",
+          "1/4"
+        ],
+        [
+          "1/4",
+          "3/8"
+        ],
+        [
+          "1/4",
+          "11/8"
+        ],
+        [
+          "3/8",
+          "3/2"
+        ]
+      ],
+      "status": "descriptive"
+    },
+    {
+      "conditional_failure_cost": {
+        "defined_worlds_can_have": [],
+        "undefined_possible": true
+      },
+      "cost": [
+        "0",
+        "0"
+      ],
+      "exceeds_four": [
+        "0",
+        "0"
+      ],
+      "failure": [
+        "0",
+        "0"
+      ],
+      "id": "D",
+      "pairs": [
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "status": "descriptive"
+    },
+    {
+      "conditional_failure_cost": null,
+      "cost": null,
+      "exceeds_four": null,
+      "failure": null,
+      "id": "E",
+      "pairs": null,
+      "status": "invalid"
+    },
+    {
+      "conditional_failure_cost": null,
+      "cost": null,
+      "exceeds_four": null,
+      "failure": null,
+      "id": "F",
+      "pairs": null,
+      "status": "incomparable"
+    }
+  ]
+}

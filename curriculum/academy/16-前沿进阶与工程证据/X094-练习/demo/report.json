@@ -1,0 +1,91 @@
+{
+  "cards": [
+    {
+      "eligibility": "eligible",
+      "id": "new_root_in_domain",
+      "scope": "new_root_only"
+    },
+    {
+      "eligibility": "eligible",
+      "id": "known_levels_new_pair",
+      "scope": "new_combination"
+    },
+    {
+      "eligibility": "eligible",
+      "id": "single_new_left",
+      "scope": "new_left_axis"
+    },
+    {
+      "eligibility": "eligible",
+      "id": "single_new_right",
+      "scope": "new_right_axis"
+    },
+    {
+      "eligibility": "eligible",
+      "id": "two_new_levels",
+      "scope": "new_both_axes"
+    },
+    {
+      "eligibility": "exposed",
+      "id": "reencoded_root",
+      "scope": null
+    },
+    {
+      "eligibility": "exposed",
+      "id": "exposed_in_preview",
+      "scope": null
+    },
+    {
+      "eligibility": "unresolved",
+      "id": "unresolved_ancestry",
+      "scope": null
+    },
+    {
+      "eligibility": "exposed",
+      "id": "duplicate_selection_alias",
+      "scope": null
+    },
+    {
+      "eligibility": "different_contract",
+      "id": "changed_revision",
+      "scope": null
+    },
+    {
+      "eligibility": "exploratory",
+      "id": "posthoc",
+      "scope": null
+    },
+    {
+      "eligibility": "invalid",
+      "id": "invalid_factor",
+      "scope": null
+    },
+    {
+      "eligibility": "unresolved",
+      "id": "unknown_access",
+      "scope": null
+    }
+  ],
+  "counts": {
+    "different_contract": 1,
+    "eligible": 5,
+    "exploratory": 1,
+    "exposed": 3,
+    "invalid": 1,
+    "unresolved": 2
+  },
+  "paired_arithmetic_separate_demo": {
+    "new_left": {
+      "items": 2,
+      "root_mean": "-1/2",
+      "roots": 2,
+      "row_mean": "-1/2"
+    },
+    "seen_levels_pair": {
+      "items": 4,
+      "root_mean": "0",
+      "roots": 2,
+      "row_mean": "1/2"
+    }
+  }
+}

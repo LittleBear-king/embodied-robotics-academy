@@ -1,0 +1,70 @@
+{
+  "bounds": [
+    [
+      "30/17",
+      "34/15"
+    ],
+    [
+      "34/21",
+      "2"
+    ]
+  ],
+  "densities": [
+    [
+      "2",
+      "8/3",
+      "1",
+      "4/3"
+    ],
+    [
+      "9/5",
+      "9/2",
+      "3/2",
+      "9/5"
+    ]
+  ],
+  "envelopes": [
+    [
+      "3",
+      "2",
+      "1"
+    ],
+    [
+      "5/2",
+      "2",
+      "1"
+    ]
+  ],
+  "equal_power": [
+    "12",
+    "12"
+  ],
+  "fits_length": [
+    false,
+    true
+  ],
+  "grid_count": 1152,
+  "grid_digest": "1f4d2110e8ca923117c04d486ee594b21e71cf16bd5d6afdc3c3c6adea531221",
+  "ideal_speed": [
+    "3",
+    "2"
+  ],
+  "ideal_torque": [
+    "4",
+    "6"
+  ],
+  "ratios": [
+    "2",
+    "3"
+  ],
+  "rms_squared": [
+    "36",
+    "9"
+  ],
+  "schema": "Z082-paper-v1",
+  "unknown": [
+    "rated_real_output",
+    "fabrication",
+    "measured_thermal_limit"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "rows": {
+    "actor_swap": {
+      "estimate": null,
+      "reason": "mismatched_actor",
+      "residual": null,
+      "verdict": null
+    },
+    "boundary": {
+      "estimate": [
+        "8",
+        "8"
+      ],
+      "reason": "eligible",
+      "residual": [
+        "1",
+        "1"
+      ],
+      "verdict": "within"
+    },
+    "broken_bytes": {
+      "estimate": null,
+      "reason": "bytes_unbound",
+      "residual": null,
+      "verdict": null
+    },
+    "cal_swap": {
+      "estimate": null,
+      "reason": "mismatched_calibration",
+      "residual": null,
+      "verdict": null
+    },
+    "clock_swap": {
+      "estimate": null,
+      "reason": "mismatched_clock",
+      "residual": null,
+      "verdict": null
+    },
+    "frame_swap": {
+      "estimate": null,
+      "reason": "mismatched_frame",
+      "residual": null,
+      "verdict": null
+    },
+    "good": {
+      "estimate": [
+        "8",
+        "8"
+      ],
+      "reason": "eligible",
+      "residual": [
+        "-1/5",
+        "1/5"
+      ],
+      "verdict": "within"
+    },
+    "missing_ref": {
+      "estimate": null,
+      "reason": "reference_unqualified",
+      "residual": null,
+      "verdict": null
+    },
+    "outside": {
+      "estimate": [
+        "12",
+        "12"
+      ],
+      "reason": "eligible",
+      "residual": [
+        "19/5",
+        "21/5"
+      ],
+      "verdict": "outside"
+    },
+    "overlap_only": {
+      "estimate": null,
+      "reason": "event_not_contained",
+      "residual": null,
+      "verdict": null
+    },
+    "shared_ref": {
+      "estimate": null,
+      "reason": "reference_unqualified",
+      "residual": null,
+      "verdict": null
+    },
+    "signed": {
+      "estimate": [
+        "-231/50",
+        "-171/50"
+      ],
+      "reason": "eligible",
+      "residual": [
+        "-41/50",
+        "39/50"
+      ],
+      "verdict": "within"
+    },
+    "wide": {
+      "estimate": [
+        "361/50",
+        "441/50"
+      ],
+      "reason": "eligible",
+      "residual": [
+        "-49/50",
+        "51/50"
+      ],
+      "verdict": "unresolved"
+    },
+    "wrong_role": {
+      "estimate": null,
+      "reason": "mismatched_role",
+      "residual": null,
+      "verdict": null
+    },
+    "wrong_unit": {
+      "estimate": null,
+      "reason": "mismatched_unit",
+      "residual": null,
+      "verdict": null
+    }
+  },
+  "schema": "Z020-teaching-v1",
+  "tolerance": "1"
+}

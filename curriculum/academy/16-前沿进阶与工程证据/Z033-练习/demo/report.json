@@ -1,0 +1,107 @@
+{
+  "order": {
+    "disjoint": "a_first",
+    "overlap": "unresolved",
+    "touch": "unresolved"
+  },
+  "polynomial": {
+    "shallow": {
+      "endpoint_gap": [
+        "3/16",
+        "3/16"
+      ],
+      "role": "hidden_overlap",
+      "zero_times": [
+        "1/4",
+        "3/4"
+      ]
+    },
+    "tangent": {
+      "endpoint_gap": [
+        "1/4",
+        "1/4"
+      ],
+      "role": "touch_without_crossing",
+      "zero_times": [
+        "1/2"
+      ]
+    }
+  },
+  "rows": {
+    "empty": {
+      "endpoints": [
+        "2",
+        "1"
+      ],
+      "hit": null,
+      "post_speed": null,
+      "reason": "no_hit_this_step",
+      "split_endpoint": null
+    },
+    "overlap": {
+      "endpoints": [
+        "-1",
+        "1"
+      ],
+      "hit": null,
+      "post_speed": null,
+      "reason": "initial_overlap",
+      "split_endpoint": null
+    },
+    "right_edge": {
+      "endpoints": [
+        "2",
+        "0"
+      ],
+      "hit": "1",
+      "post_speed": "1",
+      "reason": "eligible",
+      "split_endpoint": "0"
+    },
+    "separating": {
+      "endpoints": [
+        "0",
+        "2"
+      ],
+      "hit": null,
+      "post_speed": null,
+      "reason": "not_approaching",
+      "split_endpoint": null
+    },
+    "unspecified_path": {
+      "endpoints": null,
+      "hit": null,
+      "post_speed": null,
+      "reason": "path_unqualified",
+      "split_endpoint": null
+    },
+    "wall": {
+      "endpoints": [
+        "2",
+        "-1"
+      ],
+      "hit": "2/3",
+      "post_speed": "3/2",
+      "reason": "eligible",
+      "split_endpoint": "1/2"
+    },
+    "wrong_pair": {
+      "endpoints": null,
+      "hit": null,
+      "post_speed": null,
+      "reason": "unbound_geometry",
+      "split_endpoint": null
+    }
+  },
+  "slab": {
+    "forward": [
+      "1/3",
+      "2/3"
+    ],
+    "miss": null,
+    "reverse": [
+      "1/3",
+      "2/3"
+    ]
+  }
+}

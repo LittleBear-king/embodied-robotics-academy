@@ -1,0 +1,17 @@
+{
+ "body":[[-3,3,2,4],[-3,-2,0,2],[1,2,0,2],[3,5,3,4]],
+ "proxies":{
+  "outer":[[-3,5,0,4]],
+  "inner":[[-3,3,2,4],[-3,-2,0,2],[1,2,0,2]],
+  "mixed":[[-3,3,0,4]]
+ },
+ "queries":[
+  {"id":"low-gap","obstacles":[["-1/2","1/2",0,1]],"span":[0,0]},
+  {"id":"gap-touch","obstacles":[["-1/2","1/2",0,2]],"span":[0,0]},
+  {"id":"gap-above","obstacles":[["-1/2","1/2",0,"5/2"]],"span":[0,0]},
+  {"id":"overhang-hit","obstacles":[[4,5,3,"7/2"]],"span":[0,0]},
+  {"id":"under-overhang","obstacles":[[4,5,0,1]],"span":[0,0]},
+  {"id":"outside-height","obstacles":[[1,6,5,6]],"span":[0,6]},
+  {"id":"middle-only","obstacles":[[6,7,3,"7/2"]],"span":[0,11]}
+ ]
+}

@@ -1,0 +1,8 @@
+[
+ [["inventory","R1","producer","yes"],["replay","R1","reviewer","yes"],["oracle","R1","reviewer","yes"],["delivery","R1","producer","yes"],["receipt","R1","reviewer","yes"],["risk","R1","owner","yes"]],
+ [["inventory","R1","producer","yes"],["replay","R1","reviewer","yes"],["oracle","R1","reviewer","yes"],["delivery","R1","producer","yes"],["receipt","R1","producer","yes"],["risk","R1","owner","yes"]],
+ [["inventory","R1","producer","yes"],["replay","R1","reviewer","yes"],["oracle","R1","reviewer","yes"],["delivery","R1","producer","yes"],["receipt","R2","reviewer","yes"],["risk","R1","owner","yes"]],
+ [["inventory","R1","producer","yes"],["replay","R1","reviewer","yes"],["oracle","R1","reviewer","yes"],["delivery","R1","producer","yes"],["receipt","R1","reviewer","yes"],["risk","R1","owner","no"]],
+ [["inventory","R1","producer","yes"],["inventory","R1","producer","no"],["replay","R1","reviewer","yes"],["oracle","R1","reviewer","yes"],["delivery","R1","producer","yes"],["receipt","R1","reviewer","yes"],["risk","R1","owner","yes"]],
+ []
+]

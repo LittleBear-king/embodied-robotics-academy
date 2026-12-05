@@ -1,0 +1,111 @@
+{
+  "cards": [
+    {
+      "actual_torque_measured": false,
+      "id": "positive",
+      "status": "paper_motoring_balance",
+      "values": {
+        "electromagnetic": "6/25",
+        "joint_input": "57/50",
+        "load": "21/20",
+        "shaft": "19/100"
+      }
+    },
+    {
+      "actual_torque_measured": false,
+      "id": "saliency",
+      "status": "paper_motoring_balance",
+      "values": {
+        "electromagnetic": "3/10",
+        "joint_input": "3/2",
+        "load": "141/100",
+        "shaft": "1/4"
+      }
+    },
+    {
+      "actual_torque_measured": false,
+      "id": "negative_motoring",
+      "status": "paper_motoring_balance",
+      "values": {
+        "electromagnetic": "-6/25",
+        "joint_input": "-57/50",
+        "load": "-21/20",
+        "shaft": "-19/100"
+      }
+    },
+    {
+      "actual_torque_measured": false,
+      "id": "regeneration",
+      "status": "transmission_branch_unqualified",
+      "values": {
+        "electromagnetic": "-6/25",
+        "joint_input": null,
+        "load": null,
+        "shaft": "-29/100"
+      }
+    },
+    {
+      "actual_torque_measured": false,
+      "id": "stationary",
+      "status": "transmission_branch_unqualified",
+      "values": {
+        "electromagnetic": "6/25",
+        "joint_input": null,
+        "load": null,
+        "shaft": "19/100"
+      }
+    },
+    {
+      "actual_torque_measured": false,
+      "id": "dc_bus_current",
+      "status": "wrong_current_convention",
+      "values": null
+    },
+    {
+      "actual_torque_measured": false,
+      "id": "rms_convention",
+      "status": "wrong_current_convention",
+      "values": null
+    },
+    {
+      "actual_torque_measured": false,
+      "id": "command_not_current",
+      "status": "not_observed_current",
+      "values": null
+    },
+    {
+      "actual_torque_measured": false,
+      "id": "not_same_instant",
+      "status": "not_same_interval",
+      "values": null
+    },
+    {
+      "actual_torque_measured": false,
+      "id": "stale_calibration",
+      "status": "calibration_identity_mismatch",
+      "values": null
+    },
+    {
+      "actual_torque_measured": false,
+      "id": "outside_paper_domain",
+      "status": "outside_linear_coefficients",
+      "values": null
+    },
+    {
+      "actual_torque_measured": false,
+      "id": "no_output_model",
+      "status": "input_only",
+      "values": {
+        "electromagnetic": "6/25",
+        "joint_input": null,
+        "load": null,
+        "shaft": "19/100"
+      }
+    }
+  ],
+  "current_unit": "A",
+  "domain_id": "paper-r1",
+  "pole_pairs": 4,
+  "schema": "Z014-paper-torque-boundary-v1",
+  "torque_unit": "N m"
+}

@@ -1,0 +1,10 @@
+{
+ "slow_same_load":[2,2,"1/2",1,12,2,4,3],
+ "fast_same_load":[8,2,"1/2",1,12,2,4,3],
+ "hypothetical_other_budget":[8,2,"1/2",1,12,0,4,3],
+ "voltage_edge":[10,2,"1/2",1,12,2,4,0],
+ "beyond_branch":[11,2,"1/2",1,12,2,4,0],
+ "cap_only":[2,2,"1/2",1,12,2,2,3],
+ "unknown_budget":[8,2,"1/2",1,12,null,4,3],
+ "unknown_contract":[8,2,"1/2",1,12,2,4,3,false]
+}

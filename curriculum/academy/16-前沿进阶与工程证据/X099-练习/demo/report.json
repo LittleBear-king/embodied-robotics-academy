@@ -1,0 +1,114 @@
+{
+  "actual_release": false,
+  "cases": [
+    {
+      "closure": [
+        "claim",
+        "limits",
+        "oracle",
+        "protocol",
+        "result",
+        "roster",
+        "runner"
+      ],
+      "id": "clean",
+      "reasons": [],
+      "state": "mock_ready"
+    },
+    {
+      "closure": [
+        "claim",
+        "limits",
+        "oracle",
+        "protocol",
+        "result",
+        "roster",
+        "runner"
+      ],
+      "id": "reordered",
+      "reasons": [],
+      "state": "mock_ready"
+    },
+    {
+      "closure": null,
+      "id": "unlisted_required",
+      "reasons": [
+        "closure_not_listed"
+      ],
+      "state": "reject"
+    },
+    {
+      "closure": null,
+      "id": "missing_payload",
+      "reasons": [
+        "missing_payload"
+      ],
+      "state": "reject"
+    },
+    {
+      "closure": null,
+      "id": "digest_mismatch",
+      "reasons": [
+        "digest"
+      ],
+      "state": "reject"
+    },
+    {
+      "closure": null,
+      "id": "wrong_protocol",
+      "reasons": [
+        "wrong_edition"
+      ],
+      "state": "reject"
+    },
+    {
+      "closure": null,
+      "id": "internal_dependency",
+      "reasons": [
+        "visibility"
+      ],
+      "state": "reject"
+    },
+    {
+      "closure": null,
+      "id": "surprise_extra",
+      "reasons": [
+        "outside_allowlist",
+        "unexpected_included"
+      ],
+      "state": "reject"
+    },
+    {
+      "closure": null,
+      "id": "cycle",
+      "reasons": [
+        "cycle"
+      ],
+      "state": "reject"
+    },
+    {
+      "closure": null,
+      "id": "duplicate_key",
+      "reasons": [
+        "duplicate"
+      ],
+      "state": "reject"
+    },
+    {
+      "closure": [
+        "claim",
+        "limits",
+        "oracle",
+        "protocol",
+        "result",
+        "roster",
+        "runner"
+      ],
+      "id": "not_replayed",
+      "reasons": [
+        "needs_fresh_replay"
+      ],
+      "state": "replay_pending"
+    }
+  ]
+}

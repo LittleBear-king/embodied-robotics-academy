@@ -1,0 +1,7 @@
+{
+ "alpha":"1/5","grid":20,"bins":["timeout","handoff","unknown"],"focus":"timeout",
+ "binomial_classroom_assumption":true,
+ "tasks":[["T1","success",null],["T2","success",null],["T3","success",null],
+          ["T4","failure","timeout"],["T5","failure","timeout"],["T6","failure",null],
+          ["T7","withdrawn",null],["T8","pending",null]]
+}

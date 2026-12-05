@@ -1,0 +1,13 @@
+[
+ {"kind":"delivery","cards":[["T","W","goal",[295,305]],["T","W","receipt","yes"]]},
+ {"kind":"delivery","cards":[["T","W","goal",[295,305]]]},
+ {"kind":"delivery","cards":[["T","W","goal",[294,296]],["T","W","receipt","yes"]]},
+ {"kind":"delivery","cards":[["T","W","goal",[306,307]],["T","W","receipt","unknown"]]},
+ {"kind":"yield","cards":[["T","W","reservation","yes"],["T","W","entries",[0,0]]]},
+ {"kind":"yield","cards":[["T","W","reservation","yes"],["T","W","entries",[0,1]]]},
+ {"kind":"revoke","cards":[["T","W","closed","unknown"],["T","W","old_activity",[0,0]]]},
+ {"kind":"revoke","cards":[["T","W","closed","yes"],["T","W","old_activity",[1,2]]]},
+ {"kind":"revoke","cards":[["T","W","closed","yes"],["T","W","old_activity",[0,0]]]},
+ {"kind":"delivery","cards":[["T","W","goal",[300,300]],["U","V","receipt","yes"]]},
+ {"kind":"yield","cards":[["T","W","reservation","yes"],["T","W","entries",[0,0]],["T","W","entries",[1,1]]]}
+]

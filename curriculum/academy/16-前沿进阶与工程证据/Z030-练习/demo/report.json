@@ -1,0 +1,136 @@
+{
+  "broad": {
+    "decision": "not_supported",
+    "failures": [
+      "reversal.position"
+    ],
+    "gaps": [
+      "reversal.onset",
+      "warmth.position",
+      "disturbance.position"
+    ]
+  },
+  "fit_rows": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      4
+    ]
+  ],
+  "model": "Frozen2-paper-v1",
+  "rows": {
+    "energy_counterexample": {
+      "energy": "inconsistent",
+      "energy_balance": "1",
+      "onset": null,
+      "position": "inside",
+      "prediction": "0",
+      "reason": "eligible",
+      "residual": [
+        "0",
+        "0"
+      ]
+    },
+    "frozen_change": {
+      "energy": null,
+      "energy_balance": null,
+      "onset": null,
+      "position": null,
+      "prediction": null,
+      "reason": "version_unqualified",
+      "residual": null
+    },
+    "rebound_no_reference": {
+      "energy": null,
+      "energy_balance": null,
+      "onset": null,
+      "position": null,
+      "prediction": null,
+      "reason": "reference_unqualified",
+      "residual": null
+    },
+    "reversal": {
+      "energy": "consistent",
+      "energy_balance": "0",
+      "onset": "overlap",
+      "position": "outside",
+      "prediction": "2",
+      "reason": "eligible",
+      "residual": [
+        "-2",
+        "-3/2"
+      ]
+    },
+    "steady_neg": {
+      "energy": null,
+      "energy_balance": null,
+      "onset": null,
+      "position": "inside",
+      "prediction": "-4",
+      "reason": "eligible",
+      "residual": [
+        "-1/2",
+        "0"
+      ]
+    },
+    "steady_pos": {
+      "energy": null,
+      "energy_balance": null,
+      "onset": null,
+      "position": "inside",
+      "prediction": "4",
+      "reason": "eligible",
+      "residual": [
+        "-1/4",
+        "1/4"
+      ]
+    },
+    "training_alias": {
+      "energy": null,
+      "energy_balance": null,
+      "onset": null,
+      "position": null,
+      "prediction": null,
+      "reason": "holdout_unqualified",
+      "residual": null
+    },
+    "warmth": {
+      "energy": null,
+      "energy_balance": null,
+      "onset": null,
+      "position": "overlap",
+      "prediction": "2",
+      "reason": "eligible",
+      "residual": [
+        "-1/2",
+        "5/4"
+      ]
+    },
+    "wrong_axis": {
+      "energy": null,
+      "energy_balance": null,
+      "onset": null,
+      "position": null,
+      "prediction": null,
+      "reason": "axis_unqualified",
+      "residual": null
+    },
+    "wrong_clock": {
+      "energy": null,
+      "energy_balance": null,
+      "onset": null,
+      "position": null,
+      "prediction": null,
+      "reason": "timing_unqualified",
+      "residual": null
+    }
+  },
+  "steady_only": {
+    "decision": "synthetic_only_supported",
+    "failures": [],
+    "gaps": []
+  }
+}

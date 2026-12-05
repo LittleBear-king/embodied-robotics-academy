@@ -1,0 +1,22 @@
+{
+  "closed_band": [
+    -1,
+    1
+  ],
+  "deployment": false,
+  "models": {
+    "G1": {
+      "offset": 2,
+      "slope": 1
+    },
+    "G2": {
+      "offset": 2,
+      "slope": 2
+    }
+  },
+  "residual": "observation-minus-prediction",
+  "scope": "offline_classroom",
+  "source": "made_from_scratch",
+  "units": "paper_points",
+  "version": "Z099.paper.1"
+}

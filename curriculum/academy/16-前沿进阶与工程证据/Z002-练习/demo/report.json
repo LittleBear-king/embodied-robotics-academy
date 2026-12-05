@@ -1,0 +1,141 @@
+{
+  "cards": [
+    {
+      "case": "baseline",
+      "ignored_visuals": 0,
+      "points": [
+        [
+          "800",
+          "7000",
+          "0",
+          "35/4",
+          "0"
+        ]
+      ],
+      "status": "exact_paper"
+    },
+    {
+      "case": "vis_mesh_ignored",
+      "ignored_visuals": 1,
+      "points": [
+        [
+          "800",
+          "7000",
+          "0",
+          "35/4",
+          "0"
+        ]
+      ],
+      "status": "exact_paper"
+    },
+    {
+      "case": "slider_moves",
+      "ignored_visuals": 0,
+      "points": [
+        [
+          "800",
+          "9000",
+          "0",
+          "45/4",
+          "0"
+        ]
+      ],
+      "status": "exact_paper"
+    },
+    {
+      "case": "candidate_card_mass",
+      "ignored_visuals": 0,
+      "points": [
+        [
+          "700",
+          "4000",
+          "1000",
+          "40/7",
+          "10/7"
+        ],
+        [
+          "800",
+          "7000",
+          "0",
+          "35/4",
+          "0"
+        ]
+      ],
+      "status": "finite_candidates"
+    },
+    {
+      "case": "unknown_card_mass",
+      "ignored_visuals": 0,
+      "points": null,
+      "status": "mass_unknown"
+    },
+    {
+      "case": "missing_card",
+      "ignored_visuals": 0,
+      "points": null,
+      "status": "missing_member"
+    },
+    {
+      "case": "extra_parent",
+      "ignored_visuals": 0,
+      "points": null,
+      "status": "unexpected_member"
+    },
+    {
+      "case": "duplicated_card",
+      "ignored_visuals": 0,
+      "points": null,
+      "status": "invalid_identity"
+    },
+    {
+      "case": "bad_frame",
+      "ignored_visuals": 0,
+      "points": null,
+      "status": "wrong_frame"
+    },
+    {
+      "case": "bad_unit",
+      "ignored_visuals": 0,
+      "points": null,
+      "status": "wrong_unit"
+    },
+    {
+      "case": "negative_mass",
+      "ignored_visuals": 0,
+      "points": null,
+      "status": "invalid_mass"
+    },
+    {
+      "case": "origin_rebased_values",
+      "ignored_visuals": 0,
+      "points": [
+        [
+          "800",
+          "-1000",
+          "0",
+          "-5/4",
+          "0"
+        ]
+      ],
+      "status": "exact_paper"
+    }
+  ],
+  "columns": [
+    "mass_g",
+    "moment_x_g_mm",
+    "moment_y_g_mm",
+    "com_x_mm",
+    "com_y_mm"
+  ],
+  "status_counts": {
+    "exact_paper": 4,
+    "finite_candidates": 1,
+    "invalid_identity": 1,
+    "invalid_mass": 1,
+    "mass_unknown": 1,
+    "missing_member": 1,
+    "unexpected_member": 1,
+    "wrong_frame": 1,
+    "wrong_unit": 1
+  }
+}

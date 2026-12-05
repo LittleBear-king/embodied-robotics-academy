@@ -1,0 +1,9 @@
+{
+ "one_arc": {"track":"2","samples":[["arc","2","2","4"]]},
+ "repeated_arc": {"track":"2","samples":[["arc","2","2","4"],["arc","4","4","8"],["arc","-2","-2","-4"]]},
+ "arc_plus_zero_yaw": {"track":"2","samples":[["arc","2","2","4"],["yaw","2","2","0"]]},
+ "arc_plus_nonzero_yaw": {"track":"2","samples":[["arc","2","2","4"],["yaw","2","2","1"]]},
+ "diverse_arc": {"track":"2","samples":[["arc","2","2","4"],["arc","4","2","11/2"]]},
+ "contradiction": {"track":"2","samples":[["arc","2","2","4"],["arc","4","4","9"]]},
+ "no_motion": {"track":"2","samples":[["arc","0","0","0"],["yaw","0","0","0"]]}
+}

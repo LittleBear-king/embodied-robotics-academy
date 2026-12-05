@@ -1,0 +1,142 @@
+{
+  "hard": {
+    "overlap": {
+      "normal": null,
+      "product": null,
+      "status": "invalid_geometry"
+    },
+    "separated": {
+      "normal": "0",
+      "product": "0",
+      "status": "separated"
+    },
+    "tensile": {
+      "normal": null,
+      "product": null,
+      "status": "would_require_pull"
+    },
+    "touch_supported": {
+      "normal": "5",
+      "product": "0",
+      "status": "compatible_static"
+    },
+    "touch_unloaded": {
+      "normal": "0",
+      "product": "0",
+      "status": "compatible_static"
+    },
+    "unqualified": {
+      "normal": null,
+      "product": null,
+      "status": "unqualified"
+    }
+  },
+  "soft": {
+    "clamped": {
+      "delta": "1/2",
+      "loss": "6",
+      "normal": "0",
+      "power": "0",
+      "raw": "-1",
+      "status": "penalty",
+      "store_rate": "-6",
+      "stored": "3/4"
+    },
+    "closing": {
+      "delta": "1/2",
+      "loss": "2",
+      "normal": "5",
+      "power": "-5",
+      "raw": "5",
+      "status": "penalty",
+      "store_rate": "3",
+      "stored": "3/4"
+    },
+    "gap": {
+      "delta": "0",
+      "loss": "0",
+      "normal": "0",
+      "power": "0",
+      "raw": null,
+      "status": "inactive_demo_branch",
+      "store_rate": "0",
+      "stored": "0"
+    },
+    "same_depth_stiffer": {
+      "delta": "1/2",
+      "loss": "0",
+      "normal": "5",
+      "power": "0",
+      "raw": "5",
+      "status": "penalty",
+      "store_rate": "0",
+      "stored": "5/4"
+    },
+    "separating": {
+      "delta": "1/2",
+      "loss": "2",
+      "normal": "1",
+      "power": "1",
+      "raw": "1",
+      "status": "penalty",
+      "store_rate": "-3",
+      "stored": "3/4"
+    },
+    "stationary": {
+      "delta": "1/2",
+      "loss": "0",
+      "normal": "3",
+      "power": "0",
+      "raw": "3",
+      "status": "penalty",
+      "store_rate": "0",
+      "stored": "3/4"
+    },
+    "unknown": {
+      "delta": null,
+      "loss": null,
+      "normal": null,
+      "power": null,
+      "raw": null,
+      "status": "unqualified",
+      "store_rate": null,
+      "stored": null
+    },
+    "zero": {
+      "delta": "0",
+      "loss": "0",
+      "normal": "0",
+      "power": "0",
+      "raw": null,
+      "status": "inactive_demo_branch",
+      "store_rate": "0",
+      "stored": "0"
+    }
+  },
+  "steps": {
+    "arrival": {
+      "end_gap": "0",
+      "end_velocity": "-2",
+      "impulse": "2",
+      "step_average": "2"
+    },
+    "free": {
+      "end_gap": "1",
+      "end_velocity": "-1",
+      "impulse": "0",
+      "step_average": "0"
+    },
+    "half_step": {
+      "end_gap": "0",
+      "end_velocity": "0",
+      "impulse": "6",
+      "step_average": "12"
+    },
+    "touch": {
+      "end_gap": "0",
+      "end_velocity": "0",
+      "impulse": "6",
+      "step_average": "6"
+    }
+  }
+}

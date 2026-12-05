@@ -1,0 +1,13 @@
+{
+ "approved":{
+  "A":{"cfg":"c1","cal":"k1","model":"m1","data":"s1"},
+  "B":{"cfg":"c2","cal":"k2","model":"m2","data":"s2"}
+ },
+ "scenarios":[
+  {"id":"partial","events":[["put","cfg","c2"],["put","cal","k2"],["seal"],["cut"]]},
+  {"id":"wrong_data","events":[["put","cfg","c2"],["put","cal","k2"],["put","model","m2"],["put","data","s1"],["seal"],["trial","T"],["cut"]]},
+  {"id":"bad_token","events":[["put","cfg","c2"],["put","cal","k2"],["put","model","m2"],["put","data","s2"],["seal"],["trial","T"],["health","U",true],["confirm","T"],["cut"]]},
+  {"id":"old_missing","events":[["put","cfg","c2"],["paper_missing_old","data"],["cut"]]},
+  {"id":"success","events":[["put","cfg","c2"],["put","cal","k2"],["put","model","m2"],["put","data","s2"],["seal"],["trial","T"],["health","T",true],["confirm","T"],["cut"]]}
+ ]
+}

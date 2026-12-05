@@ -1,0 +1,1190 @@
+{
+  "counts": {
+    "inside": 8,
+    "missing": 48,
+    "not_holdout": 96,
+    "outside": 16,
+    "wrong_epoch": 24
+  },
+  "metrics": {
+    "bias": "0",
+    "mae": "4/3",
+    "maximum": 2,
+    "mse": "8/3",
+    "n": 24
+  },
+  "rows": [
+    {
+      "id": 0,
+      "prediction": 1,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 1,
+      "prediction": 1,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 2,
+      "prediction": 1,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 3,
+      "prediction": 1,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 4,
+      "prediction": 1,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 5,
+      "prediction": 1,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 6,
+      "prediction": 1,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 7,
+      "prediction": 1,
+      "residual": -2,
+      "state": "outside"
+    },
+    {
+      "id": 8,
+      "prediction": 1,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 9,
+      "prediction": 1,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 10,
+      "prediction": 1,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 11,
+      "prediction": 1,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 12,
+      "prediction": 1,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 13,
+      "prediction": 1,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 14,
+      "prediction": 1,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 15,
+      "prediction": 1,
+      "residual": 0,
+      "state": "inside"
+    },
+    {
+      "id": 16,
+      "prediction": 1,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 17,
+      "prediction": 1,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 18,
+      "prediction": 1,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 19,
+      "prediction": 1,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 20,
+      "prediction": 1,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 21,
+      "prediction": 1,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 22,
+      "prediction": 1,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 23,
+      "prediction": 1,
+      "residual": 2,
+      "state": "outside"
+    },
+    {
+      "id": 24,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 25,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 26,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 27,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 28,
+      "prediction": 2,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 29,
+      "prediction": 2,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 30,
+      "prediction": 2,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 31,
+      "prediction": 2,
+      "residual": -2,
+      "state": "outside"
+    },
+    {
+      "id": 32,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 33,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 34,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 35,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 36,
+      "prediction": 2,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 37,
+      "prediction": 2,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 38,
+      "prediction": 2,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 39,
+      "prediction": 2,
+      "residual": 0,
+      "state": "inside"
+    },
+    {
+      "id": 40,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 41,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 42,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 43,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 44,
+      "prediction": 2,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 45,
+      "prediction": 2,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 46,
+      "prediction": 2,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 47,
+      "prediction": 2,
+      "residual": 2,
+      "state": "outside"
+    },
+    {
+      "id": 48,
+      "prediction": 3,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 49,
+      "prediction": 3,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 50,
+      "prediction": 3,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 51,
+      "prediction": 3,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 52,
+      "prediction": 3,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 53,
+      "prediction": 3,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 54,
+      "prediction": 3,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 55,
+      "prediction": 3,
+      "residual": -2,
+      "state": "outside"
+    },
+    {
+      "id": 56,
+      "prediction": 3,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 57,
+      "prediction": 3,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 58,
+      "prediction": 3,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 59,
+      "prediction": 3,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 60,
+      "prediction": 3,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 61,
+      "prediction": 3,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 62,
+      "prediction": 3,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 63,
+      "prediction": 3,
+      "residual": 0,
+      "state": "inside"
+    },
+    {
+      "id": 64,
+      "prediction": 3,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 65,
+      "prediction": 3,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 66,
+      "prediction": 3,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 67,
+      "prediction": 3,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 68,
+      "prediction": 3,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 69,
+      "prediction": 3,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 70,
+      "prediction": 3,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 71,
+      "prediction": 3,
+      "residual": 2,
+      "state": "outside"
+    },
+    {
+      "id": 72,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 73,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 74,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 75,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 76,
+      "prediction": 4,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 77,
+      "prediction": 4,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 78,
+      "prediction": 4,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 79,
+      "prediction": 4,
+      "residual": -2,
+      "state": "outside"
+    },
+    {
+      "id": 80,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 81,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 82,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 83,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 84,
+      "prediction": 4,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 85,
+      "prediction": 4,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 86,
+      "prediction": 4,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 87,
+      "prediction": 4,
+      "residual": 0,
+      "state": "inside"
+    },
+    {
+      "id": 88,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 89,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 90,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 91,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 92,
+      "prediction": 4,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 93,
+      "prediction": 4,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 94,
+      "prediction": 4,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 95,
+      "prediction": 4,
+      "residual": 2,
+      "state": "outside"
+    },
+    {
+      "id": 96,
+      "prediction": 0,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 97,
+      "prediction": 0,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 98,
+      "prediction": 0,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 99,
+      "prediction": 0,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 100,
+      "prediction": 0,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 101,
+      "prediction": 0,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 102,
+      "prediction": 0,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 103,
+      "prediction": 0,
+      "residual": -2,
+      "state": "outside"
+    },
+    {
+      "id": 104,
+      "prediction": 0,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 105,
+      "prediction": 0,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 106,
+      "prediction": 0,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 107,
+      "prediction": 0,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 108,
+      "prediction": 0,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 109,
+      "prediction": 0,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 110,
+      "prediction": 0,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 111,
+      "prediction": 0,
+      "residual": 0,
+      "state": "inside"
+    },
+    {
+      "id": 112,
+      "prediction": 0,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 113,
+      "prediction": 0,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 114,
+      "prediction": 0,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 115,
+      "prediction": 0,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 116,
+      "prediction": 0,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 117,
+      "prediction": 0,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 118,
+      "prediction": 0,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 119,
+      "prediction": 0,
+      "residual": 2,
+      "state": "outside"
+    },
+    {
+      "id": 120,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 121,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 122,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 123,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 124,
+      "prediction": 2,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 125,
+      "prediction": 2,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 126,
+      "prediction": 2,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 127,
+      "prediction": 2,
+      "residual": -2,
+      "state": "outside"
+    },
+    {
+      "id": 128,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 129,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 130,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 131,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 132,
+      "prediction": 2,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 133,
+      "prediction": 2,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 134,
+      "prediction": 2,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 135,
+      "prediction": 2,
+      "residual": 0,
+      "state": "inside"
+    },
+    {
+      "id": 136,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 137,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 138,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 139,
+      "prediction": 2,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 140,
+      "prediction": 2,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 141,
+      "prediction": 2,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 142,
+      "prediction": 2,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 143,
+      "prediction": 2,
+      "residual": 2,
+      "state": "outside"
+    },
+    {
+      "id": 144,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 145,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 146,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 147,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 148,
+      "prediction": 4,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 149,
+      "prediction": 4,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 150,
+      "prediction": 4,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 151,
+      "prediction": 4,
+      "residual": -2,
+      "state": "outside"
+    },
+    {
+      "id": 152,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 153,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 154,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 155,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 156,
+      "prediction": 4,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 157,
+      "prediction": 4,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 158,
+      "prediction": 4,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 159,
+      "prediction": 4,
+      "residual": 0,
+      "state": "inside"
+    },
+    {
+      "id": 160,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 161,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 162,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 163,
+      "prediction": 4,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 164,
+      "prediction": 4,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 165,
+      "prediction": 4,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 166,
+      "prediction": 4,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 167,
+      "prediction": 4,
+      "residual": 2,
+      "state": "outside"
+    },
+    {
+      "id": 168,
+      "prediction": 6,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 169,
+      "prediction": 6,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 170,
+      "prediction": 6,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 171,
+      "prediction": 6,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 172,
+      "prediction": 6,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 173,
+      "prediction": 6,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 174,
+      "prediction": 6,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 175,
+      "prediction": 6,
+      "residual": -2,
+      "state": "outside"
+    },
+    {
+      "id": 176,
+      "prediction": 6,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 177,
+      "prediction": 6,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 178,
+      "prediction": 6,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 179,
+      "prediction": 6,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 180,
+      "prediction": 6,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 181,
+      "prediction": 6,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 182,
+      "prediction": 6,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 183,
+      "prediction": 6,
+      "residual": 0,
+      "state": "inside"
+    },
+    {
+      "id": 184,
+      "prediction": 6,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 185,
+      "prediction": 6,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 186,
+      "prediction": 6,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 187,
+      "prediction": 6,
+      "residual": null,
+      "state": "not_holdout"
+    },
+    {
+      "id": 188,
+      "prediction": 6,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 189,
+      "prediction": 6,
+      "residual": null,
+      "state": "missing"
+    },
+    {
+      "id": 190,
+      "prediction": 6,
+      "residual": null,
+      "state": "wrong_epoch"
+    },
+    {
+      "id": 191,
+      "prediction": 6,
+      "residual": 2,
+      "state": "outside"
+    }
+  ],
+  "shape": [
+    {
+      "series": [
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "variation": 2
+    },
+    {
+      "series": [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "variation": 6
+    }
+  ]
+}

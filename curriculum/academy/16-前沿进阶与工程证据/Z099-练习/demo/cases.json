@@ -1,0 +1,1540 @@
+{
+  "rows": [
+    {
+      "epoch": "prior",
+      "id": 0,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 1,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 2,
+      "model": "G1",
+      "observation": -1,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 3,
+      "model": "G1",
+      "observation": -1,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 4,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 5,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 6,
+      "model": "G1",
+      "observation": -1,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 7,
+      "model": "G1",
+      "observation": -1,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 8,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 9,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 10,
+      "model": "G1",
+      "observation": 1,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 11,
+      "model": "G1",
+      "observation": 1,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 12,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 13,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 14,
+      "model": "G1",
+      "observation": 1,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 15,
+      "model": "G1",
+      "observation": 1,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 16,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 17,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 18,
+      "model": "G1",
+      "observation": 3,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 19,
+      "model": "G1",
+      "observation": 3,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 20,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 21,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 22,
+      "model": "G1",
+      "observation": 3,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 23,
+      "model": "G1",
+      "observation": 3,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 24,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 25,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 26,
+      "model": "G1",
+      "observation": 0,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 27,
+      "model": "G1",
+      "observation": 0,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 28,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 29,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 30,
+      "model": "G1",
+      "observation": 0,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 31,
+      "model": "G1",
+      "observation": 0,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 32,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 33,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 34,
+      "model": "G1",
+      "observation": 2,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 35,
+      "model": "G1",
+      "observation": 2,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 36,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 37,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 38,
+      "model": "G1",
+      "observation": 2,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 39,
+      "model": "G1",
+      "observation": 2,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 40,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 41,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 42,
+      "model": "G1",
+      "observation": 4,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 43,
+      "model": "G1",
+      "observation": 4,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 44,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 45,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 46,
+      "model": "G1",
+      "observation": 4,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 47,
+      "model": "G1",
+      "observation": 4,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 48,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 49,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 50,
+      "model": "G1",
+      "observation": 1,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 51,
+      "model": "G1",
+      "observation": 1,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 52,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 53,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 54,
+      "model": "G1",
+      "observation": 1,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 55,
+      "model": "G1",
+      "observation": 1,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 56,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 57,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 58,
+      "model": "G1",
+      "observation": 3,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 59,
+      "model": "G1",
+      "observation": 3,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 60,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 61,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 62,
+      "model": "G1",
+      "observation": 3,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 63,
+      "model": "G1",
+      "observation": 3,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 64,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 65,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 66,
+      "model": "G1",
+      "observation": 5,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 67,
+      "model": "G1",
+      "observation": 5,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 68,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 69,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 70,
+      "model": "G1",
+      "observation": 5,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 71,
+      "model": "G1",
+      "observation": 5,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 72,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 73,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "prior",
+      "id": 74,
+      "model": "G1",
+      "observation": 2,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 75,
+      "model": "G1",
+      "observation": 2,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "prior",
+      "id": 76,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 77,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": 2
+    },
+    {
+      "epoch": "prior",
+      "id": 78,
+      "model": "G1",
+      "observation": 2,
+      "role": "holdout",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 79,
+      "model": "G1",
+      "observation": 2,
+      "role": "holdout",
+      "x": 2
+    },
+    {
+      "epoch": "prior",
+      "id": 80,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 81,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "prior",
+      "id": 82,
+      "model": "G1",
+      "observation": 4,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 83,
+      "model": "G1",
+      "observation": 4,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "prior",
+      "id": 84,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 85,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": 2
+    },
+    {
+      "epoch": "prior",
+      "id": 86,
+      "model": "G1",
+      "observation": 4,
+      "role": "holdout",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 87,
+      "model": "G1",
+      "observation": 4,
+      "role": "holdout",
+      "x": 2
+    },
+    {
+      "epoch": "prior",
+      "id": 88,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 89,
+      "model": "G1",
+      "observation": null,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "prior",
+      "id": 90,
+      "model": "G1",
+      "observation": 6,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 91,
+      "model": "G1",
+      "observation": 6,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "prior",
+      "id": 92,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 93,
+      "model": "G1",
+      "observation": null,
+      "role": "holdout",
+      "x": 2
+    },
+    {
+      "epoch": "prior",
+      "id": 94,
+      "model": "G1",
+      "observation": 6,
+      "role": "holdout",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 95,
+      "model": "G1",
+      "observation": 6,
+      "role": "holdout",
+      "x": 2
+    },
+    {
+      "epoch": "prior",
+      "id": 96,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 97,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 98,
+      "model": "G2",
+      "observation": -2,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 99,
+      "model": "G2",
+      "observation": -2,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 100,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 101,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 102,
+      "model": "G2",
+      "observation": -2,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 103,
+      "model": "G2",
+      "observation": -2,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 104,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 105,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 106,
+      "model": "G2",
+      "observation": 0,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 107,
+      "model": "G2",
+      "observation": 0,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 108,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 109,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 110,
+      "model": "G2",
+      "observation": 0,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 111,
+      "model": "G2",
+      "observation": 0,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 112,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 113,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 114,
+      "model": "G2",
+      "observation": 2,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 115,
+      "model": "G2",
+      "observation": 2,
+      "role": "fit_note",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 116,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 117,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 118,
+      "model": "G2",
+      "observation": 2,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "current",
+      "id": 119,
+      "model": "G2",
+      "observation": 2,
+      "role": "holdout",
+      "x": -1
+    },
+    {
+      "epoch": "prior",
+      "id": 120,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 121,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 122,
+      "model": "G2",
+      "observation": 0,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 123,
+      "model": "G2",
+      "observation": 0,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 124,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 125,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 126,
+      "model": "G2",
+      "observation": 0,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 127,
+      "model": "G2",
+      "observation": 0,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 128,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 129,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 130,
+      "model": "G2",
+      "observation": 2,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 131,
+      "model": "G2",
+      "observation": 2,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 132,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 133,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 134,
+      "model": "G2",
+      "observation": 2,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 135,
+      "model": "G2",
+      "observation": 2,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 136,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 137,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 138,
+      "model": "G2",
+      "observation": 4,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 139,
+      "model": "G2",
+      "observation": 4,
+      "role": "fit_note",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 140,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 141,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 142,
+      "model": "G2",
+      "observation": 4,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "current",
+      "id": 143,
+      "model": "G2",
+      "observation": 4,
+      "role": "holdout",
+      "x": 0
+    },
+    {
+      "epoch": "prior",
+      "id": 144,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 145,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 146,
+      "model": "G2",
+      "observation": 2,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 147,
+      "model": "G2",
+      "observation": 2,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 148,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 149,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 150,
+      "model": "G2",
+      "observation": 2,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 151,
+      "model": "G2",
+      "observation": 2,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 152,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 153,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 154,
+      "model": "G2",
+      "observation": 4,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 155,
+      "model": "G2",
+      "observation": 4,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 156,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 157,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 158,
+      "model": "G2",
+      "observation": 4,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 159,
+      "model": "G2",
+      "observation": 4,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 160,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 161,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 162,
+      "model": "G2",
+      "observation": 6,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 163,
+      "model": "G2",
+      "observation": 6,
+      "role": "fit_note",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 164,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 165,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 166,
+      "model": "G2",
+      "observation": 6,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "current",
+      "id": 167,
+      "model": "G2",
+      "observation": 6,
+      "role": "holdout",
+      "x": 1
+    },
+    {
+      "epoch": "prior",
+      "id": 168,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 169,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "prior",
+      "id": 170,
+      "model": "G2",
+      "observation": 4,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 171,
+      "model": "G2",
+      "observation": 4,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "prior",
+      "id": 172,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 173,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": 2
+    },
+    {
+      "epoch": "prior",
+      "id": 174,
+      "model": "G2",
+      "observation": 4,
+      "role": "holdout",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 175,
+      "model": "G2",
+      "observation": 4,
+      "role": "holdout",
+      "x": 2
+    },
+    {
+      "epoch": "prior",
+      "id": 176,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 177,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "prior",
+      "id": 178,
+      "model": "G2",
+      "observation": 6,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 179,
+      "model": "G2",
+      "observation": 6,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "prior",
+      "id": 180,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 181,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": 2
+    },
+    {
+      "epoch": "prior",
+      "id": 182,
+      "model": "G2",
+      "observation": 6,
+      "role": "holdout",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 183,
+      "model": "G2",
+      "observation": 6,
+      "role": "holdout",
+      "x": 2
+    },
+    {
+      "epoch": "prior",
+      "id": 184,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 185,
+      "model": "G2",
+      "observation": null,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "prior",
+      "id": 186,
+      "model": "G2",
+      "observation": 8,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 187,
+      "model": "G2",
+      "observation": 8,
+      "role": "fit_note",
+      "x": 2
+    },
+    {
+      "epoch": "prior",
+      "id": 188,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 189,
+      "model": "G2",
+      "observation": null,
+      "role": "holdout",
+      "x": 2
+    },
+    {
+      "epoch": "prior",
+      "id": 190,
+      "model": "G2",
+      "observation": 8,
+      "role": "holdout",
+      "x": 2
+    },
+    {
+      "epoch": "current",
+      "id": 191,
+      "model": "G2",
+      "observation": 8,
+      "role": "holdout",
+      "x": 2
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "external_mae": [
+    "5/2",
+    "1"
+  ],
+  "grid_count": 3456,
+  "grid_digest": "6af2412353b9473d32439ac63d7c979ae2f4dc186826fdcaf40476bf3768af16",
+  "lever_proxy": [
+    "2",
+    "6"
+  ],
+  "load": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "predictions": [
+    [
+      "0",
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    [
+      "0",
+      "2",
+      "4",
+      "7",
+      "10"
+    ]
+  ],
+  "reference": [
+    "0",
+    "2",
+    "4",
+    "7",
+    "12"
+  ],
+  "residuals": [
+    [
+      "0",
+      "0",
+      "0",
+      "1",
+      "4"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "2"
+    ]
+  ],
+  "schema": "Z075-paper-v1",
+  "scope": [
+    "common_support",
+    "common_support",
+    "common_support",
+    "extrapolation",
+    "extrapolation"
+  ],
+  "tolerance": [
+    "pass",
+    "pass",
+    "pass",
+    "unknown",
+    "fail"
+  ],
+  "unknown": [
+    "real_capacity",
+    "unseen_profiles"
+  ]
+}

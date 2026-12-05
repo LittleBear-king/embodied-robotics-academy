@@ -1,0 +1,10 @@
+{
+ "positive_cycle":["00","01","11","10","00"],
+ "negative_cycle":["00","10","11","01","00"],
+ "same_final_state": ["00","00"],
+ "opposite_then_adjacent":["00","11","10","00"],
+ "missing_after_one":["00","01",null,"10","00"],
+ "invalid_symbol":["00","01","2x","11","10"],
+ "one_step_and_back":["00","10","00"],
+ "mixed_along_known_ring":["11","10","10","11","01","11","01"]
+}

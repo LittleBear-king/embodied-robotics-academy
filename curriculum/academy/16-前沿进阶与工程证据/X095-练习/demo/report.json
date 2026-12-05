@@ -1,0 +1,139 @@
+{
+  "cards": [
+    {
+      "changed_fields": [],
+      "comparison": {
+        "decision": true,
+        "delta_num": 1,
+        "denominator": 4,
+        "guards": 0
+      },
+      "id": "exact",
+      "same_aggregate": true,
+      "same_raw_row_order": true,
+      "same_task_mapping": true,
+      "status": "matched"
+    },
+    {
+      "changed_fields": [],
+      "comparison": {
+        "decision": true,
+        "delta_num": 1,
+        "denominator": 4,
+        "guards": 0
+      },
+      "id": "row_permutation",
+      "same_aggregate": true,
+      "same_raw_row_order": false,
+      "same_task_mapping": true,
+      "status": "matched"
+    },
+    {
+      "changed_fields": [],
+      "comparison": {
+        "decision": true,
+        "delta_num": 1,
+        "denominator": 4,
+        "guards": 0
+      },
+      "id": "different_task_same_total",
+      "same_aggregate": true,
+      "same_raw_row_order": false,
+      "same_task_mapping": false,
+      "status": "outcome_changed"
+    },
+    {
+      "changed_fields": [],
+      "comparison": {
+        "decision": false,
+        "delta_num": 1,
+        "denominator": 4,
+        "guards": 1
+      },
+      "id": "guard_trip",
+      "same_aggregate": false,
+      "same_raw_row_order": false,
+      "same_task_mapping": false,
+      "status": "outcome_changed"
+    },
+    {
+      "changed_fields": [
+        "bound_delta_num"
+      ],
+      "comparison": null,
+      "id": "different_threshold",
+      "same_aggregate": null,
+      "same_raw_row_order": null,
+      "same_task_mapping": null,
+      "status": "contract_mismatch"
+    },
+    {
+      "changed_fields": [
+        "baseline"
+      ],
+      "comparison": null,
+      "id": "different_baseline",
+      "same_aggregate": null,
+      "same_raw_row_order": null,
+      "same_task_mapping": null,
+      "status": "contract_mismatch"
+    },
+    {
+      "changed_fields": [
+        "unit"
+      ],
+      "comparison": null,
+      "id": "different_unit",
+      "same_aggregate": null,
+      "same_raw_row_order": null,
+      "same_task_mapping": null,
+      "status": "contract_mismatch"
+    },
+    {
+      "changed_fields": [],
+      "comparison": null,
+      "id": "cached_not_run",
+      "same_aggregate": null,
+      "same_raw_row_order": null,
+      "same_task_mapping": null,
+      "status": "not_run"
+    },
+    {
+      "changed_fields": [],
+      "comparison": null,
+      "id": "missing_result",
+      "same_aggregate": null,
+      "same_raw_row_order": null,
+      "same_task_mapping": null,
+      "status": "output_missing"
+    },
+    {
+      "changed_fields": [],
+      "comparison": null,
+      "id": "duplicate",
+      "same_aggregate": null,
+      "same_raw_row_order": null,
+      "same_task_mapping": null,
+      "status": "invalid_output"
+    },
+    {
+      "changed_fields": [],
+      "comparison": null,
+      "id": "boolean_type",
+      "same_aggregate": null,
+      "same_raw_row_order": null,
+      "same_task_mapping": null,
+      "status": "invalid_output"
+    }
+  ],
+  "contract_sha256": "e9d4d0d522551eab166506af9c3a3d82f3370a144c60602e5ecbc2be46cb27b7",
+  "counts": {
+    "contract_mismatch": 3,
+    "invalid_output": 2,
+    "matched": 2,
+    "not_run": 1,
+    "outcome_changed": 2,
+    "output_missing": 1
+  },
+  "permutations_matching_mapping": 24
+}

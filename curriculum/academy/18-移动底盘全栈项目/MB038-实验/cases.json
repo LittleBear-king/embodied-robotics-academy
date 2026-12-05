@@ -1,0 +1,12 @@
+{"rows":[
+["al0","ep0","A","light",2,2,4,0],["al1","ep1","A","light",1,3,4,2],
+["ah0","ep2","A","heavy",2,2,"7/2","-1/2"],
+["bl0","ep3","B","light",2,2,3,0],
+["bh0","ep4","B","heavy",2,2,"5/2","1/2"]
+],"splits":[
+["within",["al0"],["al1"],"within"],
+["floor_holdout",["al0"],["bl0","bh0"],"floor"],
+["load_holdout",["al0"],["ah0","bh0"],"load"],
+["cell_holdout",["al0","ah0","bl0"],["bh0"],"cell"],
+["not_floor_holdout",["al0"],["al1","bl0"],"floor"]
+]}

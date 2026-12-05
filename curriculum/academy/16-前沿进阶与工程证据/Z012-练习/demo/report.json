@@ -1,0 +1,275 @@
+{
+  "intervals": [
+    {
+      "band": [
+        "75/256",
+        "75/256"
+      ],
+      "id": "wrap_qualified",
+      "increment": [
+        "3/1024"
+      ],
+      "nominal": "75/256",
+      "phase_error_bound": "0",
+      "same_epoch": true,
+      "status": "ready",
+      "time_band": [
+        "1/100",
+        "1/100"
+      ]
+    },
+    {
+      "band": [
+        "8/11",
+        "4/3"
+      ],
+      "id": "positive_bound",
+      "increment": [
+        "1/10"
+      ],
+      "nominal": "1",
+      "phase_error_bound": "1/50",
+      "same_epoch": true,
+      "status": "ready",
+      "time_band": [
+        "9/100",
+        "11/100"
+      ]
+    },
+    {
+      "band": [
+        "-4/3",
+        "-8/11"
+      ],
+      "id": "negative_bound",
+      "increment": [
+        "-1/10"
+      ],
+      "nominal": "-1",
+      "phase_error_bound": "1/50",
+      "same_epoch": true,
+      "status": "ready",
+      "time_band": [
+        "9/100",
+        "11/100"
+      ]
+    },
+    {
+      "band": [
+        "-2/9",
+        "2/9"
+      ],
+      "id": "sign_unresolved",
+      "increment": [
+        "0"
+      ],
+      "nominal": "0",
+      "phase_error_bound": "1/50",
+      "same_epoch": true,
+      "status": "ready",
+      "time_band": [
+        "9/100",
+        "11/100"
+      ]
+    },
+    {
+      "band": null,
+      "id": "time_unordered",
+      "increment": [
+        "1/10"
+      ],
+      "nominal": null,
+      "phase_error_bound": "1/50",
+      "same_epoch": true,
+      "status": "time_unordered",
+      "time_band": [
+        "0",
+        "1/5"
+      ]
+    },
+    {
+      "band": null,
+      "id": "increment_ambiguous",
+      "increment": [
+        "-1/2",
+        "1/2"
+      ],
+      "nominal": null,
+      "phase_error_bound": "0",
+      "same_epoch": true,
+      "status": "increment_not_unique",
+      "time_band": [
+        "1/10",
+        "1/10"
+      ]
+    },
+    {
+      "band": null,
+      "id": "different_epoch",
+      "increment": [
+        "1/10"
+      ],
+      "nominal": null,
+      "phase_error_bound": "0",
+      "same_epoch": false,
+      "status": "different_epoch",
+      "time_band": [
+        "1/10",
+        "1/10"
+      ]
+    }
+  ],
+  "schema": "Z012-paper-differences-v1",
+  "stencils": [
+    {
+      "angles": [
+        "0",
+        "1"
+      ],
+      "estimate": "1",
+      "id": "quadratic_left",
+      "label_time": "0",
+      "method": "secant",
+      "point_reference": "0",
+      "signed_error": "1",
+      "times": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "angles": [
+        "0",
+        "1"
+      ],
+      "estimate": "1",
+      "id": "quadratic_mid",
+      "label_time": "1/2",
+      "method": "secant",
+      "point_reference": "1",
+      "signed_error": "0",
+      "times": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "angles": [
+        "-1",
+        "1"
+      ],
+      "estimate": "1",
+      "id": "cubic_center_h1",
+      "label_time": "0",
+      "method": "secant",
+      "point_reference": "0",
+      "signed_error": "1",
+      "times": [
+        "-1",
+        "1"
+      ]
+    },
+    {
+      "angles": [
+        "-1/8",
+        "1/8"
+      ],
+      "estimate": "1/4",
+      "id": "cubic_center_hhalf",
+      "label_time": "0",
+      "method": "secant",
+      "point_reference": "0",
+      "signed_error": "1/4",
+      "times": [
+        "-1/2",
+        "1/2"
+      ]
+    },
+    {
+      "angles": [
+        "1",
+        "4"
+      ],
+      "estimate": "1",
+      "id": "nonuniform_naive",
+      "label_time": "0",
+      "method": "secant",
+      "point_reference": "0",
+      "signed_error": "1",
+      "times": [
+        "-1",
+        "2"
+      ]
+    },
+    {
+      "angles": [
+        "1",
+        "0",
+        "4"
+      ],
+      "estimate": "0",
+      "id": "nonuniform_weighted",
+      "label_time": "0",
+      "method": "quadratic_at_center",
+      "point_reference": "0",
+      "signed_error": "0",
+      "times": [
+        "-1",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "angles": [
+        "-1",
+        "0",
+        "8"
+      ],
+      "estimate": "2",
+      "id": "nonuniform_cubic",
+      "label_time": "0",
+      "method": "quadratic_at_center",
+      "point_reference": "0",
+      "signed_error": "2",
+      "times": [
+        "-1",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "angles": [
+        "-1/100",
+        "11/100"
+      ],
+      "estimate": "6/5",
+      "id": "short_quantized",
+      "label_time": "0",
+      "method": "secant",
+      "point_reference": "1",
+      "signed_error": "1/5",
+      "times": [
+        "0",
+        "1/10"
+      ]
+    },
+    {
+      "angles": [
+        "-1/100",
+        "101/100"
+      ],
+      "estimate": "51/50",
+      "id": "long_quantized",
+      "label_time": "0",
+      "method": "secant",
+      "point_reference": "1",
+      "signed_error": "1/50",
+      "times": [
+        "0",
+        "1"
+      ]
+    }
+  ],
+  "unit_angle": "turn",
+  "unit_time": "s"
+}

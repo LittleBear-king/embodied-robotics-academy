@@ -1,0 +1,100 @@
+{
+  "results": [
+    {
+      "id": "direct_reference",
+      "status": "comparable",
+      "values": {
+        "estimate_minus_reference": "1/4",
+        "moment": [
+          "0",
+          "0",
+          "-6"
+        ],
+        "projected": "-6"
+      }
+    },
+    {
+      "id": "with_free_couple",
+      "status": "comparable",
+      "values": {
+        "estimate_minus_reference": "-3/4",
+        "moment": [
+          "0",
+          "0",
+          "-5"
+        ],
+        "projected": "-5"
+      }
+    },
+    {
+      "id": "move_report_point",
+      "status": "reference_only_other_axis_line",
+      "values": {
+        "estimate_minus_reference": null,
+        "moment": [
+          "0",
+          "0",
+          "-4"
+        ],
+        "projected": "-4"
+      }
+    },
+    {
+      "id": "tilted_axis",
+      "status": "comparable",
+      "values": {
+        "estimate_minus_reference": "1/10",
+        "moment": [
+          "0",
+          "0",
+          "-17"
+        ],
+        "projected": "-68/5"
+      }
+    },
+    {
+      "id": "reaction_reversed",
+      "status": "actor_not_aligned",
+      "values": null
+    },
+    {
+      "id": "different_frame",
+      "status": "frame_not_aligned",
+      "values": null
+    },
+    {
+      "id": "reference_from_estimate",
+      "status": "common_evidence_path",
+      "values": null
+    },
+    {
+      "id": "wrong_snapshot",
+      "status": "time_unpaired",
+      "values": null
+    },
+    {
+      "id": "missing_reference",
+      "status": "reference_missing",
+      "values": null
+    },
+    {
+      "id": "axis_not_normalized",
+      "status": "axis_not_unit",
+      "values": null
+    }
+  ],
+  "schema": "Z016-paper-independent-load-v1",
+  "uncertainty": {
+    "all_within_half": false,
+    "estimate_consistent": true,
+    "reference": [
+      "-651/100",
+      "-551/100"
+    ],
+    "residual": [
+      "-6/25",
+      "19/25"
+    ]
+  },
+  "units": "m N N m"
+}

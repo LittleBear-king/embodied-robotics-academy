@@ -1,0 +1,188 @@
+{
+  "baseline_count": 2,
+  "cards": [
+    {
+      "alarms": [
+        0,
+        0
+      ],
+      "case": "boundary_supported",
+      "each_possible": [
+        true,
+        true
+      ],
+      "failing": null,
+      "joint_passing_worlds": 1,
+      "passing": "SSNS",
+      "scores": [
+        1,
+        1
+      ],
+      "status": "supported",
+      "worlds": 1
+    },
+    {
+      "alarms": [
+        0,
+        0
+      ],
+      "case": "dual_witness",
+      "each_possible": [
+        true,
+        true
+      ],
+      "failing": "SSNN",
+      "joint_passing_worlds": 1,
+      "passing": "SSSN",
+      "scores": [
+        0,
+        1
+      ],
+      "status": "unresolved",
+      "worlds": 2
+    },
+    {
+      "alarms": [
+        0,
+        1
+      ],
+      "case": "marginal_trap",
+      "each_possible": [
+        true,
+        true
+      ],
+      "failing": "SSHN",
+      "joint_passing_worlds": 0,
+      "passing": null,
+      "scores": [
+        0,
+        1
+      ],
+      "status": "refuted",
+      "worlds": 2
+    },
+    {
+      "alarms": [
+        0,
+        0
+      ],
+      "case": "performance_refuted",
+      "each_possible": [
+        false,
+        true
+      ],
+      "failing": "SNNS",
+      "joint_passing_worlds": 0,
+      "passing": null,
+      "scores": [
+        0,
+        0
+      ],
+      "status": "refuted",
+      "worlds": 1
+    },
+    {
+      "alarms": [
+        1,
+        1
+      ],
+      "case": "alarm_refuted",
+      "each_possible": [
+        true,
+        false
+      ],
+      "failing": "HSSS",
+      "joint_passing_worlds": 0,
+      "passing": null,
+      "scores": [
+        2,
+        2
+      ],
+      "status": "refuted",
+      "worlds": 1
+    },
+    {
+      "alarms": null,
+      "case": "scope_changed",
+      "each_possible": null,
+      "failing": null,
+      "joint_passing_worlds": null,
+      "passing": null,
+      "scores": null,
+      "status": "incomparable",
+      "worlds": null
+    },
+    {
+      "alarms": [
+        0,
+        4
+      ],
+      "case": "nothing_measured",
+      "each_possible": [
+        true,
+        true
+      ],
+      "failing": "HHHH",
+      "joint_passing_worlds": 5,
+      "passing": "NSSS",
+      "scores": [
+        -2,
+        2
+      ],
+      "status": "unresolved",
+      "worlds": 256
+    },
+    {
+      "alarms": null,
+      "case": "malformed",
+      "each_possible": null,
+      "failing": null,
+      "joint_passing_worlds": null,
+      "passing": null,
+      "scores": null,
+      "status": "invalid",
+      "worlds": null
+    },
+    {
+      "alarms": [
+        0,
+        0
+      ],
+      "case": "well_formed_partial_support",
+      "each_possible": [
+        true,
+        true
+      ],
+      "failing": null,
+      "joint_passing_worlds": 2,
+      "passing": "SSSN",
+      "scores": [
+        1,
+        2
+      ],
+      "status": "supported",
+      "worlds": 2
+    },
+    {
+      "alarms": [
+        1,
+        4
+      ],
+      "case": "fixed_failure_even_when_unknown",
+      "each_possible": [
+        true,
+        false
+      ],
+      "failing": "WHHH",
+      "joint_passing_worlds": 0,
+      "passing": null,
+      "scores": [
+        -2,
+        1
+      ],
+      "status": "refuted",
+      "worlds": 64
+    }
+  ],
+  "units": "abcd"
+}

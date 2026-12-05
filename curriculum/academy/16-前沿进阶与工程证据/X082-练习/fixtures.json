@@ -1,0 +1,11 @@
+{"horizon":8,"cases":{
+  "overlap":[["a","L",0,4],["b","L",2,6],["c","R",3,7]],
+  "touch_only":[["a","L",0,4],["b","R",4,8]],
+  "stitch":[["a","L",0,8],["b","R",2,4],["c","R",4,6]],
+  "nested":[["a","L",1,7],["b","L",2,5],["c","R",3,4],["d","R",4,4]],
+  "all_empty":[["a","L",2,2],["b","R",8,8]],
+  "distinct_ids_same_bounds":[["a","L",2,5],["b","L",2,5],["c","R",2,5]],
+  "duplicate_identity":[["a","L",1,2],["a","R",5,6]],
+  "out_of_window":[["a","L",7,9]],
+  "unknown_lane":[["a","M",2,4]]
+}}

@@ -1,0 +1,133 @@
+{
+  "card_results": [
+    {
+      "id": "midpoint",
+      "models": {
+        "constant": {
+          "corrected": "5/4",
+          "flag": false,
+          "residual": "1/4"
+        },
+        "time_aware": {
+          "corrected": "1",
+          "flag": false,
+          "residual": "0"
+        }
+      },
+      "status": "checked"
+    },
+    {
+      "id": "right_anchor",
+      "models": {
+        "constant": {
+          "corrected": "5/2",
+          "flag": true,
+          "residual": "1/2"
+        },
+        "time_aware": {
+          "corrected": "2",
+          "flag": false,
+          "residual": "0"
+        }
+      },
+      "status": "checked"
+    },
+    {
+      "id": "left_zero",
+      "models": {
+        "constant": {
+          "corrected": "0",
+          "flag": false,
+          "residual": "0"
+        },
+        "time_aware": {
+          "corrected": "0",
+          "flag": false,
+          "residual": "0"
+        }
+      },
+      "status": "checked"
+    },
+    {
+      "id": "independent_shift",
+      "models": {
+        "constant": {
+          "corrected": "7/4",
+          "flag": true,
+          "residual": "3/4"
+        },
+        "time_aware": {
+          "corrected": "3/2",
+          "flag": true,
+          "residual": "1/2"
+        }
+      },
+      "status": "checked"
+    },
+    {
+      "id": "flag_boundary",
+      "models": {
+        "constant": {
+          "corrected": "3/2",
+          "flag": true,
+          "residual": "1/2"
+        },
+        "time_aware": {
+          "corrected": "5/4",
+          "flag": false,
+          "residual": "1/4"
+        }
+      },
+      "status": "checked"
+    },
+    {
+      "id": "extrapolation",
+      "models": null,
+      "status": "outside_calibration_span"
+    },
+    {
+      "id": "new_epoch",
+      "models": null,
+      "status": "epoch_mismatch"
+    },
+    {
+      "id": "no_reference",
+      "models": null,
+      "status": "reference_missing"
+    },
+    {
+      "id": "unverified_time",
+      "models": null,
+      "status": "time_unverified"
+    }
+  ],
+  "designs": {
+    "confounded": {
+      "augmented": 2,
+      "columns": 3,
+      "rank": 2,
+      "unique": false
+    },
+    "crossed": {
+      "augmented": 3,
+      "columns": 3,
+      "rank": 3,
+      "unique": true
+    },
+    "indistinguishable_coefficients": [
+      [
+        "2",
+        "1",
+        "1/2"
+      ],
+      [
+        "5/2",
+        "1",
+        "0"
+      ]
+    ]
+  },
+  "schema": "Z015-paper-calibration-v1",
+  "threshold": "1/4",
+  "unit": "synthetic_reading_unit"
+}

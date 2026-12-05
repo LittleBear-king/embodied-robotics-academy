@@ -1,0 +1,75 @@
+{
+  "arrivals": [
+    [
+      0,
+      5,
+      4,
+      9
+    ],
+    [
+      0,
+      2,
+      7,
+      9
+    ]
+  ],
+  "clock": [
+    "97/10",
+    "57/10",
+    "3"
+  ],
+  "grid_count": 768,
+  "grid_digest": "1a9c80cdea6cff8cc318d48ebcc389d19e802e4d6fe5e685cc2b1bc44cefd520",
+  "interval": [
+    "1",
+    "4",
+    "unknown_at_3"
+  ],
+  "inversions": [
+    1,
+    0
+  ],
+  "lost": [
+    "missing",
+    "not_infinite_numeric_delay"
+  ],
+  "policies_at_5": [
+    1,
+    2
+  ],
+  "schema": "Z072-paper-v1",
+  "serial": [
+    [
+      [
+        3,
+        6,
+        7,
+        8
+      ],
+      [
+        3,
+        4,
+        3,
+        2
+      ]
+    ],
+    [
+      [
+        1,
+        3,
+        7,
+        10
+      ],
+      [
+        1,
+        1,
+        3,
+        4
+      ]
+    ]
+  ],
+  "sticky_three": [
+    "9/32",
+    "1/8"
+  ]
+}

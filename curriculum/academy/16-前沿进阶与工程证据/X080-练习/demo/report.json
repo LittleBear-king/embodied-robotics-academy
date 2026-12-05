@@ -1,0 +1,237 @@
+{
+  "cases": {
+    "authorized_abort": {
+      "descriptive_scores": null,
+      "frozen_digest": "e4f66a1d5c9dae7be33d84b5998f4c1593ea2e888648ca7038bd5a8af6a0860b",
+      "gaps": [],
+      "issues": [],
+      "phase": "aborted",
+      "primary_claim_allowed": false,
+      "status": "aborted"
+    },
+    "clean": {
+      "descriptive_scores": {
+        "failure": 1,
+        "fraction_bounds": [
+          "3/5",
+          "4/5"
+        ],
+        "gate": "pass",
+        "planned": 5,
+        "success": 3,
+        "unresolved": 1
+      },
+      "frozen_digest": "e4f66a1d5c9dae7be33d84b5998f4c1593ea2e888648ca7038bd5a8af6a0860b",
+      "gaps": [],
+      "issues": [],
+      "phase": "unblinded",
+      "primary_claim_allowed": true,
+      "status": "sealed_on_paper"
+    },
+    "counts_once_not_twice": {
+      "descriptive_scores": null,
+      "frozen_digest": "e4f66a1d5c9dae7be33d84b5998f4c1593ea2e888648ca7038bd5a8af6a0860b",
+      "gaps": [],
+      "issues": [
+        "score_roster_or_value_invalid"
+      ],
+      "phase": "unblinded",
+      "primary_claim_allowed": false,
+      "status": "invalid"
+    },
+    "developer_early_labels": {
+      "descriptive_scores": {
+        "failure": 1,
+        "fraction_bounds": [
+          "3/5",
+          "4/5"
+        ],
+        "gate": "pass",
+        "planned": 5,
+        "success": 3,
+        "unresolved": 1
+      },
+      "frozen_digest": "e4f66a1d5c9dae7be33d84b5998f4c1593ea2e888648ca7038bd5a8af6a0860b",
+      "gaps": [],
+      "issues": [
+        "maker_label_exposure"
+      ],
+      "phase": "unblinded",
+      "primary_claim_allowed": false,
+      "status": "invalid"
+    },
+    "frozen_bytes_changed": {
+      "descriptive_scores": {
+        "failure": 1,
+        "fraction_bounds": [
+          "3/5",
+          "4/5"
+        ],
+        "gate": "pass",
+        "planned": 5,
+        "success": 3,
+        "unresolved": 1
+      },
+      "frozen_digest": "9cbd04e0ee3eb438ef81266680985eed5207560ccbe0f5ba666426f44749507c",
+      "gaps": [],
+      "issues": [
+        "freeze_manifest_mismatch"
+      ],
+      "phase": "unblinded",
+      "primary_claim_allowed": false,
+      "status": "invalid"
+    },
+    "incomplete_audit": {
+      "descriptive_scores": {
+        "failure": 1,
+        "fraction_bounds": [
+          "3/5",
+          "4/5"
+        ],
+        "gate": "pass",
+        "planned": 5,
+        "success": 3,
+        "unresolved": 1
+      },
+      "frozen_digest": "e4f66a1d5c9dae7be33d84b5998f4c1593ea2e888648ca7038bd5a8af6a0860b",
+      "gaps": [
+        "access_witness_incomplete"
+      ],
+      "issues": [],
+      "phase": "unblinded",
+      "primary_claim_allowed": false,
+      "status": "unknown"
+    },
+    "opened_not_finished": {
+      "descriptive_scores": null,
+      "frozen_digest": "e4f66a1d5c9dae7be33d84b5998f4c1593ea2e888648ca7038bd5a8af6a0860b",
+      "gaps": [
+        "handoff_not_closed"
+      ],
+      "issues": [],
+      "phase": "open",
+      "primary_claim_allowed": false,
+      "status": "unknown"
+    },
+    "prior_exposure": {
+      "descriptive_scores": {
+        "failure": 1,
+        "fraction_bounds": [
+          "3/5",
+          "4/5"
+        ],
+        "gate": "pass",
+        "planned": 5,
+        "success": 3,
+        "unresolved": 1
+      },
+      "frozen_digest": "e4f66a1d5c9dae7be33d84b5998f4c1593ea2e888648ca7038bd5a8af6a0860b",
+      "gaps": [],
+      "issues": [
+        "holdout_previously_exposed"
+      ],
+      "phase": "unblinded",
+      "primary_claim_allowed": false,
+      "status": "invalid"
+    },
+    "role_collision": {
+      "descriptive_scores": null,
+      "frozen_digest": "e4f66a1d5c9dae7be33d84b5998f4c1593ea2e888648ca7038bd5a8af6a0860b",
+      "gaps": [],
+      "issues": [
+        "invalid_transition:publish_summary",
+        "invalid_transition:score",
+        "invalid_transition:unblind_alias",
+        "role_collision"
+      ],
+      "phase": "open",
+      "primary_claim_allowed": false,
+      "status": "invalid"
+    },
+    "shadow_feedback_and_gap": {
+      "descriptive_scores": {
+        "failure": 1,
+        "fraction_bounds": [
+          "3/5",
+          "4/5"
+        ],
+        "gate": "pass",
+        "planned": 5,
+        "success": 3,
+        "unresolved": 1
+      },
+      "frozen_digest": "e4f66a1d5c9dae7be33d84b5998f4c1593ea2e888648ca7038bd5a8af6a0860b",
+      "gaps": [
+        "access_witness_incomplete"
+      ],
+      "issues": [
+        "maker_numeric_feedback"
+      ],
+      "phase": "unblinded",
+      "primary_claim_allowed": false,
+      "status": "invalid"
+    },
+    "silently_dropped_case": {
+      "descriptive_scores": null,
+      "frozen_digest": "e4f66a1d5c9dae7be33d84b5998f4c1593ea2e888648ca7038bd5a8af6a0860b",
+      "gaps": [],
+      "issues": [
+        "score_roster_or_value_invalid"
+      ],
+      "phase": "unblinded",
+      "primary_claim_allowed": false,
+      "status": "invalid"
+    },
+    "summary_before_scores": {
+      "descriptive_scores": null,
+      "frozen_digest": "e4f66a1d5c9dae7be33d84b5998f4c1593ea2e888648ca7038bd5a8af6a0860b",
+      "gaps": [],
+      "issues": [
+        "invalid_transition:publish_summary"
+      ],
+      "phase": "open",
+      "primary_claim_allowed": false,
+      "status": "invalid"
+    },
+    "valid_failure": {
+      "descriptive_scores": {
+        "failure": 3,
+        "fraction_bounds": [
+          "1/5",
+          "2/5"
+        ],
+        "gate": "fail",
+        "planned": 5,
+        "success": 1,
+        "unresolved": 1
+      },
+      "frozen_digest": "e4f66a1d5c9dae7be33d84b5998f4c1593ea2e888648ca7038bd5a8af6a0860b",
+      "gaps": [],
+      "issues": [],
+      "phase": "unblinded",
+      "primary_claim_allowed": true,
+      "status": "sealed_on_paper"
+    },
+    "valid_uncertain": {
+      "descriptive_scores": {
+        "failure": 1,
+        "fraction_bounds": [
+          "2/5",
+          "4/5"
+        ],
+        "gate": "unknown",
+        "planned": 5,
+        "success": 2,
+        "unresolved": 2
+      },
+      "frozen_digest": "e4f66a1d5c9dae7be33d84b5998f4c1593ea2e888648ca7038bd5a8af6a0860b",
+      "gaps": [],
+      "issues": [],
+      "phase": "unblinded",
+      "primary_claim_allowed": true,
+      "status": "sealed_on_paper"
+    }
+  },
+  "expected_digest": "e4f66a1d5c9dae7be33d84b5998f4c1593ea2e888648ca7038bd5a8af6a0860b",
+  "scope": "fictional_paper_handoff_not_authentication"
+}

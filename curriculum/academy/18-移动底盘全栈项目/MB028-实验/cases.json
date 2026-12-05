@@ -1,0 +1,12 @@
+{
+ "slow_zero_window_count":[[0,1,true],[4,"1/10",1,2,true],null,0,true],
+ "fast_coarse_tick":[[4,1,true],["1/4","1/10",0,2,true],null,0,true],
+ "hysteresis_hold":[[2,1,true],["1/2","1/5",1,2,true],"fixed","1/5",true],
+ "hysteresis_change":[[2,1,true],["1/2","1/5",1,2,true],"fixed",0,true],
+ "touch_at_one":[[0,1,true],[1,0,2,2,true],null,0,true],
+ "stale_fallback":[[0,1,true],[4,"1/10",3,2,true],"period",0,true],
+ "period_only":[null,[4,"1/10",1,2,true],null,0,true],
+ "conflict":[[1,1,true],["1/4","1/100",0,2,true],null,0,true],
+ "unequal_support":[[0,1,true],[4,"1/10",0,2,true],null,0,false],
+ "none":[[1,1,false],[1,1,0,2,true],null,0,true]
+}

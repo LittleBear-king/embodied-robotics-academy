@@ -1,0 +1,8 @@
+{
+"constant_translation":[[1,0,0],[1,0,0],[1,0,0],[1,0,0]],
+"turning_transfer":[[1,0,1],[1,0,1],[1,0,1],[1,0,1]],
+"alternating_translation":[[1,0,0],[-1,0,0],[1,0,0],[-1,0,0]],
+"opposite_order":[[0,0,1],[1,0,0]],
+"translation_first":[[1,0,0],[0,0,1]],
+"heading_without_position":[[0,0,1],[0,0,1],[0,0,1],[0,0,1]]
+}

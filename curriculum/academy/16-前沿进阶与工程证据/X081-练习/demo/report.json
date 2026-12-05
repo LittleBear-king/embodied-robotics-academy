@@ -1,0 +1,976 @@
+{
+  "assumption": "same_method_each_card_independent_latent_rows_known_precision",
+  "cards": {
+    "coarse_precision": {
+      "observations": {
+        "flat": {
+          "methods": {
+            "macro_observed:even": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.5"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_observed:up": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.5"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_planned:even": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.5"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_planned:up": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.5"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_observed:even": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.5"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_observed:up": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.5"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_planned:even": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.5"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_planned:up": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.5"
+              ],
+              "undefined_worlds": 0
+            }
+          },
+          "reported": "0.5",
+          "world_count": 1
+        },
+        "probe": {
+          "methods": {
+            "macro_observed:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.8"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_observed:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.8"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_planned:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.4"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_planned:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.4"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_observed:even": {
+              "matching_counts": [
+                [
+                  2,
+                  3
+                ]
+              ],
+              "possible_displays": [
+                "0.6"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_observed:up": {
+              "matching_counts": [
+                [
+                  2,
+                  3
+                ]
+              ],
+              "possible_displays": [
+                "0.6"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_planned:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.4"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_planned:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.4"
+              ],
+              "undefined_worlds": 0
+            }
+          },
+          "reported": "0.6",
+          "world_count": 1
+        }
+      },
+      "possible_methods": [
+        "micro_observed:even",
+        "micro_observed:up"
+      ],
+      "robust_over_all_latent_counts": [
+        "micro_observed:even",
+        "micro_observed:up"
+      ],
+      "status": "multiple_candidates"
+    },
+    "different_reports_same_method_assumed": {
+      "observations": {
+        "one": {
+          "methods": {
+            "macro_observed:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.75"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_observed:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.75"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_planned:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.44"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_planned:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.44"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_observed:even": {
+              "matching_counts": [
+                [
+                  2,
+                  3
+                ]
+              ],
+              "possible_displays": [
+                "0.62"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_observed:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.63"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_planned:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.42"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_planned:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.42"
+              ],
+              "undefined_worlds": 0
+            }
+          },
+          "reported": "0.62",
+          "world_count": 1
+        },
+        "two": {
+          "methods": {
+            "macro_observed:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.75"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_observed:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.75"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_planned:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.44"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_planned:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.44"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_observed:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.62"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_observed:up": {
+              "matching_counts": [
+                [
+                  2,
+                  3
+                ]
+              ],
+              "possible_displays": [
+                "0.63"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_planned:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.42"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_planned:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.42"
+              ],
+              "undefined_worlds": 0
+            }
+          },
+          "reported": "0.63",
+          "world_count": 1
+        }
+      },
+      "possible_methods": [],
+      "robust_over_all_latent_counts": [],
+      "status": "no_method_within_family"
+    },
+    "discriminating_probe": {
+      "observations": {
+        "flat": {
+          "methods": {
+            "macro_observed:even": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.50"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_observed:up": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.50"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_planned:even": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.50"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_planned:up": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.50"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_observed:even": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.50"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_observed:up": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.50"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_planned:even": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.50"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_planned:up": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.50"
+              ],
+              "undefined_worlds": 0
+            }
+          },
+          "reported": "0.50",
+          "world_count": 1
+        },
+        "probe": {
+          "methods": {
+            "macro_observed:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.75"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_observed:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.75"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_planned:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.44"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_planned:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.44"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_observed:even": {
+              "matching_counts": [
+                [
+                  2,
+                  3
+                ]
+              ],
+              "possible_displays": [
+                "0.62"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_observed:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.63"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_planned:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.42"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_planned:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.42"
+              ],
+              "undefined_worlds": 0
+            }
+          },
+          "reported": "0.62",
+          "world_count": 1
+        }
+      },
+      "possible_methods": [
+        "micro_observed:even"
+      ],
+      "robust_over_all_latent_counts": [
+        "micro_observed:even"
+      ],
+      "status": "one_candidate_within_family"
+    },
+    "empty_observed_group": {
+      "observations": {
+        "zero": {
+          "methods": {
+            "macro_observed:even": {
+              "matching_counts": [],
+              "possible_displays": [],
+              "undefined_worlds": 1
+            },
+            "macro_observed:up": {
+              "matching_counts": [],
+              "possible_displays": [],
+              "undefined_worlds": 1
+            },
+            "macro_planned:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.12"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_planned:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.13"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_observed:even": {
+              "matching_counts": [
+                [
+                  0,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.50"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_observed:up": {
+              "matching_counts": [
+                [
+                  0,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.50"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_planned:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.12"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_planned:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.13"
+              ],
+              "undefined_worlds": 0
+            }
+          },
+          "reported": "0.50",
+          "world_count": 1
+        }
+      },
+      "possible_methods": [
+        "micro_observed:even",
+        "micro_observed:up"
+      ],
+      "robust_over_all_latent_counts": [
+        "micro_observed:even",
+        "micro_observed:up"
+      ],
+      "status": "multiple_candidates"
+    },
+    "outside_hypothesis_family": {
+      "observations": {
+        "probe": {
+          "methods": {
+            "macro_observed:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.75"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_observed:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.75"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_planned:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.44"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_planned:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.44"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_observed:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.62"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_observed:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.63"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_planned:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.42"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_planned:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.42"
+              ],
+              "undefined_worlds": 0
+            }
+          },
+          "reported": "0.99",
+          "world_count": 1
+        }
+      },
+      "possible_methods": [],
+      "robust_over_all_latent_counts": [],
+      "status": "no_method_within_family"
+    },
+    "planned_denominator_probe": {
+      "observations": {
+        "probe": {
+          "methods": {
+            "macro_observed:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.75"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_observed:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.75"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_planned:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.44"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_planned:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.44"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_observed:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.62"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_observed:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.63"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_planned:even": {
+              "matching_counts": [
+                [
+                  2,
+                  3
+                ]
+              ],
+              "possible_displays": [
+                "0.42"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_planned:up": {
+              "matching_counts": [
+                [
+                  2,
+                  3
+                ]
+              ],
+              "possible_displays": [
+                "0.42"
+              ],
+              "undefined_worlds": 0
+            }
+          },
+          "reported": "0.42",
+          "world_count": 1
+        }
+      },
+      "possible_methods": [
+        "micro_planned:even",
+        "micro_planned:up"
+      ],
+      "robust_over_all_latent_counts": [
+        "micro_planned:even",
+        "micro_planned:up"
+      ],
+      "status": "multiple_candidates"
+    },
+    "symmetric_only": {
+      "observations": {
+        "flat": {
+          "methods": {
+            "macro_observed:even": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.50"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_observed:up": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.50"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_planned:even": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.50"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_planned:up": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.50"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_observed:even": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.50"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_observed:up": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.50"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_planned:even": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.50"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_planned:up": {
+              "matching_counts": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "possible_displays": [
+                "0.50"
+              ],
+              "undefined_worlds": 0
+            }
+          },
+          "reported": "0.50",
+          "world_count": 1
+        }
+      },
+      "possible_methods": [
+        "macro_observed:even",
+        "macro_observed:up",
+        "macro_planned:even",
+        "macro_planned:up",
+        "micro_observed:even",
+        "micro_observed:up",
+        "micro_planned:even",
+        "micro_planned:up"
+      ],
+      "robust_over_all_latent_counts": [
+        "macro_observed:even",
+        "macro_observed:up",
+        "macro_planned:even",
+        "macro_planned:up",
+        "micro_observed:even",
+        "micro_observed:up",
+        "micro_planned:even",
+        "micro_planned:up"
+      ],
+      "status": "multiple_candidates"
+    },
+    "unknown_subcount": {
+      "observations": {
+        "censored": {
+          "methods": {
+            "macro_observed:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.25",
+                "0.50",
+                "0.75"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_observed:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.25",
+                "0.50",
+                "0.75"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_planned:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.19",
+                "0.31",
+                "0.44"
+              ],
+              "undefined_worlds": 0
+            },
+            "macro_planned:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.19",
+                "0.31",
+                "0.44"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_observed:even": {
+              "matching_counts": [
+                [
+                  2,
+                  3
+                ]
+              ],
+              "possible_displays": [
+                "0.38",
+                "0.50",
+                "0.62"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_observed:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.38",
+                "0.50",
+                "0.63"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_planned:even": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.25",
+                "0.33",
+                "0.42"
+              ],
+              "undefined_worlds": 0
+            },
+            "micro_planned:up": {
+              "matching_counts": [],
+              "possible_displays": [
+                "0.25",
+                "0.33",
+                "0.42"
+              ],
+              "undefined_worlds": 0
+            }
+          },
+          "reported": "0.62",
+          "world_count": 3
+        }
+      },
+      "possible_methods": [
+        "micro_observed:even"
+      ],
+      "robust_over_all_latent_counts": [],
+      "status": "one_candidate_within_family"
+    }
+  },
+  "rounding_order": {
+    "early_then_average_then_round": "0.3",
+    "late_round": "0.2",
+    "per_group_early": [
+      "0.3",
+      "0.2"
+    ]
+  },
+  "scope": "fictional_positive_proportion_tables"
+}

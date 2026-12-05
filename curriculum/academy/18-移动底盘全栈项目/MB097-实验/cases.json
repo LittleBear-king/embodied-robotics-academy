@@ -1,0 +1,9 @@
+{
+  "budgets":[4,8],
+  "cards":{
+    "a":[["valid",5],["invalid",3],["invalid",4],["valid",8]],
+    "b":[["invalid",2],["valid",6],["valid",4],["valid",7]],
+    "c":[["valid",3],["invalid",7],["valid",2],["valid",6]],
+    "d":[["valid",6],["missing",null],["invalid",4],["valid",5]]
+  }
+}

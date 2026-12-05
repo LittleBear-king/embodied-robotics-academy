@@ -1,0 +1,13 @@
+{
+ "asof":42,"era":"E",
+ "plan":[["base",0,3],["spike",4,7],["model_gap",12,15],["both",16,19],["lost",24,27],["old_feedback",28,31],["hold_gap",32,35],["model_only",36,39],["pending",40,43]],
+ "capture":[
+   ["base",{"schedule":{"era":"E","begin":0,"finish":2},"model":{"era":"E","usable":true,"states":[2,0,4,2],"holds":[[2,4,2]]}}],
+   ["spike",{"schedule":{"era":"E","begin":8,"finish":10},"model":{"era":"E","usable":true,"states":[10,2,12,4],"holds":[[10,11,2],[11,12,2]]}}],
+   ["model_gap",{"schedule":{"era":"E","begin":12,"finish":14},"model":{"era":"E","usable":true,"states":[14,4,16,7],"holds":[[14,16,2]]}}],
+   ["both",{"schedule":{"era":"E","begin":20,"finish":22},"model":{"era":"E","usable":true,"states":[22,7,24,10],"holds":[[22,24,2]]}}],
+   ["old_feedback",{"schedule":{"era":"E","begin":28,"finish":30},"model":{"era":"F","usable":true,"states":[30,10,32,12],"holds":[[30,32,2]]}}],
+   ["hold_gap",{"schedule":{"era":"E","begin":32,"finish":34},"model":{"era":"E","usable":true,"states":[34,12,36,14],"holds":[[34,35,2]]}}],
+   ["model_only",{"model":{"era":"E","usable":true,"states":[39,14,41,16],"holds":[[39,41,2]]}}]
+ ]
+}

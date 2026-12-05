@@ -1,0 +1,10 @@
+{
+ "A_reference":["3/4","1/2","3/4",1,1,1,0,4],
+ "B_feedback_channel_reversed":["3/4","1/2","3/4",-1,1,1,0,4],
+ "C_display_only_reversed":["3/4","1/2","3/4",1,-1,1,0,4],
+ "D_counteracting_but_grows":["3/4","1/2",4,1,1,1,0,4],
+ "E_reinforcing_but_shrinks":["1/8","1/2","1/2",-1,1,1,0,4],
+ "F_neutral_ramp":["3/4","1/2","1/2",-1,1,1,0,4],
+ "G_missing_feedback":["3/4","1/2","3/4",null,1,1,0,4],
+ "H_missing_scope":["3/4","1/2","3/4",1,1,1,0,4,false]
+}

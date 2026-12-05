@@ -1,0 +1,572 @@
+{
+  "cards": {
+    "contradiction": {
+      "status": "none_in_finite_family",
+      "steps": [
+        {
+          "predictions": {
+            "gain_two": 2,
+            "held_two": 2,
+            "offset_one": 2,
+            "stale_one": 2
+          },
+          "probe": "repeat",
+          "state": "compared",
+          "survivors": [
+            "gain_two",
+            "held_two",
+            "offset_one",
+            "stale_one"
+          ]
+        },
+        {
+          "predictions": {
+            "gain_two": 0,
+            "held_two": 2,
+            "offset_one": 1,
+            "stale_one": 3
+          },
+          "probe": "step_zero",
+          "state": "compared",
+          "survivors": []
+        }
+      ],
+      "survivors": []
+    },
+    "flat_selected_offset": {
+      "status": "one_in_finite_family",
+      "steps": [
+        {
+          "predictions": {
+            "gain_two": 2,
+            "held_two": 2,
+            "offset_one": 2,
+            "stale_one": 2
+          },
+          "probe": "repeat",
+          "state": "compared",
+          "survivors": [
+            "gain_two",
+            "held_two",
+            "offset_one",
+            "stale_one"
+          ]
+        },
+        {
+          "predictions": {
+            "gain_two": 4,
+            "held_two": 2,
+            "offset_one": 3,
+            "stale_one": 3
+          },
+          "probe": "ramp_other",
+          "state": "compared",
+          "survivors": [
+            "offset_one",
+            "stale_one"
+          ]
+        },
+        {
+          "predictions": {
+            "gain_two": 4,
+            "held_two": 2,
+            "offset_one": 3,
+            "stale_one": 2
+          },
+          "probe": "flat_two",
+          "state": "compared",
+          "survivors": [
+            "offset_one"
+          ]
+        }
+      ],
+      "survivors": [
+        "offset_one"
+      ]
+    },
+    "flat_selected_stale": {
+      "status": "one_in_finite_family",
+      "steps": [
+        {
+          "predictions": {
+            "gain_two": 2,
+            "held_two": 2,
+            "offset_one": 2,
+            "stale_one": 2
+          },
+          "probe": "repeat",
+          "state": "compared",
+          "survivors": [
+            "gain_two",
+            "held_two",
+            "offset_one",
+            "stale_one"
+          ]
+        },
+        {
+          "predictions": {
+            "gain_two": 4,
+            "held_two": 2,
+            "offset_one": 3,
+            "stale_one": 3
+          },
+          "probe": "ramp_other",
+          "state": "compared",
+          "survivors": [
+            "offset_one",
+            "stale_one"
+          ]
+        },
+        {
+          "predictions": {
+            "gain_two": 4,
+            "held_two": 2,
+            "offset_one": 3,
+            "stale_one": 2
+          },
+          "probe": "flat_two",
+          "state": "compared",
+          "survivors": [
+            "stale_one"
+          ]
+        }
+      ],
+      "survivors": [
+        "stale_one"
+      ]
+    },
+    "longer_ramp": {
+      "status": "multiple_in_finite_family",
+      "steps": [
+        {
+          "predictions": {
+            "gain_two": 2,
+            "held_two": 2,
+            "offset_one": 2,
+            "stale_one": 2
+          },
+          "probe": "repeat",
+          "state": "compared",
+          "survivors": [
+            "gain_two",
+            "held_two",
+            "offset_one",
+            "stale_one"
+          ]
+        },
+        {
+          "predictions": {
+            "gain_two": 4,
+            "held_two": 2,
+            "offset_one": 3,
+            "stale_one": 3
+          },
+          "probe": "ramp_other",
+          "state": "compared",
+          "survivors": [
+            "offset_one",
+            "stale_one"
+          ]
+        },
+        {
+          "predictions": {
+            "gain_two": 6,
+            "held_two": 2,
+            "offset_one": 4,
+            "stale_one": 4
+          },
+          "probe": "ramp_third",
+          "state": "compared",
+          "survivors": [
+            "offset_one",
+            "stale_one"
+          ]
+        }
+      ],
+      "survivors": [
+        "offset_one",
+        "stale_one"
+      ]
+    },
+    "missing_response": {
+      "status": "multiple_in_finite_family",
+      "steps": [
+        {
+          "predictions": {
+            "gain_two": 2,
+            "held_two": 2,
+            "offset_one": 2,
+            "stale_one": 2
+          },
+          "probe": "repeat",
+          "state": "compared",
+          "survivors": [
+            "gain_two",
+            "held_two",
+            "offset_one",
+            "stale_one"
+          ]
+        },
+        {
+          "predictions": {
+            "gain_two": 4,
+            "held_two": 2,
+            "offset_one": 3,
+            "stale_one": 3
+          },
+          "probe": "ramp_other",
+          "state": "compared",
+          "survivors": [
+            "offset_one",
+            "stale_one"
+          ]
+        },
+        {
+          "predictions": {
+            "gain_two": 4,
+            "held_two": 2,
+            "offset_one": 3,
+            "stale_one": 2
+          },
+          "probe": "flat_two",
+          "state": "missing_result",
+          "survivors": [
+            "offset_one",
+            "stale_one"
+          ]
+        }
+      ],
+      "survivors": [
+        "offset_one",
+        "stale_one"
+      ]
+    },
+    "one_mark": {
+      "status": "multiple_in_finite_family",
+      "steps": [
+        {
+          "predictions": {
+            "gain_two": 2,
+            "held_two": 2,
+            "offset_one": 2,
+            "stale_one": 2
+          },
+          "probe": "repeat",
+          "state": "compared",
+          "survivors": [
+            "gain_two",
+            "held_two",
+            "offset_one",
+            "stale_one"
+          ]
+        }
+      ],
+      "survivors": [
+        "gain_two",
+        "held_two",
+        "offset_one",
+        "stale_one"
+      ]
+    },
+    "step_selected_gain": {
+      "status": "one_in_finite_family",
+      "steps": [
+        {
+          "predictions": {
+            "gain_two": 2,
+            "held_two": 2,
+            "offset_one": 2,
+            "stale_one": 2
+          },
+          "probe": "repeat",
+          "state": "compared",
+          "survivors": [
+            "gain_two",
+            "held_two",
+            "offset_one",
+            "stale_one"
+          ]
+        },
+        {
+          "predictions": {
+            "gain_two": 0,
+            "held_two": 2,
+            "offset_one": 1,
+            "stale_one": 3
+          },
+          "probe": "step_zero",
+          "state": "compared",
+          "survivors": [
+            "gain_two"
+          ]
+        }
+      ],
+      "survivors": [
+        "gain_two"
+      ]
+    },
+    "unjoined_flat": {
+      "status": "multiple_in_finite_family",
+      "steps": [
+        {
+          "predictions": {
+            "gain_two": 2,
+            "held_two": 2,
+            "offset_one": 2,
+            "stale_one": 2
+          },
+          "probe": "repeat",
+          "state": "compared",
+          "survivors": [
+            "gain_two",
+            "held_two",
+            "offset_one",
+            "stale_one"
+          ]
+        },
+        {
+          "predictions": {
+            "gain_two": 4,
+            "held_two": 2,
+            "offset_one": 3,
+            "stale_one": 3
+          },
+          "probe": "ramp_other",
+          "state": "compared",
+          "survivors": [
+            "offset_one",
+            "stale_one"
+          ]
+        },
+        {
+          "predictions": {
+            "gain_two": 4,
+            "held_two": 2,
+            "offset_one": 3,
+            "stale_one": 2
+          },
+          "probe": "flat_two",
+          "state": "unjoined_identity",
+          "survivors": [
+            "offset_one",
+            "stale_one"
+          ]
+        }
+      ],
+      "survivors": [
+        "offset_one",
+        "stale_one"
+      ]
+    },
+    "wide_step": {
+      "status": "multiple_in_finite_family",
+      "steps": [
+        {
+          "predictions": {
+            "gain_two": 2,
+            "held_two": 2,
+            "offset_one": 2,
+            "stale_one": 2
+          },
+          "probe": "repeat",
+          "state": "compared",
+          "survivors": [
+            "gain_two",
+            "held_two",
+            "offset_one",
+            "stale_one"
+          ]
+        },
+        {
+          "predictions": {
+            "gain_two": 0,
+            "held_two": 2,
+            "offset_one": 1,
+            "stale_one": 3
+          },
+          "probe": "step_zero",
+          "state": "compared",
+          "survivors": [
+            "held_two",
+            "stale_one"
+          ]
+        }
+      ],
+      "survivors": [
+        "held_two",
+        "stale_one"
+      ]
+    }
+  },
+  "model_boundary": "one_fixed_rule_of_four_no_real_diagnosis",
+  "paper_probe_order": {
+    "all_budget_four": [
+      {
+        "cost": 4,
+        "partitions": {
+          "0": [
+            "gain_two"
+          ],
+          "1": [
+            "offset_one"
+          ],
+          "2": [
+            "held_two"
+          ],
+          "3": [
+            "stale_one"
+          ]
+        },
+        "probe": "step_zero",
+        "worst_remaining": 1
+      },
+      {
+        "cost": 1,
+        "partitions": {
+          "2": [
+            "held_two"
+          ],
+          "3": [
+            "offset_one",
+            "stale_one"
+          ],
+          "4": [
+            "gain_two"
+          ]
+        },
+        "probe": "ramp_other",
+        "worst_remaining": 2
+      },
+      {
+        "cost": 2,
+        "partitions": {
+          "2": [
+            "held_two",
+            "stale_one"
+          ],
+          "3": [
+            "offset_one"
+          ],
+          "4": [
+            "gain_two"
+          ]
+        },
+        "probe": "flat_two",
+        "worst_remaining": 2
+      },
+      {
+        "cost": 1,
+        "partitions": {
+          "2": [
+            "gain_two",
+            "held_two",
+            "offset_one",
+            "stale_one"
+          ]
+        },
+        "probe": "repeat",
+        "worst_remaining": 4
+      }
+    ],
+    "all_budget_two": [
+      {
+        "cost": 1,
+        "partitions": {
+          "2": [
+            "held_two"
+          ],
+          "3": [
+            "offset_one",
+            "stale_one"
+          ],
+          "4": [
+            "gain_two"
+          ]
+        },
+        "probe": "ramp_other",
+        "worst_remaining": 2
+      },
+      {
+        "cost": 2,
+        "partitions": {
+          "2": [
+            "held_two",
+            "stale_one"
+          ],
+          "3": [
+            "offset_one"
+          ],
+          "4": [
+            "gain_two"
+          ]
+        },
+        "probe": "flat_two",
+        "worst_remaining": 2
+      },
+      {
+        "cost": 1,
+        "partitions": {
+          "2": [
+            "gain_two",
+            "held_two",
+            "offset_one",
+            "stale_one"
+          ]
+        },
+        "probe": "repeat",
+        "worst_remaining": 4
+      }
+    ],
+    "ramp_budget_four": [
+      {
+        "cost": 2,
+        "partitions": {
+          "2": [
+            "stale_one"
+          ],
+          "3": [
+            "offset_one"
+          ]
+        },
+        "probe": "flat_two",
+        "worst_remaining": 1
+      },
+      {
+        "cost": 4,
+        "partitions": {
+          "1": [
+            "offset_one"
+          ],
+          "3": [
+            "stale_one"
+          ]
+        },
+        "probe": "step_zero",
+        "worst_remaining": 1
+      },
+      {
+        "cost": 1,
+        "partitions": {
+          "3": [
+            "offset_one",
+            "stale_one"
+          ]
+        },
+        "probe": "ramp_other",
+        "worst_remaining": 2
+      },
+      {
+        "cost": 1,
+        "partitions": {
+          "2": [
+            "offset_one",
+            "stale_one"
+          ]
+        },
+        "probe": "repeat",
+        "worst_remaining": 2
+      }
+    ]
+  },
+  "scope": "paper_display_only"
+}

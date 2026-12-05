@@ -1,0 +1,9 @@
+[
+ {"id":"success","task":"R","epoch":"E","d":5,"H":5,"cards":[[1,"R","E","a","A",["position","identity"]],[4,"R","E","b","B",["position","heading","sweep"]],[5,"R","E","c","cancel",null]]},
+ {"id":"timeout","task":"R","epoch":"E","d":5,"H":5,"cards":[[1,"R","E","a","A",["position","identity"]]]},
+ {"id":"edge","task":"R","epoch":"E","d":5,"H":6,"cards":[[1,"R","E","a","A",["position","identity"]],[5,"R","E","b","B",["position","heading","sweep"]]]},
+ {"id":"canceled","task":"R","epoch":"E","d":5,"H":7,"cards":[[2,"R","E","a","A",["position","identity"]],[4,"R","E","c","cancel",null],[5,"R","E","b","B",["position","heading","sweep"]],[6,"R","E","ack","confirm","c"]]},
+ {"id":"cancel_pending","task":"R","epoch":"E","d":5,"H":7,"cards":[[4,"R","E","c","cancel",null],[6,"R","E","ack","confirm","other"]]},
+ {"id":"unfinished","task":"R","epoch":"E","d":5,"H":4,"cards":[[1,"R","E","a","A",["position","identity"]],[3,"R","Z","b","B",["position","heading","sweep"]]]},
+ {"id":"ordering","task":"R","epoch":"E","d":5,"H":4,"cards":[[0,"R","E","b","B",["position","heading","sweep"]],[1,"R","E","a","A",["position"]],[1,"R","E","a","A",["position","identity"]],[2,"R","E","a2","A",["position","identity"]]]}
+]

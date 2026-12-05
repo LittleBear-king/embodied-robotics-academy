@@ -1,0 +1,11 @@
+[
+ {"scope":"approved","budget":4,"stream":["baseline","boundary","identity","function"]},
+ {"scope":"approved","budget":4,"stream":["baseline","tick","boundary","identity","function"]},
+ {"scope":"approved","budget":6,"stream":["baseline","boundary","identity","hazard","function"]},
+ {"scope":"approved","budget":6,"stream":["baseline","boundary","invalid","identity","function"]},
+ {"scope":"approved","budget":6,"stream":["baseline","identity","boundary","function"]},
+ {"scope":"unknown","budget":9,"stream":["baseline","boundary","identity","function"]},
+ {"scope":"approved","budget":6,"stream":["baseline","boundary"]},
+ {"scope":"approved","budget":0,"stream":["hazard"]},
+ {"scope":"approved","budget":7,"stream":["baseline","boundary","identity","function","hazard"]}
+]

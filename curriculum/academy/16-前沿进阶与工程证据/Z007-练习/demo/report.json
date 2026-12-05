@@ -1,0 +1,295 @@
+{
+  "cards": [
+    {
+      "a": [
+        "-12",
+        "6"
+      ],
+      "alpha": "-2",
+      "c": "4/5",
+      "constraint_residual": [
+        "0",
+        "0",
+        "0"
+      ],
+      "damping": "0",
+      "energy": [
+        "36",
+        "12",
+        "48",
+        "0"
+      ],
+      "force_residual": [
+        "0",
+        "0"
+      ],
+      "id": "right_moving",
+      "inward": "40",
+      "member": "rod",
+      "omega": "2",
+      "r": [
+        "9/5",
+        "-12/5"
+      ],
+      "s": "3/5",
+      "status": "compatible",
+      "v": [
+        "24/5",
+        "18/5"
+      ]
+    },
+    {
+      "a": [
+        "12",
+        "6"
+      ],
+      "alpha": "2",
+      "c": "4/5",
+      "constraint_residual": [
+        "0",
+        "0",
+        "0"
+      ],
+      "damping": "0",
+      "energy": [
+        "36",
+        "12",
+        "48",
+        "0"
+      ],
+      "force_residual": [
+        "0",
+        "0"
+      ],
+      "id": "left_mirror",
+      "inward": "40",
+      "member": "rod",
+      "omega": "-2",
+      "r": [
+        "-9/5",
+        "-12/5"
+      ],
+      "s": "-3/5",
+      "status": "compatible",
+      "v": [
+        "-24/5",
+        "18/5"
+      ]
+    },
+    {
+      "a": [
+        "-24/5",
+        "-18/5"
+      ],
+      "alpha": "-2",
+      "c": "4/5",
+      "constraint_residual": [
+        "0",
+        "0",
+        "0"
+      ],
+      "damping": "0",
+      "energy": [
+        "0",
+        "12",
+        "12",
+        "0"
+      ],
+      "force_residual": [
+        "0",
+        "0"
+      ],
+      "id": "right_released",
+      "inward": "16",
+      "member": "rod",
+      "omega": "0",
+      "r": [
+        "9/5",
+        "-12/5"
+      ],
+      "s": "3/5",
+      "status": "compatible",
+      "v": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "a": [
+        "0",
+        "12"
+      ],
+      "alpha": "0",
+      "c": "1",
+      "constraint_residual": [
+        "0",
+        "0",
+        "0"
+      ],
+      "damping": "0",
+      "energy": [
+        "36",
+        "0",
+        "36",
+        "0"
+      ],
+      "force_residual": [
+        "0",
+        "0"
+      ],
+      "id": "bottom_moving",
+      "inward": "44",
+      "member": "rod",
+      "omega": "2",
+      "r": [
+        "0",
+        "-3"
+      ],
+      "s": "0",
+      "status": "compatible",
+      "v": [
+        "6",
+        "0"
+      ]
+    },
+    {
+      "a": [
+        "0",
+        "0"
+      ],
+      "alpha": "0",
+      "c": "-1",
+      "constraint_residual": [
+        "0",
+        "0",
+        "0"
+      ],
+      "damping": "0",
+      "energy": [
+        "0",
+        "120",
+        "120",
+        "0"
+      ],
+      "force_residual": [
+        "0",
+        "0"
+      ],
+      "id": "top_rod",
+      "inward": "-20",
+      "member": "rod",
+      "omega": "0",
+      "r": [
+        "0",
+        "3"
+      ],
+      "s": "0",
+      "status": "compatible",
+      "v": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "a": [
+        "0",
+        "0"
+      ],
+      "alpha": "0",
+      "c": "-1",
+      "constraint_residual": [
+        "0",
+        "0",
+        "0"
+      ],
+      "damping": "0",
+      "energy": [
+        "0",
+        "120",
+        "120",
+        "0"
+      ],
+      "force_residual": [
+        "0",
+        "0"
+      ],
+      "id": "top_string",
+      "inward": "-20",
+      "member": "string",
+      "omega": "0",
+      "r": [
+        "0",
+        "3"
+      ],
+      "s": "0",
+      "status": "incompatible_taut_string",
+      "v": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "a": [
+        "-64/5",
+        "27/5"
+      ],
+      "alpha": "-7/3",
+      "c": "4/5",
+      "constraint_residual": [
+        "0",
+        "0",
+        "0"
+      ],
+      "damping": "3",
+      "energy": [
+        "36",
+        "12",
+        "48",
+        "-12"
+      ],
+      "force_residual": [
+        "0",
+        "0"
+      ],
+      "id": "right_damped",
+      "inward": "40",
+      "member": "rod",
+      "omega": "2",
+      "r": [
+        "9/5",
+        "-12/5"
+      ],
+      "s": "3/5",
+      "status": "compatible",
+      "v": [
+        "24/5",
+        "18/5"
+      ]
+    },
+    {
+      "c": "3/5",
+      "evidence": "-7/25",
+      "id": "invalid_pair",
+      "omega": "2",
+      "s": "3/5",
+      "status": "invalid_geometry"
+    }
+  ],
+  "conservation": [
+    {
+      "at_bottom_omega_squared": "4/3",
+      "from_id": "right_released"
+    },
+    {
+      "at_bottom_omega_squared": "16/3",
+      "from_id": "right_moving"
+    }
+  ],
+  "model": [
+    2,
+    3,
+    10
+  ],
+  "schema": "Z007-paper-pendulum-v1",
+  "units": "m kg s rad"
+}

@@ -1,0 +1,8 @@
+{
+ "plan":[["one","light","slow"],["one","light","fast"],["one","heavy","slow"],["one","heavy","fast"]],
+ "cards":[
+  {"key":["one","light","slow"],"N":[1,2],"mu":["1/2","3/4"],"T":["1/4","1/2"]},
+  {"key":["one","light","fast"],"N":[1,2],"mu":["1/4","1/2"],"T":["3/4",1]},
+  {"key":["one","heavy","slow"],"N":[2,3],"mu":["1/4","1/2"],"T":[2,3]}
+ ]
+}

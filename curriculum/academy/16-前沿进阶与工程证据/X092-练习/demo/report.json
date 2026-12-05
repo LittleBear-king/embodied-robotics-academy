@@ -1,0 +1,97 @@
+{
+  "cards": [
+    {
+      "id": "ready_anchor",
+      "input_card_teaching_count": 3,
+      "local": "Y",
+      "package": "Y",
+      "qualifies": true,
+      "technical": "matched"
+    },
+    {
+      "id": "higher_local_only",
+      "input_card_teaching_count": 4,
+      "local": "Y",
+      "package": "N",
+      "qualifies": false,
+      "technical": "matched"
+    },
+    {
+      "id": "missing_permission",
+      "input_card_teaching_count": 4,
+      "local": "?",
+      "package": "?",
+      "qualifies": false,
+      "technical": "matched"
+    },
+    {
+      "id": "mix_two_branches",
+      "input_card_teaching_count": 4,
+      "local": "Y",
+      "package": "N",
+      "qualifies": false,
+      "technical": "matched"
+    },
+    {
+      "id": "wrong_interface",
+      "input_card_teaching_count": 4,
+      "local": "Y",
+      "package": "Y",
+      "qualifies": false,
+      "technical": "incomparable"
+    },
+    {
+      "id": "wrong_metric",
+      "input_card_teaching_count": 4,
+      "local": "Y",
+      "package": "Y",
+      "qualifies": false,
+      "technical": "incomparable"
+    },
+    {
+      "id": "not_replayable",
+      "input_card_teaching_count": null,
+      "local": "Y",
+      "package": "Y",
+      "qualifies": false,
+      "technical": "not_replayed"
+    },
+    {
+      "id": "mixed_issue",
+      "input_card_teaching_count": 4,
+      "local": "N",
+      "package": "N",
+      "qualifies": false,
+      "technical": "incomparable"
+    },
+    {
+      "id": "missing_dependency_key",
+      "input_card_teaching_count": 4,
+      "local": null,
+      "package": null,
+      "qualifies": false,
+      "technical": "matched"
+    },
+    {
+      "id": "available_fallback",
+      "input_card_teaching_count": 2,
+      "local": "Y",
+      "package": "Y",
+      "qualifies": true,
+      "technical": "matched"
+    },
+    {
+      "id": "local_known_share_unknown",
+      "input_card_teaching_count": 4,
+      "local": "Y",
+      "package": "?",
+      "qualifies": false,
+      "technical": "matched"
+    }
+  ],
+  "eligible": [
+    "available_fallback",
+    "ready_anchor"
+  ],
+  "selected": "ready_anchor"
+}

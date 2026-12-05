@@ -1,0 +1,205 @@
+{
+  "interval_model": [
+    [
+      [
+        "0",
+        "2"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "1/2"
+      ]
+    ],
+    [
+      [
+        "0",
+        "3/4"
+      ],
+      [
+        "0",
+        "1/2"
+      ]
+    ]
+  ],
+  "rows": {
+    "ambient_step": {
+      "history": [
+        {
+          "core": "0",
+          "energy": "0",
+          "mechanical_proxy": "1",
+          "shell": "0",
+          "transfer_out": null
+        },
+        {
+          "core": "0",
+          "energy": "4",
+          "mechanical_proxy": "1",
+          "shell": "1",
+          "transfer_out": "-4"
+        },
+        {
+          "core": "1/2",
+          "energy": "7",
+          "mechanical_proxy": "5/2",
+          "shell": "3/2",
+          "transfer_out": "-3"
+        }
+      ],
+      "reason": "eligible"
+    },
+    "ambient_unpaired": {
+      "history": null,
+      "reason": "ambient_unpaired"
+    },
+    "cold_twin": {
+      "history": [
+        {
+          "core": "0",
+          "energy": "0",
+          "mechanical_proxy": "1",
+          "shell": "0",
+          "transfer_out": null
+        },
+        {
+          "core": "0",
+          "energy": "0",
+          "mechanical_proxy": "1",
+          "shell": "0",
+          "transfer_out": "0"
+        }
+      ],
+      "reason": "eligible"
+    },
+    "early": {
+      "history": [
+        {
+          "core": "0",
+          "energy": "0",
+          "mechanical_proxy": "1",
+          "shell": "0",
+          "transfer_out": null
+        },
+        {
+          "core": "2",
+          "energy": "4",
+          "mechanical_proxy": "7",
+          "shell": "0",
+          "transfer_out": "0"
+        },
+        {
+          "core": "1",
+          "energy": "4",
+          "mechanical_proxy": "4",
+          "shell": "1/2",
+          "transfer_out": "0"
+        },
+        {
+          "core": "3/4",
+          "energy": "7/2",
+          "mechanical_proxy": "13/4",
+          "shell": "1/2",
+          "transfer_out": "1/2"
+        }
+      ],
+      "reason": "eligible"
+    },
+    "equilibrium": {
+      "history": [
+        {
+          "core": "4",
+          "energy": "16",
+          "mechanical_proxy": "13",
+          "shell": "2",
+          "transfer_out": null
+        },
+        {
+          "core": "4",
+          "energy": "16",
+          "mechanical_proxy": "13",
+          "shell": "2",
+          "transfer_out": "2"
+        }
+      ],
+      "reason": "eligible"
+    },
+    "invalid_heat_source": {
+      "history": null,
+      "reason": "heat_boundary_unqualified"
+    },
+    "late": {
+      "history": [
+        {
+          "core": "0",
+          "energy": "0",
+          "mechanical_proxy": "1",
+          "shell": "0",
+          "transfer_out": null
+        },
+        {
+          "core": "0",
+          "energy": "0",
+          "mechanical_proxy": "1",
+          "shell": "0",
+          "transfer_out": "0"
+        },
+        {
+          "core": "2",
+          "energy": "4",
+          "mechanical_proxy": "7",
+          "shell": "0",
+          "transfer_out": "0"
+        },
+        {
+          "core": "1",
+          "energy": "4",
+          "mechanical_proxy": "4",
+          "shell": "1/2",
+          "transfer_out": "0"
+        }
+      ],
+      "reason": "eligible"
+    },
+    "late_measurement": {
+      "history": null,
+      "reason": "measurement_unpaired"
+    },
+    "shell_only_ambiguous": {
+      "history": null,
+      "reason": "core_initial_unknown"
+    },
+    "warm_twin": {
+      "history": [
+        {
+          "core": "2",
+          "energy": "4",
+          "mechanical_proxy": "7",
+          "shell": "0",
+          "transfer_out": null
+        },
+        {
+          "core": "1",
+          "energy": "4",
+          "mechanical_proxy": "4",
+          "shell": "1/2",
+          "transfer_out": "0"
+        }
+      ],
+      "reason": "eligible"
+    },
+    "wrong_role": {
+      "history": null,
+      "reason": "holdout_role_unqualified"
+    }
+  }
+}

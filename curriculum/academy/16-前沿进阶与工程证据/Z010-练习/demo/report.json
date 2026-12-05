@@ -1,0 +1,164 @@
+{
+  "cards": [
+    {
+      "allowed_product": "signed_acceleration_residual_snapshot",
+      "decision": "paper_replay_supported",
+      "equipment_claim_allowed": false,
+      "id": "confirmed",
+      "reasons": []
+    },
+    {
+      "allowed_product": "signed_acceleration_residual_snapshot",
+      "decision": "paper_replay_supported",
+      "equipment_claim_allowed": false,
+      "id": "boundary_zero_rate",
+      "reasons": []
+    },
+    {
+      "allowed_product": null,
+      "decision": "not_supported",
+      "equipment_claim_allowed": false,
+      "id": "new_asset",
+      "reasons": [
+        "revision_mismatch"
+      ]
+    },
+    {
+      "allowed_product": null,
+      "decision": "not_supported",
+      "equipment_claim_allowed": false,
+      "id": "new_support",
+      "reasons": [
+        "different_geometry"
+      ]
+    },
+    {
+      "allowed_product": null,
+      "decision": "not_supported",
+      "equipment_claim_allowed": false,
+      "id": "source_mismatch",
+      "reasons": [
+        "source_lineage_mismatch"
+      ]
+    },
+    {
+      "allowed_product": null,
+      "decision": "not_supported",
+      "equipment_claim_allowed": false,
+      "id": "out_of_scope_purpose",
+      "reasons": [
+        "purpose_not_authorized"
+      ]
+    },
+    {
+      "allowed_product": null,
+      "decision": "not_supported",
+      "equipment_claim_allowed": false,
+      "id": "mode_change",
+      "reasons": [
+        "different_abstraction"
+      ]
+    },
+    {
+      "allowed_product": null,
+      "decision": "not_supported",
+      "equipment_claim_allowed": false,
+      "id": "unpaired",
+      "reasons": [
+        "state_not_paired"
+      ]
+    },
+    {
+      "allowed_product": null,
+      "decision": "not_supported",
+      "equipment_claim_allowed": false,
+      "id": "training_not_validation",
+      "reasons": [
+        "wrong_evidence_role"
+      ]
+    },
+    {
+      "allowed_product": null,
+      "decision": "not_supported",
+      "equipment_claim_allowed": false,
+      "id": "missing_review",
+      "reasons": [
+        "incomplete_evidence"
+      ]
+    },
+    {
+      "allowed_product": null,
+      "decision": "not_supported",
+      "equipment_claim_allowed": false,
+      "id": "inside_unsampled",
+      "reasons": [
+        "inside_envelope_not_sampled"
+      ]
+    },
+    {
+      "allowed_product": null,
+      "decision": "not_supported",
+      "equipment_claim_allowed": false,
+      "id": "outside_envelope",
+      "reasons": [
+        "outside_envelope"
+      ]
+    },
+    {
+      "allowed_product": null,
+      "decision": "not_supported",
+      "equipment_claim_allowed": false,
+      "id": "unsupported_energy_claim",
+      "reasons": [
+        "claim_exceeds_validated_output"
+      ]
+    },
+    {
+      "allowed_product": null,
+      "decision": "not_supported",
+      "equipment_claim_allowed": false,
+      "id": "multiple_gates",
+      "reasons": [
+        "revision_mismatch",
+        "purpose_not_authorized",
+        "state_not_paired",
+        "outside_envelope"
+      ]
+    }
+  ],
+  "envelope": [
+    "-3/5",
+    "3/5"
+  ],
+  "evidence_revision": [
+    "Z007-geometry",
+    "Z008-units",
+    "Z009-contrast"
+  ],
+  "required_roles": [
+    "derivation",
+    "unit_contract",
+    "contrast_replay",
+    "independent_review"
+  ],
+  "revision": "paper-point-pendulum-r1",
+  "schema": "Z010-paper-assumption-handoff-v1",
+  "tested_states": [
+    [
+      "-3/5",
+      "0"
+    ],
+    [
+      "-3/5",
+      "3/5"
+    ],
+    [
+      "3/5",
+      "-3/5"
+    ],
+    [
+      "3/5",
+      "0"
+    ]
+  ]
+}
