@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 395" role="img" aria-labelledby="title desc"><title id="title">一条关节，该查哪三张表？</title><desc id="desc">零件外观不能代替刚体树；状态中有被动轴不代表能下发驱动；虚拟模型不能代替实物标定。</desc>
+<defs><marker id="arrow-0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#165aab"/></marker><marker id="arrow-1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#08786f"/></marker><marker id="arrow-2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a53333"/></marker><marker id="arrow-3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#43576c"/></marker></defs>
+<rect width="640" height="395" fill="#f5f8fc" rx="14"/><g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="32" y="52" fill="#172940" font-size="29" text-anchor="start" font-weight="700">一条关节，该查哪三张表？</text>
+<rect x="30" y="85" width="580" height="75" rx="10" fill="#fff" stroke="#9fadba"/>
+<text x="47" y="114" fill="#165aab" font-size="22" text-anchor="start" font-weight="700">1  刚体树</text>
+<text x="225" y="114" fill="#08786f" font-size="20" text-anchor="start" font-weight="400">body / joint</text>
+<text x="225" y="140" fill="#43576c" font-size="17" text-anchor="start" font-weight="400">是谁的子体？关节能怎么动？</text>
+<rect x="30" y="171" width="580" height="75" rx="10" fill="#fff" stroke="#9fadba"/>
+<text x="47" y="200" fill="#165aab" font-size="22" text-anchor="start" font-weight="700">2  驱动表</text>
+<text x="225" y="200" fill="#08786f" font-size="20" text-anchor="start" font-weight="400">actuator → joint</text>
+<text x="225" y="226" fill="#43576c" font-size="17" text-anchor="start" font-weight="400">能转的关节，哪一个真的接了执行器？</text>
+<rect x="30" y="257" width="580" height="75" rx="10" fill="#fff" stroke="#9fadba"/>
+<text x="47" y="286" fill="#165aab" font-size="22" text-anchor="start" font-weight="700">3  实物标定</text>
+<text x="225" y="286" fill="#08786f" font-size="20" text-anchor="start" font-weight="400">零位 / 符号 / 单位</text>
+<text x="225" y="312" fill="#43576c" font-size="17" text-anchor="start" font-weight="400">模型正转时，实物哪一边抬高？</text>
+<text x="32" y="371" fill="#172940" font-size="17" text-anchor="start" font-weight="400">练习：在 XML 找到一个踝体的轮关节，再到驱动表交叉确认。</text>
+</g></svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 403" role="img" aria-labelledby="title desc"><title id="title">同一个点，先统一参考系再比</title><desc id="desc">在 CAD 与 MuJoCo 都选择同一偏离铰轴的几何标记，把位置变到同一基座、换成同一单位、按同一角度样本比较。</desc>
+<defs><marker id="arrow-0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#165aab"/></marker><marker id="arrow-1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#08786f"/></marker><marker id="arrow-2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a53333"/></marker><marker id="arrow-3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#43576c"/></marker></defs>
+<rect width="640" height="403" fill="#f5f8fc" rx="14"/><g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="32" y="52" fill="#172940" font-size="29" text-anchor="start" font-weight="700">同一个点，先统一参考系再比</text>
+<rect x="30" y="87" width="280" height="80" rx="10" fill="#fff" stroke="#9fadba"/>
+<text x="170" y="121" fill="#165aab" font-size="24" text-anchor="middle" font-weight="700">CAD / STEP</text>
+<text x="170" y="150" fill="#43576c" font-size="19" text-anchor="middle" font-weight="400">装配中的标记 P</text>
+<line x1="170.000" y1="167.000" x2="320.000" y2="221.000" stroke="#08786f" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-1)"/>
+<rect x="330" y="87" width="280" height="80" rx="10" fill="#fff" stroke="#9fadba"/>
+<text x="470" y="121" fill="#165aab" font-size="24" text-anchor="middle" font-weight="700">MuJoCo</text>
+<text x="470" y="150" fill="#43576c" font-size="19" text-anchor="middle" font-weight="400">同一标记 P</text>
+<line x1="470.000" y1="167.000" x2="320.000" y2="221.000" stroke="#08786f" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-1)"/>
+<rect x="63" y="223" width="514" height="77" rx="10" fill="#e7f5f2" stroke="#08786f"/>
+<text x="320" y="255" fill="#08786f" font-size="24" text-anchor="middle" font-weight="700">同一基座坐标 · 同一长度单位</text>
+<text x="320" y="283" fill="#172940" font-size="20" text-anchor="middle" font-weight="400">每个姿态比较三维点位置，容差先定</text>
+<text x="35" y="340" fill="#172940" font-size="21" text-anchor="start" font-weight="400">先验零位，再验一负一正。点选在铰轴外，</text>
+<text x="35" y="369" fill="#172940" font-size="21" text-anchor="start" font-weight="400">否则轴向符号弄反了，标记也可能看起来没动。</text>
+</g></svg>

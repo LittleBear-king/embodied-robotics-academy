@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 347" role="img" aria-labelledby="title desc"><title id="title">只测零位，抓不到符号写反</title><desc id="desc">右侧的原始档位为 180、200、220；正确模型角依次加零点二、零、减零点二弧度，方向写反完全镜像，零位仍通过。</desc>
+<defs><marker id="arrow-0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#165aab"/></marker><marker id="arrow-1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#08786f"/></marker><marker id="arrow-2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a53333"/></marker><marker id="arrow-3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#43576c"/></marker></defs>
+<rect width="640" height="347" fill="#f5f8fc" rx="14"/><g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="32" y="52" fill="#172940" font-size="29" text-anchor="start" font-weight="700">只测零位，抓不到符号写反</text>
+<rect x="30" y="85" width="580" height="53" rx="10" fill="#eaf1fb" stroke="#9fadba"/>
+<text x="46" y="119" fill="#172940" font-size="23" text-anchor="start" font-weight="700">右侧档位</text>
+<text x="298" y="119" fill="#172940" font-size="22" text-anchor="middle" font-weight="400">180</text>
+<text x="413" y="119" fill="#172940" font-size="22" text-anchor="middle" font-weight="400">200</text>
+<text x="534" y="119" fill="#172940" font-size="22" text-anchor="middle" font-weight="400">220</text>
+<rect x="30" y="150" width="580" height="53" rx="10" fill="#e7f5f2" stroke="#9fadba"/>
+<text x="46" y="184" fill="#08786f" font-size="23" text-anchor="start" font-weight="700">正确的模型角</text>
+<text x="298" y="184" fill="#172940" font-size="22" text-anchor="middle" font-weight="400">＋0.20</text>
+<text x="413" y="184" fill="#172940" font-size="22" text-anchor="middle" font-weight="400">0</text>
+<text x="534" y="184" fill="#172940" font-size="22" text-anchor="middle" font-weight="400">−0.20</text>
+<rect x="30" y="215" width="580" height="53" rx="10" fill="#feecec" stroke="#9fadba"/>
+<text x="46" y="249" fill="#a53333" font-size="23" text-anchor="start" font-weight="700">符号写反</text>
+<text x="298" y="249" fill="#172940" font-size="22" text-anchor="middle" font-weight="400">−0.20</text>
+<text x="413" y="249" fill="#172940" font-size="22" text-anchor="middle" font-weight="400">0</text>
+<text x="534" y="249" fill="#172940" font-size="22" text-anchor="middle" font-weight="400">＋0.20</text>
+<text x="33" y="314" fill="#172940" font-size="20" text-anchor="start" font-weight="400">角度单位为 rad。至少给每侧留下低、零、高三个对照。</text>
+</g></svg>
