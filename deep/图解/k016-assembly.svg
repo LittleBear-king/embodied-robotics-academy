@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 550" role="img" aria-labelledby="title desc"><title id="title">同一个曲柄角，可以有两种装法</title><desc id="desc">合成四杆 OA 30、AD 60、GD 30、OG 60 毫米。D 是以 A 和 G 为中心的两圆交点，实线开式，虚线交叉式。输入 60 度。</desc>
+<defs><marker id="arrow-0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#165aab"/></marker><marker id="arrow-1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#08786f"/></marker><marker id="arrow-2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a53333"/></marker><marker id="arrow-3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#43576c"/></marker></defs>
+<rect width="640" height="550" fill="#f5f8fc" rx="14"/><g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="32" y="52" fill="#172940" font-size="29" text-anchor="start" font-weight="700">同一个曲柄角，可以有两种装法</text>
+<circle cx="272.000" cy="274.450" r="156.000" stroke="#9fadba" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+<circle cx="389.000" cy="342.000" r="78.000" stroke="#9fadba" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+<line x1="233.000" y1="342.000" x2="389.000" y2="342.000" stroke="#43576c" stroke-width="7" stroke-linecap="round"/>
+<line x1="233.000" y1="342.000" x2="272.000" y2="274.450" stroke="#08786f" stroke-width="6" stroke-linecap="round"/>
+<line x1="272.000" y1="274.450" x2="428.000" y2="274.450" stroke="#165aab" stroke-width="5" stroke-linecap="round"/>
+<line x1="389.000" y1="342.000" x2="428.000" y2="274.450" stroke="#165aab" stroke-width="5" stroke-linecap="round"/>
+<circle cx="428.000" cy="274.450" r="6.000" stroke="#165aab" stroke-width="2" fill="#fff"/>
+<line x1="272.000" y1="274.450" x2="350.000" y2="409.550" stroke="#a53333" stroke-width="5" stroke-linecap="round" stroke-dasharray="7 6"/>
+<line x1="389.000" y1="342.000" x2="350.000" y2="409.550" stroke="#a53333" stroke-width="5" stroke-linecap="round" stroke-dasharray="7 6"/>
+<circle cx="350.000" cy="409.550" r="6.000" stroke="#a53333" stroke-width="2" fill="#fff"/>
+<circle cx="233.000" cy="342.000" r="5.000" stroke="#08786f" stroke-width="2" fill="#fff"/>
+<text x="215.0" y="368.0" fill="#172940" font-size="20" text-anchor="start" font-weight="700">O</text>
+<circle cx="389.000" cy="342.000" r="5.000" stroke="#08786f" stroke-width="2" fill="#fff"/>
+<text x="383.0" y="369.0" fill="#172940" font-size="20" text-anchor="start" font-weight="700">G</text>
+<circle cx="272.000" cy="274.450" r="5.000" stroke="#08786f" stroke-width="2" fill="#fff"/>
+<text x="251.0" y="265.4500185048138" fill="#172940" font-size="20" text-anchor="start" font-weight="700">A</text>
+<circle cx="428.000" cy="274.450" r="5.000" stroke="#08786f" stroke-width="2" fill="#fff"/>
+<text x="440.0" y="269.4500185048138" fill="#172940" font-size="20" text-anchor="start" font-weight="700">D₁  开式</text>
+<circle cx="350.000" cy="409.550" r="5.000" stroke="#08786f" stroke-width="2" fill="#fff"/>
+<text x="363.0" y="423.5499814951862" fill="#172940" font-size="20" text-anchor="start" font-weight="700">D₂  交叉式</text>
+<text x="36" y="500" fill="#172940" font-size="21" text-anchor="start" font-weight="400">O、G 是固定轴心；给定输入 60°，A 先确定。</text>
+<text x="36" y="528" fill="#43576c" font-size="21" text-anchor="start" font-weight="400">D 同时距 A 60 mm、距 G 30 mm。</text>
+</g></svg>

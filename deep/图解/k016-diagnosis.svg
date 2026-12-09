@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc"><title id="title">卡住以后，先分清是哪一种</title><desc id="desc">重复等式不给新信息；矛盾的距离没有共同解；独立锁止可让机构停在满足几何条件的姿态。</desc>
+<defs><marker id="arrow-0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#165aab"/></marker><marker id="arrow-1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#08786f"/></marker><marker id="arrow-2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a53333"/></marker><marker id="arrow-3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#43576c"/></marker></defs>
+<rect width="640" height="420" fill="#f5f8fc" rx="14"/><g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="32" y="52" fill="#172940" font-size="29" text-anchor="start" font-weight="700">卡住以后，先分清是哪一种</text>
+<rect x="30" y="90" width="580" height="80" rx="10" fill="#fff" stroke="#9fadba"/>
+<text x="46" y="127" fill="#165aab" font-size="25" text-anchor="start" font-weight="700">重复</text>
+<text x="153" y="121" fill="#172940" font-size="22" text-anchor="start" font-weight="400">AD = 60，再写一遍 AD = 60</text>
+<text x="153" y="149" fill="#43576c" font-size="19" text-anchor="start" font-weight="400">一般不减少自由度。</text>
+<rect x="30" y="184" width="580" height="80" rx="10" fill="#fff" stroke="#9fadba"/>
+<text x="46" y="221" fill="#a53333" font-size="25" text-anchor="start" font-weight="700">矛盾</text>
+<text x="153" y="215" fill="#172940" font-size="22" text-anchor="start" font-weight="400">AD = 60，同时要求 AD = 61</text>
+<text x="153" y="243" fill="#43576c" font-size="19" text-anchor="start" font-weight="400">长度不可能同时满足。</text>
+<rect x="30" y="278" width="580" height="80" rx="10" fill="#fff" stroke="#9fadba"/>
+<text x="46" y="315" fill="#08786f" font-size="25" text-anchor="start" font-weight="700">锁止</text>
+<text x="153" y="309" fill="#172940" font-size="22" text-anchor="start" font-weight="400">把原来会变的 AG 定死</text>
+<text x="153" y="337" fill="#43576c" font-size="19" text-anchor="start" font-weight="400">某一帧可能成立，机构却不能连续摆动。</text>
+<text x="33" y="394" fill="#172940" font-size="18" text-anchor="start" font-weight="400">顺序：先看能否满足，再查约束是否独立，最后换角度复验。</text>
+</g></svg>
