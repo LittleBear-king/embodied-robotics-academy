@@ -2,6 +2,20 @@
 
 前置 A084 的路标、指令和坐标绑定；A081 到 A083 的图、几何与执行也会用到。本节先认识视觉与语言导航的评估合同，分清离散导航图和连续几何，再用合成实验比较同指令、不同可用先验与路径可行性。所有数据由代码生成，未下载真实楼层、模型或模拟器，未启动设备。下一课 A086 专门复算路线顺序与 SPL，本章先把能力条件写清楚。
 
+## 一图看懂本节核心闭环
+
+~~~mermaid
+flowchart LR
+    A["冻结指令及目标与干扰物语义"] --> B["只交付第一视角可见的 RGB-D"]
+    B --> C["核对当前检测与深度接地"]
+    C --> D["独立检查绕行和停靠"]
+    D --> E["登记同终点未见目标等反例"]
+    E --> F["按场景审查可用信息与失败分母"]
+    F --> A
+~~~
+
+第一轨保留手工图、能力卡和同终点反例。工程轨使用 PyTorch 张量计算和合成 RGB-D 夹具，检查观察、深度、姿态、绕行和停止的证据是否都能独立拒绝坏样本。
+
 ## 视觉接地是把词与当前可见的世界联系起来
 
 “从门出去，经过蓝色柜子，在下一张椅子旁停下。”句子提供顺序、物体与停止条件，却不告诉柜子在哪条边。一个导航程序若只把句子分类成常见房间并猜目的地，可能在减少起止点组合的测试里看起来不错。视觉接地要求将语言中的实体和关系联系到场景证据，并据此调整动作；如果柜子因改变视角和状态不可见，程序不该直接把地图里的真实坐标当所见。学员可在纸上给两条视觉路径：柜子在左走廊或右走廊，句子相同而正确操作不同；再固定地图交换语句要找的蓝与红，正确停点应随语义更新。只有这种成对变化能知道得到结果是否真正依两侧输入。若文本指定“经过”，仅在终点附近停下而没有经过柜子不能证明理解整句。模型可能熟悉数据习惯，结论必须限定在哪些输入变化下检验过。
@@ -253,3 +267,142 @@ print(solve("graph",.4,None),solve("continuous_door_model",.4,None),
 可以再对合理的“扫描成本”做一个数学对照。如果有限视域需要转身四次，而几何移动长度与全景相同，仅按平移距离算两者等效，但耗时、转矩和可用姿态不同。用两个不同的次级指标保留转动开销与停止命中，而不在主米制路径长里随意塞入角度，应事先给额外量适当单位。若路径允许旋转却实际机器人不适合原地转向，动作合同必须更新，教具不能保留下无跨度转动就假称实体可用。研究还可以固定同一第一视角序列，但不给实际转动费用，只回答感知输入充分性；这是一种明示变体，不拿结果与实走比较成效。将目标命中、路线效率、真实耗时和旋转需求分开记录，A086 的长度指标才不冒充所有控制指标。
 
 结束本节时，让复核者挑一个可能争议的配对：同终点但没看牌，或先看牌却保持原地。先读用户语句约束，再查看基准承诺的观察、动作和停靠规则，最后从日志证据解释通过或拒绝。从这些小对照搭出的能力卡比一行“视觉和语言都支持”更能指导下一次评估，且无需下载相机、模型或操作真实设备。
+
+## 工程轨：第一视角接地与独立停靠评分
+
+~~~mermaid
+flowchart LR
+    A["同一帧的像素、掩码和深度"] --> B["检查目标区像素支持"]
+    B --> C["沿相机内参反投影"]
+    C --> D["用该帧位姿变换到地图"]
+    D --> E["检查目标方位与米制阈值"]
+    F["评分端独立检查完整路径"] --> G["分别输出接地、可达与停止"]
+    E --> G
+~~~
+
+本实验将视觉前端简化为颜色匹配和掩码内的深度中位数。采用没有畸变的针孔相机，深度定义为光轴方向距离。三个关键坐标分开。像素向右是相机横轴正向，相机向前是深度轴，地图以平面横轴与竖轴表示。假定相机水平安装，且朝向与机器人朝向相同。像素列和光轴深度反投影得到相机横向位置，再按当帧航向旋转至地图平面。俯仰或相机与机体间存在未知外参时，这个二维变换便不适用。
+
+$$
+x_{\mathrm{cam}}=\frac{(u-c_x)z}{f_x},\qquad
+\begin{bmatrix}X\\Y\end{bmatrix}
+=\begin{bmatrix}X_r\\Y_r\end{bmatrix}+
+\begin{bmatrix}\cos\theta&-\sin\theta\\ \sin\theta&\cos\theta\end{bmatrix}
+\begin{bmatrix}z\\-x_{\mathrm{cam}}\end{bmatrix}.
+$$
+
+相机向右在地图的局部水平平面对应负左向。夹具除了中心像素，还检查偏心像素以及旋转后坐标。只有同一场景纪元中的视觉、位姿和轨迹才可匹配，示例把纪元作为每帧记录的字段，拒绝跨纪元停止。验证者把目标地图位置留在评分侧；视觉前端输入观察与指令指定的颜色。这里的接地要等整条轨迹回放之后才在评分器里确认，并不能提供给在线策略。合成标牌高于只影响底盘通行的平面障碍，沿途观察由夹具预设。静态障碍采用圆形的保守外接半径，算有限线段到障碍圆心的最短距离，避免只检查轨迹节点而漏掉中间穿越。
+
+| 反事实夹具 | 终点在停车范围 | 视觉接地 | 路径独立检查 |
+| --- | --- | --- | --- |
+| 看牌并绕行 | 是 | 颜色、光轴深度、位姿和时标均匹配 | 连续线段均在障碍外 |
+| 同终点且无有效深度 | 是 | 拒绝，颜色外观相同也无法定位 | 仍可通过 |
+| 同终点且穿过障碍 | 是 | 同一可见帧仍可通过 | 拒绝穿越线段 |
+| 同停点但切换纪元 | 是 | 禁止把旧纪元视觉拼成这次任务 | 坐标停止仍通过，整项任务失败 |
+
+保存为 a085_grounding.py，使用 CPU 版 PyTorch 2.8.0。测试端故意使终点坐标相同，各场景只替换一路必要条件。颜色检测源自合成画面，深度和硬障碍属于教学夹具，不调用开放词汇模型。
+
+~~~python
+from dataclasses import dataclass
+from math import cos, hypot, pi, sin
+
+import torch
+
+torch.set_num_threads(1)
+CAM_CENTER, FOCAL = 8., 12.
+TARGET = torch.tensor([4., 0.])
+OBSTACLE = torch.tensor([2., 0.])
+CORRECT = ((0., 0.), (1., 1.), (3., 1.), (3.6, 0.))
+SHORTCUT = ((0., 0.), (3.6, 0.))
+RED = torch.tensor([1., 0., 0.])
+
+
+@dataclass(frozen=True)
+class Frame:
+    tick: int
+    epoch: int
+    pose: tuple[float, float, float]
+    image: torch.Tensor
+    depth: torch.Tensor
+
+
+def render(u, z, missing=False):
+    image = torch.zeros(13, 17, 3)
+    depth = torch.full((13, 17), float("nan"))
+    image[5:8, u-1:u+2] = RED
+    image[2:5, 1:4] = torch.tensor([0., 0., 1.])
+    if not missing:
+        depth[5:8, u-1:u+2] = z
+    return image, depth
+
+
+def observe(frame, query_color):
+    dist = (frame.image - query_color).abs().sum(dim=-1)
+    chosen = (dist <= 0.1) & torch.isfinite(frame.depth) & (frame.depth > 0)
+    if int(chosen.sum()) < 4:
+        return None
+    _, columns = torch.where(chosen)
+    u = columns.float().median().item()
+    z = frame.depth[chosen].median().item()
+    right = (u - CAM_CENTER) * z / FOCAL
+    x, y, yaw = frame.pose
+    return torch.tensor([x + cos(yaw) * z + sin(yaw) * right,
+                         y + sin(yaw) * z - cos(yaw) * right])
+
+
+def segment_clear(start, stop):
+    a, b = torch.tensor(start), torch.tensor(stop)
+    direction = b - a
+    squared_length = float(direction @ direction)
+    ratio = float((OBSTACLE - a) @ direction) / squared_length if squared_length else 0.
+    closest = a + min(1., max(0., ratio)) * direction
+    return bool(torch.linalg.vector_norm(closest - OBSTACLE) > 0.65)
+
+
+def score(frame, path, stop_tick=9, stop_epoch=7, request_stop=True):
+    evidence = observe(frame, RED)
+    comparable = (frame.epoch == stop_epoch and 0 <= stop_tick - frame.tick <= 8)
+    grounded = (comparable and evidence is not None
+                and bool(torch.linalg.vector_norm(TARGET - evidence) <= 0.20))
+    clear = all(segment_clear(a, b) for a, b in zip(path, path[1:]))
+    x, y = path[-1]
+    stopped = request_stop and hypot(x - float(TARGET[0]), y - float(TARGET[1])) <= 0.5
+    return grounded, clear, stopped, grounded and clear and stopped
+
+
+if __name__ == "__main__":
+    image, depth = render(8, 4.)
+    frame = Frame(2, 7, (0., 0., 0.), image, depth)
+    missing = Frame(2, 7, frame.pose, *render(8, 4., missing=True))
+    offset = Frame(2, 7, (0., 0., pi / 2), *render(11, 4.))
+    torch.testing.assert_close(observe(offset, RED), torch.tensor([1., 4.]))
+    cases = (
+        ("complete", score(frame, CORRECT), (True, True, True, True)),
+        ("missing depth", score(missing, CORRECT), (False, True, True, False)),
+        ("collision", score(frame, SHORTCUT), (True, False, True, False)),
+        ("new epoch", score(frame, CORRECT, stop_epoch=8), (False, True, True, False)),
+        ("no stop", score(frame, CORRECT, request_stop=False), (True, True, False, False)),
+        ("old frame", score(frame, CORRECT, stop_tick=11), (False, True, True, False)),
+    )
+    for name, observed, expected in cases:
+        assert observed == expected, (name, observed, expected)
+        print(name, observed)
+~~~
+
+像素数、深度一致性、定位误差和接地新鲜度属于四种不同的过滤条件。这个例中视野合成没有遮挡和深度配准误差。将目标掩码窄化、添加第二块同色标牌或把背景填给标牌深度，可以制造同色但错误接地。颜色和真实物体身份的关系已经作为夹具条件固定，对真实文本指令应另用实例标签、语义相似度、空间介词与可见证据，保留同色干扰物这一组反例。观察时间序列还应区分看到证据后离开现场与到站才看到；二者可能使用同一张照片，只有父帧顺序和任务要求能决定是否合格。
+
+路径圆障碍检测假定平面位置已经被授权给评分器，不能让模型把知道地图真值作为完成接地的捷径。把障碍移动到刚好擦边的半径并保留任务原终点，先确定等号的判定，再核对路径回报。旋转、等待和视觉更新都不会被这条平面线段检测计入时间成本。真实导航实验至少应分别记录终点、路径效率、旋转成本和可见证据，并按环境场景分组，避免相邻视角被分到训练和评测两侧。
+
+## 常见工程故障排查与精读
+
+~~~mermaid
+flowchart TD
+    A["停止但任务未通过"] --> B{"有同纪元有效观测"}
+    B -->|否| C["核对可见性、深度配准和帧年龄"]
+    B -->|是| D{"投影与目标实例相符"}
+    D -->|否| E["检查内外参、遮挡与同色干扰物"]
+    D -->|是| F{"完整路线符合几何约束"}
+    F -->|否| G["重放局部段和停止动作"]
+    F -->|是| H["核对停止半径、任务词与评分顺序"]
+~~~
+
+精读 Anderson 等人的 [Vision-and-Language Navigation](https://arxiv.org/abs/1711.07280)，确认离散连通图、观察视角和停止成功的约定。再读 Krantz 等人的 [Beyond the Nav-Graph](https://arxiv.org/abs/2004.02857)，逐项找离散视点假设在连续空间中的代价。复现实验时固定一对同终点轨迹并移除一个观察信息通道，记录这个消融影响的是接地、连通性还是停止评分。

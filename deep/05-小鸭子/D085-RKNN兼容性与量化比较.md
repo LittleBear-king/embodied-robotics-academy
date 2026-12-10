@@ -1,6 +1,20 @@
 # D085｜RKNN兼容性与量化比较
 
-先修 D084。目标不是把模型文件换一个后缀，而是做一份能够拒绝错误转换的评审记录。读完应能分别说明芯片和运行栈是否匹配、候选图是否保持浮点语义、量化引入何种误差、误差是否影响控制边界。整节只操作字面量，不加载模型，不运行转换器，不连接板子，不宣称加速或可部署。练习中的候选、浮点和整数结果均由手工数组或小学算术得出；这些数组不是用户机器人的参考动作。
+先修 D084。目标不是把模型文件换一个后缀，而是做一份能够拒绝错误转换的评审记录。读完应能分别说明芯片和运行栈是否匹配、候选图是否保持浮点语义、量化引入何种误差、误差是否影响控制边界。先从有理数和字面量建立审阅依据，再用不含用户模型的合成卷积图运行主机量化与转换实验。全章无板端运行数据，也无加速或部署结论。
+
+## 一图看懂本节核心闭环
+
+~~~mermaid
+flowchart LR
+    A["冻结输入布局和校准留出清单"] --> B["参考浮点与导出浮点对齐"]
+    B --> C["在固定校准集构建量化候选"]
+    C --> D["在合成留出集逐槽比较"]
+    D --> E["记录误差、饱和和语义越界"]
+    E --> F["分开判定主机、转换和板端证据"]
+    F --> A
+~~~
+
+第一轨用有理数手算舍入和尺度错误，再以小算例识别反例。工程轨在 CPU 上运行 ONNX Runtime 浮点和静态量化对照，并给出同一合成 ONNX 图的 RK3566 主机转换步骤。全章的结果均停留在纸面或离线程序。
 
 ## 一｜先划定证据所能回答的问题
 
@@ -16,7 +30,12 @@
 
 ## 二｜做一个手算到代码的往返
 
-将连续值 x 除以正比例 s，按明确规则舍入，再加整数零点 z 并封顶封底，得到整数 q。反量化恢复值为 s 乘以 q 与 z 的差。零点不是机械零位，也不是控制器必须发送的命令。它是把实数坐标轴平移到整数坐标轴时，数字零对应的格点编号。若整数范围能容纳该格点，而计算规则正确，实数零回到实数域正好还是零。在未裁剪的范围内，最近舍入误差上限为半个格距。对裁剪的输入，不可再引用这个上限，因为误差可能由超过边界的距离支配。
+将连续值映射到给定格距，再以范围约束限制整数编码。若采用最近偶数舍入，往返可写为
+$$
+q=\operatorname{clip}\bigl(\operatorname{round}_{\rm even}(x/s)+z,\ q_{\min},q_{\max}\bigr),
+\qquad \hat x=s(q-z),\qquad s>0.
+$$
+先舍入再加零点是这里两个算例的约定。比较其他实现的边界时，应查看舍入函数接到的是小数网格还是包含偏移的编码，尤其要检查恰落半格时采用的平局规则。零点不是机械零位，也不是控制器必须发送的命令。它是把实数坐标轴平移到整数坐标轴时，数字零对应的格点编号。若整数范围能容纳该格点，而计算规则正确，实数零回到实数域正好还是零。在未裁剪的范围内，最近舍入误差上限为半个格距。对裁剪的输入，不可再引用这个上限，因为误差可能由超过边界的距离支配。
 
 练习一：复制下列代码到一个临时文本环境，以 Python 执行。预期小偏置接近零，半格点向偶数方向舍入，过大输入被裁剪且误差大于半格。代码使用分数避免把二进制浮点误差误判为舍入规则，但分数不是设备内核。
 
@@ -99,7 +118,7 @@ print("C", cases)
 
 第二步冻结预处理边界。明确输入是原始观测还是经过减均值乘比例后的观测，图内部是否已经带了归一化。浮点策略也可能因为多做一次归一化表现怪异。若两边分别按各自的默认预处理从同一个传感器名取数据，不代表数值相同。保险做法是记录两个观察点：原始约定和模型入口约定，各保存固定例子；入口对齐后再比较图输出，输出对齐后再比较下游消费者接口。不能只为候选调前置尺度以抵消错误，然后宣布图一致。修复可以发生，但要形成一个新候选并重新配对。
 
-第三步在输出端标清动作域。图输出可能是无量纲残差，也可能已经乘上比例并加上参考角，还是另一些定义；不要借用前一台模型的习惯。若用同一个函数把两路值转成纸上机械角，检查它们仍然不触碰门槛；若图已经内含动作转换，外面再乘一次就错了。把输出转换做在共同的纸上后处理，不要把设备动作叫作验收步骤。本课末端永远是只包含数值和理由的表，不是舵机、地址或控制指令。
+第三步在输出端标清动作域。图输出可能是无量纲残差，也可能已经乘上比例并加上参考角，还是另一些定义；不要借用前一台模型的习惯。若用同一个函数把两路值转成纸上机械角，检查它们仍然不触碰门槛；若图已经内含动作转换，外部重复应用比例就错了。把输出转换做在共同的纸上后处理，不要把设备动作叫作验收步骤。本课末端永远是只包含数值和理由的表，不是舵机、地址或控制指令。
 
 归因可以用两个差值。设参照为甲，候选浮点为乙，候选低精度为丙；乙减甲表示图导出和处理边界改变等因素的总贡献，丙减乙才是候选浮点到量化过程所有变化的合计。丙减甲数学上等于两段差值之和，但是两个方向相反时会发生抵消。如果第一段把零点抬高两格，第二段又减了两格，输出看着正确不说明任何一段正确。三条线的比较是获得可定位结果的最省力方案。若没法拿到乙的可信结果，不要伪造乙，最多描述成端到端差异，减少归因强度。
 
@@ -149,7 +168,13 @@ print("C", cases)
 
 ## 八｜误差传播和时间开销的进阶推导
 
-量化不仅是最终输出的一次往返。想象一条两层线性路径：第一层把输入乘上四倍后再加偏置，第二层把第一层的输出乘上八分之一。如果第一层入口误差为十六分之一，第一层出口误差最大为四分之一；经过下一层，若没有别的误差，则最后变成三十二分之一。现在让第二层入口也舍入产生一个十六分之一，两种误差可以同向也可反向。你必须分清各层误差发生的实际位置。仅在所有误差都发生于同一个域时，才能直接逐项相加；否则先乘各自到输出的增益，再得到保守上界。这个简化推导没有卡到非线性或饱和，不能替代实际图验证，但能指出为何某些小误差会大，也为何还有些误差被后级压住。
+量化不仅是最终输出的一次往返。设两层映射为 \(y_1=4x+b\)、\(y_2=y_1/8\)，第一层输入误差为 \(e_0\)，第二层输入新增误差为 \(e_1\)。把它们运送到第二层输出，再判断方向是否会相互抵消：
+$$
+\Delta y_2=\frac{4e_0+e_1}{8},\qquad
+|e_0|\le1/16,\quad |e_1|\le1/16 \quad\Longrightarrow\quad
+|\Delta y_2|\le5/128.
+$$
+关闭第二个误差源时，上界为 \(1/32\)。若记录夹具实际误差的符号，不同取值可以表现为同向累加，也可以部分抵消。你必须分清各层误差发生的实际位置。仅在所有误差都发生于同一个域时，才能直接逐项相加；否则先乘各自到输出的增益，再得到保守上界。这个简化推导没有卡到非线性或饱和，不能替代实际图验证，但能指出为何某些小误差会大，也为何还有些误差被后级压住。
 
 若中间有夹紧，情况需要分段处理。一旦两条线都落进夹紧的同一边，它们的输出可能完全相同，而前级差异仍可能很大；一旦一个在夹紧内、另一个在外，输出差会被截短；若这一步激活条件与阶段状态相关，下一次计算可能走完全不同的逻辑。根因分析不要求每次都解释整个非线性模型，而要求能明确哪些观察点对比较有鉴别力。新手常把“同样的最终输出”当作模型一致，这只有在问最终输出误差时成立，不能顺手推广到每层，不能推广到邻近输入和不同历史。
 
@@ -161,7 +186,7 @@ print("C", cases)
 
 ## 九｜进一步练习：从一页纸走到可审查的答案
 
-纸上练习甲：给定零点为负三、格距四分之一、最小整数负八、最大整数七。先判断实数零落在什么格，再计算最小和最大能恢复到的实数。答案分别是负三、负四分之五、二又二分之一。最后一项可以手算：七减负三是十，十乘四分之一是二又二分之一。注意不是把整数上限直接乘尺度而漏掉减零点。若输入接近负端边界，舍入可能落到边格又没有触发裁剪，因此分清“落到边格”和“本来要越过边界”。日志把两者混写时，看所有值落最大格也不必然是范围不足。
+纸上练习甲：取 \(z=-3\)、\(s=1/4\) 和整数域 \([-8,7]\)。先判断实数零落在什么格，再计算最小和最大能恢复到的实数。答案为 \(q(0)=-3\)、\(\hat x_{\min}=-5/4\) 和 \(\hat x_{\max}=5/2\)。最后一项从带零点偏差的距离换算，即 \((7-(-3))/4=5/2\)。注意不是把整数上限直接乘尺度而漏掉减零点。若输入接近负端边界，舍入可能落到边格又没有触发裁剪，因此分清“落到边格”和“本来要越过边界”。日志把两者混写时，看所有值落最大格也不必然是范围不足。
 
 练习乙：从入口到出口各写一项，每项说明拟拒绝什么。入口拒绝形状或槽位不符；浮点阶段拒绝同输入出现违反约定的残差；量化阶段拒绝格距或误差后的边界翻转；出口拒绝缺失或未配对。在一张纸旁另写“谁提交决定”，不要让计算同学直接扩大容差。复审者看同一个样本有明确失败理由时，还应知道按哪条优先级选第一个原因。若改动优先级，旧失败数据仍然保留，原因可新增不能覆盖掉原实验的证据。
 
@@ -193,6 +218,199 @@ print("C", cases)
 
 交件含三页。第一页是纸上目标清单与兼容证据等级，记录官方资料、版本边界和不应套用到用户板的事项；第二页是三条线的同输入输出表、阶段误差和语义误差，保留缺失与不配对；第三页是运行边界设想，没有本节未测的速度或功耗主张。把每个课程环境假设前面加“虚构”，并让同伴能在不碰用户资料的情况下重算。不能拿真实关节编码器记录冒充课程输入，也不能用示例离线脚本替换项目流程。
 
-投递前核对下列问题都能回答：为什么支持列表不是项目兼容证明；为何必须保留候选浮点这条线；如何区分饱和与落在边格；逐轴分配在哪里依赖语义轴；为什么小误差能改变一个边界；为何不能用丢帧减小统计时长；本次真正做了什么。最后一题的答案必须仍是“只运行字面量和离线 Python，没有真实模型、转换工具、设备、网络或部署”。若有一项答不清，把对应段标成互审待修，而不是删掉阻断项。
+投递前核对下列问题都能回答：为什么支持列表不是项目兼容证明；为何必须保留候选浮点这条线；如何区分饱和与落在边格；逐轴分配在哪里依赖语义轴；为什么小误差能改变一个边界；为何不能用丢帧减小统计时长；本次真正做了什么。最后一题要分别登记字面量练习、主机量化评估和转换产物，以及还有哪些真实设备或部署证据未采集。若有一项答不清，把对应段标成互审待修，而不是删掉阻断项。
 
 延伸阅读建议先从原厂项目公开页面定位转换和运行接口，不要照抄其中的运行示例。再读通用量化文档里的静态与动态、调试与精度段，画一张从浮点到离散表示的图，指出那些公式是通用数学，哪些开关是那一家工具自身的约定。最后回到课内的误差预算和线程基准，写两个反例，一个是精度通过但时序不确定，一个是速度领先但语义失败。下一节把这些未决问题交给服务依赖图，进一步区分已创建进程、已就绪、可判定输出与授权输出。
+
+## 十二｜工程轨：冻结校准集、比对 ONNX 后再构建 RKNN
+
+~~~mermaid
+flowchart LR
+    A["同一输入字节与布局约定"] --> B["独立 NumPy 浮点参考"]
+    A --> C["ONNX Runtime 浮点"]
+    A --> D["ONNX Runtime 静态量化"]
+    B --> E["先比较导出语义"]
+    C --> E
+    C --> F["再隔离量化偏差"]
+    D --> F
+    C --> G["独立的 RKNN 主机转换"]
+    G --> H["记录候选哈希和目标平台"]
+~~~
+
+本文的 CPU 夹具选用一个具备三个输入通道和两个输出通道的点卷积。三个输入通道都可贡献输出，且系数符号和尺度不同，便于让轴交换在早期显现。约定 ONNX 输入为 NCHW 的浮点数组，每一通道是线性归一化后得到的合成像素。浮点参考用 NumPy 独立计算，始终用同一份规范化结果比对。临界判断也绑定一个输出槽位，这样将一个输出的符号翻转或把槽位顺序交换都能被明确归责。这里的输出是无量纲夹具信号，临界阈值没有机械意义。
+
+$$
+\begin{aligned}
+q(x)&=\operatorname{clip}\bigl(\operatorname{round}_{\rm even}(x/s)+z,\ q_{\min},q_{\max}\bigr),\\
+\tilde x&=s\,[q(x)-z],\qquad |x-\tilde x|\le s/2\quad\text{在未裁剪时},\\
+e_{\rm export}&=y_{\rm onnx}-y_{\rm reference},\qquad
+e_{\rm quant}=y_{\rm qdq}-y_{\rm onnx}.
+\end{aligned}
+$$
+
+| 对照 | 冻结输入 | 判据 | 证据范围 |
+| --- | --- | --- | --- |
+| NumPy 对 ONNX 浮点 | 同一 NCHW 张量 | 各槽的浮点误差接近计算精度 | 验证这张图的导出语义 |
+| ONNX 浮点对 QDQ | 同一留出张量 | 单槽最大值、阈值翻转、范围外压力样本 | 主机量化数值，CPU 提供程序 |
+| RKNN 浮点和量化产物 | 同一 ONNX 图、冻结 RGB 校准数据 | 每项 API 的返回值及产物哈希 | 目标格式的离线构建 |
+| 板端待测 | 同一原始观察及唯一一次预处理 | 版本、输出误差、完成率与尾部延迟 | 只有取得板端报告后可判断 |
+
+下面代码可保存为 d085_ort.py。使用 Python 3.12、ONNX 1.19.1 及 ONNX Runtime 1.23.2。可在任意临时目录运行；程序为本次产物创建独立目录并回显绝对路径。校准样本只覆盖中间亮度；同域留出和额外外推样本全部使用独立输入，不把曲线调参结果喂回它们。
+
+~~~python
+import json
+from pathlib import Path
+import tempfile
+
+import numpy as np
+import onnx
+from onnx import TensorProto, helper, numpy_helper
+import onnxruntime as ort
+from onnxruntime.quantization import (
+    CalibrationDataReader, QuantFormat, QuantType, quantize_static,
+)
+from onnxruntime.quantization.shape_inference import quant_pre_process
+
+WEIGHT = np.array([[[[.90]], [[-.35]], [[.20]]],
+                   [[[.07]], [[.11]], [[-.25]]]], dtype=np.float32)
+BIAS = np.array([.15, -.03], dtype=np.float32)
+
+
+class Reader(CalibrationDataReader):
+    def __init__(self, samples):
+        self.samples = iter(samples)
+
+    def get_next(self):
+        sample = next(self.samples, None)
+        return None if sample is None else {"rgb": sample}
+
+
+def normalize(rgb):
+    return rgb.transpose(2, 0, 1)[None].astype(np.float32) / 127.5 - 1.
+
+
+def export(path):
+    input_info = helper.make_tensor_value_info("rgb", TensorProto.FLOAT, [1, 3, 4, 4])
+    output_info = helper.make_tensor_value_info("signal", TensorProto.FLOAT, [1, 2, 4, 4])
+    graph = helper.make_graph(
+        [helper.make_node("Conv", ["rgb", "weight", "bias"], ["signal"], kernel_shape=[1, 1])],
+        "synthetic_channels", [input_info], [output_info],
+        [numpy_helper.from_array(WEIGHT, "weight"), numpy_helper.from_array(BIAS, "bias")],
+    )
+    model = helper.make_model(graph, opset_imports=[helper.make_opsetid("", 13)], ir_version=8)
+    onnx.checker.check_model(model)
+    onnx.save(onnx.shape_inference.infer_shapes(model), path)
+
+
+def session(path):
+    opts = ort.SessionOptions()
+    opts.intra_op_num_threads = 1
+    return ort.InferenceSession(str(path), sess_options=opts, providers=["CPUExecutionProvider"])
+
+
+if __name__ == "__main__":
+    out = Path(tempfile.mkdtemp(prefix="d085-"))
+    onnx_path, prepared_path, qdq_path = (out / name for name in (
+        "float.onnx", "prepared.onnx", "qdq.onnx"
+    ))
+    export(onnx_path)
+    quant_pre_process(onnx_path, prepared_path, skip_optimization=True)
+    calibrate = np.random.default_rng(85).integers(32, 224, (48, 4, 4, 3), dtype=np.uint8)
+    clean = np.random.default_rng(850).integers(40, 216, (24, 4, 4, 3), dtype=np.uint8)
+    extreme = np.tile(np.array([255, 0, 255], dtype=np.uint8), (4, 4, 1))
+    quantize_static(prepared_path, qdq_path, Reader(map(normalize, calibrate)),
+                    quant_format=QuantFormat.QDQ, per_channel=True,
+                    activation_type=QuantType.QUInt8, weight_type=QuantType.QInt8)
+    fp, prepared, int8 = map(session, (onnx_path, prepared_path, qdq_path))
+    limits = calibrate.min(axis=(0, 1, 2)), calibrate.max(axis=(0, 1, 2))
+    for name, samples in (("held_out", clean), ("range_shift", [extreme])):
+        errors, outside, flips = [], 0, 0
+        for rgb in samples:
+            x = normalize(rgb)
+            reference = np.einsum("oc,nchw->nohw", WEIGHT[:, :, 0, 0], x)
+            reference += BIAS[None, :, None, None]
+            expected = fp.run(None, {"rgb": x})[0]
+            observed = int8.run(None, {"rgb": x})[0]
+            np.testing.assert_allclose(expected, reference, rtol=1e-6, atol=1e-6)
+            np.testing.assert_allclose(prepared.run(None, {"rgb": x})[0], expected,
+                                       rtol=1e-6, atol=1e-6)
+            errors.append(np.abs(observed - expected).max(axis=(0, 2, 3)))
+            flips += int(np.count_nonzero((expected[:, 0] >= 0.12) != (observed[:, 0] >= 0.12)))
+            outside += int(np.count_nonzero((rgb < limits[0]) | (rgb > limits[1])))
+        channel_maxima = np.max(errors, axis=0)
+        print(json.dumps(dict(group=name, frames=len(samples), max_abs=channel_maxima.tolist(),
+                              outside_calibration=outside, decision_flips=flips)))
+        if name == "held_out":
+            assert outside == 0 and np.max(channel_maxima) < .06
+        else:
+            assert outside == extreme.size and np.max(channel_maxima) > .1
+    np.save(out / "calibrate_rgb.npy", calibrate)
+    print("ARTIFACTS", out)
+~~~
+
+浮点检查先执行；它若失败，应先审图、布局、偏置或输入生成，不用量化来解释。先单独确认用于校准的预处理图保持浮点值，再看量化对卷积输出的最坏槽位偏差。范围外计数按原始输入通道极值统计，只是校准输入范围的证据，不能用它猜测每个中间张量的真实裁剪次数。翻转阈值附近的一个样本可能只差一个量化步，仍应独立报告。真正板端比较要保持图输入与图外预处理的边界，归一化若进入 RKNN 图前处理，运行端不应送已经归一化的输入 bytes。
+
+可用 Linux x86-64 的 RKNN-Toolkit2 2.3.2 另建 Python 3.12 环境。主机转换已用 CPU 版 PyTorch 2.4.0、ONNX 1.17.0、ONNX Runtime 1.20.1 和 Pillow 11.3.0 复跑，其他依赖按工具声明安装。下段保存为 d085_rknn.py，唯一参数是上面回显的产物目录。保存校准图片时显式用 RGB；转换配置选择 RK3566 并让工具用同一均值及标准差。两个产物由原始浮点 ONNX 各自转换，避免把通用 QDQ 误当作 Rockchip 工具编译输入。此处不启用 NPU、板端运行时或设备接口。
+
+~~~python
+from hashlib import sha256
+from pathlib import Path
+import sys
+
+import numpy as np
+from PIL import Image
+from rknn.api import RKNN
+
+
+def check(stage, status):
+    if status != 0:
+        raise RuntimeError(f"{stage}: {status}")
+
+
+if __name__ == "__main__":
+    out = Path(sys.argv[1]).resolve()
+    inputs = np.load(out / "calibrate_rgb.npy", allow_pickle=False)
+    dataset = out / "dataset.txt"
+    paths = []
+    for idx, image in enumerate(inputs):
+        path = out / f"rgb_{idx:03d}.png"
+        Image.fromarray(image).save(path)
+        paths.append(str(path))
+    dataset.write_text("\n".join(paths) + "\n", encoding="utf-8")
+    for quantized in (False, True):
+        target = out / ("rk3566_int8.rknn" if quantized else "rk3566_float.rknn")
+        rknn = RKNN(verbose=False)
+        try:
+            check("config", rknn.config(target_platform="rk3566",
+                                        mean_values=[[127.5] * 3],
+                                        std_values=[[127.5] * 3],
+                                        quant_img_RGB2BGR=False))
+            check("load ONNX", rknn.load_onnx(model=str(out / "float.onnx")))
+            config = {"dataset": str(dataset)} if quantized else {}
+            check("build", rknn.build(do_quantization=quantized, **config))
+            check("export RKNN", rknn.export_rknn(str(target)))
+        finally:
+            rknn.release()
+        payload = target.read_bytes()
+        assert payload
+        print(target.name, "sha256", sha256(payload).hexdigest())
+~~~
+
+用所列依赖复跑合成留出组，两路输出通道的最大绝对误差约为 \(0.00874\) 与 \(0.00454\)，有两个像素位置跨过教学阈值。范围外组的两个通道中，较大的最大绝对误差约为 \(0.42015\)。再在主机生成两个 RK3566 产物时，量化构建日志提示默认输入与输出类型切换为 INT8。后续消费者应从目标运行时查询张量类型、布局、尺度与零点，检查预处理只做一次，并用实际回传值配对；这些合成误差统计来自 ONNX Runtime 的 CPU 路径。
+
+候选名称中的浮点表示工具编译时未启用 INT8 量化，不能由名称推断每层计算为 FP32。带上原始图、两份产物、校准清单的哈希与版本，再单独留一栏给板卡固件、驱动、运行库、设备序列和逐层运行证据。未取到板端数据时，时延、算子落点和闭环许可均为待测。
+
+## 十三｜常见工程故障排查与精读
+
+~~~mermaid
+flowchart TD
+    A["候选产物误差异常或无法构建"] --> B{"导出浮点通过"}
+    B -->|否| C["逐槽核对布局、偏置和预处理"]
+    B -->|是| D{"同域量化偏差可接受"}
+    D -->|否| E["比较校准范围、逐通道尺度和阈值边缘"]
+    D -->|是| F{"目标运行环境证据齐全"}
+    F -->|否| G["记录编译成功，等待匹配的板端验证"]
+    F -->|是| H["用同输入核对板端数值与端到端报告"]
+~~~
+
+精读 [Rockchip RKNN-Toolkit2](https://github.com/airockchip/rknn-toolkit2) 的适用平台、主机转换和板端运行例，检索与所用版本相匹配的说明。结合 [ONNX Runtime 量化文档](https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html) 比较静态校准、QDQ 表示和量化精度诊断。用同一扰动先在 NumPy、浮点 ONNX、量化 ONNX 间核对首个差异；任何板端差异还需要另有实测和运行库记录。
