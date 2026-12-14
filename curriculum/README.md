@@ -2,7 +2,7 @@
 
 第一阶段：[1,500 节课程](../deep/00-课程交付总览.md)。
 
-第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,822 / 3,300 节**。练习在讲义内。
+第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,824 / 3,300 节**。练习在讲义内。
 
 本 GitHub 仓库公开。独立阅读网站的访问权限不受此处影响。
 
@@ -3044,3 +3044,5 @@
 - [LR044-弧长、折线近似与采样误差](linux/09-robotics_mastery/LR044-%E5%BC%A7%E9%95%BF%E3%80%81%E6%8A%98%E7%BA%BF%E8%BF%91%E4%BC%BC%E4%B8%8E%E9%87%87%E6%A0%B7%E8%AF%AF%E5%B7%AE.md)
 - [LR047-占据栅格中的未知、空闲与占据](linux/09-robotics_mastery/LR047-%E5%8D%A0%E6%8D%AE%E6%A0%85%E6%A0%BC%E4%B8%AD%E7%9A%84%E6%9C%AA%E7%9F%A5%E3%80%81%E7%A9%BA%E9%97%B2%E4%B8%8E%E5%8D%A0%E6%8D%AE.md)
 - [LR046-纸面栅格的坐标索引与边界约定](linux/09-robotics_mastery/LR046-%E7%BA%B8%E9%9D%A2%E6%A0%85%E6%A0%BC%E7%9A%84%E5%9D%90%E6%A0%87%E7%B4%A2%E5%BC%95%E4%B8%8E%E8%BE%B9%E7%95%8C%E7%BA%A6%E5%AE%9A.md)
+- [LR049-纸面栅格连通分量与隔离证据](linux/09-robotics_mastery/LR049-%E7%BA%B8%E9%9D%A2%E6%A0%85%E6%A0%BC%E8%BF%9E%E9%80%9A%E5%88%86%E9%87%8F%E4%B8%8E%E9%9A%94%E7%A6%BB%E8%AF%81%E6%8D%AE.md)
+- [LR048-栅格距离与邻接度量](linux/09-robotics_mastery/LR048-%E6%A0%85%E6%A0%BC%E8%B7%9D%E7%A6%BB%E4%B8%8E%E9%82%BB%E6%8E%A5%E5%BA%A6%E9%87%8F.md)
