@@ -2,7 +2,7 @@
 
 第一阶段：[1,500 节课程](../deep/00-课程交付总览.md)。
 
-第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,816 / 3,300 节**。练习在讲义内。
+第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,818 / 3,300 节**。练习在讲义内。
 
 本 GitHub 仓库公开。独立阅读网站的访问权限不受此处影响。
 
@@ -3038,3 +3038,5 @@
 - [LR037-平面两连杆逆运动学的两支解与不可达](linux/09-robotics_mastery/LR037-%E5%B9%B3%E9%9D%A2%E4%B8%A4%E8%BF%9E%E6%9D%86%E9%80%86%E8%BF%90%E5%8A%A8%E5%AD%A6%E7%9A%84%E4%B8%A4%E6%94%AF%E8%A7%A3%E4%B8%8E%E4%B8%8D%E5%8F%AF%E8%BE%BE.md)
 - [LR041-分段三次样条的连续性检查](linux/09-robotics_mastery/LR041-%E5%88%86%E6%AE%B5%E4%B8%89%E6%AC%A1%E6%A0%B7%E6%9D%A1%E7%9A%84%E8%BF%9E%E7%BB%AD%E6%80%A7%E6%A3%80%E6%9F%A5.md)
 - [LR039-用三次插值匹配位置与端点斜率](linux/09-robotics_mastery/LR039-%E7%94%A8%E4%B8%89%E6%AC%A1%E6%8F%92%E5%80%BC%E5%8C%B9%E9%85%8D%E4%BD%8D%E7%BD%AE%E4%B8%8E%E7%AB%AF%E7%82%B9%E6%96%9C%E7%8E%87.md)
+- [LR043-时间伸缩与导数尺度](linux/09-robotics_mastery/LR043-%E6%97%B6%E9%97%B4%E4%BC%B8%E7%BC%A9%E4%B8%8E%E5%AF%BC%E6%95%B0%E5%B0%BA%E5%BA%A6.md)
+- [LR042-用五次多项式匹配位置、一阶与二阶导数](linux/09-robotics_mastery/LR042-%E7%94%A8%E4%BA%94%E6%AC%A1%E5%A4%9A%E9%A1%B9%E5%BC%8F%E5%8C%B9%E9%85%8D%E4%BD%8D%E7%BD%AE%E3%80%81%E4%B8%80%E9%98%B6%E4%B8%8E%E4%BA%8C%E9%98%B6%E5%AF%BC%E6%95%B0.md)
