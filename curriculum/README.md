@@ -2,7 +2,7 @@
 
 第一阶段：[1,500 节课程](../deep/00-课程交付总览.md)。
 
-第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,818 / 3,300 节**。练习在讲义内。
+第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,820 / 3,300 节**。练习在讲义内。
 
 本 GitHub 仓库公开。独立阅读网站的访问权限不受此处影响。
 
@@ -3040,3 +3040,5 @@
 - [LR039-用三次插值匹配位置与端点斜率](linux/09-robotics_mastery/LR039-%E7%94%A8%E4%B8%89%E6%AC%A1%E6%8F%92%E5%80%BC%E5%8C%B9%E9%85%8D%E4%BD%8D%E7%BD%AE%E4%B8%8E%E7%AB%AF%E7%82%B9%E6%96%9C%E7%8E%87.md)
 - [LR043-时间伸缩与导数尺度](linux/09-robotics_mastery/LR043-%E6%97%B6%E9%97%B4%E4%BC%B8%E7%BC%A9%E4%B8%8E%E5%AF%BC%E6%95%B0%E5%B0%BA%E5%BA%A6.md)
 - [LR042-用五次多项式匹配位置、一阶与二阶导数](linux/09-robotics_mastery/LR042-%E7%94%A8%E4%BA%94%E6%AC%A1%E5%A4%9A%E9%A1%B9%E5%BC%8F%E5%8C%B9%E9%85%8D%E4%BD%8D%E7%BD%AE%E3%80%81%E4%B8%80%E9%98%B6%E4%B8%8E%E4%BA%8C%E9%98%B6%E5%AF%BC%E6%95%B0.md)
+- [LR045-用图纸检查三角形区域的路径余量](linux/09-robotics_mastery/LR045-%E7%94%A8%E5%9B%BE%E7%BA%B8%E6%A3%80%E6%9F%A5%E4%B8%89%E8%A7%92%E5%BD%A2%E5%8C%BA%E5%9F%9F%E7%9A%84%E8%B7%AF%E5%BE%84%E4%BD%99%E9%87%8F.md)
+- [LR044-弧长、折线近似与采样误差](linux/09-robotics_mastery/LR044-%E5%BC%A7%E9%95%BF%E3%80%81%E6%8A%98%E7%BA%BF%E8%BF%91%E4%BC%BC%E4%B8%8E%E9%87%87%E6%A0%B7%E8%AF%AF%E5%B7%AE.md)
