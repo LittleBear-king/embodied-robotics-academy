@@ -2,7 +2,7 @@
 
 第一阶段：[1,500 节课程](../deep/00-课程交付总览.md)。
 
-第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,871 / 3,300 节**。练习在讲义内。
+第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,873 / 3,300 节**。练习在讲义内。
 
 本 GitHub 仓库公开。独立阅读网站的访问权限不受此处影响。
 
@@ -3093,3 +3093,5 @@
 - [LR096-纸面回归验收：夹具身份、事件序与定界容差](linux/09-robotics_mastery/LR096-%E7%BA%B8%E9%9D%A2%E5%9B%9E%E5%BD%92%E9%AA%8C%E6%94%B6%EF%BC%9A%E5%A4%B9%E5%85%B7%E8%BA%AB%E4%BB%BD%E3%80%81%E4%BA%8B%E4%BB%B6%E5%BA%8F%E4%B8%8E%E5%AE%9A%E7%95%8C%E5%AE%B9%E5%B7%AE.md)
 - [LR098-纸面数据审阅：来源、观察时刻和入册时刻](linux/09-robotics_mastery/LR098-%E7%BA%B8%E9%9D%A2%E6%95%B0%E6%8D%AE%E5%AE%A1%E9%98%85%EF%BC%9A%E6%9D%A5%E6%BA%90%E3%80%81%E8%A7%82%E5%AF%9F%E6%97%B6%E5%88%BB%E5%92%8C%E5%85%A5%E5%86%8C%E6%97%B6%E5%88%BB.md)
 - [LR099-课堂基准的证据化报告](linux/09-robotics_mastery/LR099-%E8%AF%BE%E5%A0%82%E5%9F%BA%E5%87%86%E7%9A%84%E8%AF%81%E6%8D%AE%E5%8C%96%E6%8A%A5%E5%91%8A.md)
+- [LR100-纸面小车观察证据答辩](linux/09-robotics_mastery/LR100-%E7%BA%B8%E9%9D%A2%E5%B0%8F%E8%BD%A6%E8%A7%82%E5%AF%9F%E8%AF%81%E6%8D%AE%E7%AD%94%E8%BE%A9.md)
+- [LM002-配置模型与确定的 CLI 结果：默认值归属、校验顺序和三个通道](linux/10-mininode/LM002-%E9%85%8D%E7%BD%AE%E6%A8%A1%E5%9E%8B%E4%B8%8E%E7%A1%AE%E5%AE%9A%E7%9A%84%20CLI%20%E7%BB%93%E6%9E%9C%EF%BC%9A%E9%BB%98%E8%AE%A4%E5%80%BC%E5%BD%92%E5%B1%9E%E3%80%81%E6%A0%A1%E9%AA%8C%E9%A1%BA%E5%BA%8F%E5%92%8C%E4%B8%89%E4%B8%AA%E9%80%9A%E9%81%93.md)
