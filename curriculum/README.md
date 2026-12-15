@@ -2,7 +2,7 @@
 
 第一阶段：[1,500 节课程](../deep/00-课程交付总览.md)。
 
-第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **3,048 / 3,300 节**。练习在讲义内。
+第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **3,052 / 3,300 节**。练习在讲义内。
 
 本 GitHub 仓库公开。独立阅读网站的访问权限不受此处影响。
 
@@ -3270,3 +3270,7 @@
 - [LT061-整数端点与线段格点数](linux/11-meetmind/LT061-%E6%95%B4%E6%95%B0%E7%AB%AF%E7%82%B9%E4%B8%8E%E7%BA%BF%E6%AE%B5%E6%A0%BC%E7%82%B9%E6%95%B0.md)
 - [LS058-乘法先交叉约分与位宽上限](linux/08-linux_security/LS058-%E4%B9%98%E6%B3%95%E5%85%88%E4%BA%A4%E5%8F%89%E7%BA%A6%E5%88%86%E4%B8%8E%E4%BD%8D%E5%AE%BD%E4%B8%8A%E9%99%90.md)
 - [LT062-半开扫描线与多边形格点](linux/11-meetmind/LT062-%E5%8D%8A%E5%BC%80%E6%89%AB%E6%8F%8F%E7%BA%BF%E4%B8%8E%E5%A4%9A%E8%BE%B9%E5%BD%A2%E6%A0%BC%E7%82%B9.md)
+- [LM060-纸环旋转和最小位移](linux/10-mininode/LM060-%E7%BA%B8%E7%8E%AF%E6%97%8B%E8%BD%AC%E5%92%8C%E6%9C%80%E5%B0%8F%E4%BD%8D%E7%A7%BB.md)
+- [LM061-完整窗口数与不相交窗口上限](linux/10-mininode/LM061-%E5%AE%8C%E6%95%B4%E7%AA%97%E5%8F%A3%E6%95%B0%E4%B8%8E%E4%B8%8D%E7%9B%B8%E4%BA%A4%E7%AA%97%E5%8F%A3%E4%B8%8A%E9%99%90.md)
+- [LT063-格点多边形面积独立核账](linux/11-meetmind/LT063-%E6%A0%BC%E7%82%B9%E5%A4%9A%E8%BE%B9%E5%BD%A2%E9%9D%A2%E7%A7%AF%E7%8B%AC%E7%AB%8B%E6%A0%B8%E8%B4%A6.md)
+- [LS060-轮换等价类不能直接除以座位数](linux/08-linux_security/LS060-%E8%BD%AE%E6%8D%A2%E7%AD%89%E4%BB%B7%E7%B1%BB%E4%B8%8D%E8%83%BD%E7%9B%B4%E6%8E%A5%E9%99%A4%E4%BB%A5%E5%BA%A7%E4%BD%8D%E6%95%B0.md)
