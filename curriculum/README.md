@@ -2,7 +2,7 @@
 
 第一阶段：[1,500 节课程](../deep/00-课程交付总览.md)。
 
-第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,961 / 3,300 节**。练习在讲义内。
+第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,964 / 3,300 节**。练习在讲义内。
 
 本 GitHub 仓库公开。独立阅读网站的访问权限不受此处影响。
 
@@ -3183,3 +3183,6 @@
 - [LS028-双人纸表的交叉格：结构上不可能、确认为零与暂未观察不是同一格](linux/08-linux_security/LS028-%E5%8F%8C%E4%BA%BA%E7%BA%B8%E8%A1%A8%E7%9A%84%E4%BA%A4%E5%8F%89%E6%A0%BC%EF%BC%9A%E7%BB%93%E6%9E%84%E4%B8%8A%E4%B8%8D%E5%8F%AF%E8%83%BD%E3%80%81%E7%A1%AE%E8%AE%A4%E4%B8%BA%E9%9B%B6%E4%B8%8E%E6%9A%82%E6%9C%AA%E8%A7%82%E5%AF%9F%E4%B8%8D%E6%98%AF%E5%90%8C%E4%B8%80%E6%A0%BC.md)
 - [LT031-纸面空阶段与缺席的核对](linux/11-meetmind/LT031-%E7%BA%B8%E9%9D%A2%E7%A9%BA%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%BC%BA%E5%B8%AD%E7%9A%84%E6%A0%B8%E5%AF%B9.md)
 - [LT032-纸上画图带的先于、端点相接与重叠，怎样用整数刻度说清](linux/11-meetmind/LT032-%E7%BA%B8%E4%B8%8A%E7%94%BB%E5%9B%BE%E5%B8%A6%E7%9A%84%E5%85%88%E4%BA%8E%E3%80%81%E7%AB%AF%E7%82%B9%E7%9B%B8%E6%8E%A5%E4%B8%8E%E9%87%8D%E5%8F%A0%EF%BC%8C%E6%80%8E%E6%A0%B7%E7%94%A8%E6%95%B4%E6%95%B0%E5%88%BB%E5%BA%A6%E8%AF%B4%E6%B8%85.md)
+- [LM033-单次纸面编辑后的前缀对照：位置移了，累计一定变吗](linux/10-mininode/LM033-%E5%8D%95%E6%AC%A1%E7%BA%B8%E9%9D%A2%E7%BC%96%E8%BE%91%E5%90%8E%E7%9A%84%E5%89%8D%E7%BC%80%E5%AF%B9%E7%85%A7%EF%BC%9A%E4%BD%8D%E7%BD%AE%E7%A7%BB%E4%BA%86%EF%BC%8C%E7%B4%AF%E8%AE%A1%E4%B8%80%E5%AE%9A%E5%8F%98%E5%90%97.md)
+- [LM034-一张纸面榜单，三种名次：稳定顺序、竞赛名次与密集名次](linux/10-mininode/LM034-%E4%B8%80%E5%BC%A0%E7%BA%B8%E9%9D%A2%E6%A6%9C%E5%8D%95%EF%BC%8C%E4%B8%89%E7%A7%8D%E5%90%8D%E6%AC%A1%EF%BC%9A%E7%A8%B3%E5%AE%9A%E9%A1%BA%E5%BA%8F%E3%80%81%E7%AB%9E%E8%B5%9B%E5%90%8D%E6%AC%A1%E4%B8%8E%E5%AF%86%E9%9B%86%E5%90%8D%E6%AC%A1.md)
+- [LS029-总数没变，哪些纸面分组真的发生了方向变化](linux/08-linux_security/LS029-%E6%80%BB%E6%95%B0%E6%B2%A1%E5%8F%98%EF%BC%8C%E5%93%AA%E4%BA%9B%E7%BA%B8%E9%9D%A2%E5%88%86%E7%BB%84%E7%9C%9F%E7%9A%84%E5%8F%91%E7%94%9F%E4%BA%86%E6%96%B9%E5%90%91%E5%8F%98%E5%8C%96.md)
