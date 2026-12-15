@@ -2,7 +2,7 @@
 
 第一阶段：[1,500 节课程](../deep/00-课程交付总览.md)。
 
-第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,840 / 3,300 节**。练习在讲义内。
+第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,847 / 3,300 节**。练习在讲义内。
 
 本 GitHub 仓库公开。独立阅读网站的访问权限不受此处影响。
 
@@ -3062,3 +3062,10 @@
 - [LR065-汇总前先查纸面测量表：编号、重复值与完整性](linux/09-robotics_mastery/LR065-%E6%B1%87%E6%80%BB%E5%89%8D%E5%85%88%E6%9F%A5%E7%BA%B8%E9%9D%A2%E6%B5%8B%E9%87%8F%E8%A1%A8%EF%BC%9A%E7%BC%96%E5%8F%B7%E3%80%81%E9%87%8D%E5%A4%8D%E5%80%BC%E4%B8%8E%E5%AE%8C%E6%95%B4%E6%80%A7.md)
 - [LR066-纸面调查的计数与比例分母](linux/09-robotics_mastery/LR066-%E7%BA%B8%E9%9D%A2%E8%B0%83%E6%9F%A5%E7%9A%84%E8%AE%A1%E6%95%B0%E4%B8%8E%E6%AF%94%E4%BE%8B%E5%88%86%E6%AF%8D.md)
 - [LR067-纸面直方图：半开分箱、最后端点与不等宽频率密度](linux/09-robotics_mastery/LR067-%E7%BA%B8%E9%9D%A2%E7%9B%B4%E6%96%B9%E5%9B%BE%EF%BC%9A%E5%8D%8A%E5%BC%80%E5%88%86%E7%AE%B1%E3%80%81%E6%9C%80%E5%90%8E%E7%AB%AF%E7%82%B9%E4%B8%8E%E4%B8%8D%E7%AD%89%E5%AE%BD%E9%A2%91%E7%8E%87%E5%AF%86%E5%BA%A6.md)
+- [LR068-纸面参考值的绝对误差与相对误差](linux/09-robotics_mastery/LR068-%E7%BA%B8%E9%9D%A2%E5%8F%82%E8%80%83%E5%80%BC%E7%9A%84%E7%BB%9D%E5%AF%B9%E8%AF%AF%E5%B7%AE%E4%B8%8E%E7%9B%B8%E5%AF%B9%E8%AF%AF%E5%B7%AE.md)
+- [LR069-纸面线性拟合：斜率、截距与逐行残差](linux/09-robotics_mastery/LR069-%E7%BA%B8%E9%9D%A2%E7%BA%BF%E6%80%A7%E6%8B%9F%E5%90%88%EF%BC%9A%E6%96%9C%E7%8E%87%E3%80%81%E6%88%AA%E8%B7%9D%E4%B8%8E%E9%80%90%E8%A1%8C%E6%AE%8B%E5%B7%AE.md)
+- [LR070-和差中有界不确定性的传播](linux/09-robotics_mastery/LR070-%E5%92%8C%E5%B7%AE%E4%B8%AD%E6%9C%89%E7%95%8C%E4%B8%8D%E7%A1%AE%E5%AE%9A%E6%80%A7%E7%9A%84%E4%BC%A0%E6%92%AD.md)
+- [LR071-重复性与复现性：用固定纸卡拆开组内波动和条件变化](linux/09-robotics_mastery/LR071-%E9%87%8D%E5%A4%8D%E6%80%A7%E4%B8%8E%E5%A4%8D%E7%8E%B0%E6%80%A7%EF%BC%9A%E7%94%A8%E5%9B%BA%E5%AE%9A%E7%BA%B8%E5%8D%A1%E6%8B%86%E5%BC%80%E7%BB%84%E5%86%85%E6%B3%A2%E5%8A%A8%E5%92%8C%E6%9D%A1%E4%BB%B6%E5%8F%98%E5%8C%96.md)
+- [LR072-毫米厘米换算与量纲一致性](linux/09-robotics_mastery/LR072-%E6%AF%AB%E7%B1%B3%E5%8E%98%E7%B1%B3%E6%8D%A2%E7%AE%97%E4%B8%8E%E9%87%8F%E7%BA%B2%E4%B8%80%E8%87%B4%E6%80%A7.md)
+- [LR073-冻结纸面测试表的公平比较](linux/09-robotics_mastery/LR073-%E5%86%BB%E7%BB%93%E7%BA%B8%E9%9D%A2%E6%B5%8B%E8%AF%95%E8%A1%A8%E7%9A%84%E5%85%AC%E5%B9%B3%E6%AF%94%E8%BE%83.md)
+- [LR074-纸面表格验证：字段含义、单位与有限范围](linux/09-robotics_mastery/LR074-%E7%BA%B8%E9%9D%A2%E8%A1%A8%E6%A0%BC%E9%AA%8C%E8%AF%81%EF%BC%9A%E5%AD%97%E6%AE%B5%E5%90%AB%E4%B9%89%E3%80%81%E5%8D%95%E4%BD%8D%E4%B8%8E%E6%9C%89%E9%99%90%E8%8C%83%E5%9B%B4.md)
