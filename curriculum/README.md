@@ -2,7 +2,7 @@
 
 第一阶段：[1,500 节课程](../deep/00-课程交付总览.md)。
 
-第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,859 / 3,300 节**。练习在讲义内。
+第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,863 / 3,300 节**。练习在讲义内。
 
 本 GitHub 仓库公开。独立阅读网站的访问权限不受此处影响。
 
@@ -3081,3 +3081,7 @@
 - [LR084-纸面温度序列的起始延迟和一阶上升](linux/09-robotics_mastery/LR084-%E7%BA%B8%E9%9D%A2%E6%B8%A9%E5%BA%A6%E5%BA%8F%E5%88%97%E7%9A%84%E8%B5%B7%E5%A7%8B%E5%BB%B6%E8%BF%9F%E5%92%8C%E4%B8%80%E9%98%B6%E4%B8%8A%E5%8D%87.md)
 - [LR085-标量预测残差的偏向与离散](linux/09-robotics_mastery/LR085-%E6%A0%87%E9%87%8F%E9%A2%84%E6%B5%8B%E6%AE%8B%E5%B7%AE%E7%9A%84%E5%81%8F%E5%90%91%E4%B8%8E%E7%A6%BB%E6%95%A3.md)
 - [LR086-纸面残差表：MAE、RMSE 与容差覆盖](linux/09-robotics_mastery/LR086-%E7%BA%B8%E9%9D%A2%E6%AE%8B%E5%B7%AE%E8%A1%A8%EF%BC%9AMAE%E3%80%81RMSE%20%E4%B8%8E%E5%AE%B9%E5%B7%AE%E8%A6%86%E7%9B%96.md)
+- [LR087-按场次封存与逐行混排](linux/09-robotics_mastery/LR087-%E6%8C%89%E5%9C%BA%E6%AC%A1%E5%B0%81%E5%AD%98%E4%B8%8E%E9%80%90%E8%A1%8C%E6%B7%B7%E6%8E%92.md)
+- [LR088-纸面二分类验收：混淆分格、覆盖、精确率、召回与弃答](linux/09-robotics_mastery/LR088-%E7%BA%B8%E9%9D%A2%E4%BA%8C%E5%88%86%E7%B1%BB%E9%AA%8C%E6%94%B6%EF%BC%9A%E6%B7%B7%E6%B7%86%E5%88%86%E6%A0%BC%E3%80%81%E8%A6%86%E7%9B%96%E3%80%81%E7%B2%BE%E7%A1%AE%E7%8E%87%E3%80%81%E5%8F%AC%E5%9B%9E%E4%B8%8E%E5%BC%83%E7%AD%94.md)
+- [LR089-冻结用例矩阵的配对可靠性](linux/09-robotics_mastery/LR089-%E5%86%BB%E7%BB%93%E7%94%A8%E4%BE%8B%E7%9F%A9%E9%98%B5%E7%9A%84%E9%85%8D%E5%AF%B9%E5%8F%AF%E9%9D%A0%E6%80%A7.md)
+- [LR090-时延分位数与全计划逾期账](linux/09-robotics_mastery/LR090-%E6%97%B6%E5%BB%B6%E5%88%86%E4%BD%8D%E6%95%B0%E4%B8%8E%E5%85%A8%E8%AE%A1%E5%88%92%E9%80%BE%E6%9C%9F%E8%B4%A6.md)
