@@ -2,7 +2,7 @@
 
 第一阶段：[1,500 节课程](../deep/00-课程交付总览.md)。
 
-第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,849 / 3,300 节**。练习在讲义内。
+第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,851 / 3,300 节**。练习在讲义内。
 
 本 GitHub 仓库公开。独立阅读网站的访问权限不受此处影响。
 
@@ -3071,3 +3071,5 @@
 - [LR074-纸面表格验证：字段含义、单位与有限范围](linux/09-robotics_mastery/LR074-%E7%BA%B8%E9%9D%A2%E8%A1%A8%E6%A0%BC%E9%AA%8C%E8%AF%81%EF%BC%9A%E5%AD%97%E6%AE%B5%E5%90%AB%E4%B9%89%E3%80%81%E5%8D%95%E4%BD%8D%E4%B8%8E%E6%9C%89%E9%99%90%E8%8C%83%E5%9B%B4.md)
 - [LR075-静态时序表的身份与时间槽核查](linux/09-robotics_mastery/LR075-%E9%9D%99%E6%80%81%E6%97%B6%E5%BA%8F%E8%A1%A8%E7%9A%84%E8%BA%AB%E4%BB%BD%E4%B8%8E%E6%97%B6%E9%97%B4%E6%A7%BD%E6%A0%B8%E6%9F%A5.md)
 - [LR076-不等间隔的有限差分：区间平均斜率与中心估计](linux/09-robotics_mastery/LR076-%E4%B8%8D%E7%AD%89%E9%97%B4%E9%9A%94%E7%9A%84%E6%9C%89%E9%99%90%E5%B7%AE%E5%88%86%EF%BC%9A%E5%8C%BA%E9%97%B4%E5%B9%B3%E5%9D%87%E6%96%9C%E7%8E%87%E4%B8%8E%E4%B8%AD%E5%BF%83%E4%BC%B0%E8%AE%A1.md)
+- [LR077-不等距纸面样本的梯形积分](linux/09-robotics_mastery/LR077-%E4%B8%8D%E7%AD%89%E8%B7%9D%E7%BA%B8%E9%9D%A2%E6%A0%B7%E6%9C%AC%E7%9A%84%E6%A2%AF%E5%BD%A2%E7%A7%AF%E5%88%86.md)
+- [LR078-纸面移动平均：尾随、居中、边界与缺格](linux/09-robotics_mastery/LR078-%E7%BA%B8%E9%9D%A2%E7%A7%BB%E5%8A%A8%E5%B9%B3%E5%9D%87%EF%BC%9A%E5%B0%BE%E9%9A%8F%E3%80%81%E5%B1%85%E4%B8%AD%E3%80%81%E8%BE%B9%E7%95%8C%E4%B8%8E%E7%BC%BA%E6%A0%BC.md)
