@@ -2,7 +2,7 @@
 
 第一阶段：[1,500 节课程](../deep/00-课程交付总览.md)。
 
-第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **3,014 / 3,300 节**。练习在讲义内。
+第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **3,017 / 3,300 节**。练习在讲义内。
 
 本 GitHub 仓库公开。独立阅读网站的访问权限不受此处影响。
 
@@ -3236,3 +3236,6 @@
 - [LT048-纸面矩形相交、碰边与分离](linux/11-meetmind/LT048-%E7%BA%B8%E9%9D%A2%E7%9F%A9%E5%BD%A2%E7%9B%B8%E4%BA%A4%E3%80%81%E7%A2%B0%E8%BE%B9%E4%B8%8E%E5%88%86%E7%A6%BB.md)
 - [LT049-纸面轮廓的分方向累计长度](linux/11-meetmind/LT049-%E7%BA%B8%E9%9D%A2%E8%BD%AE%E5%BB%93%E7%9A%84%E5%88%86%E6%96%B9%E5%90%91%E7%B4%AF%E8%AE%A1%E9%95%BF%E5%BA%A6.md)
 - [LT050-纸带区间合并与连续长度](linux/11-meetmind/LT050-%E7%BA%B8%E5%B8%A6%E5%8C%BA%E9%97%B4%E5%90%88%E5%B9%B6%E4%B8%8E%E8%BF%9E%E7%BB%AD%E9%95%BF%E5%BA%A6.md)
+- [LS046-首份纸面观察：箱位、槽序与零值](linux/08-linux_security/LS046-%E9%A6%96%E4%BB%BD%E7%BA%B8%E9%9D%A2%E8%A7%82%E5%AF%9F%EF%BC%9A%E7%AE%B1%E4%BD%8D%E3%80%81%E6%A7%BD%E5%BA%8F%E4%B8%8E%E9%9B%B6%E5%80%BC.md)
+- [LS047-纸面中位数与极值中点](linux/08-linux_security/LS047-%E7%BA%B8%E9%9D%A2%E4%B8%AD%E4%BD%8D%E6%95%B0%E4%B8%8E%E6%9E%81%E5%80%BC%E4%B8%AD%E7%82%B9.md)
+- [LM053-纸排的相同邻对与接缝](linux/10-mininode/LM053-%E7%BA%B8%E6%8E%92%E7%9A%84%E7%9B%B8%E5%90%8C%E9%82%BB%E5%AF%B9%E4%B8%8E%E6%8E%A5%E7%BC%9D.md)
