@@ -2,7 +2,7 @@
 
 第一阶段：[1,500 节课程](../deep/00-课程交付总览.md)。
 
-第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,865 / 3,300 节**。练习在讲义内。
+第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,867 / 3,300 节**。练习在讲义内。
 
 本 GitHub 仓库公开。独立阅读网站的访问权限不受此处影响。
 
@@ -3087,3 +3087,5 @@
 - [LR090-时延分位数与全计划逾期账](linux/09-robotics_mastery/LR090-%E6%97%B6%E5%BB%B6%E5%88%86%E4%BD%8D%E6%95%B0%E4%B8%8E%E5%85%A8%E8%AE%A1%E5%88%92%E9%80%BE%E6%9C%9F%E8%B4%A6.md)
 - [LR091-纸面基准对照的因果边界](linux/09-robotics_mastery/LR091-%E7%BA%B8%E9%9D%A2%E5%9F%BA%E5%87%86%E5%AF%B9%E7%85%A7%E7%9A%84%E5%9B%A0%E6%9E%9C%E8%BE%B9%E7%95%8C.md)
 - [LR092-课堂分拣示意的需求追踪：从版本化测试到可核证据](linux/09-robotics_mastery/LR092-%E8%AF%BE%E5%A0%82%E5%88%86%E6%8B%A3%E7%A4%BA%E6%84%8F%E7%9A%84%E9%9C%80%E6%B1%82%E8%BF%BD%E8%B8%AA%EF%BC%9A%E4%BB%8E%E7%89%88%E6%9C%AC%E5%8C%96%E6%B5%8B%E8%AF%95%E5%88%B0%E5%8F%AF%E6%A0%B8%E8%AF%81%E6%8D%AE.md)
+- [LR093-版本清单与产物身份验收](linux/09-robotics_mastery/LR093-%E7%89%88%E6%9C%AC%E6%B8%85%E5%8D%95%E4%B8%8E%E4%BA%A7%E7%89%A9%E8%BA%AB%E4%BB%BD%E9%AA%8C%E6%94%B6.md)
+- [LR094-室内纸面演示验收阶梯：纸题、假轨迹与离线回放](linux/09-robotics_mastery/LR094-%E5%AE%A4%E5%86%85%E7%BA%B8%E9%9D%A2%E6%BC%94%E7%A4%BA%E9%AA%8C%E6%94%B6%E9%98%B6%E6%A2%AF%EF%BC%9A%E7%BA%B8%E9%A2%98%E3%80%81%E5%81%87%E8%BD%A8%E8%BF%B9%E4%B8%8E%E7%A6%BB%E7%BA%BF%E5%9B%9E%E6%94%BE.md)
