@@ -74,3 +74,7 @@ python3 -B build_duck_leg.py --out ./generated-your-copy
 - **迁移**：接触、摩擦、控制延迟和驱动饱和需要独立证据。资产能加载不能作为 Sim2Real 已完成或允许真实部署的依据。
 
 参阅 [MuJoCo 3.11 XML 参考](https://mujoco.readthedocs.io/en/3.11.0/XMLreference.html)、[ROS URDF 质量与碰撞教程](https://docs.ros.org/en/jazzy/Tutorials/Intermediate/URDF/Adding-Physical-and-Collision-Properties-to-a-URDF-Model.html)、[ROS REP 103 的单位与坐标约定](https://www.ros.org/reps/rep-0103.html)。旧课 [D022 MJCF 场景](../05-小鸭子/D022-MJCF场景与包含机制.md) 和 [D027 质量惯量](../05-小鸭子/D027-力学参数与质量惯量.md) 接力；整机课程从 [小鸭全栈主项目](../00-小鸭全栈主项目.md) 进入。
+
+## 进阶：转过的装配坐标和离轴见证点
+
+[坐标系与离轴见证点验收](坐标系与离轴见证点验收.md) 续接上面的共面实例：把基座旋转九十度，然后在零位和正负小角度验证同一个离轴标记。对比局部轴、错误抄入的世界轴、反射和单位错配，解释为什么中性姿态相同仍不足以验收。附 Python 与 C++17 离线台架；本专题不计入第二阶段正式课号。
