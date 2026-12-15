@@ -2,7 +2,7 @@
 
 第一阶段：[1,500 节课程](../deep/00-课程交付总览.md)。
 
-第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,927 / 3,300 节**。练习在讲义内。
+第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,930 / 3,300 节**。练习在讲义内。
 
 本 GitHub 仓库公开。独立阅读网站的访问权限不受此处影响。
 
@@ -3149,3 +3149,6 @@
 - [LT020-两份纸面版本何时只换了顺序，何时不能说证据一样](linux/11-meetmind/LT020-%E4%B8%A4%E4%BB%BD%E7%BA%B8%E9%9D%A2%E7%89%88%E6%9C%AC%E4%BD%95%E6%97%B6%E5%8F%AA%E6%8D%A2%E4%BA%86%E9%A1%BA%E5%BA%8F%EF%BC%8C%E4%BD%95%E6%97%B6%E4%B8%8D%E8%83%BD%E8%AF%B4%E8%AF%81%E6%8D%AE%E4%B8%80%E6%A0%B7.md)
 - [LS016-观察窗口与时间证据：分清合格、窗外和未知](linux/08-linux_security/LS016-%E8%A7%82%E5%AF%9F%E7%AA%97%E5%8F%A3%E4%B8%8E%E6%97%B6%E9%97%B4%E8%AF%81%E6%8D%AE%EF%BC%9A%E5%88%86%E6%B8%85%E5%90%88%E6%A0%BC%E3%80%81%E7%AA%97%E5%A4%96%E5%92%8C%E6%9C%AA%E7%9F%A5.md)
 - [LS017-未解事项交接：按稳定要求编号对账，而不是用新版清单覆盖旧账](linux/08-linux_security/LS017-%E6%9C%AA%E8%A7%A3%E4%BA%8B%E9%A1%B9%E4%BA%A4%E6%8E%A5%EF%BC%9A%E6%8C%89%E7%A8%B3%E5%AE%9A%E8%A6%81%E6%B1%82%E7%BC%96%E5%8F%B7%E5%AF%B9%E8%B4%A6%EF%BC%8C%E8%80%8C%E4%B8%8D%E6%98%AF%E7%94%A8%E6%96%B0%E7%89%88%E6%B8%85%E5%8D%95%E8%A6%86%E7%9B%96%E6%97%A7%E8%B4%A6.md)
+- [LM022-对照两份纸面快照：缺席、假与零不是同一种字段状态](linux/10-mininode/LM022-%E5%AF%B9%E7%85%A7%E4%B8%A4%E4%BB%BD%E7%BA%B8%E9%9D%A2%E5%BF%AB%E7%85%A7%EF%BC%9A%E7%BC%BA%E5%B8%AD%E3%80%81%E5%81%87%E4%B8%8E%E9%9B%B6%E4%B8%8D%E6%98%AF%E5%90%8C%E4%B8%80%E7%A7%8D%E5%AD%97%E6%AE%B5%E7%8A%B6%E6%80%81.md)
+- [LM023-独立金答案：让纸面计数测试真能发现错误](linux/10-mininode/LM023-%E7%8B%AC%E7%AB%8B%E9%87%91%E7%AD%94%E6%A1%88%EF%BC%9A%E8%AE%A9%E7%BA%B8%E9%9D%A2%E8%AE%A1%E6%95%B0%E6%B5%8B%E8%AF%95%E7%9C%9F%E8%83%BD%E5%8F%91%E7%8E%B0%E9%94%99%E8%AF%AF.md)
+- [LS018-两张工作表都得回答同一个验收问题：纸面独立复核矩阵](linux/08-linux_security/LS018-%E4%B8%A4%E5%BC%A0%E5%B7%A5%E4%BD%9C%E8%A1%A8%E9%83%BD%E5%BE%97%E5%9B%9E%E7%AD%94%E5%90%8C%E4%B8%80%E4%B8%AA%E9%AA%8C%E6%94%B6%E9%97%AE%E9%A2%98%EF%BC%9A%E7%BA%B8%E9%9D%A2%E7%8B%AC%E7%AB%8B%E5%A4%8D%E6%A0%B8%E7%9F%A9%E9%98%B5.md)
