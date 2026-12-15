@@ -2,7 +2,7 @@
 
 第一阶段：[1,500 节课程](../deep/00-课程交付总览.md)。
 
-第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,951 / 3,300 节**。练习在讲义内。
+第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,953 / 3,300 节**。练习在讲义内。
 
 本 GitHub 仓库公开。独立阅读网站的访问权限不受此处影响。
 
@@ -3173,3 +3173,5 @@
 - [LT028-每类挑一张作展示，不等于每类只留一张做计算](linux/11-meetmind/LT028-%E6%AF%8F%E7%B1%BB%E6%8C%91%E4%B8%80%E5%BC%A0%E4%BD%9C%E5%B1%95%E7%A4%BA%EF%BC%8C%E4%B8%8D%E7%AD%89%E4%BA%8E%E6%AF%8F%E7%B1%BB%E5%8F%AA%E7%95%99%E4%B8%80%E5%BC%A0%E5%81%9A%E8%AE%A1%E7%AE%97.md)
 - [LM029-固定宽滑窗的纸面整数和：何时准许不满窗](linux/10-mininode/LM029-%E5%9B%BA%E5%AE%9A%E5%AE%BD%E6%BB%91%E7%AA%97%E7%9A%84%E7%BA%B8%E9%9D%A2%E6%95%B4%E6%95%B0%E5%92%8C%EF%BC%9A%E4%BD%95%E6%97%B6%E5%87%86%E8%AE%B8%E4%B8%8D%E6%BB%A1%E7%AA%97.md)
 - [LM030-空行两侧都透明，仍不能随意加括号：纸面拼接的四种合同](linux/10-mininode/LM030-%E7%A9%BA%E8%A1%8C%E4%B8%A4%E4%BE%A7%E9%83%BD%E9%80%8F%E6%98%8E%EF%BC%8C%E4%BB%8D%E4%B8%8D%E8%83%BD%E9%9A%8F%E6%84%8F%E5%8A%A0%E6%8B%AC%E5%8F%B7%EF%BC%9A%E7%BA%B8%E9%9D%A2%E6%8B%BC%E6%8E%A5%E7%9A%84%E5%9B%9B%E7%A7%8D%E5%90%88%E5%90%8C.md)
+- [LS025-两份纸面判断相同，不代表两份判断都正确](linux/08-linux_security/LS025-%E4%B8%A4%E4%BB%BD%E7%BA%B8%E9%9D%A2%E5%88%A4%E6%96%AD%E7%9B%B8%E5%90%8C%EF%BC%8C%E4%B8%8D%E4%BB%A3%E8%A1%A8%E4%B8%A4%E4%BB%BD%E5%88%A4%E6%96%AD%E9%83%BD%E6%AD%A3%E7%A1%AE.md)
+- [LS026-八张海报，两套量尺：固定纸面输入下的权重换位与排名复核](linux/08-linux_security/LS026-%E5%85%AB%E5%BC%A0%E6%B5%B7%E6%8A%A5%EF%BC%8C%E4%B8%A4%E5%A5%97%E9%87%8F%E5%B0%BA%EF%BC%9A%E5%9B%BA%E5%AE%9A%E7%BA%B8%E9%9D%A2%E8%BE%93%E5%85%A5%E4%B8%8B%E7%9A%84%E6%9D%83%E9%87%8D%E6%8D%A2%E4%BD%8D%E4%B8%8E%E6%8E%92%E5%90%8D%E5%A4%8D%E6%A0%B8.md)
