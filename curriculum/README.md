@@ -2,7 +2,7 @@
 
 第一阶段：[1,500 节课程](../deep/00-课程交付总览.md)。
 
-第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,959 / 3,300 节**。练习在讲义内。
+第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **2,961 / 3,300 节**。练习在讲义内。
 
 本 GitHub 仓库公开。独立阅读网站的访问权限不受此处影响。
 
@@ -3181,3 +3181,5 @@
 - [LT030-把几何计数表转置后，怎样证明每个格子的含义仍然正确](linux/11-meetmind/LT030-%E6%8A%8A%E5%87%A0%E4%BD%95%E8%AE%A1%E6%95%B0%E8%A1%A8%E8%BD%AC%E7%BD%AE%E5%90%8E%EF%BC%8C%E6%80%8E%E6%A0%B7%E8%AF%81%E6%98%8E%E6%AF%8F%E4%B8%AA%E6%A0%BC%E5%AD%90%E7%9A%84%E5%90%AB%E4%B9%89%E4%BB%8D%E7%84%B6%E6%AD%A3%E7%A1%AE.md)
 - [LS027-范围嵌套与分母口径：为什么两份比例可以同时正确](linux/08-linux_security/LS027-%E8%8C%83%E5%9B%B4%E5%B5%8C%E5%A5%97%E4%B8%8E%E5%88%86%E6%AF%8D%E5%8F%A3%E5%BE%84%EF%BC%9A%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%A4%E4%BB%BD%E6%AF%94%E4%BE%8B%E5%8F%AF%E4%BB%A5%E5%90%8C%E6%97%B6%E6%AD%A3%E7%A1%AE.md)
 - [LS028-双人纸表的交叉格：结构上不可能、确认为零与暂未观察不是同一格](linux/08-linux_security/LS028-%E5%8F%8C%E4%BA%BA%E7%BA%B8%E8%A1%A8%E7%9A%84%E4%BA%A4%E5%8F%89%E6%A0%BC%EF%BC%9A%E7%BB%93%E6%9E%84%E4%B8%8A%E4%B8%8D%E5%8F%AF%E8%83%BD%E3%80%81%E7%A1%AE%E8%AE%A4%E4%B8%BA%E9%9B%B6%E4%B8%8E%E6%9A%82%E6%9C%AA%E8%A7%82%E5%AF%9F%E4%B8%8D%E6%98%AF%E5%90%8C%E4%B8%80%E6%A0%BC.md)
+- [LT031-纸面空阶段与缺席的核对](linux/11-meetmind/LT031-%E7%BA%B8%E9%9D%A2%E7%A9%BA%E9%98%B6%E6%AE%B5%E4%B8%8E%E7%BC%BA%E5%B8%AD%E7%9A%84%E6%A0%B8%E5%AF%B9.md)
+- [LT032-纸上画图带的先于、端点相接与重叠，怎样用整数刻度说清](linux/11-meetmind/LT032-%E7%BA%B8%E4%B8%8A%E7%94%BB%E5%9B%BE%E5%B8%A6%E7%9A%84%E5%85%88%E4%BA%8E%E3%80%81%E7%AB%AF%E7%82%B9%E7%9B%B8%E6%8E%A5%E4%B8%8E%E9%87%8D%E5%8F%A0%EF%BC%8C%E6%80%8E%E6%A0%B7%E7%94%A8%E6%95%B4%E6%95%B0%E5%88%BB%E5%BA%A6%E8%AF%B4%E6%B8%85.md)
