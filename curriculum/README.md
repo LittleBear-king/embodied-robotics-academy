@@ -2,7 +2,7 @@
 
 第一阶段：[1,500 节课程](../deep/00-课程交付总览.md)。
 
-第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **3,017 / 3,300 节**。练习在讲义内。
+第二阶段：历史验收目录列 **2,494 / 3,300 节**；本页下方另列新验收课，合计 **3,021 / 3,300 节**。练习在讲义内。
 
 本 GitHub 仓库公开。独立阅读网站的访问权限不受此处影响。
 
@@ -3239,3 +3239,7 @@
 - [LS046-首份纸面观察：箱位、槽序与零值](linux/08-linux_security/LS046-%E9%A6%96%E4%BB%BD%E7%BA%B8%E9%9D%A2%E8%A7%82%E5%AF%9F%EF%BC%9A%E7%AE%B1%E4%BD%8D%E3%80%81%E6%A7%BD%E5%BA%8F%E4%B8%8E%E9%9B%B6%E5%80%BC.md)
 - [LS047-纸面中位数与极值中点](linux/08-linux_security/LS047-%E7%BA%B8%E9%9D%A2%E4%B8%AD%E4%BD%8D%E6%95%B0%E4%B8%8E%E6%9E%81%E5%80%BC%E4%B8%AD%E7%82%B9.md)
 - [LM053-纸排的相同邻对与接缝](linux/10-mininode/LM053-%E7%BA%B8%E6%8E%92%E7%9A%84%E7%9B%B8%E5%90%8C%E9%82%BB%E5%AF%B9%E4%B8%8E%E6%8E%A5%E7%BC%9D.md)
+- [LS048-纸面众数与并列](linux/08-linux_security/LS048-%E7%BA%B8%E9%9D%A2%E4%BC%97%E6%95%B0%E4%B8%8E%E5%B9%B6%E5%88%97.md)
+- [LS049-纸面顺序统计量与并列行](linux/08-linux_security/LS049-%E7%BA%B8%E9%9D%A2%E9%A1%BA%E5%BA%8F%E7%BB%9F%E8%AE%A1%E9%87%8F%E4%B8%8E%E5%B9%B6%E5%88%97%E8%A1%8C.md)
+- [LT051-纸面共边与外露周长](linux/11-meetmind/LT051-%E7%BA%B8%E9%9D%A2%E5%85%B1%E8%BE%B9%E4%B8%8E%E5%A4%96%E9%9C%B2%E5%91%A8%E9%95%BF.md)
+- [LT052-纸面等距点与中点](linux/11-meetmind/LT052-%E7%BA%B8%E9%9D%A2%E7%AD%89%E8%B7%9D%E7%82%B9%E4%B8%8E%E4%B8%AD%E7%82%B9.md)
