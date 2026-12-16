@@ -1,0 +1,22 @@
+{
+  "purpose": "offline_demo_train",
+  "cards": {
+    "S": {"origin": "authored_synthetic", "records": 4, "eligible": 3, "quality_excluded": 1, "scope_excluded": 0, "limits": "No real-world performance inference."},
+    "R": {"origin": "mock_recorded_fixture_NOT_REAL", "records": 4, "eligible": 2, "quality_excluded": 1, "scope_excluded": 1, "limits": "Fictional grant registry; no real recording."}
+  },
+  "grants": {
+    "toy_p1": {"record": "R1", "purpose": ["offline_demo_train"], "view": "mock_local"},
+    "toy_p2": {"record": "R2", "purpose": ["offline_demo_train"], "view": "mock_local"},
+    "toy_p3": {"record": "R3", "purpose": ["view_only"], "view": "mock_local"}
+  },
+  "rows": [
+    {"id":"S1","domain":"S","origin":"authored_synthetic","quality":"ok"},
+    {"id":"S2","domain":"S","origin":"authored_synthetic","quality":"ok"},
+    {"id":"S3","domain":"S","origin":"authored_synthetic","quality":"ok"},
+    {"id":"S4","domain":"S","origin":"authored_synthetic","quality":"bad"},
+    {"id":"R1","domain":"R","origin":"mock_recorded_fixture_NOT_REAL","quality":"ok","grant":"toy_p1"},
+    {"id":"R2","domain":"R","origin":"mock_recorded_fixture_NOT_REAL","quality":"ok","grant":"toy_p2"},
+    {"id":"R3","domain":"R","origin":"mock_recorded_fixture_NOT_REAL","quality":"ok","grant":"toy_p3"},
+    {"id":"R4","domain":"R","origin":"mock_recorded_fixture_NOT_REAL","quality":"bad"}
+  ]
+}
