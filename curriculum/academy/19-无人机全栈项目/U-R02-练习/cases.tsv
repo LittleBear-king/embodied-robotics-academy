@@ -1,0 +1,10 @@
+one content p r1 d brief d:p:r1
+stale content p r2 d brief d:p:r1
+swapped content p r1 d brief d:q:r1
+duplicate content p r1 d brief d:p:r1 d:q:r1
+orphan content p r1 d brief d:p:r1 e:p:r1
+absent content p r1 d brief
+empty content p r1 d empty d:p:r1
+decor decor p r1 - empty
+noalt decor p r1 - omitted
+decorblock decor p r1 d empty d:p:r1

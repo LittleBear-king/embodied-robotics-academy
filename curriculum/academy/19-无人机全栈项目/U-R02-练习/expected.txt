@@ -1,0 +1,10 @@
+one OK
+stale STALE
+swapped WRONG_OWNER
+duplicate DUPLICATE
+orphan ORPHAN
+absent UNBOUND
+empty SHORT_REQUIRED
+decor OK
+noalt DECORATIVE_CONTRACT
+decorblock DECORATIVE_CONTRACT
