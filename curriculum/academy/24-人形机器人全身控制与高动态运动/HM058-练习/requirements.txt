@@ -1,0 +1,2 @@
+# Python standard library only; no third-party packages.
+# Verified interpreter: Python 3.12.16
