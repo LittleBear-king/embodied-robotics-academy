@@ -1,0 +1,13 @@
+# original duration, insert at, gap length, cue start/end, expected range string or invalid
+20 8 4 2 5 2:5
+20 8 4 2 8 2:8
+20 8 4 8 11 12:15
+20 8 4 12 16 16:20
+20 8 4 5 11 5:8,12:15
+20 0 4 0 20 4:24
+20 20 4 0 20 0:20
+20 8 0 5 11 5:11
+20 8 4 9 9 invalid
+20 8 4 -1 4 invalid
+20 8 4 7 21 invalid
+20 21 4 0 20 invalid
