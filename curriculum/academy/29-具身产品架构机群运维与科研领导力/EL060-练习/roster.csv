@@ -1,0 +1,9 @@
+unit,batch,role,epoch,eligible
+a1,A,candidate,4,1
+a2,A,candidate,4,1
+a3,A,control,4,1
+a4,A,control,4,1
+b1,B,candidate,8,1
+b2,B,candidate,8,1
+b3,B,control,8,1
+b4,B,control,8,1
