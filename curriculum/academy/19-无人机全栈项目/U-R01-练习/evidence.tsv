@@ -1,0 +1,9 @@
+A v1 page 3 pass YES
+A v1 page 3 duplicate YES
+A v1 page 4 duplicate YES
+A v1 page 3 conflict YES
+A v1 page 4 conflict NO
+A v1 page 3 stale YES
+A v1 page 3 scoped YES
+A v1 page 3 future YES
+A v1 page 3 denied NO

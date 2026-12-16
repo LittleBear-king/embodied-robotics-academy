@@ -1,0 +1,8 @@
+pass READY
+duplicate READY
+conflict CONFLICT
+stale MISSING
+scoped MISSING
+future MISSING
+absent MISSING
+denied BLOCK
