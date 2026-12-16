@@ -1,0 +1,11 @@
+case,device,snapshot_device,schema,mode,state,tenths,matching_generation,paired_contract
+exact,duckA,duckA,2,quiet,idle,90,1,1
+quantization,duckA,duckA,2,quiet,idle,92,1,1
+range,faceB,faceB,2,quiet,idle,45,1,1
+mode,faceB,faceB,2,adaptive,idle,90,1,1
+state,duckA,duckA,2,quiet,unknown,90,1,1
+foreign,duckA,faceB,2,quiet,idle,90,1,1
+generation,duckA,duckA,2,quiet,idle,90,0,1
+no_migration_record,faceB,faceB,2,quiet,idle,90,1,0
+schema,faceB,faceB,3,quiet,idle,90,1,1
+endpoint,duckA,duckA,2,quiet,idle,50,1,1
