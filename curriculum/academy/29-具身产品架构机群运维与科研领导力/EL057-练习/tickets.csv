@@ -1,0 +1,8 @@
+ticket,scope,manifest
+good,duckA,p1
+missing,duckA,p1
+reused,faceB,p2
+early,faceB,p2
+wrong_manifest,duckC,p3
+same_id_conflict,faceD,p4
+different_scope,duckE,p5
