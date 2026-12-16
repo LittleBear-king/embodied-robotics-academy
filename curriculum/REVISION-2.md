@@ -1,17 +1,17 @@
 # 第二阶段新版增补目录
 
-**新版已验收：3,282 / 3,300 节**（原版 3,265 节 + 新增 17 / 35 节）。
+**新版已验收：3,285 / 3,300 节**（原版 3,265 节 + 新增 20 / 35 节）。
 
 [原版冻结快照](https://github.com/LittleBear-king/embodied-robotics-academy/blob/53e93304a838813564d5b4508f7dccd577567c28/curriculum/README.md)仍是 **3,265 / 3,300**。新版编号不填改旧课号，也不把草稿计入进度。第一阶段 1,500 节另计。
 
 | 方向 | 原版已验收 | 新版增补 | 新版合计 |
 |---|---:|---:|---:|
 | 无人机（民用航测资料） | 98/100 | 2/2 | 100/100 |
-| 机器人导航与控制 | 96/100 | 3/4 | 99/100 |
+| 机器人导航与控制 | 96/100 | 4/4 | 100/100 |
 | MiniNode | 98/100 | 2/2 | 100/100 |
 | MeetMind | 99/100 | 1/1 | 100/100 |
 | 大模型训练与对齐 | 98/100 | 2/2 | 100/100 |
-| 大模型推理与部署 | 88/100 | 3/12 | 91/100 |
+| 大模型推理与部署 | 88/100 | 5/12 | 93/100 |
 | 多模态与 VLA | 88/100 | 4/12 | 92/100 |
 
 原版其余方向已满，新版不重复计数。
@@ -23,6 +23,7 @@
 - [LR-R01 图例版次与纸面矩形的一致性](linux/09-robotics_mastery/LR-R01-%E5%9B%BE%E4%BE%8B%E7%89%88%E6%AC%A1%E4%B8%8E%E7%BA%B8%E9%9D%A2%E7%9F%A9%E5%BD%A2%E7%9A%84%E4%B8%80%E8%87%B4%E6%80%A7.md)
 - [LR-R02 折页印刷接缝的顺序见证](linux/09-robotics_mastery/LR-R02-%E6%8A%98%E9%A1%B5%E5%8D%B0%E5%88%B7%E6%8E%A5%E7%BC%9D%E7%9A%84%E9%A1%BA%E5%BA%8F%E8%A7%81%E8%AF%81.md)
 - [LR-R03 单色图例的剩余线索碰撞](linux/09-robotics_mastery/LR-R03-%E5%8D%95%E8%89%B2%E5%9B%BE%E4%BE%8B%E7%9A%84%E5%89%A9%E4%BD%99%E7%BA%BF%E7%B4%A2%E7%A2%B0%E6%92%9E.md)
+- [LR-R04 馆内目录的局部楼层别名](linux/09-robotics_mastery/LR-R04-%E9%A6%86%E5%86%85%E7%9B%AE%E5%BD%95%E7%9A%84%E5%B1%80%E9%83%A8%E6%A5%BC%E5%B1%82%E5%88%AB%E5%90%8D.md)
 - [LM-R01 离线阅读器的分页语义与焦点证据](linux/10-mininode/LM-R01-%E7%A6%BB%E7%BA%BF%E9%98%85%E8%AF%BB%E5%99%A8%E7%9A%84%E5%88%86%E9%A1%B5%E8%AF%AD%E4%B9%89%E4%B8%8E%E7%84%A6%E7%82%B9%E8%AF%81%E6%8D%AE.md)
 - [LM-R02 公历年和周所属年不可混写](linux/10-mininode/LM-R02-%E5%85%AC%E5%8E%86%E5%B9%B4%E5%92%8C%E5%91%A8%E6%89%80%E5%B1%9E%E5%B9%B4%E4%B8%8D%E5%8F%AF%E6%B7%B7%E5%86%99.md)
 - [LT-R01 纸面决策卡的序数评分一致性](linux/11-meetmind/LT-R01-%E7%BA%B8%E9%9D%A2%E5%86%B3%E7%AD%96%E5%8D%A1%E7%9A%84%E5%BA%8F%E6%95%B0%E8%AF%84%E5%88%86%E4%B8%80%E8%87%B4%E6%80%A7.md)
@@ -31,6 +32,8 @@
 - [LMP-R01 离线计时区间怎样传到分位数](academy/22-%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%89%E5%A4%A7%E4%B8%93%E7%BA%BF/LMP-R01-%E7%A6%BB%E7%BA%BF%E8%AE%A1%E6%97%B6%E5%8C%BA%E9%97%B4%E6%80%8E%E6%A0%B7%E4%BC%A0%E5%88%B0%E5%88%86%E4%BD%8D%E6%95%B0.md)
 - [LMP-R02 输出表示等价与语义字段验收](academy/22-%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%89%E5%A4%A7%E4%B8%93%E7%BA%BF/LMP-R02-%E8%BE%93%E5%87%BA%E8%A1%A8%E7%A4%BA%E7%AD%89%E4%BB%B7%E4%B8%8E%E8%AF%AD%E4%B9%89%E5%AD%97%E6%AE%B5%E9%AA%8C%E6%94%B6.md)
 - [LMP-R03 用变形关系核对离线记账器](academy/22-%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%89%E5%A4%A7%E4%B8%93%E7%BA%BF/LMP-R03-%E7%94%A8%E5%8F%98%E5%BD%A2%E5%85%B3%E7%B3%BB%E6%A0%B8%E5%AF%B9%E7%A6%BB%E7%BA%BF%E8%AE%B0%E8%B4%A6%E5%99%A8.md)
+- [LMP-R04 评分器换版怎样建立四格桥接](academy/22-%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%89%E5%A4%A7%E4%B8%93%E7%BA%BF/LMP-R04-%E8%AF%84%E5%88%86%E5%99%A8%E6%8D%A2%E7%89%88%E6%80%8E%E6%A0%B7%E5%BB%BA%E7%AB%8B%E5%9B%9B%E6%A0%BC%E6%A1%A5%E6%8E%A5.md)
+- [LMP-R08 从舍入的速率反查整数见证](academy/22-%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%89%E5%A4%A7%E4%B8%93%E7%BA%BF/LMP-R08-%E4%BB%8E%E8%88%8D%E5%85%A5%E7%9A%84%E9%80%9F%E7%8E%87%E5%8F%8D%E6%9F%A5%E6%95%B4%E6%95%B0%E8%A7%81%E8%AF%81.md)
 - [LMV-R01 转写标注的文本边界合同](academy/22-%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%89%E5%A4%A7%E4%B8%93%E7%BA%BF/LMV-R01-%E8%BD%AC%E5%86%99%E6%A0%87%E6%B3%A8%E7%9A%84%E6%96%87%E6%9C%AC%E8%BE%B9%E7%95%8C%E5%90%88%E5%90%8C.md)
 - [LMV-R02 图文说明卡的语言版本确定性回退](academy/22-%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%89%E5%A4%A7%E4%B8%93%E7%BA%BF/LMV-R02-%E5%9B%BE%E6%96%87%E8%AF%B4%E6%98%8E%E5%8D%A1%E7%9A%84%E8%AF%AD%E8%A8%80%E7%89%88%E6%9C%AC%E7%A1%AE%E5%AE%9A%E6%80%A7%E5%9B%9E%E9%80%80.md)
 - [LMV-R03 转写提示区间到音频样点格](academy/22-%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%89%E5%A4%A7%E4%B8%93%E7%BA%BF/LMV-R03-%E8%BD%AC%E5%86%99%E6%8F%90%E7%A4%BA%E5%8C%BA%E9%97%B4%E5%88%B0%E9%9F%B3%E9%A2%91%E6%A0%B7%E7%82%B9%E6%A0%BC.md)
